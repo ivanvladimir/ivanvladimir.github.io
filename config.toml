@@ -76,7 +76,7 @@ defaultContentLanguage = "es"
 
   [[languages.es.menu.main]]
     url = "/projects/"
-    name = "Projectos"
+    name = "Proyectos"
     weight = 4
 
   [[languages.es.menu.main]]

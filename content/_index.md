@@ -4,19 +4,26 @@ seo_title:
 date: 2018-06-08
 ---
 
-I'm a researcher at IIMAS, UNAM working in the Department of Computer Science.
+Soy investigador en el 
+[IIMAS](http://www.iimas.unam.mx)/[UNAM](http://www.unam.mx) trabajando en el 
+[Departamento de Ciencias de la Computación](http://turing.iimas.unam.mx).
 
-My main interest is the intersection between (human) language and computing, I focus on Machine Learning, Artificial Intelligence and Natural Language Processing.
+Mis principal inteŕes de investigación es la intersección entre el lenguaje 
+(humano) y el cómputo. Me concentro en [aprendizaje 
+automático](https://en.wikipedia.org/wiki/Machine_learning), [inteligencia 
+artificial](https://en.wikipedia.org/wiki/Artificial_intelligence) y 
+[procesamiento del lenguaje 
+natural](https://en.wikipedia.org/wiki/Natural_language_processing)
 
-Recently I have been working on the following topics:
+Recientemente he estado trabajando los siguientes temas:
 
-* Deep learning for language, speech and sound (mainly bird songs)
-* Topic mining and discovery
-* Narrative generation for robots
-* Speech and computational forensics
+* Deep learning para lenguaje, voz y sonido
+* Traducción de lenguas indígenas
+* Descubrimiento de tópicos
+* Generación narrativa
+* Lingüística forense
 
+Esta es mi información de contacto
 
-This is my contact information:
-
-* Telephone: +52 55 5622-3573
-* e-mail: ivanvladimir@turing.iimas.unam.mx
+* Teléfono: +52 55 5622-3573
+* Correo: ivanvladimir@turing.iimas.unam.mx

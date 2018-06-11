@@ -3,6 +3,86 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/en/posts/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/en/collaborations/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/collaborations/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/collaborations/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/en/contact/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/contact/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/contact/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/en/corpora/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/corpora/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/corpora/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/en/teaching/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/teaching/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/teaching/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/en/projects/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/projects/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/projects/"
+                />
+  </url>
+  
+  <url>
     <loc>https://turing.iimas.unam.mx/~ivanvladimir/en/publications/</loc>
     <lastmod>2018-06-08T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -44,6 +124,51 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://turing.iimas.unam.mx/~ivanvladimir/en/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/en/software/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/software/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/software/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/en/students/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/students/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/students/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/en/supervised_theses/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/supervised_theses/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/supervised_theses/"
                 />
   </url>
   

@@ -3,8 +3,63 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/collaborations/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/collaborations/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/collaborations/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/corpora/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/corpora/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/corpora/"
+                />
+  </url>
+  
+  <url>
     <loc>https://turing.iimas.unam.mx/~ivanvladimir/teaching/</loc>
     <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/teaching/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/teaching/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/students/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/students/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/students/"
+                />
   </url>
   
   <url>
@@ -19,6 +74,36 @@
                 rel="alternate"
                 hreflang="es"
                 href="https://turing.iimas.unam.mx/~ivanvladimir/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/contact/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/contact/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/contact/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/projects/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/projects/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/projects/"
                 />
   </url>
   
@@ -53,6 +138,36 @@
   </url>
   
   <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/software/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/software/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/software/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/supervised_theses/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/supervised_theses/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/supervised_theses/"
+                />
+  </url>
+  
+  <url>
     <loc>https://turing.iimas.unam.mx/~ivanvladimir/theses/</loc>
     <lastmod>2018-06-08T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -70,6 +185,41 @@
   <url>
     <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/guia_deep_learning/</loc>
     <lastmod>2018-01-12T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s3/</loc>
+    <lastmod>2017-07-26T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s2/</loc>
+    <lastmod>2017-07-22T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots/</loc>
+    <lastmod>2017-07-19T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s1/</loc>
+    <lastmod>2017-07-19T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s6/</loc>
+    <lastmod>2017-07-12T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s5/</loc>
+    <lastmod>2017-07-05T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s4/</loc>
+    <lastmod>2017-06-30T00:00:00+00:00</lastmod>
   </url>
   
   <url>
@@ -183,6 +333,138 @@
   </url>
   
   <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s1/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s2/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s3/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s4/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s5/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s6/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s7/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_g2014/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_g2015/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_g2016/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s1/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s2/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s3/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s4/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s5/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s6/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s7/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_texto/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_texto_s4/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_texto_s5/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_texto_s6/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2016i/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2016ii/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2017ii/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2018i/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem_g2012/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem_g2013/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem_g2016/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem_s1/</loc>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem_s2/</loc>
+  </url>
+  
+  <url>
     <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/article/</loc>
     <lastmod>2014-06-19T00:00:00+00:00</lastmod>
     <priority>0</priority>
@@ -249,6 +531,10 @@
     <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/flask/</loc>
     <lastmod>2013-03-03T00:00:00+00:00</lastmod>
     <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_fonologia_forense/</loc>
   </url>
   
   <url>
@@ -330,6 +616,12 @@
   </url>
   
   <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/</loc>
+    <lastmod>2017-07-26T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
     <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/</loc>
     <lastmod>2018-01-12T00:00:00+00:00</lastmod>
     <priority>0</priority>
@@ -339,6 +631,10 @@
     <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/python/</loc>
     <lastmod>2014-06-20T00:00:00+00:00</lastmod>
     <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_rpyaa_2018i/</loc>
   </url>
   
   <url>

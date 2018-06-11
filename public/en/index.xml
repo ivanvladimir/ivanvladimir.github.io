@@ -12,6 +12,61 @@
     
     
     <item>
+      <title>Blog</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/en/posts/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/en/posts/</guid>
+      <description>Unfortunately my blog is only on Spanish. If interested you can follow it here.</description>
+    </item>
+    
+    <item>
+      <title>Collaborations</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/en/collaborations/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/en/collaborations/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Contact information</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/en/contact/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/en/contact/</guid>
+      <description>In a tradditional form:
+ Telephone: +52 55 5622-3573 e-mail: ivanvladimir@turing.iimas.unam.mx  </description>
+    </item>
+    
+    <item>
+      <title>Corpora</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/en/corpora/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/en/corpora/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Courses</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/en/teaching/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/en/teaching/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Projects</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/en/projects/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/en/projects/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Publicaciones</title>
       <link>https://turing.iimas.unam.mx/~ivanvladimir/en/publications/</link>
       <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
@@ -26,6 +81,33 @@
       <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
       
       <guid>https://turing.iimas.unam.mx/~ivanvladimir/en/publications_year/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Software</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/en/software/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/en/software/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Students</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/en/students/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/en/students/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Supervised theses</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/en/supervised_theses/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/en/supervised_theses/</guid>
       <description></description>
     </item>
     

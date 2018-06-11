@@ -12,12 +12,58 @@
     
     
     <item>
+      <title>Collaboraciones</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/collaborations/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/collaborations/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Corpus</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/corpora/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/corpora/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Cursos</title>
       <link>https://turing.iimas.unam.mx/~ivanvladimir/teaching/</link>
       <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
       
       <guid>https://turing.iimas.unam.mx/~ivanvladimir/teaching/</guid>
-      <description>Presenciales   Lecturer of [Pattern Recognition and Machine Learning]() Sciences School, UNAM, 2017 Lecturer of Formal Languages and Automata Engineering School, UNAM, 2017 Lecturer of Formal Languages and Automata Engineering School, UNAM, 2017 Lecturer of Formal Languages and Automata Engineering School, UNAM, 2016 Lecturer of Formal Languages and Automata Engineering School, UNAM, 2015 Lecturer of Forensic fonology Linguistics, ENAH, 2015 Lecturer of Formal Languages and Automata Master of Computer Science and Engineering, UNAM, 2010 Lecturer of Artificial Intelligence Computer Science and Engineering Master, UNAM, 2010 Lecturer of Artificial Intelligence Computer Science and Engineering Master, UNAM, 2009 Tutor of Informatics 1A School of Informatics, University of Edinburgh, 2007 Lecturer of Automata and Formal Languages Engineering School, UNAM, 2004  En línea   Online Course of Introduction to chatbots , 2017 Online Course of Machine Learning: NLP (Spanish) , 2016 Online Course of Machine Learning: Sound (Spanish) , 2015 Online Course of Machine Learning (Spanish) , 2014 Online Course of Programming Golem (Spanish) , 2013  </description>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Estudiantes</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/students/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/students/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Para contactarme</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/contact/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/contact/</guid>
+      <description>De forma tradicional:
+ Telephone: +52 55 5622-3573 e-mail: ivanvladimir@turing.iimas.unam.mx  </description>
+    </item>
+    
+    <item>
+      <title>Participación en proyectos con financiamiento</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/projects/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/projects/</guid>
+      <description></description>
     </item>
     
     <item>
@@ -35,6 +81,24 @@
       <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
       
       <guid>https://turing.iimas.unam.mx/~ivanvladimir/publications_year/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Software</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/software/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/software/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Tesis supervisadas</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/supervised_theses/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/supervised_theses/</guid>
       <description></description>
     </item>
     
@@ -57,6 +121,78 @@
       <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/guia_deep_learning/</guid>
       <description>En la última década el aprendizaje profundo (deep learning, DL) se ha posicionado como una de las metodologías más robustas para la Inteligencia Artificial (artificial intelligence, AI). Se ha aplicado a tareas de:
  clasificación de imágenes reconocimiento de voz vehículos autónomos traducción automática y muchas más además de haber permeado la cultura popular  Parte del avance y éxito del campo se debe a la apertura y accesibilidad de recursos que permiten entender, replicar, mejorar y aplicar los sistemas basados en DL.</description>
+    </item>
+    
+    <item>
+      <title>Mi primer chatbot</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s3/</link>
+      <pubDate>Wed, 26 Jul 2017 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s3/</guid>
+      <description>Aunque últimamente no tan populares los chatbot basados en reglas tuvieron un auge mayor hasta pocos años. Los sistemas de reglas generalmente se usan para definir la inteligencia del sistema. La estrategia que siguen es muy sencilla, se crea una lista de patrones y a esos patrones se asocia una respuesta. Si el turno del usuario hace una correspondencia con alguno de los patrones entonces se construye la respuesta asociada.</description>
+    </item>
+    
+    <item>
+      <title>Python para programadores</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s2/</link>
+      <pubDate>Sat, 22 Jul 2017 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s2/</guid>
+      <description>Python es un lenguaje de programación procedural con una sintaxis muy limpia y bonita. Además tiene una gran cantidad de recursos que lo han convertido en uno de los lenguajes de programación predilecto entre programadores. A continuación presentaremos algunas de sus características esenciales.
+Tipos Python cuenta con los tipos básicos comunes en otros lenguajes: booleanos, enteros, flotantes y cadenas:
+True False 1 2 1.3 0.34 &amp;quot;hola&amp;quot; &amp;quot;mundo&amp;quot;  En Python las variables no son tipificadas, son más bien contenedores y uno puede re-asignarle cualquier tipo de valor en ellas:</description>
+    </item>
+    
+    <item>
+      <title>Curso Chatbots</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots/</link>
+      <pubDate>Wed, 19 Jul 2017 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots/</guid>
+      <description>Este curso es una introducción al diseño de chatbot y las metodologías detrás de ellos. En particular en el curso utilizamos el lenguaje de programación Python.
+¿Qué es un chatbot? Se explica que es un las diferentes partes de un chatbot
+Python para programadores Explicamos los conceptos básicos de la programación de Python para programadores
+Como material de apoyo pueden ver este video
+Mi primier chatbot Explicamos un primer chatbot basao en una interfaz web</description>
+    </item>
+    
+    <item>
+      <title>¿Qué es un chatbot?</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s1/</link>
+      <pubDate>Wed, 19 Jul 2017 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s1/</guid>
+      <description>Un chatbot es un sistema computacional cuyo objetivo es sostener una conversación con un usuario humano usando lenguaje natural, es decir el lenguaje que usamos diario a diario cuando hablamos con otras personas.
+En los últimos años los chatbots han adquerido relevancia con el resurgimiento de la Inteligencia Artificial. En general los chatbots se centran en una interfaz textual donde tanto como chatbot y usuario escriben sus peticiones y respuestas, sin embargo con el estado actual del reconocimiento de voz es posible pensar en usar la voz como modo de entrada en un chatbot como en los asistentes vituales tales como: Amazon Alexa o Siri.</description>
+    </item>
+    
+    <item>
+      <title>Chatbot que aprende a hablar</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s6/</link>
+      <pubDate>Wed, 12 Jul 2017 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s6/</guid>
+      <description>En la sesión pasada vimos cómo construir un chatbot guiado por el estado de la información, por mucho tiempo fue una estrategia muy sólida para construir chatbots. En esta sesión nos vamos a enfocar cómo podemos usar aprendizaje automático para generar un chatbot. Aprendizaje automático es un área gigantesca de la computación que nos ocuparía mucho tiempo revisar, pero los conceptos importantes para esta sesión son:
+ Aprendizaje automático crea un modelo computacional de predicción en el sentido que tendremos una entrada $X$ y produciremos una salida $y$.</description>
+    </item>
+    
+    <item>
+      <title>Chatbot guiado por estado de la información</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s5/</link>
+      <pubDate>Wed, 05 Jul 2017 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s5/</guid>
+      <description>Una forma tradicional de programar chatbots es que estos se guíen por el estado de la información. Esto quiere decir que si el chatbot está tratando de hacer una tarea y dentro de esta se puede generar un estada que represente el estado de esta a través del uso de variables, podemos usar la representación de ese estado para poder guiar la conversación. El típico ejemplo es el del chatbot que vende boletos de avión.</description>
+    </item>
+    
+    <item>
+      <title>Catbot en Facebook</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s4/</link>
+      <pubDate>Fri, 30 Jun 2017 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_chatbots_s4/</guid>
+      <description>Actualmente existen varias plataformas para hacer disponible nuestros chatbots a una gran cantidad de usuarios. Esto ofrece la ventaja de que el usuario ya acostumbrado a la plataforma no tiene que aprender habilidades nuevas habilidades para interactuar con nuestro chatbot ya que son usuarios de la plataforma. Algunas ejemplos de plataformas que permiten montar chatbots son:
+ Facebook chatbots Chatfuel Telegram Microsoft chatbots  En esta sesión mostraremos como construir un chatbot para Facebook, pero en realidad los conceptos son similares a otras plataformas.</description>
     </item>
     
     <item>
@@ -281,6 +417,393 @@ print &amp;quot;hello world&amp;quot;  This is an simple example.</description>
       <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/hello_world/</guid>
       <description>Hello World, from my new blog!!
 print &amp;quot;hello world&amp;quot;  This is an simple example.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico/</guid>
+      <description>title: &amp;ldquo;Curso de Aprendizaje Automático&amp;rdquo; date: 2014-06-16 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: This is an introductory course for machine learning oriented to computer vision for robots
+Este curso es una introducción al aprendizaje automático. En esta ocasión nos enfocaremos al aprendizaje automático para la visión de robots.
+Se busca presentar conceptos generales de aprendizaje automático, la metodología, diferentes técnicas, etc. En particular en el curso utilizamos el lenguaje de programación Python.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio/</guid>
+      <description>title: &amp;ldquo;Curso de Aprendizaje Automático: Música&amp;rdquo; date: 2015-06-22 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: This is an introductory course for machine learning oriented to audio and music.
+Este curso es una introducción al aprendizaje automático. En esta ocasión nos enfocaremos al aprendizaje automático para la detección de géneros musicales.
+Se busca presentar conceptos generales de aprendizaje automático, la metodología, diferentes técnicas, etc.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s1/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s1/</guid>
+      <description>title: &amp;ldquo;Ondas y sonidos&amp;rdquo; date: 2015-06-22 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: Discuses the general concepts of sound and waves
+El sonido es un fenómeno natural que consiste de perturbaciones en la presión del aire. Aunque no lo parezca vivimos de forma similar que una ballena azul que vive en un océano de agua, nosotros en un océano de aire. Éste océano de aire lo conocemos como la atmósfera y tiene funciones muy especiales para nuestro ecosistema como:</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s2/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s2/</guid>
+      <description>title: &amp;ldquo;¿Qué es el aprendizaje automático?&amp;rdquo; date: 2014-06-23 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: Discuses the general concepts of Machine Learning
+El aprendizaje automático es un área de la computación que estudia la creación de sistemas que toman decisiones basadas en la &amp;ldquo;experiencia&amp;rdquo;. Por el momento, estos sistemas no experimentan el mundo como nosotros, y más bien los sometemos a una cantidad gigantesca de información para que aprendan la estructura básica de un problema específico.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s3/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s3/</guid>
+      <description>title: &amp;ldquo;Echando volados&amp;rdquo; date: 2014-06-26 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: Presents an example of a machine learning problem
+MathJax.Hub.Config({tex2jax: {inlineMath: [[&#39;$&#39;,&#39;$&#39;], [&#39;\\(&#39;,&#39;\\)&#39;]]}});   Supongamos el siguiente escenario: un personaje misterioso, pero sospechoso, se encuentra echando volados, siempre apuesta sol y parece muy afortunado con su decisión. En los diez volados que hemos visto esto fue lo que le salió:</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s4/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s4/</guid>
+      <description>title: &amp;ldquo;Python para expertos&amp;rdquo; date: 2015-07-03 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: This is a introductory course for programmers into python
+Python es un lenguaje de programación procedural con una sintaxis muy limpia y bonita. Además tiene una gran cantidad de recursos que lo han convertido en uno de los lenguajes de programación predilecto entre programadores. A continuación presentaremos algunas de sus características esenciales.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s5/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s5/</guid>
+      <description>title: &amp;ldquo;Archivos de audio&amp;rdquo; date: 2015-07-06 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: This is an introduction to handling audio files in python
+Como estableciemos el audio son variaciones de la presión en el aire, y el trabajo de un archivo de audio es capturar estas variaciones. En las primeras versiones de archivos para audio, y que todavía son muy comunes, la información del archivo es exactamente eso, una secuencia de números que capturan la forma de la onda.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s6/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s6/</guid>
+      <description>title: &amp;ldquo;Representación de un archivo de audio&amp;rdquo; date: 2015-07-10 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: This is an introduction to numpy and MFCCn
+MathJax.Hub.Config({tex2jax: {inlineMath: [[&#39;$&#39;,&#39;$&#39;], [&#39;\\(&#39;,&#39;\\)&#39;]]}});   ¿Cuando escuchamos un audio, qué es lo que hace que suene de cierta forma familar?
+Para hacer un sistema que identifique el género de música de una canción tenemos que solucionar el problema de como comparar dos sonidos entre si.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s7/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s7/</guid>
+      <description>title: &amp;ldquo;Aprendizaje automático con scikit-learn&amp;rdquo; date: 2015-07-17 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: This is an introduction to scikit-learn
+MathJax.Hub.Config({tex2jax: {inlineMath: [[&#39;$&#39;,&#39;$&#39;], [&#39;\\(&#39;,&#39;\\)&#39;]]}});   Scikit-learn es una librería que contiene varias implementaciones de algoritmos de aprendizaje automático. En particular nosotros nos vamos a enfocar en los denominados clasificadores: Maquinas de soporte vectorial (SVM, support vector machine) y Bosques aleatorios (RF, Random Forest).</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_g2014/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_g2014/</guid>
+      <description>title: &amp;ldquo;Curso de Aprendizaje Automático: Estancia de Verano Científico 2013&amp;rdquo; date: 2014-09-22 page: True type: teach author: Ivan V. Meza language: es license: ccbysa summary: Class summer 2014 - Scientific Summer
+Curso impartido a estudiantes de los programas de verano científico Delfin, ACM
+Estudiantes:
+ Raúl Astorga, UAS, Sinaloa Guadalupe Castro, ITLM, Sinaloa Carla Cazares, UAS, Sinaloa Rocela Durazo, USON, Sonora Alfredo Ibarra, USON, Sonora México Adrían Espino, FI-UNAM, DF Guillermo Nieto, ITT, Estado de México Fernando Ramírez, UAS, Sinaloa Héctor Rodríguez, USON, Sonora Fernando Sánchez, ITSCC, Baja Californa Sur Frine Solano, FI-UNAM, DF  Proyectos:</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_g2015/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_g2015/</guid>
+      <description>title: &amp;ldquo;Curso de Aprendizaje Automático: Estancia de Verano Científico 2013&amp;rdquo; date: 2015-06-22 page: True type: teach author: Ivan V. Meza language: es license: ccbysa summary: Class summer 2015 - Summer intership
+Curso impartido a estudiantes de los programas de verano científico Delfin, ACM y de estancias.
+Estudiantes:
+ Jorge Acosta, UPIITA-IPN, DF Raúl Astorga, UAS, Sinaloa José Corona, ITC, Sinaloa Guillermo Delgado, FES-Acatlan, DF Mario Fuentes, UPIITA-IPN, DF Valeria Garcia, ESIQIE-IPN, DF Karla Hermosillo, UAS, Sinaloa Guillermo Nieto, ITT, Estado de México Luis Macedo, UPIITA-IPN, DF Eliseo Martín, ITSFCP, Quintana Roo Jorge Quintana, UDO, Sinaloa Manuel Ramírez, UPIITA-IPN, DF Alan Villalvazo, UABC,Baja California  Supervisores:</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_g2016/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_g2016/</guid>
+      <description>title: &amp;ldquo;Curso de Aprendizaje Automático: Estancia de Verano Científico 2016&amp;rdquo; date: 2016-08-05 page: True type: teach author: Ivan V. Meza language: es license: ccbysa summary: Class summer 2016 - Summer intership
+Curso impartido a estudiantes de los programas de verano científico Delfin y ACM.
+Estudiantes:
+ Raúl Astorga, UAS, Sinaloa Oscar Bacilio, ITCG, Jalisco Jordi Gerrero, UCol, Colima Karla Hermosillo, UAS, Sinaloa Leopoldo Hernández, UPIITA-IPN, DF David Toro, UPIITA-IPN, DF  Proyectos:</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s1/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s1/</guid>
+      <description>title: &amp;ldquo;¿Qué es el aprendizaje automático?&amp;rdquo; date: 2014-06-23 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: Discuses the general concepts of Machine Learning
+El aprendizaje automático es un área de la computación que estudia la creación de sistemas que toman decisiones basadas en la &amp;ldquo;experiencia&amp;rdquo;. Por el momento, estos sistemas no experimentan el mundo como nosotros, y más bien los sometemos a una cantidad gigantesca de información para que aprendan la estructura básica de un problema específico.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s2/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s2/</guid>
+      <description>title: &amp;ldquo;Echando volados&amp;rdquo; date: 2014-06-26 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: Presents an example of a machine learning problem
+MathJax.Hub.Config({tex2jax: {inlineMath: [[&#39;$&#39;,&#39;$&#39;], [&#39;\\(&#39;,&#39;\\)&#39;]]}});   Supongamos el siguiente escenario: un personaje misterioso, pero sospechoso, encuentra echando volados, siempre apuesta sol y parece muy afortunado con su decisión. En los diez volados que hemos visto esto fue lo que le salió:
+ Sol, sol, sol, águila, sol, sol, águila, águila, sol, sol  Con estos resultados, lleva ganado siete de diez volados.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s3/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s3/</guid>
+      <description>title: &amp;ldquo;Python para expertos&amp;rdquo; date: 2014-06-28 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: This is a introductory course for programmers into python
+Python es un lenguaje de programación procedural con una sintaxis muy limpia y una gran cantidad de recursos que lo han convertido en uno de los lenguajes de programación predilecto entre programadores.
+Tipos Python cuenta con los tipos básicos comunes en otros lenguajes: boleanos, enteros, flotantes y cadenas:</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s4/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s4/</guid>
+      <description>title: &amp;ldquo;Python para expertos&amp;rdquo; date: 2015-07-03 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: This is a introductory course for programmers into python</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s5/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s5/</guid>
+      <description>title: &amp;ldquo;Representaciones de características para reconocimiento de objetos&amp;rdquo; date: 2014-07-14 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa todo: graficos de ejemplos summary: Introduction to feature representations for object recognition
+MathJax.Hub.Config({tex2jax: {inlineMath: [[&#39;$&#39;,&#39;$&#39;], [&#39;\\(&#39;,&#39;\\)&#39;]]}});   ¿Cuando vemos a una escena, qué es lo que hace a un objeto? Por ejemplo a una silla:
+ Imagenes de sillas  Para hacer un sistema que identifique objetos en una escena (imagen) tenemos primero que solucionar el problema de comparar dos imágenes entre si, lo cual no es tan fácil dada la gran variabilidad que existe.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s6/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s6/</guid>
+      <description>title: &amp;ldquo;Máquinas de soporte vectorial&amp;rdquo; date: 2014-07-17 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: Introduction to Support Vector Machines
+Las máquinas de soporte vectorial son una técnica de aprendizaje automático muy popular y fácil de usar con las implementaciones actuales.
+ LIBSVM SVMLight SVMTorch mySVM Muchas más  Hoy en día SVM son el estado del arte para problemas de clasificación, conocemos muy bien sus ventajas y también sus limitaciones.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s7/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s7/</guid>
+      <description>title: &amp;ldquo;Poniendo todo junto&amp;rdquo; date: 2014-07-21 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: Introduction to Support Vector Machines
+Resumiendo de las dos últimas sesiones:
+ Podemos representar una cara usando descriptores de HOG Y usando esa representación podemos aprender un modelo que aprende a diferenciar imágenes que son caras de las que no.  Sin embargo, todo lo anterior funciona hasta este momento para imágenes que tengan un tamaño definido, el de 48x48.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_texto/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_texto/</guid>
+      <description>title: &amp;ldquo;Curso de Aprendizaje Automático: Texto (PLN)&amp;rdquo; date: 2016-07-18 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: This is an introductory course for machine learning oriented to text classification.
+Este curso es una introducción al aprendizaje automático. En esta ocasión nos enfocaremos al aprendizaje automático para la clasificación de textos.
+Se busca presentar conceptos generales de aprendizaje automático, la metodología, diferentes técnicas, etc. En particular en el curso utilizamos el lenguaje de programación Python.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_texto_s4/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_texto_s4/</guid>
+      <description>title: &amp;ldquo;Procesamiento de Lenguaje Natural&amp;rdquo; date: 2016-07-04 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: Basic PLN with python and NLTK
+El Procesamiento del Lenguaje Natural (PLN) es una diciplina de la computación que se enfoca a desarrollar algoritmos para la manipulación computacional del lenguaje (natural/humano). Existen varios razones por las cuales es deseable que las computadoras manipulen el lenguaje como lo es el análisis de datos o identificar el significado de lo que se dice o escribe.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_texto_s5/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_texto_s5/</guid>
+      <description>title: &amp;ldquo;Clasificación de textos&amp;rdquo; date: 2016-07-16 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: Some simple classification of texts using sklearn
+Una tarea común del Procesamiento del Lenguaje Natural (PLN) es la de clasificar textos. Esto es dado un segmento de texto decidir una categoría para éste, por ejemplo: si es poesía o es narrativa; si es spam o no lo es; o qué obra pertenece dicho texto.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_texto_s6/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_texto_s6/</guid>
+      <description>title: &amp;ldquo;La API de twitter&amp;rdquo; date: 2016-07-19 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa library: [&amp;ldquo;//platform.twitter.com/widgets.js&amp;rdquo;] summary: Twitter API from python
+Una fuente invaluable de lenguaje in the wild es Twitter, una red social de microbloging donde los usuarios escriben mensajes de hasta 140 letras (caracteres?), aunque pareciera que esta restricción fuera muy fuerte, Twitter ha crecido y se ha llegado a convertirse en una vía de comunicación preferida por un gran sector de la población.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2016i/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2016i/</guid>
+      <description>title: &amp;ldquo;2016-I: Lenguajes Formales y Autómatas&amp;rdquo; date: 2015-08-10 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: Formal Languages and Automata course
+Esta es la página para el curso de Lenguajes Formales y Autómatas, por el momento está página está en constante actualización.
+Información general: * El programa oficial de aquí.
+* El calendario de la clase aquí * Presentación del curso aquí * Curso actual</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2016ii/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2016ii/</guid>
+      <description>title: &amp;ldquo;Lenguajes Formales y Autómatas&amp;rdquo; date: 2016-07-14 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: Formal Languages and Automata course
+Esta es la página para el curso de Lenguajes Formales y Autómatas, por el momento está página está en constante actualización.
+Información general  El programa oficial aquí.
+ El calendario de la clase aquí Presentación del curso aquí Bibliografía aquí</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2017ii/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2017ii/</guid>
+      <description>title: &amp;ldquo;Lenguajes Formales y Autómatas&amp;rdquo; date: 2015-08-10 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: Formal Languages and Automata course
+Esta es la página para el curso de Lenguajes Formales y Autómatas, por el momento está página está en constante actualización.
+Información general  Programa de estudio (2010)
+ El calendario de la clases Presentación del curso Bibliografía  
+Sesiones  Introducción De lenguajes y palabras La máquina sin memoria Las máquinas que están en varios lugares Abro paréntesis, abro paréntesis, cierro paréntesis, &amp;hellip; Gramáticas libres de contexto en su habitat Depende del contexto Revisando la jerarquía de Chomsky Máquinas de Turing o máquinas con cola Máquinas que comen máquinas La pregunta para la que no me puedo decidir Problemas, problemas, problemas Extra: Recapitulación</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2018i/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2018i/</guid>
+      <description>title: &amp;ldquo;Lenguajes Formales y Autómatas&amp;rdquo; date: 2018-08-07 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: Formal Languages and Automata course
+Esta es la página para el curso de Lenguajes Formales y Autómatas, por el momento está página está en constante actualización.
+Información general  Programa de estudio (2010) El calendario de la clases Presentación del curso Bibliografía  
+Sesiones  Introducción De lenguajes y palabras La máquina sin memoria Las máquinas que están en varios lugares Abro paréntesis, abro paréntesis, cierro paréntesis, &amp;hellip; Gramáticas libres de contexto en su habitat Depende del contexto Revisando la jerarquía de Chomsky Máquinas de Turing o máquinas con cola Máquinas que comen máquinas La pregunta para la que no me puedo decidir Problemas, problemas, problemas Extra: Recapitulación</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem/</guid>
+      <description>title: &amp;ldquo;Curso de Programación de Golem&amp;rdquo; date: 2013-07-03 page: True type: teach author: Ivan V. Meza language: es license: ccbysa summary: This is an introductory course for programming Golem in the SitLog language
+Este curso es una introducción a la programación de Golem en el lenguaje SitLog.
+Se busca presentar los conceptos de robot de servicio, arquitectura cognitiva orientada a la interacción, programación de una tarea, modelo de interacción, situaciones, expectativas y acciones.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem_g2012/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem_g2012/</guid>
+      <description>title: &amp;ldquo;Curso de Programación de Golem: Estancia de Verano Científico 2012&amp;rdquo; date: 2013-07-22 page: True type: teach author: Ivan V. Meza language: es license: ccbysa summary: Class summer 2012 - Scientific Summer
+Curso impartido a estudiantes del programa Delfin
+Estudiantes:
+ Adrian Rocha, ITSH, Puebla Grecia Saquelares, UAS, Sinaloa  Proyecto:
+ Golem juega Marco Polo  Video del proyecto:
+ </description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem_g2013/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem_g2013/</guid>
+      <description>title: &amp;ldquo;Curso de Programación de Golem: Estancia de Verano Científico 2013&amp;rdquo; date: 2013-07-22 page: True type: teach author: Ivan V. Meza language: es license: ccbysa summary: Class summer 2013 - Scientific Summer
+Curso impartido a estudiantes de los programas de verano científico Delfin, Jaguar y ACM
+Estudiantes:
+ Violeta Ávila, UVA, Nayarit Kevin Basto, UADY, Yucatán Sergio Cuevas, CECyT-8, Ciudad de México Lília Domínguez, ITSSY, Yucatán Agustín Flores, ITLM, Sinaloa Luis Martínez, UPIITA, IPN, Ciudad de México Melissa Pérez, ITSMVA, Coahuila Martín Ramírez, UDG, Guadalajara Jésus Sánchez, ITSU, Michoacan Fernando Sánchez, ITSCC, Baja Californa Sur Daniel Urias, ITLM, Sinaloa Sebastian Chimal, ITESM-CCM, Ciudad de México  Proyectos:</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem_g2016/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem_g2016/</guid>
+      <description>title: &amp;ldquo;Curso de Programación de Golem: Estancia de Verano Científico 2013&amp;rdquo; date: 2016-07-14 page: True type: teach author: Ivan V. Meza language: es license: ccbysa summary: Class summer 2016 - Scientific Summer
+Curso impartido a estudiantes jovenes a la investigación 2016
+Estudiantes:
+ Itzel Aureria Ortiz Sánchez, Prepa 9/UNAM, CDMX Juan Emmanuel Huitrón Sánchez, Prepa 6/UNAM, CDMX  Proyectos:
+Pronto</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem_s1/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem_s1/</guid>
+      <description>title: &amp;ldquo;Curso Programación de Golem - Sesión Uno&amp;rdquo; date: 2013-07-03 page: True type: teach author: Ivan V. Meza language: es license: ccbysa comments: True summary: Definition of service robots, interaction, tasks and skills. We also review the sensors and actuors in Golem.
+Robots de servicio Golem-II+ es un robot de servicio, este tipo de robots son objeto de estudio en el área de robótica con el objetivo de crear los mayordomos del futuro.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem_s2/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem_s2/</guid>
+      <description>title: &amp;ldquo;Curso Programación de Golem - Sesión Uno&amp;rdquo; date: 2013-07-03 page: True type: teach author: Ivan V. Meza language: es license: ccbysa comments: True summary: Definition of service robots, interaction, tasks and skills. We also review the sensors and actuors in Golem.
+Robots de servicio Golem-II+ es un robot de servicio, este tipo de robots son objeto de estudio en el área de robótica con el objetivo de crear los mayordomos del futuro.</description>
+    </item>
+    
+    <item>
+      <title>Fonología forense</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_fonologia_forense/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_fonologia_forense/</guid>
+      <description>Este curso es una introducción a la fonética y fonología forense, por el momento está página está en constante actualización.
+
+Introducción a la fonología forense  Liga directa aquí  Ondas y sonido  Liga directa aquí  Práctica Archivos de audio: Extraer información de archivos de audio, a través de herramientas como praat y audacity
+Fonética y fonológica  Liga directa aquí  Práctica Etiquetación fonética: Etiquetar a nivel fonético un grabación de habla</description>
+    </item>
+    
+    <item>
+      <title>Reconocimiento de Patrones y Aprendizaje Automático</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_rpyaa_2018i/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_rpyaa_2018i/</guid>
+      <description>Esta es la página para el curso de Reconocimiento de patrones y aprendizaje automático.
+Información general  Programa de la asignatura (2013) El calendario de la clases Presentación del curso Bibliografía  
+Sesiones 
+ De vectores, matrices y modelos Regresión lineal y, sub y sobre ajuste Polinomios, regularización y naive Bayes GNB, logistic regression, training Árboles de decisión y métodos de ensamble Máquinas de soporte vectorial Clustering, reducción dimensional y visualización Matriz de factorización y LDA Redes neuronales Redes convolucionales Long Short Term Memory  Sesiones ejercicios  Semana uno Semana dos Semana tres Semana cuatro</description>
     </item>
     
   </channel>
