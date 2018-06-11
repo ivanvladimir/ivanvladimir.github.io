@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Research on Ivan Vladimir Meza Ruiz</title>
+    <link>https://turing.iimas.unam.mx/~ivanvladimir/en/</link>
+    <description>Recent content in Research on Ivan Vladimir Meza Ruiz</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 08 Jun 2018 00:00:00 +0000</lastBuildDate>
+    
+	<atom:link href="https://turing.iimas.unam.mx/~ivanvladimir/en/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Publicaciones</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/en/publications/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/en/publications/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Publicaciones por año</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/en/publications_year/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/en/publications_year/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Theses</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/en/theses/</link>
+      <pubDate>Fri, 08 Jun 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/en/theses/</guid>
+      <description>I wrote Statistical Semantic Processing using Markov Logic for my PhD degree from School of Informatics of University of Edinburgh, 2009.
+ I wrote [Using Dialogue Context to Improve Parsing Performance in Dialogue Systems]() form my MSc degree from School of Informatics of University of Edinburgh, 2005.
+ I wrote El Sistema de Verbos Auxiliares del Español en HPSG form my BSc degree from School of Engineering of Nacional Autonomous University of Mexico, 2001.</description>
+    </item>
+    
+  </channel>
+</rss>

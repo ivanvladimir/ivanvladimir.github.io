@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Machine Learning on Ivan Vladimir Meza Ruiz</title>
+    <link>https://turing.iimas.unam.mx/~ivanvladimir/tags/machine-learning/</link>
+    <description>Recent content in Machine Learning on Ivan Vladimir Meza Ruiz</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 12 Jan 2018 00:00:00 +0000</lastBuildDate>
+    
+	<atom:link href="https://turing.iimas.unam.mx/~ivanvladimir/tags/machine-learning/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Aprendizaje profundo por tu cuenta</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/guia_deep_learning/</link>
+      <pubDate>Fri, 12 Jan 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/guia_deep_learning/</guid>
+      <description>En la última década el aprendizaje profundo (deep learning, DL) se ha posicionado como una de las metodologías más robustas para la Inteligencia Artificial (artificial intelligence, AI). Se ha aplicado a tareas de:
+ clasificación de imágenes reconocimiento de voz vehículos autónomos traducción automática y muchas más además de haber permeado la cultura popular  Parte del avance y éxito del campo se debe a la apertura y accesibilidad de recursos que permiten entender, replicar, mejorar y aplicar los sistemas basados en DL.</description>
+    </item>
+    
+  </channel>
+</rss>

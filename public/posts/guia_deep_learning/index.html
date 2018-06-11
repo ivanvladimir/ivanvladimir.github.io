@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="es">
+  <base>
+    <meta charset="utf-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+<meta property="og:title" content="Aprendizaje profundo por tu cuenta" />
+<meta property="og:description" content="En la última década el aprendizaje profundo (deep learning, DL) se ha posicionado como una de las metodologías más robustas para la Inteligencia Artificial (artificial intelligence, AI). Se ha aplicado a tareas de:
+ clasificación de imágenes reconocimiento de voz vehículos autónomos traducción automática y muchas más además de haber permeado la cultura popular  Parte del avance y éxito del campo se debe a la apertura y accesibilidad de recursos que permiten entender, replicar, mejorar y aplicar los sistemas basados en DL." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://turing.iimas.unam.mx/~ivanvladimir/posts/guia_deep_learning/" />
+
+
+
+<meta property="article:published_time" content="2018-01-12T00:00:00&#43;00:00"/>
+
+<meta property="article:modified_time" content="2018-01-12T00:00:00&#43;00:00"/>
+
+
+
+
+
+
+
+
+
+
+
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Aprendizaje profundo por tu cuenta"/>
+<meta name="twitter:description" content="En la última década el aprendizaje profundo (deep learning, DL) se ha posicionado como una de las metodologías más robustas para la Inteligencia Artificial (artificial intelligence, AI). Se ha aplicado a tareas de:
+ clasificación de imágenes reconocimiento de voz vehículos autónomos traducción automática y muchas más además de haber permeado la cultura popular  Parte del avance y éxito del campo se debe a la apertura y accesibilidad de recursos que permiten entender, replicar, mejorar y aplicar los sistemas basados en DL."/>
+
+
+
+    <link rel="canonical" href="https://turing.iimas.unam.mx/~ivanvladimir/posts/guia_deep_learning/">
+
+    <title>
+      
+        Aprendizaje profundo por tu cuenta | Ivan Vladimir Meza Ruiz
+      
+    </title>
+
+    
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bulma/0.7.1/css/bulma.min.css">
+	<script defer src="https://use.fontawesome.com/releases/v5.0.7/js/all.js"></script>
+    <link href="https://turing.iimas.unam.mx/~ivanvladimircss/style.css" rel="stylesheet">
+
+    
+
+    
+
+    
+  </head>
+  <body>
+    
+      <header>
+<nav class="navbar is-dark">
+  <div class="navbar-brand">
+    <a class="navbar-item" href="https://turing.iimas.unam.mx/~ivanvladimir">Ivan Vladimir Meza Ruiz</a>
+    <div class="navbar-burger burger" data-target="navbarExampleTransparentExample">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <div id="navbarExampleTransparentExample" class="navbar-menu">
+    <div class="navbar-start">
+    	
+        
+        <a class="navbar-item " href="/~ivanvladimir/posts/">Blog</a>
+        
+        <a class="navbar-item " href="/~ivanvladimir/publications/">Publicaciones</a>
+        
+        <a class="navbar-item " href="/~ivanvladimir/teaching/">Cursos</a>
+        
+        <a class="navbar-item " href="/~ivanvladimir/contact/">Contacto</a>
+        
+	</div>
+
+    <div class="navbar-end">
+            
+			<div class="navbar-item has-dropdown is-hoverable">
+                <a class="navbar-link" href="#">Idioma</a>
+				<div class="navbar-dropdown is-boxed">
+                	
+                    	<a class="navbar-item" href="https://turing.iimas.unam.mx/~ivanvladimir/">Español</a>
+                    
+                    	<a class="navbar-item" href="https://turing.iimas.unam.mx/~ivanvladimir/en/">English</a>
+                    
+                </div>
+            </div>
+            
+    </div>
+	</div>
+</nav>
+
+<section class="hero">
+	<figure class="image">
+	<img src="https://turing.iimas.unam.mx/~ivanvladimir/cover.jpg">
+	</figure>
+</section>
+
+
+
+<script>
+	document.addEventListener('DOMContentLoaded', function () {
+
+  
+  var $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+
+  
+  if ($navbarBurgers.length > 0) {
+
+    
+    $navbarBurgers.forEach(function ($el) {
+      $el.addEventListener('click', function () {
+
+        
+        var target = $el.dataset.target;
+        var $target = document.getElementById(target);
+
+        
+        $el.classList.toggle('is-active');
+        $target.classList.toggle('is-active');
+
+      });
+    });
+  }
+
+});
+
+
+</script>
+
+
+</header>
+
+    
+
+	<section class="section">
+    	<div class="container">
+
+
+	
+	  
+
+
+	
+
+    
+	<section class="section">
+    	<div class="container">
+
+	<h3 class="title is-2">
+		<a class="text-dark" href="/~ivanvladimir/posts/guia_deep_learning/">Aprendizaje profundo por tu cuenta</a>
+	</h3>
+
+<nav class="level">
+  
+    <div class="level-left">
+	    <div class="level-item">
+
+
+
+<div class="blog-post-date text-secondary">
+    
+        12 Jan 2018
+    
+    
+        por <span rel="author">Ivan Vladimir Meza Ruiz</span>
+    
+</div>
+
+		</div>
+	</div>
+    <div class="level-right">
+	    <div class="level-item">
+
+
+	
+<div class="blog-post-tags text-secondary">
+    <strong>Etiquetas:</strong>
+    
+        <a class="badge badge-primary" href="/~ivanvladimir/tags/deep">deep</a>
+    
+        <a class="badge badge-primary" href="/~ivanvladimir/tags/machine-learning">machine-learning</a>
+    
+        <a class="badge badge-primary" href="/~ivanvladimir/tags/deep-learning">deep-learning</a>
+    
+</div>
+
+    
+		</div>
+	</div>
+</nav>
+
+	<p></p>
+    <hr>
+		  <div class="content">
+		  <div class="content is-large">
+		  
+
+<p>En la última década el aprendizaje profundo (<em>deep learning</em>, DL) se ha posicionado como una de las metodologías más robustas para la Inteligencia Artificial (<em>artificial intelligence</em>, AI). Se ha aplicado a tareas de:</p>
+
+<ul>
+<li><a href="https://medium.com/@tifa2up/image-classification-using-deep-neural-networks-a-beginner-friendly-approach-using-tensorflow-94b0a090ccd4">clasificación de imágenes</a></li>
+<li><a href="https://medium.com/@ageitgey/machine-learning-is-fun-part-6-how-to-do-speech-recognition-with-deep-learning-28293c162f7a">reconocimiento de voz</a></li>
+<li><a href="https://spectrum.ieee.org/cars-that-think/transportation/self-driving/how-driveai-is-mastering-autonomous-driving-with-deep-learning">vehículos autónomos</a></li>
+<li><a href="https://research.google.com/pubs/pub45610.html">traducción automática</a></li>
+<li>y <a href="https://deepmind.com/blog/alphago-zero-learning-scratch/">muchas más</a></li>
+<li>además de <a href="https://www.youtube.com/watch?v=gA-NDZb29I4">haber permeado la cultura popular</a></li>
+</ul>
+
+<p>Parte del avance y éxito del campo se debe a la apertura y accesibilidad de recursos que permiten entender, replicar, mejorar y aplicar los sistemas basados en <em>DL</em>. Aquí una pequeña guía de como comenzar a adentrarse en el <em>deep learning.</em></p>
+
+<h2 id="las-malas-noticias"><strong>Las malas noticias</strong></h2>
+
+<p>Aunque existe una gran apertura del campo existen tres obstáculos que se tienen que sortear para volverse experto en el campo</p>
+
+<ul>
+<li><em>DL</em> es un campo matemático-computacional. El modelo computacional recae en conceptos matemáticos como el algebra lineal y cálculo, y la implementación de este modelo se basa en aspectos algorítmicos. Aunque existe un nivel que se puede sobrevivir sin estas bases, para hacer cosas más interesantes o <em>ad hoc</em>  estas bases son esenciales.</li>
+<li>Aunque día con día surgen una gran cantidad de recursos para explicar y promover el campo la mayoría de estos están en idioma inglés. Así que se requiere de un dominio de este para poder tener acceso a este conocimiento (y bueno una vez comprendido el material se requiere generar versiones en español 😉)</li>
+<li>Es un campo en constante evolución, en un extremo tenemos un par de técnicas muy entendidas y consolidadas y en el otro extremo tenemos avances científicos que establecen el estado del arte del campo. Si uno quiere ir más allá de lo establecido implica estar al tanto de estos avances y estar dispuestos a leer artículos científicos que reporten este avance.</li>
+</ul>
+
+<h2 id="la-buena-noticia"><strong>La buena noticia</strong></h2>
+
+<p>Existen muchisimos recursos para aprender y acercarse al campo, aquí la lista, pero muchas veces basta con buscar en google, Quora, twitter y Stackoverflow</p>
+
+<p><strong>Para comenzar</strong></p>
+
+<p>Para comenzar conviene enfocarse en las redes neuronales en su versión de multi-capa y las matemáticas detrás de ellas (no es necesario revisar todo el material, con revisar un par y con ganar intuición en el tema es suficiente para avanzar con contenidos más avanzados)</p>
+
+<p><a href="https://teachablemachine.withgoogle.com/">Antes de comenzar una demo</a> por parte de Google</p>
+
+<p>Fundamentos de matemática
+  - Cualquier curso a nivel prepa o profesional de algebra lineal y calculo (intermedio y avanzado)</p>
+
+<p>Videos sobre algebra lineal y su intuición
+  - <a href="https://www.youtube.com/watch?v=0Ndnzx6AyaA&amp;t=102s&amp;index=1&amp;list=PLIb_io8a5NB2DddFf-PwvZDCOUNT1GZoA">Fundamentos de álgebra lineal</a> por 3B1B [en español]
+  - <a href="https://www.youtube.com/watch?v=kjBOesZCoqc&amp;list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab">Essence of linear algebra</a> por 3B1B</p>
+
+<p>Videos sobre cálculo y su intuición
+  - <a href="https://www.youtube.com/watch?v=WUvTyaaNkzM&amp;list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr">Essence of calculus</a> por 3B1B</p>
+
+<p>Videos sobre redes neuronales
+  - <a href="https://www.youtube.com/watch?v=aircAruvnKk&amp;list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi">Neuronal networks</a> por 3B1B
+  - <a href="https://www.youtube.com/watch?v=XJ7HLz9VYz0">10.1: Introduction to Neural Networks</a> por The Coding Train
+  - <a href="https://www.youtube.com/watch?v=h3l4qz76JhQ&amp;list=PL2-dafEMk2A5BoX3KyKu6ti5_Pytp91sk">Neuronal networks</a> por el fast-paced Siraj</p>
+
+<p>Textos introductorios
+  - <a href="https://www.amazon.com/Make-Your-Own-Neural-Network-ebook/dp/B01EER4Z4G">Make Your Own Neural Network</a> por Tariq Rashid
+  - Post en Quora <a href="https://www.quora.com/What-is-the-most-intuitive-explanation-of-artificial-neural-networks/answer/Jordan-Bennett-9">What is the most intuitive explanation of artificial neural networks?</a> por Jordan Bennet
+  - <a href="http://natureofcode.com/book/chapter-10-neural-networks/">Ch. 10 Neuronal Networks</a> por Daniel Shiffman [en inglés]
+  - <a href="https://iamtrask.github.io/2015/07/12/basic-python-network/">A Neural Network in 11 lines in Python</a> (part 1) por iamtrask
+  - <a href="https://medium.com/technology-invention-and-more/how-to-build-a-simple-neural-network-in-9-lines-of-python-code-cc8f23647ca1">How to build a simple neural network in 9 lines of Python code</a> por Milo Spencer-Harper
+  - <a href="https://medium.freecodecamp.org/how-to-create-a-neural-network-in-javascript-in-only-30-lines-of-code-343dafc50d49">How to create a Neural Network in JavaScript in only 30 lines of code</a> por Harald Borgen
+  - <a href="http://www.wildml.com/2015/09/implementing-a-neural-network-from-scratch/">Implementing a Neural Network from Scratch in Python – An Introduction</a> por dennybritz</p>
+
+<p><strong>La batalla de las plataformas</strong></p>
+
+<p>En la sección anterior vimos algunos recursos para crear nuestras propias redes neuronales multi-capa, este modelo es la base para DL y conviene dominar muy bien los detalles para hacer DL. Sin embargo no es necesario re-escribir un librería de DL para comenzar hacer DL, ya que existen varias librerías/plataformas que nos permiten trabajar con DL. Aquí una lista:</p>
+
+<ul>
+<li><a href="https://www.tensorflow.org/">Tensorflow</a> hecha por google, la más popular y muy completa con herramientas de visualización y producción como servicio, además de incontable proyectos basadas en esta tecnología</li>
+<li><a href="https://keras.io/">Keras</a> de Francois Chollet, es un wrapper que depende de otras librerías (theano, tensorflow o CNTK) muy versátil con muchos componentes, siempre digo que es el lego de las plataformas ya que permite poner prototipos muy rápidamente</li>
+<li><a href="http://caffe.berkeleyvision.org/">Caffe</a> hecha en Berkeley es una de las primeras librerías, está siendo sustituida por <a href="https://github.com/caffe2/caffe2">Caffe2</a>, fue preferida mucho tiempo por su velocidad con redes Convolucionales dada que se basaba en el lenguaje C.</li>
+<li><a href="http://pytorch.org/">PyTorch</a> hecha por Facebook es la versión de python de Torch una de las primeras librerías para deep learning, ya que es reciente tiene muchas técnicas avanzadas para arquitecturas dinámicas.</li>
+<li><a href="http://deeplearning.net/software/theano/">Theano</a> hecha por U. de Montreal, es también una de las primeras librerías, gano popularidad por estar basada en el lenguaje Python, desafortunadamente ya <a href="https://groups.google.com/forum/#!msg/theano-users/7Poq8BZutbY/rNCIfvAEAwAJ">no habrá mantenimiento</a>.</li>
+</ul>
+
+<p>Tambien destacan <a href="https://www.microsoft.com/en-us/cognitive-toolkit/">CNTK</a> (MCT)  desarrollada por Microsoft, <a href="https://mxnet.apache.org/">Apache MXNet</a> mantenida por la funcación Apache, <a href="https://github.com/clab/dynet">dynet</a> de CMU es una plataforma con una orientación más científica</p>
+
+<p><a href="https://en.wikipedia.org/wiki/Comparison_of_deep_learning_software">Aquí una comparación de estas plataformas y otras más.</a></p>
+
+<p><strong>Arquitecturas DL</strong></p>
+
+<p>Las plataformas permiten conectar a las redes neuronales en diferentes estilos que llamamos arquitecturas;</p>
+
+<p><center>
+<img width="80%" src="http://www.asimovinstitute.org/wp-content/uploads/2016/09/neuralnetworks.png"></img><br>
+<em><a href="http://www.asimovinstitute.org/neural-network-zoo/">The Neural Network Zoo</a></em>
+</center></p>
+
+<p>Las arquitecturas que debemos conocer son:</p>
+
+<p>Redes convolucionales, muy populares para el procesamiento de imágenes
+  - <a href="https://cs231n.github.io/convolutional-networks/">Convolutional Neural Networks (CNNs / ConvNets)</a> curso en Stanford
+  - <a href="https://adeshpande3.github.io/adeshpande3.github.io/A-Beginner%27s-Guide-To-Understanding-Convolutional-Neural-Networks/">A Beginner&rsquo;s Guide To Understanding Convolutional Neural Networks</a> por Adit Deshpande
+  - <a href="http://jefkine.com/general/2016/09/05/backpropagation-in-convolutional-neural-networks/">Backpropagation In Convolutional Neural Networks</a> por Jefkine</p>
+
+<p>Redes recurrentes, muy populares para secuencias en particular el lenguaje humano (texo)
+  - <a href="https://colah.github.io/posts/2015-08-Understanding-LSTMs/">Understanding LSTM Networks</a> por colah
+  - <a href="https://deeplearning4j.org/lstm.html">A Beginner’s Guide to Recurrent Networks and LSTM</a> por dl4j
+  - <a href="https://medium.com/mlreview/understanding-lstm-and-its-diagrams-37e2f46f1714">Understanding LSTM and its diagrams</a> por Shi Yah</p>
+
+<p><strong>Los cursos avanzados</strong></p>
+
+<p>Existen varios cursos en línea que profundizan en deep learning aquí algunos recursos que ayudan a identificar algunos:</p>
+
+<ul>
+<li><a href="https://www.quora.com/What-is-the-best-course-on-deep-learning">Por supuesto alguien ya preguntó en Quora y hay varias respuestas</a></li>
+<li>Las plataformas de cursos en línea todas tienen varias opciones:  <a href="https://www.udacity.com/courses/deep-learning">udacity</a>,  <a href="https://www.udemy.com/courses/search/?q=deep%20learning&amp;src=sgp">udemy</a>,  <a href="https://www.coursera.org/courses?_facet_changed_=true&amp;domains=computer-science&amp;languages=en&amp;query=deep+learning">coursea</a> y <a href="https://www.edx.org/course?search_query=deep+learning">edX</a></li>
+<li><a href="https://www.class-central.com/subject/deep-learning">Aquí una lista más extensiva y actualizada de cursos</a></li>
+</ul>
+
+<p>Algunos cursos destacados
+  - <a href="https://www.coursera.org/learn/neural-networks">Neural Networks for Machine Learning</a> por Geoffrey Hinton, uno de los fundadores del campo
+  - <a href="http://course.fast.ai">Practical Deep learning for Coders</a> por Jeremy Howard, ha sido descrito como muy accesible
+  - <a href="https://www.coursera.org/learn/neural-networks-deep-learning">Neural Networks and deep Learning</a> por deeplearning.ia, ha habido mucho hype por este curso
+  - <a href="https://www.udemy.com/user/lazy-programmer/">Cursos</a> por Lazy Programmer, muy accesibles y los cursos están muy bien divididos de tal forma que se aprende la intuición de varios cursos
+  - <a href="https://www.datacamp.com/courses/deep-learning-in-python">Deep Leraning in Python</a> por Dan Becker, un curso muy práctico
+* <a href="https://github.com/prakhar1989/awesome-courses#machine-learning">Por supuesto también existen cursos presenciales con gran material</a>, otra lista <a href="https://github.com/ChristosChristofidis/awesome-deep-learning#courses">aquí</a></p>
+
+<p><strong>Listas</strong> <strong><em>Awesome</em></strong></p>
+
+<p>No soy el único que ha estado recolectando lista de recursos, hace un par de años se hizo polular hacer listas usando la plataforma github, y muchas de estas listas se enfocan a deep learning</p>
+
+<ul>
+<li><a href="https://github.com/ChristosChristofidis/awesome-deep-learning">Awesome Deep Learning</a> por ChristosChristofidis</li>
+<li><a href="https://github.com/guillaume-chevalier/Awesome-Deep-Learning-Resources">Awesome Deep Learning Resources</a> por guillaume-chevalier
+[](<a href="https://github.com/kjw0612/awesome-deep-vision)-">https://github.com/kjw0612/awesome-deep-vision)-</a> <a href="https://github.com/kjw0612/awesome-deep-vision">Awesome Deep Vision</a> por kjw0612</li>
+<li><a href="https://github.com/jtoy/awesome-tensorflow">Awesome TensorFlow</a> por jtoy</li>
+<li><a href="https://github.com/kjw0612/awesome-rnn">Awesome Recurrent Neural Networks</a> por myungsub</li>
+<li><a href="https://github.com/owainlewis/awesome-artificial-intelligence">Awesome Artificial Intelligence (AI)</a> por owainlewis</li>
+<li><a href="https://github.com/gokceneraslan/awesome-deepbio">Awesome DeepBio</a> por gokceneraslan</li>
+<li><a href="https://github.com/endymecy/awesome-deeplearning-resources">Awesome Deep learning papers and other resources</a> por endymecy</li>
+<li><a href="https://github.com/ujjwalkarn/Machine-Learning-Tutorials#deep">Machine Learning &amp; Deep Learning Tutoria</a>l por ujjwalkarn</li>
+<li><a href="https://github.com/terryum/awesome-deep-learning-papers">Awesome - Most Cited Deep Learning Papers</a> por terryum</li>
+</ul>
+
+<p><strong>Código en github</strong></p>
+
+<p>Por supuesto github no fue pensado para lista, sino para código aquí algunos ejemplos de tutoriales en la plataforma</p>
+
+<ul>
+<li><a href="https://github.com/leriomaggio/deep-learning-keras-tensorflow">Introduction to Deep Neural Networks with Keras and Tensorflow</a> por leriomaggio</li>
+<li><a href="https://github.com/donnemartin/data-science-ipython-notebooks">Data science Python notebooks</a> por donnemartin</li>
+<li>TensorFlow-Examples</li>
+<li><a href="https://github.com/keras-team/keras/tree/master/examples">Ejemplos</a> en Keras</li>
+<li><a href="https://github.com/tensorflow/tensorflow/tree/master/tensorflow/examples">Ejemplos</a> en Tensorflow</li>
+<li><a href="https://medium.mybridge.co/30-amazing-machine-learning-projects-for-the-past-year-v-2018-b853b8621ac7">30 Amazing Machine Learning Projects for the Past Year (v.2018)</a>  en Mybridge</li>
+</ul>
+
+<p><strong>Deep learning para investigación</strong></p>
+
+<p>Ahora, si quieres ver los últimos avances en el campo estás son algunas fuentes de artículos científicos</p>
+
+<ul>
+<li><a href="https://github.com/dennybritz/deeplearning-papernotes">Summaries and notes on Deep Learning research papers</a> por dennybritz</li>
+<li><a href="https://github.com/songrotek/deep-learning-papers-reading-roadmap">Deep Learning Papers Reading Roadmap</a> por songrotek</li>
+<li>El sitio <a href="https://arxiv.org/list/stat.ML/recent">arxiv</a> contiene los artículos más recientes en el campo, sin embargo su interface es algo difícil recomendamos <a href="http://www.arxiv-sanity.com/">Arxiv Sanity Presenter</a></li>
+</ul>
+
+<p><strong>Links populares y pop</strong></p>
+
+<ul>
+<li><a href="http://deeplearninggallery.com/">Deep Learning Gallery</a></li>
+<li><a href="http://www.asimovinstitute.org/neural-network-zoo/">THE NEURAL NETWORK ZOO</a></li>
+<li><a href="http://deeplearning.net/">Deep learning</a> foro con links a diversa información (no actualizado)</li>
+<li><a href="https://www.pinterest.com.mx/explore/deep-learning/">Deep learning</a> en pinterest</li>
+<li><a href="https://www.reddit.com/r/deeplearning/">Deep learning</a> en reddit</li>
+<li><a href="https://medium.com/tag/deep-learning">Deep learning</a> en medium</li>
+<li><a href="https://www.thetalkingmachines.com/">Podcast: The Talking Machine</a></li>
+<li><a href="https://twimlai.com/">Podcast: This Week in Machine Learning and IA</a></li>
+<li><a href="http://adversariallearning.com/">Podcast: Adversarial Learning</a></li>
+<li><a href="https://blogs.nvidia.com/ai-podcast/">Podcast: The AI podcast</a></li>
+<li>Deep learing en el navegador: <a href="http://cs.stanford.edu/people/karpathy/convnetjs/">ConvNetJS</a>, <a href="https://deeplearnjs.org/index.html">deeplearn.js</a>, <a href="http://playground.tensorflow.org/">Playground</a></li>
+</ul>
+
+<p><strong>Donde encuentro más</strong></p>
+
+<p>El campo avanza muy rápido mi recomendación es seguir a gente activa en el campo en la red social de twitter, recomiendo comenzar por <a href="https://twitter.com/deeplearninghub?lang=en">Deep Learning Hub</a> que retuitea a expertos en el campo. Muchos de los links aquí incluyen blogs cuyos autores tienen una cuenta en esta plataforma. Si estás trabado con algún tema Quora puede tener <a href="https://www.quora.com/search?q=deep%20learning&amp;type=question">la misma pregunta que tienes</a>, aun mejor alguien ya la pudo haber contestado 😉. De todas formass i tienes una duda o si quires sugerir algún recurso me puedes avisar via <a href="https://twitter.com/ivanvladimir">twitter.</a></p>
+
+		  </div>
+		  </div>
+        
+
+    
+
+
+	</div>
+  	</section>
+
+
+
+		</div>
+	</section>
+
+    
+      
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <p>
+		<strong>Ivan Meza's homepage</strong>, <a href="#">Volver arriba</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+
+    
+  </body>
+</html>

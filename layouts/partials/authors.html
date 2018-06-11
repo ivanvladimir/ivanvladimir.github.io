@@ -1,0 +1,9 @@
+{{ range $index, $author := .authors}}
+	{{if (eq $.size $index) }}
+	 {{partial "author.html" $author}} {{ i18n "and_author" }}
+	{{else if (gt $.size $index) }}
+	 {{partial "author.html" $author}},
+	{{else }}
+	 {{partial "author.html" $author}} 
+	{{end}}
+{{end}}

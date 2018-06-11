@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Gradient Descent on Ivan Vladimir Meza Ruiz</title>
+    <link>https://turing.iimas.unam.mx/~ivanvladimir/tags/gradient-descent/</link>
+    <description>Recent content in Gradient Descent on Ivan Vladimir Meza Ruiz</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 21 Nov 2016 00:00:00 +0000</lastBuildDate>
+    
+	<atom:link href="https://turing.iimas.unam.mx/~ivanvladimir/tags/gradient-descent/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Descenso por gradiente (Gradient descent)</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/gradient_descent/</link>
+      <pubDate>Mon, 21 Nov 2016 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/gradient_descent/</guid>
+      <description>El método de descenso por gradiente, gradient descent de ahora en adelante, es uno de los algoritmos de optimización más populares en aprendizaje automático, particularmente por su uso extensivo en el campo de las redes neuronales. Gradient descent es un método general de minimización para cualquier función $f$. A la versión original se le considera lenta pero versátil, sobretodo para casos de que la funciones multi-dimensionales.
+Al algoritmo gradient descent se le conoce por varios nombres, sobretodo en la literatura en inglés (vanilla gradient descent, batch gradient descent).</description>
+    </item>
+    
+  </channel>
+</rss>

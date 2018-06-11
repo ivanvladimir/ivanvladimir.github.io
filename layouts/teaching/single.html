@@ -1,0 +1,30 @@
+{{ define "main" }}
+	<div class="content">
+	<div class="content is-medium">
+
+	<p></p>
+	<h4 class="subtitle is-3 has-text-centered"> {{ i18n "presential" }} </h4>
+
+	<ol>
+	{{.Scratch.Set "lang" .Lang}}
+	{{.Scratch.Set "baseurl" .Site.BaseURL}}
+	{{ range .Site.Data.courses}}
+		{{if (eq .type "normal")}}
+			{{ partial "course.html" (dict "context" . "lang" ($.Scratch.Get  "lang") "baseurl" ($.Scratch.Get "baseurl") "type" "presential") }}
+		{{end}}
+	{{ end }}
+
+	<p></p>
+
+	<h4 class="subtitle is-3 has-text-centered"> {{ i18n "online" }} </h4>
+	{{ range .Site.Data.courses}}
+		{{if (eq .type "material")}}
+			{{ partial "course.html" (dict "context" . "lang" ($.Scratch.Get  "lang") "baseurl" ($.Scratch.Get "baseurl") "type" "online") }}
+		{{end}}
+	{{ end }}
+	
+	</ol>
+
+	</div>
+	</div>
+{{ end }}

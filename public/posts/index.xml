@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on Ivan Vladimir Meza Ruiz</title>
+    <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/</link>
+    <description>Recent content in Posts on Ivan Vladimir Meza Ruiz</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 12 Jan 2018 00:00:00 +0000</lastBuildDate>
+    
+	<atom:link href="https://turing.iimas.unam.mx/~ivanvladimir/posts/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Aprendizaje profundo por tu cuenta</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/guia_deep_learning/</link>
+      <pubDate>Fri, 12 Jan 2018 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/guia_deep_learning/</guid>
+      <description>En la última década el aprendizaje profundo (deep learning, DL) se ha posicionado como una de las metodologías más robustas para la Inteligencia Artificial (artificial intelligence, AI). Se ha aplicado a tareas de:
+ clasificación de imágenes reconocimiento de voz vehículos autónomos traducción automática y muchas más además de haber permeado la cultura popular  Parte del avance y éxito del campo se debe a la apertura y accesibilidad de recursos que permiten entender, replicar, mejorar y aplicar los sistemas basados en DL.</description>
+    </item>
+    
+    <item>
+      <title>Descenso por gradiente (Gradient descent)</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/gradient_descent/</link>
+      <pubDate>Mon, 21 Nov 2016 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/gradient_descent/</guid>
+      <description>El método de descenso por gradiente, gradient descent de ahora en adelante, es uno de los algoritmos de optimización más populares en aprendizaje automático, particularmente por su uso extensivo en el campo de las redes neuronales. Gradient descent es un método general de minimización para cualquier función $f$. A la versión original se le considera lenta pero versátil, sobretodo para casos de que la funciones multi-dimensionales.
+Al algoritmo gradient descent se le conoce por varios nombres, sobretodo en la literatura en inglés (vanilla gradient descent, batch gradient descent).</description>
+    </item>
+    
+    <item>
+      <title>git-flow para contribuir features</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/git-flow/</link>
+      <pubDate>Tue, 27 Jan 2015 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/git-flow/</guid>
+      <description>Git-flow son un conjunto de sugerencias para trabajar en un proyecto colaborativo que reduce algunos de los problemas potenciales de tener muchos desarrolladores en un proyecto. Afortunadamente, existen varias herramientas que estandarizan dichas sugerencias y facilitan sus funciones. En este caso revisamos el workflow de desarrolladores que contribuyen con features al proyecto.
+Instalación Una de las herramienta populares es: git-flow para instalarla en Ubuntu, se hace lo siguiente:
+apt-get install git-flow  Para otras versiones de linux, macs y winddows.</description>
+    </item>
+    
+    <item>
+      <title>Toolkit de Stanford CoreNLP</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/nlp_core/</link>
+      <pubDate>Sun, 25 Jan 2015 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/nlp_core/</guid>
+      <description>Estas notas se basan en la versión 3.5.0 del toolkit Stanford CoreNLP es un toolkit de herramientas para el procesamiento del lenguaje natural basada en modelos estadístico. Actualmente es muy interesante para nosotros porque poseé herramientas para el español.
+Requerimientos Requiere del JDK versión 1.8. Para verificar si tienen esta versión ejecutar:
+$ java -version java version &amp;quot;1.8.0_31&amp;quot; Java(TM) SE Runtime Environment (build 1.8.0_31-b13) Java HotSpot(TM) 64-Bit Server VM (build 25.</description>
+    </item>
+    
+    <item>
+      <title>Actividades extra a la escritura de la tesis</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_extra/</link>
+      <pubDate>Sat, 30 Aug 2014 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_extra/</guid>
+      <description>En la suma de los trámites burocráticos al final lo único que importa es que tengas tu escrito. Sin embargo hay algunas actividades alternativas a la escritura de la tesis que pueden complementar y mejorar tu trabajo y contribuir a la evidencia de la calidad de tu investigación. Sin embargo, repito en lo burocrático lo único que importa es que tengas el escrito de tu documento, por lo que si estas actividades se interponen en el avance debes estar en la mejor disposición de abandonarlas.</description>
+    </item>
+    
+    <item>
+      <title>La conlusión en la tesis</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_conclusion/</link>
+      <pubDate>Wed, 27 Aug 2014 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_conclusion/</guid>
+      <description>¡¡ Felicidades, ya te encuentras escribiendo las conclusiones !! Aunque es uno de los capítulos más importantes de tu escrito, en realidad no es muy difícil de escribirlas.
+ 
+El capítulo se divide en dos partes. En la primera describes de manera concisa los resultados que alcanzaste, nada más que en lugar de verlos de forma independiente los tienes que poner en forma global. En este capítulo, es muy común encontrarnos con una explicación de como los resultados obtenidos demuestran que logramos los objetivos planteados en tu introducción.</description>
+    </item>
+    
+    <item>
+      <title>Las correcciones del supervisor</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_correcciones/</link>
+      <pubDate>Tue, 26 Aug 2014 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_correcciones/</guid>
+      <description>Durante la realización de tu tesis, tú y tu supervisor tendrán una relación muy especial donde convivirán, platicarán y se apoyarán para que tu investigación sea de exhaustiva, robusta y adecuada para tus tiempos e intereses. Sin embargo, el proceso de recibir correcciones por parte de tu supervisor puede hacer la relación un poco difícil :-)
+Lo primero que tienes que entender es que es natural sentir algo negativo cuando se te regresa el texto corregido.</description>
+    </item>
+    
+    <item>
+      <title>El ritual de escribir la tesis</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_ritual/</link>
+      <pubDate>Sun, 24 Aug 2014 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_ritual/</guid>
+      <description>La tarea de crear el documento de la tesis puede ser sumamente frustrante sino tenemos la disciplina de escribir. El proceso de sentarnos enfrente de nuestro documento cotidianamente para escribir idea tras idea en un documento extenso no es muy natural en la vida estudiantil, sobretodo para estudiantes de ingenierías y áreas computacionales, en donde esta habilidad es poco cultivada. Y tener que hacer esto para el proyecto final de nuestros estudios lleva una carga emocional que aunado a la falta de experiencia puede hacer el proceso sumamente doloroso.</description>
+    </item>
+    
+    <item>
+      <title>Figuras, tablas, algoritmos, código, fórmulas y citas en la tesis</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_figs_refs_etc/</link>
+      <pubDate>Sat, 23 Aug 2014 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_figs_refs_etc/</guid>
+      <description>Además del texto es muy útil para presentar y organizar nuestro contenido usar figuras, tablas, algoritmos, código y fórmulas. Ya que todos conocemos el dicho: una figura o una tabla o un algoritmo o un código o un fórmula dice más que mil palabras :-)
+ 
+Referencias Todos estos elementos comparten la propiedad que podemos hacer referencias de ellos desde nuestro texto. De hecho a estos elementos se suman las secciones y los capítulos.</description>
+    </item>
+    
+    <item>
+      <title>El lenguaje a usar en la tesis</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_lenguaje/</link>
+      <pubDate>Fri, 22 Aug 2014 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_lenguaje/</guid>
+      <description>La tesis es un documento formal del cual se espera que el lenguaje también lo sea. Estas son buenas noticias si escribir no está en tu naturaleza ya que del documento se espera que sea conciso, formal y argumentativo, condiciones que no son tan difíciles de lograr si tus objetivos e ideas están claras y si la organización de tu tesis es correcta. Esto no significa que si está en tu naturaleza ésto lo puedas usar a tu favor e impregnarla de un sabor más creativo a tu tesis.</description>
+    </item>
+    
+    <item>
+      <title>La introducción</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_intro/</link>
+      <pubDate>Thu, 21 Aug 2014 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_intro/</guid>
+      <description>Como dijimos en el post de las partes de la tesis, la introducción es la parte más difícil de escribir. Algunos aspectos que la hacen difícil son:
+ La introducción presenta al trabajo en su totalidad, pero no podemos recurrir al detalle porque no se le ha presentado al lector los elementos básicos. Es un capítulo corto, el objetivo no es explicar sino motivar el problema y presentar de manera intuitiva nuestra propuesta para solucionarlo.</description>
+    </item>
+    
+    <item>
+      <title>Las partes de la tesis</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_organizacion/</link>
+      <pubDate>Wed, 20 Aug 2014 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_organizacion/</guid>
+      <description>La estructura de una tesis en computación y en particular en aprendizaje automático está muy estandarizada. Estas son algunas partes comúnes en una tesis en este campo:
+ Introducción Trabajo anterior/Revisión de la literatura/Estado del arte Metodología Corpus o bases de datos usados Experimentos y resultados Conclusiones Apéndices   
+Introducción Esta parte generalmente es capítulo inicial y en el que se presenta al trabajo en términos de qué se trata, qué problema se resuelve, la motivación de resover dicho problema y cual es la idea principal para resolverlo.</description>
+    </item>
+    
+    <item>
+      <title>LaTeX or not LaTeX</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_latex/</link>
+      <pubDate>Tue, 19 Aug 2014 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_latex/</guid>
+      <description>Decidir el tipo de formato de tu tesis tiene un efecto directo y duradero en la forma en que trabajarás durante la escritura de ésta. Mi consejo siempre es:
+ Escribir la tesis con las herramientas que estés acostumbrado a escribir documentos: Word, libre office, block de notas&amp;hellip; (esta última en broma ;-).  Sin embargo, yendo en contra de mi consejo es buena idea, al menos por el transcurso de este post, considerar escribir/programar la tesis usando LaTeX (Latex de aquí en adelante.</description>
+    </item>
+    
+    <item>
+      <title>¿Dónde quedo mi tesis, dude?</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_backup/</link>
+      <pubDate>Sun, 17 Aug 2014 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_backup/</guid>
+      <description>La tesis es un documento extenso, de mínimo de cincuenta páginas, por lo que su perdida puede ser una tragedia mayor. Pero dadas las herramientas disponibles hoy en día, no debe ser el caso, ya que tener respaldos automáticos y guardar versiones de forma automática no es nada difícil, y te puede salvar de un susto mayor.
+Respaldos Dependiendo de la plataforma que utilices puedes pedir que se respalde tu información de forma automática (Windows o Linux).</description>
+    </item>
+    
+    <item>
+      <title>Como escribir una tesis... (en computación)</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis/</link>
+      <pubDate>Sat, 16 Aug 2014 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis/</guid>
+      <description>Una tesis es un reporte en extenso y formal en algún tema investigado. Aunque la investigación es sin lugar a dudas la parte más importante del proceso, escribir la tesis y crear un buen reporte es esencial para culminar con el ciclo y así compartir las experiencias, resultados y conclusiones alcanzadas.
+Si nunca has visto una tesis te recomiendo hojear algunas. Puedes localizar tesis en el intenet usando un buscador. O si gustas puedes usar en el catálogo de la UNAM.</description>
+    </item>
+    
+    <item>
+      <title>Git y GitHub básico</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/git_basico/</link>
+      <pubDate>Mon, 30 Jun 2014 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/git_basico/</guid>
+      <description>Git es un sistema de control de versiones sumamente poderoso, ees una de las herramientas básicas que un buen programador debe usar, y para mi es sin lugar a dudas uno de los aspectos que hacen a un excelente programador.
+Git es una herramienta que nos ayuda a tener un registro de las diferentes versiones de nuestro código. Pero además hace muy fácil y transparente compartir nuestros proyectos y de paso respaldarlos.</description>
+    </item>
+    
+    <item>
+      <title>Instalando Python</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_instalar_python/</link>
+      <pubDate>Fri, 20 Jun 2014 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_instalar_python/</guid>
+      <description>Python es un lenguaje de programación sumamente versátil. Instalarlo es muy sencillo.
+Actualmente existen dos versiones del lenguaje: 2 (2.7) y 3 (3.4). Las dos son muy parecidas pero son fundamentalmente diferentes, por lo que hay que estar seguros que queremos instalar.
+En Ubuntu (Linux) Python generalmente viene pre-instalado y lo único que hay que hacer es echarlo andar, con el comando python
+Python 2.7.4 (default, Sep 26 2013, 03:20:26) [GCC 4.</description>
+    </item>
+    
+    <item>
+      <title>Como leer un artículo científico... (en computación... en aprendizaje automático :-)</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_leer_un_articulo/</link>
+      <pubDate>Thu, 19 Jun 2014 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_leer_un_articulo/</guid>
+      <description>La actividad científica continuamente está generando conocimiento que redefine lo que sabemos sobre todos los aspectos de nuestra existencia. Un artículo científico registra de forma escrita este nuevo conocimiento con el fin de diseminarlo entre los expertos del área, de tal forma que ellos puedan confirmarlo o aún mejor, partiendo de éste generar nuevo conocimiento. Por lo anterior, cuando nos interesa saber sobre esa frontera del conocimiento los artículos científicos son una fuente invaluable.</description>
+    </item>
+    
+    <item>
+      <title>Distancias en texto</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/intro_distancias_texto/</link>
+      <pubDate>Wed, 11 Sep 2013 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/intro_distancias_texto/</guid>
+      <description>Para entrar en ambiente comenzamos con Cake y su éxito &amp;ldquo;The Distance&amp;rdquo; ;-)
+  
+Ya ambientados proseguimos. Para cuantificar que tan cerca o lejos están dos puntos usamos el concepto de distancia. En la vida cotidiana usamos distancias sin detenernos a pensar mucho en ello, por ejemplo:
+ La distancia entre las esquinas en un lado de una cancha de fútbol internacional es entre 100-110 m. La distancia de la UNAM al centro histórico de la Ciudad de México según el Google Maps es de 21.</description>
+    </item>
+    
+    <item>
+      <title>Hello World</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/hello_world2/</link>
+      <pubDate>Wed, 03 Jul 2013 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/hello_world2/</guid>
+      <description>Hello World, from my new blog!!
+print &amp;quot;hello world&amp;quot;  This is an simple example.</description>
+    </item>
+    
+    <item>
+      <title>MFCCs</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/mfcc/</link>
+      <pubDate>Thu, 28 Mar 2013 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/mfcc/</guid>
+      <description>Un problema que surge inmediatamente al trabajar con archivos de audio es la gran variabilidad de los valores en el dominio de la amplitud. Por ejemplo el siguiente audio1:
+ esta compuesto por una secuencia consecutiva de 984,000 valores/muestras que representan el &amp;lsquo;volumen&amp;rsquo; del sonido para diferentes tiempos en la grabación. Tratar de identificar patrones en esta secuencia de valores es una tarea titánica, además que no representa la forma en como el oído humano escucha, que es en el dominio de la frecuencia en lugar en el dominio de la amplitud.</description>
+    </item>
+    
+    <item>
+      <title>Audiolab: Audio en Python</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/audio_en_python/</link>
+      <pubDate>Mon, 25 Mar 2013 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/audio_en_python/</guid>
+      <description>Aunque hasta ahora me había resistido a trabajar con grabaciones de audio, dado los proyectos en los que estamos trabajando en el Grupo Golem he terminado con la necesidad de procesar una gran cantidad de grabaciones. Ya sea para hacer scripts de evaluación, identificar actividad o para extraer caracteristicas del audio. Como es esperarse en mi caso he estado utilizando python, sobretodo por la necesidad de automatizar las tareas.</description>
+    </item>
+    
+    <item>
+      <title>Hello World</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/hello_world/</link>
+      <pubDate>Sun, 03 Mar 2013 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/hello_world/</guid>
+      <description>Hello World, from my new blog!!
+print &amp;quot;hello world&amp;quot;  This is an simple example.</description>
+    </item>
+    
+  </channel>
+</rss>

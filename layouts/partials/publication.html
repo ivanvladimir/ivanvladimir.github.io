@@ -1,0 +1,17 @@
+	{{partial "authors.html" (dict "authors" .authors "size" (sub (len .authors) 2))}}: {{.title}}. <em><a href="{{.book.link}}">{{.book.title}}</a>.</em>{{if .vol}}Vol. {{.vol}}{{end}}. pp. {{.pages}}. {{.year}}.
+
+	<nav class="level">
+	    <div class="level-left">
+		</div>
+	    <div class="level-right">
+			{{ range .links }}
+			{{ range $k,$val := . }}
+		    <div class="level-item">
+				<a class="button" href="{{$val}}" target="_blank">{{ $k }}</a>
+			</div>
+			{{ end }}
+			{{ end }}
+		</div>
+	</nav>
+
+

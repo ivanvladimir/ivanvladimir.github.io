@@ -1,0 +1,223 @@
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer 
+  class: 
+    es: Reconocimiento de Patrones y Aprendizaje Automático
+    en: Pattern Recognition and Machine Learning
+  school: 
+    name:
+        en: "Science School, UNAM"
+        es: "Facultad de ciencias, UNAM"
+    link:
+        "http://www.fciencias.unam.mx/"
+  link: "curso_rpyaa_2018I"
+  year: 2017
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer 
+  class: 
+    en: Formal Languages and Automata
+    es: Lenguajes formales y autómatas
+  school: 
+    name:
+        en: "Engineering School, UNAM"
+        es: "Facultad de ingeniría, UNAM"
+    link:
+        "http://www.ingenieria.unam.mx/"
+  link: "curso_lfya_2018I"
+  year: 2017
+
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer 
+  class: 
+    en: Formal Languages and Automata
+    es: Lenguajes formales y autómatas
+  school: 
+    name:
+        en: "Engineering School, UNAM"
+        es: "Facultad de ingeniría, UNAM"
+    link:
+        "http://www.ingenieria.unam.mx/"
+  link: "curso_lfya_2017II"
+  year: 2017
+
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer 
+  class: 
+    en: Formal Languages and Automata
+    es: Lenguajes formales y autómatas
+  school: 
+    name:
+        en: "Engineering School, UNAM"
+        es: "Facultad de ingeniría, UNAM"
+    link:
+        "http://www.ingenieria.unam.mx/"
+  link: "curso_lfya_2016II"
+  year: 2016
+
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer 
+  class: 
+    en: Formal Languages and Automata
+    es: Lenguajes formales y autómatas
+  school: 
+    name:
+        en: "Engineering School, UNAM"
+        es: "Facultad de ingeniría, UNAM"
+    link:
+        "http://www.ingenieria.unam.mx/"
+  link: "curso_lfya_2016I"
+  year: 2015
+
+- type: material
+  role:
+    es: Curso en línea
+    en: Online Course
+  class: 
+    es: "Introducción a chatbots" 
+    en: "Introduction to chatbots"
+  link: "curso_chatbots"
+  year: 2017
+
+- type: material
+  role:
+    es: Curso en línea
+    en: Online Course
+  class: 
+    es: "Aprendizaje automático: Procesamiento de Lenguaje Natural" 
+    en: "Machine Learning: NLP (Spanish)"
+  link: "curso_aprendizaje_automatico_texto"
+  year: 2016
+
+- type: material
+  role:
+    es: Curso en línea
+    en: Online Course
+  class: 
+    es: "Aprendizaje automático: audio" 
+    en: "Machine Learning: Sound (Spanish)"
+  link: "curso_aprendizaje_automatico_audio"
+  year: 2015
+
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer 
+  class: 
+    en: Forensic fonology
+    es: Fonología forense
+  school: 
+    name:
+        en: "Linguistics, ENAH"
+        es: "Lingüística, ENAH"
+    link:
+        "http://www.enah.edu.mx/"
+  link: "curso_fonologia_forense"
+  year: 2015
+
+
+- type: material
+  role:
+    es: Curso en línea
+    en: Online Course
+  class: 
+    es: Aprendizaje automático
+    en: Machine Learning (Spanish)
+  link: "curso_aprendizaje_automatico"
+  year: 2014
+
+- type: material
+  role:
+    es: Curso en línea
+    en: Online Course
+  class: 
+    es: Programación de Golem
+    en: Programming Golem (Spanish)
+  link: "curso_programacion_golem"
+  year: 2013
+
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer 
+  class: 
+    en: Formal Languages and Automata
+    es: Lenguaes formales y autómatas
+  school: 
+    name:
+        en: "Master of Computer Science and Engineering, UNAM"
+        es: "Posgrado de Ciencia e Ingeniría de la Computación, UNAM"
+    link:
+        "http://www.mcc.unam.mx/"
+  link_external: "http://turing.iimas.unam.mx/~luis/cursos/LengProg"
+  year: 2010
+
+- type: normal
+  role: 
+    es: Maestro
+    en: Lecturer 
+  class: 
+    en: Artificial Intelligence
+    es: Inteligencia Artificial
+  school: 
+    name:
+        en: "Computer Science and Engineering Master, UNAM"
+        es: "Posgrado de Ciencia e Ingeniría de la Computación, UNAM"
+    link:
+        "http://www.mcc.unam.mx/"
+  link_external: "http://turing.iimas.unam.mx/~luis/cursos/IA"
+  year: 2010
+
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer 
+  class: 
+    en: Artificial Intelligence
+    es: Inteligencia Artificial
+  school: 
+    name:
+        en: "Computer Science and Engineering Master, UNAM"
+        es: "Posgrado de Ciencia e Ingeniría de la Computación, UNAM"
+    link:
+        "http://www.mcc.unam.mx/"
+  link_external: "http://turing.iimas.unam.mx/~luis/cursos/IA09"
+  year: 2009
+
+- type: normal
+  role:
+    es: Tutor
+    en: Tutor
+  class: 
+    en: Informatics 1A
+    es: Informatica 1A
+  school: 
+    name: 
+        en: "School of Informatics, University of Edinburgh"
+        es: "Escuela de Informática, Universidad de Edimburgo"
+  link_external: "#"
+  year: 2007
+
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer 
+  class: 
+    en: Automata and Formal Languages
+    es: Lenguaje Formales y Autómatas
+  school: 
+    name:
+        en: "Engineering School, UNAM"
+        es: "Facultad de Ingeniería, UNAM"
+    link:
+        "http://www.ingenieria.unam.mx/"
+  link_external: "#"
+  year: 2004

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Corenlp on Ivan Vladimir Meza Ruiz</title>
+    <link>https://turing.iimas.unam.mx/~ivanvladimir/tags/corenlp/</link>
+    <description>Recent content in Corenlp on Ivan Vladimir Meza Ruiz</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 25 Jan 2015 00:00:00 +0000</lastBuildDate>
+    
+	<atom:link href="https://turing.iimas.unam.mx/~ivanvladimir/tags/corenlp/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Toolkit de Stanford CoreNLP</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/nlp_core/</link>
+      <pubDate>Sun, 25 Jan 2015 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/posts/nlp_core/</guid>
+      <description>Estas notas se basan en la versión 3.5.0 del toolkit Stanford CoreNLP es un toolkit de herramientas para el procesamiento del lenguaje natural basada en modelos estadístico. Actualmente es muy interesante para nosotros porque poseé herramientas para el español.
+Requerimientos Requiere del JDK versión 1.8. Para verificar si tienen esta versión ejecutar:
+$ java -version java version &amp;quot;1.8.0_31&amp;quot; Java(TM) SE Runtime Environment (build 1.8.0_31-b13) Java HotSpot(TM) 64-Bit Server VM (build 25.</description>
+    </item>
+    
+  </channel>
+</rss>

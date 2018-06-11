@@ -1,0 +1,93 @@
+baseurl = "https://turing.iimas.unam.mx/~ivanvladimir"
+title = "Ivan Vladimir Meza Ruiz"
+languageCode = "en-us"
+
+# Pagination
+paginate = 7
+paginatePath = "page"
+
+# Theme to use
+theme = "hugo-bulma"
+
+# Google analytics
+googleAnalytics = ""
+
+# Languages
+defaultContentLanguage = "es"
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[languages.en]
+  languageName = "English"
+
+  [[languages.en.menu.main]]
+    url = "/en/posts/"
+    name = "Blog"
+    weight = 1
+
+  [[languages.en.menu.main]]
+    url = "/en/publications/"
+    name = "Publications"
+    weight = 2
+
+  [[languages.en.menu.main]]
+    url = "/en/teaching/"
+    name = "Teaching"
+    weight = 3
+
+  [[languages.en.menu.main]]
+    url = "/en/contact/"
+    name = "Contact"
+    weight = 4
+
+[languages.es]
+  languageName = "Español"
+
+  [[languages.es.menu.main]]
+    url = "/posts/"
+    name = "Blog"
+    weight = 1
+
+  [[languages.es.menu.main]]
+    url = "/publications/"
+    name = "Publicaciones"
+    weight = 2
+
+  [[languages.es.menu.main]]
+    url = "/teaching/"
+    name = "Cursos"
+    weight = 3
+
+  [[languages.es.menu.main]]
+    url = "/contact/"
+    name = "Contacto"
+    weight = 4
+
+# Links format
+[permalinks]
+  post = "/:year/:month/:title/"
+
+[params]
+  # Main sections (currently used for the recent posts in the sidebar)
+  mainSections = ["post"]
+
+  # Default author
+  author = "Ivan Vladimir Meza Ruiz"
+
+  # Date format (default: Jan 2, 2006)
+  date_format = "2 Jan 2006"
+
+  # Display post summaries instead of content in list templates (default: true)
+  # truncate = false
+
+  [params.sidebar]
+    # Whether to show the recent posts or not (default: true)
+    # showRecent = false
+
+    # Whether to show the taxonomies or not (default: true)
+    # showTaxonomy = false
+
+    # How many posts to show on the sidebar (Default: 5)
+    # num_recent_posts = 5

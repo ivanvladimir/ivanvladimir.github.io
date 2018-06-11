@@ -1,0 +1,32 @@
+{{ define "main" }}
+	<section class="section">
+    	<div class="container">
+
+	<div class="content">
+	<div class="content is-medium">
+
+	{{ .Scratch.Add "pub_year" (slice)}}
+	{{ range $k, $v := $.Site.Data.publications }}
+		{{ range $type, $info := $v }}
+			{{ $.Scratch.Add "pub_year" $info }}
+		{{ end }}
+	{{ end }}
+
+	<ol>
+	{{ .Scratch.Set "year" (index ($.Scratch.Get "pub_year" ) 1).year }}
+	<h4 class="subtitle is-3 has-text-centered"> {{ .Scratch.Get "year" }} </h4>
+
+	{{ range sort ($.Scratch.Get "pub_year") "year" "desc"}}
+			{{ if (ne ($.Scratch.Get "year") .year)}}
+				<h4 class="subtitle is-3 has-text-centered"> {{ .year }} </h4>
+				{{ $.Scratch.Set "year" .year }}
+			{{ end}}
+		<li class="has-text-black">{{partial "publication.html" . }}</li> 
+	{{ end }}
+	</ol>
+
+
+	</div>
+	</div>
+  	</section>
+{{ end }}

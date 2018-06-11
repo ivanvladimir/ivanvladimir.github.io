@@ -1,0 +1,1066 @@
+theses:
+    - name: Albert Manuel Orozco Camacho
+      school: 
+        name: Facultad de Ciencias -- UNAM
+        link: "http://www.fciencias.unam.mx/"
+      degree:
+        en: BsC in Computer Science
+        es: Ciencias de la Computación
+      topic: 
+        es: "Generación automática de memes de Internet a través de una red neuronal profunda"
+        en: "Automatic Generation of Intenet Memes using a Deep Neural Network"
+      year: 2018
+      now: "[mariachi.io](http://mariachi.io)"
+      file: pubs/students/orozco18.pdf
+      link: "http://132.248.9.195/ptd2018/febrero/0770173/"
+
+
+    - name: Jesús Manuel Mager Hois
+      school: 
+        name: Maestría en Ciencias de la Computación, Universidad Autónoma Metropolitana
+        link: "http://posgradoscbi.azc.uam.mx/computacion.php"
+      degree:
+        en: MsC Computer Science
+        es: Ciencias de la Computación
+      topic: 
+        es: "Traductor híbrido wixarika-español con escasos recursos bilingüés"
+        en: "Hybrid translator for Wixarika-Spanish with scarse resources"
+      year: 2017
+      supervisor: Dr. Carlos Barrón Romero
+      now:
+      file: pubs/students/mager17.pdf
+      link: "http://code.kiutz.com/tesism/tesis.pdf"
+
+
+    - name: Rodrigo Martínez Arzate
+      school: 
+        name: Facultad de Ciencias -- UNAM
+        link: "http://www.fciencias.unam.mx/"
+      degree:
+        en: BsC in Computer Science
+        es: Ciencias de la Computación
+      topic: 
+        es: "Identificación de autor usando utilizando representación dispersa"
+        en: "Autor identification using sparse representation"
+      year: 2016
+      supervisor: Dr. Gibran Fuentes
+      previous: "[Cognitiva](https://www.cognitiva.la/)"
+      file: pubs/students/martinez16.pdf
+      link: "http://132.248.9.195/ptd2016/octubre/099200695/"
+
+    - name: Gabriela Jasso López
+      school: 
+        name: Facultad de Ingeniría -- UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      degree:
+        en: BsC Computer Engineer
+        es: Ingeniero en Computación
+      topic: 
+        es: "Indentificación de ironía en textos cortos"
+        en: "Irony indetification in short text"
+      year: 2016
+      previous: "[MsC Data Science, Edinburgh](https://www.ed.ac.uk/studying/postgraduate/degrees/index.php?r=site/view&edition=2018&id=902)"
+      file: pubs/students/jasso16.pdf
+      link: "http://132.248.9.195/ptd2016/abril/410025732/"
+
+    - name: Ángel Callejas Rodríguez
+      school: 
+        name: División de Ciencias de la Comunicación y Diseño - UAM Cuajimalpa
+        link: "http://www.ingenieria.unam.mx/"
+      degree:
+        en: BsC Computer Engineer
+        es: Ingeniero en Computación
+      topic: 
+        es: "“Chatbot” para el apoyo en la Identificación de Depredadores Sexuales en Internet"
+        en: "“Chatbot” for the support of identification of sexual predadores in Internet" 
+      year: 2015
+      supervisor: Dr. Esaú Villatoro
+      file: pubs/students/callejas15.pdf
+      link: http://ccd.cua.uam.mx/~evillatoro/Suplements/Tesis/TesisAngelUAM.pdf
+
+
+    - name: Rogelio Adrian Romero Cordero
+      school: 
+        name: Facultad de Ingeniría -- UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      degree:
+        en: BsC Computer Engineer
+        es: Ingeniero en Computación
+      topic: 
+        es: "Sistema de detección y rastreo de personas en tiempo real para el robot Golem-II+"
+        en: "Real time detection and tracking of persons for the Golem-II+ robot"
+      year: 2015
+      file: pubs/students/romero15.pdf
+      link: "http://132.248.9.195/ptd2015/abril/306144860/"
+
+
+    - name: Esaú Toaki Villarreal Olvera
+      school: 
+        name: FES Zaragoza -- UNAM
+        link: "http://www.zaragoza.unam.mx/"
+      degree:
+        en: BsC in Biology
+        es: Licenciatura en Biología
+      topic: 
+        es: "Identificación del canto de 'Turdus migratorius' (Aves) utilizando un modelo acústico estádistico"
+        en: "Identification of 'Turdus migratorius' songs (Birds) using an statistical acoustic model"
+      supervisor: Dr. Manuel Bueno
+      year: 2014
+      file: pubs/students/villarreal14.pdf
+      link: "http://132.248.9.195/ptd2014/abril/303301202/"
+
+
+    - name: Edith Moya Garcia
+      school: 
+        name: Universidad Tecnológica de la Mixteca
+        link: "http://www.utm.mx"
+      degree:
+        en: BsC in Computer Engineering
+        es: Ingeniero en Computación
+      topic: 
+        es: "Entrenamiento dinámico de modelos acústicos de reconocedores de voz para los corpora en español de México: DIMEx100 niños y adultos"
+        en: "Dynamic training of speech recogniser acoustic models for the Mexican Spanish speech corpora: DIMEx100 kids and adults"
+      year: 2011
+      supervisor: Dr. Manuel Hernandez
+      now:
+      file: pubs/students/moya11.pdf
+      link: http://turing.iimas.unam.mx/~ivanvladimir/static/pubs/students/moya11.pdf
+
+    - name: Aldo Ernesto Fabián Aguilar
+      school: 
+        name: Universidad Tecnológica de la Mixteca
+        link: "http://www.utm.mx"
+      degree:
+        en: BsC in Computer Engineering
+        es: Ingeniero en Computación
+      year: 2011
+      topic:
+        es: "Desarrollo e implementación de un parser sematico para el sistema Golem-Universum"
+        en: "Development and implementation of a semantic parser for the Golem-Universum system"
+      supervisor: Dr. Manuel Hernandez
+      now:
+      file: pubs/students/fabian11.pdf
+      link: http://turing.iimas.unam.mx/~ivanvladimir/static/pubs/students/fabian11.pdf
+
+formal:
+    - name: Julio Miranda
+      school: 
+        name: FES Zaragoza, UNAM
+        link: "https://www.zaragoza.unam.mx/"
+      year: 2017-2018
+      topic:
+        en: "Social Service and Thesis"
+        es: "Servicio Social y Tesis"
+
+    - name: Rafael Gómez
+      school: 
+        name: FP, UNAM
+        link: "http://www.psicologia.unam.mx/"
+      year: 2017
+      topic:
+        en: "Social Service"
+        es: "Servicio Social"
+
+    - name: Josue Urbina
+      school: 
+        name: FI, UNAM
+        link: "www.ingenieria.unam.mx/"
+      year: 2017
+      topic:
+        en: "Social Service and Intership"
+        es: "Servicio Social y Estáncia"
+
+    - name: Carl Posthuma
+      school: 
+        name: FI, UNAM
+        link: "www.ingenieria.unam.mx/"
+      year: 2017
+      topic:
+        en: "Social Service and Intership"
+        es: "Servicio Social y Estáncia"
+
+    - name: Isaac Rodríguez
+      school: 
+        name: FI, UNAM
+        link: "www.ingenieria.unam.mx/"
+      year: 2017
+      topic:
+        en: "Social Service and Intership"
+        es: "Servicio Social y Estáncia"
+
+    - name: Paúl Aguilar
+      school: 
+        name: FI, UNAM
+        link: "www.ingenieria.unam.mx/"
+      year: 2017
+      topic:
+        en: "Scholarship proyect"
+        es: "Becario proyecto"
+
+    - name: Karla Sánchez
+      school: 
+        name: UJED
+        link: "https://www.ujed.mx/"
+      year: 2017
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+    - name: Francisco Frias
+      school: 
+        name: ITT
+        link: "http://www.ittlahuac.edu.mx/"
+      year: 2017
+      topic:
+        en: "Summer intership: Delfin, Estadía"
+        es: "Verano científico: Programa Delfín, Estadía"
+
+    - name: Laura Garcés
+      school: 
+        name: ITT
+        link: "http://www.ittlahuac.edu.mx/"
+      year: 2017
+      topic:
+        en: "Summer intership: Delfin, Estadía"
+        es: "Verano científico: Programa Delfín, Estadía"
+
+    - name: Rosa Hernández
+      school: 
+        name: ITSR
+        link: "http://www.itsr.edu.mx/"
+      year: 2017
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+
+
+    - name: Darivel Luna
+      school: 
+        name: ITSR
+        link: "http://www.itsr.edu.mx/"
+      year: 2017
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+
+    - name: Francisco Aguilar
+      school: 
+        name: ITSR
+        link: "http://www.itsr.edu.mx/"
+      year: 2017
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+    - name: Custodio Durán
+      school: 
+        name: ITSR
+        link: "http://www.itsr.edu.mx/"
+      year: 2017
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+    - name: Karla Lugo
+      school: 
+        name: UAG
+        link: "https://www.uagro.mx/"
+      year: 2017
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+    - name: Humberto Pérez
+      school: 
+        name: UAG
+        link: "https://www.uagro.mx/"
+      year: 2017
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+
+    - name: Paloma Martínez
+      school: 
+        name: UAS
+        link: "http://web.uas.edu.mx/web"
+      year: 2017
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+
+    - name: Sergio Maya
+      school: 
+        name: UPIITA-IPN
+        link: "https://www.upiita.ipn.mx/"
+      year: 2017
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+    - name: Miguel Soriano
+      school: 
+        name: UDG
+        link: "http://www.udg.mx/"
+      year: 2017
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+    - name: Héctor Trejo
+      school: 
+        name: ITLC
+        link: "http://web.itlac.mx/"
+      year: 2017
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+    - name: Luis Savedra
+      school: 
+        name: UAT
+        link: "http://www.uat.edu.mx"
+      year: 2017
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+    - name: Ivan Galaviz
+      school: 
+        name: UDG
+        link: "http://www.udg.mx/"
+      year: 2017
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+    - name: Yarod Yescas
+      school: 
+        name: "CECyT N°8, IPN"
+        link: "http://www.cecyt8.ipn.mx"
+      year: 2017
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+    - name: Yarod Yescas
+      school: 
+        name: "CECyT N°8, IPN"
+        link: "http://www.cecyt8.ipn.mx"
+      year: 2017
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+
+
+    - name: Raúl Astorga
+      school: 
+        name: UAS
+        link: "http://web.uas.edu.mx/web"
+      year: 2014/2015/2016
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2014/2015/2016
+
+    - name: Oscar Bacilio
+      school: 
+        name: ITGC
+        link: http://www.itcg.edu.mx/
+      year: 2016
+      topic:
+        en: "Summer intership: Delfín"
+        es: "Verano científico: Delfín"
+
+    - name: Jordi Guerrero
+      school: 
+        name: UdeC
+        link: http://www.ucol.mx
+      year: 2016
+      topic:
+        en: "Intership"
+        es: "Estancia de verano"
+
+    - name: Karla Hermosillo
+      school: 
+        name: UAS
+        link: "http://web.uas.edu.mx/web/"
+      year: 2015/2016
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+
+    - name: Leopoldo Hernández
+      school: 
+        name: UPIITA-IPN
+        link: http://www.upiita.ipn.mx
+      year: 2016
+      topic:
+        en: "Summer intershio: Delfín"
+        es: "Veráno científico: Delfin"
+
+    - name: David Toro
+      school: 
+        name: UPIITA-IPN
+        link: http://www.upiita.ipn.mx
+      year: 2016
+      topic:
+        en: "Intership"
+        es: "Estancia de verano"
+
+    - name: Jesús Mager
+      school: 
+        name: "Maestría en Ciencias de la Computación - UAM Azcapotzalco"
+        link: "http://posgradoscbi.azc.uam.mx/computacion.php"
+      topic:
+        en: "Wixárika-Español translator"
+        es: "Traductor Wixárika-Español"
+      year: "2016-"
+
+    - name: Aurelia Ortiz 
+      school: 
+        name: "ENP No. 9"
+        link: "http://prepa9.unam.mx/"
+      year: 2016
+      topic:
+        en: "Youth towards research: 'My experience': Golem-II+"
+        es: "Jóvenes hacia la investigación: 'Mi experiencia': Golem-II+"
+      supervisor: Dr. Luis Pineda 
+
+    - name: Emmanuel Huitrón 
+      school: 
+        name: "ENP No. 6"
+        link: "http://prepa6.unam.mx/"
+      year: 2016
+      topic:
+        en: "Youth towards research: 'My experience': Golem-II+"
+        es: "Jóvenes hacia la investigación: 'Mi experiencia': Golem-II+"
+      supervisor: Dr. Luis Pineda 
+
+    - name: Michelle Gúzman
+      school: 
+        name: FFyL
+        link: "http://www.filos.unam.mx/"
+      topic:
+        en: "Social Service: Mexican double entendre corpus"
+        es: "Servicio Social: Corpus de albur mexicano"
+      year: 2015/2016
+
+    - name: Fernanda Hernández
+      school: 
+        name: Universidad Tecnologíca de Tecama
+        link: "http://www.uttecamac.edu.mx/"
+      year: 2015
+      topic:
+        en: "Intership at IIMAS, irony corpus verification"
+        es: "Estadía en el IIMAS, verificación de corpus de ironía"
+      year: 2015
+
+    - name: Antonio Mora
+      school: 
+        name: Universidad Tecnologíca de Tecama
+        link: "http://www.uttecamac.edu.mx/"
+      year: 2015
+      topic:
+        en: "Intership at IIMAS, irony corpus verification"
+        es: "Estadía en el IIMAS, verificación de corpus de ironía"
+      year: 2015
+
+
+    - name: Adrian Espino
+      school: 
+        name: FC-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2015
+      topic:
+        en: "Social Service: Genre music corpus"
+        es: "Servicio Social: Corpus de géneros musicales"
+      year: 2015
+
+    - name: Frine Solano
+      school: 
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2015
+      topic:
+        en: "Social Service: Genre music corpus"
+        es: "Servicio Social: Corpus de géneros musicales"
+      year: 2015
+
+    - name: Veronica Trinidad
+      school: 
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2015
+      topic:
+        en: "Social Service: Faces emotion corpus"
+        es: "Servicio Social: Corpus de caras con emociones"
+      year: 2015
+
+    - name: Jorge Acosta
+      school: 
+        name: UPIITA/IPN
+        link: "http://www.upiita.ipn.mx/"
+      year: 2015
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2015
+
+    - name: José Corona
+      school: 
+        name: ITC
+        link: "http://itculiacan.edu.mx/"
+      year: 2015
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2015
+
+    - name: Mario Fuentes
+      school: 
+        name: UPIITA/IPN
+        link: "http://www.upiita.ipn.mx/"
+      year: 2015
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2015
+
+    - name: Luis Macedo
+      school:  
+        name: UPIITA/IPN
+        link: "http://www.upiita.ipn.mx/"
+      year: 2015
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2015
+
+    - name: Eliseo Martín
+      school:  
+        name: ITSFCP
+        link: "http://itscarrillopuerto.edu.mx/"
+      year: 2015
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2015
+
+    - name: Manuel Ramírez
+      school:  
+        name: UPIITA-IPN
+        link: "http://www.upiita.ipn.mx/"
+      year: 2015
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2015
+
+    - name: Alan Villalvazo
+      school:  
+        name: UABC
+        link: "http://www.uabc.mx/"
+      year: 2015
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2015
+
+    - name: Tegjeev Sighn
+      school:  
+        name: Greengates School, The British International School
+        link: "http://www.greengates.edu.mx/"
+      year: 2015
+      topic:
+        en: "Valence of short texts"
+        es: "Valencia de textos cortos"
+      year: 2015
+
+    - name: Karla Cazares
+      school: 
+        name: UAS
+        link: "http://web.uas.edu.mx/web"
+      year: 2014
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2014
+
+    - name: Guillermo Nieto
+      school: 
+        name: USON
+        link: "http://www.ittoluca.edu.mx/"
+      year: 2014/2015
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2014/2015
+
+    - name: Rocela Durazo
+      school: 
+        name: USON
+        link: "http://www.uson.mx/"
+      year: 2014
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2014
+
+    - name: Alfredo Ibarra 
+      school: 
+        name: USON
+        link: "http://www.uson.mx/"
+      year: 2014
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2014
+
+    - name: Héctor Rodríguez 
+      school: 
+        name: USON
+        link: "http://www.uson.mx/"
+      year: 2014
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2014
+
+    - name: Violeta Ávila
+      school: 
+        name: UVA
+        link: "http://www.uva.edu.mx/tepic/"
+      year: 2013
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2013
+
+    - name: Cristhian Mayor
+      school: 
+        name: INSA-Lyon
+        link: "http://www.insa-lyon.fr/en"
+      year: 2014
+      topic:
+        en: "Intership at IIMAS, Author identification PAN 2014"
+        es: "Estancia en el IIMAS, Identificación de author PAN 2014"
+      year: 2014
+
+    - name: Maricela Amado
+      school: 
+        name: TESJO
+        link: "http://qacontent.edomex.gob.mx/tesjo/"
+      year: 2014
+      topic:
+        en: "Intership at IIMAS, Corpora website"
+        es: "Estancia en el IIMAS, sitio web corpora"
+      year: 2014
+
+    - name: Juan Monroy
+      school: 
+        name: TESJO
+        link: "http://qacontent.edomex.gob.mx/tesjo/"
+      year: 2014
+      topic:
+        en: "Intership at IIMAS, Corpora website"
+        es: "Estancia en el IIMAS, sitio web corpora"
+      year: 2014
+
+    - name: Violeta Ávila
+      school: 
+        name: UVA
+        link: "http://www.uva.edu.mx/tepic/"
+      year: 2013
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2013
+
+    - name: Kevin Basto
+      school: 
+        name: UADY
+        link: "http://www.uady.mx/"
+      year: 2013
+      topic:
+        en: "Summer intership: Jaguar"
+        es: "Verano científico: Programa Jaguar"
+      year: 2013
+
+    - name: Sebastían Chimal
+      school: 
+        name: ITESM-CCM
+        link: "http://www.itesm.edu/wps/wcm/connect/Campus/CCM/Ciudad+de+Mexico/"
+      year: 2013
+      topic:
+        en: "Summer intership"
+        es: "Verano científico"
+      year: 2013
+
+    - name: Sergio Cuevas
+      school: 
+        name: CECyT-8
+        link: "http://www.cecyt8.ipn.mx/"
+      year: 2013
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2013
+
+    - name: Lília Domínguez
+      school: 
+        name: ITSSY
+        link: "http://itsyucatan.edu.mx/"
+      year: 2013
+      topic:
+        en: "Summer intership: Jaguar"
+        es: "Verano científico: Programa Jaguar"
+      year: 2013
+
+    - name: Agustín Flores
+      school: 
+        name: ITLM
+        link: "http://www.itmochis.edu.mx/"
+      year: 2013
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+      year: 2013
+      supervisor: Luis Pineda
+
+    - name: Luis Martínez
+      school: 
+        name: UPIITA
+        link: "http://www.upiita.ipn.mx/"
+      year: 2013
+      topic:
+        en: "Summer intership"
+        es: "Verano científico"
+      year: 2013
+
+    - name: Melisa Pérez
+      school: 
+        name: ITSMVA
+        link: "http://www.itsmva.edu.mx/"
+      year: 2013
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+      year: 2013
+      supervisor: Luis Pineda
+
+    - name: Martín Ramirez
+      school: 
+        name: UDG
+        link: "http://www.udg.mx/"
+      year: 2013
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2013
+
+    - name: Jesús Sánchez
+      school: 
+        name: ITSU
+        link: "http://www.tecuruapan.edu.mx/"
+      year: 2013
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: 2013
+
+    - name: Fernando Sánchez
+      school: 
+        name: ITSCC
+        link: "http://www.itscc.edu.mx/"
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+      year: "2013/2014"
+
+
+    - name: Daniel Urias
+      school: 
+        name: ITLM
+        link: "http://www.itmochis.edu.mx/"
+      year: 2013
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+      year: 2013
+      supervisor: Luis Pineda
+
+    - name: Rogelio Romero
+      school: 
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      year: 2012
+      topic:
+        en: "Social Service: Head recognition"
+        es: "Servicio Social: Reconocimeinto de cabezas"
+      supervisor: Dr. Gibran Fuentes
+      year: 2012
+
+    - name: Daniel Abraján
+      school: 
+        name: FP-UNAM
+        link: "http://www.psicologia.unam.mx/"
+      year: 2012
+      topic:
+        en: "Social Service: Sentiment labelling"
+        es: "Servicio Social: Etiquetación de sentimientos"
+      now:
+      year: 2012
+
+    - name: Grecia Saquelares
+      school: 
+        name: UAS
+        link: "http://www.uas.edu.mx/"
+      year: 2012
+      topic:
+        en: "Delfin Program: Golem plays Marco Polo"
+        es: "Programa Delfin: Golem juega Marco Polo"
+      supervisor: Dr. Caleb Rascón
+      year: 2012
+
+    - name: Omar Pérez
+      school: 
+        name: ITSH
+        link: "http://www.itsh.edu.mx/"
+      year: 2012
+      topic:
+        en: "Delfin Program: Golem plays Marco Polo"
+        es: "Programa Delfin: Golem juega Marco Polo"
+      supervisor: Dr. Caleb Rascón
+      year: 2012
+
+    - name: Marco Juárez
+      school: 
+        name: FES Aragon
+        link: "http://www.aragon.unam.mx/"
+      year: 2011
+      topic:
+        en: "Social Service: Reingineering of Golem modules"
+        es: "Servicio Social: Reingenierìa de módulos de Golem"
+      now:
+      year: 2011
+
+    - name: Octavio Arias
+      school: 
+        name: FES Aragon
+        link: "http://www.aragon.unam.mx/"
+      year: 2011
+      topic:
+        en: "Social Service: Reingineering of Golem modules"
+        es: "Servicio Social: Reingenierìa de módulos de Golem"
+      now:
+      year: 2011
+
+    - name: Josué Piña
+      school: 
+        name: FES Cuatitlan
+        link: "http://www.cuautitlan.unam.mx/"
+      year: 2011
+      topic:
+        en: "Social Service: Redesign of Golem Group's webpage"
+        es: "Servicio Social: Re-diseño de la página del Grupo Golem"
+      now:
+      year: 2011
+
+    - name: Miguel Calixto 
+      school: 
+        name: "ENP No. 1"
+        link: "http://prepa1.unam.mx/"
+      year: 2011
+      topic:
+        en: "Youth towards research: Evaluation of the 'Go get it' task with the robot Golem-II+"
+        es: "Jóvenes hacia la investigación: Evaluación de la prueba 'Go get it' con el robot Golem-II+"
+      supervisor: Dr. Luis Pineda 
+
+    - name: Rogelio Sánchez
+      school: 
+        name: "ENP No. 1"
+        link: "http://prepa1.unam.mx/"
+      year: 2011
+      topic:
+        en: "Youth towards research: Evaluation of the 'Who is who' task with the robot Golem-II+"
+        es: "Jóvenes hacia la investigación: Evaluación de la prueba 'Who is who' con el robot Golem-II+"
+      supervisor: Dr. Luis Pineda
+
+
+informal:
+    - name: Héctor Murrieta
+      school: 
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      year: 2015
+      topic:
+        en: "Gestures for Golem-III"
+        es: "Gestos para Golem-III"
+      year: 2015
+
+ 
+    - name: Adolfo Camacho
+      school: 
+        name: Facultad de Ciencias
+      year: 2015
+      topic:
+        en: "Author Profiling PAN'15"
+        es: "Perfilado de autor PAN'15"
+
+    - name: Alonso Palomino
+      school: 
+        name: Facultad de Ciencias
+      year: 2014
+      topic:
+        en: "Author Profiling PAN'15"
+        es: "Perfilado de autor PAN'15"
+
+    - name: Josué Gutierrez
+      school: 
+        name: Sector privado
+      year: 2014
+      topic:
+        en: "Author Identification PAN'14 and PAN'15"
+        es: "Identificación de Autor PAN'14 y PAN'15"
+
+
+    - name: Alejandro Crespo
+      school: 
+        name: FI
+        link: "http://www.ingenieria.unam.mx/"
+      year: 2014
+      topic:
+        en: "Dialogue models"
+        es: "Modelos de diálogo"
+
+    - name: Rodrigo Martínez
+      school: 
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2014
+      topic:
+        en: "Sparse representation"
+        es: "Representación dispersa"
+      supervisor: Gibran Fuentes
+
+    - name: Josué Gutierrez
+      school: 
+        name: Sector privado
+      year: 2014
+      topic:
+        en: "Author Identification PAN'14 and PAN'15"
+        es: "Identificación de Autor PAN'14 y PAN'15"
+
+    - name: Paola Ledesma
+      school: 
+        name: ENAH
+        link: "http://www.enah.edu.mx/"
+      year: 2014
+      topic:
+        en: "Author Identification PAN'13, PAN'14 and PAN'15"
+        es: "Identificación de Autor para PAN'13, PAN'14 y PAN'15"
+
+
+    - name: Ángel Toledo
+      school: 
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2014
+      topic:
+        en: "Author Identification PAN'13 and PAN'14"
+        es: "Identificación de Autor para PAN'13 y PAN'14"
+
+
+    - name: Yessica Martínez
+      school: 
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2014
+      topic:
+        en: "Golem as a Nurse"
+        es: "Golem como enfermero"
+      supervisor: Gibrán Fuentes
+
+    - name: Marco Vergara
+      school: 
+        name: FFyL
+        link: "http://www.filos.unam.mx/"
+      year: 2014
+      topic:
+        en: "Dialogue models"
+        es: "Modelos de diálogo"
+
+    - name: José Casillas
+      school: 
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2014
+      topic:
+        en: "Golem taking orders"
+        es: "Golem tomando ordenes"
+
+    - name: Gabriela Jasso
+      school: 
+        name: FI
+        link: "http://www.ingenieria.unam.mx/"
+      year: 2013
+      topic:
+        en: "Author Identification PAN'13"
+        es: "Identificación de autor para PAN'13"
+      supervisor: Caleb Rascón
+
+    - name: Albert Orozco
+      school: 
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2013
+      topic:
+        en: "Babling Golem"
+        es: "Golem balbuceando"
+
+ 
+    - name: Norma Trinidad
+      school: 
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2012
+      topic:
+        en: "Robots BioLoid"
+        es: "Robots BioLoid"
+      supervisor: Mauricio Reyes
+
+
+    - name: Esther Venegas
+      school: 
+        name: "FFyL, UNAM" 
+        link: "http://www.filos.unam.mx/"
+      year: 2010
+      topic:
+        en: 'Evaluation of the Spanish Spoken Dialogue Sistem "Golem - Guess the Card" on the Universum museum'
+        es: 'Evaluaciòn del sistema conversacional con español hablado "Golem - Adivina la Carta" en el museo Universum'
+      supervisor:  Luis Pineda
+
+    - name: German Tapia
+      school: 
+        name: PCIC
+        link: "http://www.mcc.unam.mx/"
+      year: 2010
+      topic: 
+        en: Optimal design of a domain specific corpus for language modelling
+        es: Diseño optimo de un corpus de dominio especifíco para modelos del lenguaje
+      supervisor:  Luis Pineda
+
+    - name: Carlos Hernández 
+      school: 
+        name: CCH Sur
+        link: "http://www.cch-sur.unam.mx/"
+      topic:
+        en: "Youth towards research: Design of Dialogue Dynamic for the Golem-Universum Proyect"
+        es: "Jovenes hacia la investigación: Diseño de la Dinámica de Conversación para el Proyecto Golem-Universum"
+      now:
+      year: 2009
+      supervisor: Luis Pineda, Elia Patricia
+
+

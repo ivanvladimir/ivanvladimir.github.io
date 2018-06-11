@@ -1,0 +1,1481 @@
+---
+!!omap
+    - journal_jcr:
+        -   bibtex_label: mager18probabilistic
+            title: "Probabilistic Finite-State morphological segmenter for Wixarika (huichol) language"
+            book:
+                title: "Journal of Intelligent & Fuzzy Systems"
+                link: "https://content.iospress.com/journals/journal-of-intelligent-and-fuzzy-systems/Pre-press/Pre-press"
+            authors:
+                - Jesús Mager
+                - Dionico Carrillo
+                - Ivan Meza
+            pages: "3081-3087"
+            links: !!omap
+                - link: "https://content.iospress.com/articles/journal-of-intelligent-and-fuzzy-systems/ifs169492"
+            copy: "pubs/2018/mager18probabilistic.pdf"
+            file: "pubs/2018/mager18probabilistic.pdf"
+            year: 2018
+            vol: "38, num 5"
+            info:
+                ISSN:
+                    print: "1064-1246"
+                    online: "1875-8967"
+                DOI: "10.3233/JIFS-169492"
+
+
+        -   bibtex_label: garcia18robotexperience
+            title: "Robot experience stories: First person generation of robotic task narratives in SitLog"
+            book:
+                title: "Journal of Intelligent & Fuzzy Systems"
+                link: "https://content.iospress.com/journals/journal-of-intelligent-and-fuzzy-systems/Pre-press/Pre-press"
+            authors:
+                - Jorge Garcia
+                - Ivan Meza
+                - Émelie Colin
+                - Claire Gardent
+                - Aldo Gangemi
+                - Luis Pineda
+            pages: "3291-3300"
+            links: !!omap
+                - link: "https://content.iospress.com/articles/journal-of-intelligent-and-fuzzy-systems/ifs169511"
+            copy: "pubs/2018/garcia18robotexperience.pdf"
+            file: "pubs/2018/garcia18robotexperience.pdf"
+            year: 2018
+            vol: "38, num 5"
+            info:
+                ISSN:
+                    print: "1064-1246"
+                    online: "1875-8967"
+                DOI: "10.3233/JIFS-169511"
+
+
+        -   bibtex_label: rascon17review
+            title: "Localization of sound sources in robotics: A review"
+            book:
+                title: "Robotics and Autonomous Systems"
+                link: "http://www.sciencedirect.com/science/journal/09218890"
+            authors:
+                - Caleb Rascón
+                - Ivan Meza
+            pages: "184–210"
+            links: !!omap
+                - link: "http://www.sciencedirect.com/science/article/pii/S0921889016304742"
+                - pdf: "http://www.sciencedirect.com/science/article/pii/S0921889016304742/pdfft?md5=e9028cd8c3fe8a0695de9647ac304cd5&pid=1-s2.0-S0921889016304742-main.pdf"
+            copy: "pubs/2017/rascon17review.pdf"
+            file: "pubs/2017/rascon17review.pdf"
+            year: 2017
+            vol: 96
+            info:
+                ISSN:
+                    print: "0921-8890"
+                DOI: "http://dx.doi.org/10.1016/j.robot.2017.07.011"
+
+
+        -   bibtex_label: pineda17light
+            title: "A light non-monotonic knowledge-base for service robots"
+            book:
+                title: "Intelligent Service Robotics"
+                link: "http://link.springer.com/article/10.1007/s11370-017-0216-y"
+            authors:
+                - Luis Pineda
+                - Arturo Rodríguez
+                - Gibran Fuentes
+                - Caleb Rascón
+                - Ivan Meza
+            pages: "159-171"
+            links: !!omap
+                - link: "http://link.springer.com/article/10.1007/s11370-017-0216-y"
+                - pdf: "http://www.readcube.com/articles/10.1007/s11370-017-0216-y?author_access_token=G1vJw2_8dPdweg4jqgkEQPe4RwlQNchNByi7wbcMAY7jVmzgSrRGLFj9Ry_GK763JUdI9rIItxmrmOyg9Euj2MduEmcASE232OVmq6zHXgqc5UM42X6znypeiBanZyRCo1wi5pKG4-X1T4aVNsbUaA%3D%3D"
+            copy: "pubs/2015/pineda17light.pdf"
+            file: "pubs/2015/pineda17light.pdf"
+            year: 2017
+            info:
+                ISSN:
+                    online: "1861-2776"
+                    print: "1861-2784"
+                DOI: "10.1007/s11370-017-0216-y"
+
+        -   bibtex_label: rascon15light
+            title: "Lightweight multi-DOA tracking of mobile speech sources"
+            book:
+                title: EURASIP Journal on Audio, Speech, and Music Processing
+                link: "http://asmp.eurasipjournals.com/"
+            authors:
+                - Caleb Rascón
+                - Gibran Fuentes
+                - Ivan Meza
+            vol: "11"
+            pages: "16"
+            links: !!omap
+                - link: "http://asmp.eurasipjournals.com/content/2015/1/11"
+                - pdf: "http://asmp.eurasipjournals.com/content/pdf/s13636-015-0055-8.pdf"
+            copy: "pubs/2015/rascon15integration.pdf"
+            file: "pubs/2015/rascon15integration.pdf"
+            year: 2015
+            info:
+                ISSN:
+                    print: "1687-4722"
+                DOI: 10.1186/s13636-015-0055-8
+
+        -   bibtex_label: rascon15integration
+            title: "Integration of the Multi-DOA Estimation Functionality to Human-Robot Interaction"
+            book:
+                title: International Journal of Advanced Robotic Systems
+                link: "http://journals.sagepub.com/home/arx"
+            authors:
+                - Caleb Rascón
+                - Ivan Meza
+                - Gibran Fuentes
+                - Lisset Salinas
+                - Luis Pineda
+            vol: "12:8"
+            pages: "1-154"
+            links: !!omap
+                - link: "http://journals.sagepub.com/doi/full/10.5772/59993"
+                - pdf-old: "http://cdn.intechopen.com/pdfs-wm/48240.pdf"
+                - pdf: "http://journals.sagepub.com/doi/pdf/10.5772/59993"
+            copy: "pubs/2015/rascon15integration.pdf"
+            file: "pubs/2015/rascon15integration.pdf"
+            year: 2015
+            info:
+                ISSN:
+                    printed: "1729-8806"
+                    online: "1729-8814"
+                DOI: 10.5772/59993
+
+
+        -   bibtex_label: pineda15concept
+            title: "Concept and Functional Structure of a Service Robot"
+            book:
+                title: International Journal of Advanced Robotic Systems
+                link: "http://journals.sagepub.com/home/arx"
+            authors:
+                - Luis Pineda
+                - Arturo Rodríguez
+                - Gibran Fuentes
+                - Caleb Rascón
+                - Ivan Meza
+            vol: "12:6"
+            pages: "1-15"
+            links: !!omap
+                - link: "http://journals.sagepub.com/doi/full/10.5772/60026"
+                - pdf-old: "http://cdn.intechopen.com/pdfs-wm/48233.pdf"
+                - pdf: "http://journals.sagepub.com/doi/pdf/10.5772/60026"
+            copy: "pubs/2015/pineda15concept.pdf"
+            file: "pubs/2015/pindea15concept.pdf"
+            year: 2015 
+            info:
+                ISSN:
+                    printed: "1729-8806"
+                    online: "1729-8814"
+                DOI: 10.5772/60026
+
+
+        -   bibtex_label: pineda13sitlog
+            title: "SitLog: A Programming Language for Service Robot Tasks"
+            book:
+                title: International Journal of Advanced Robotic Systems
+                link: "http://journals.sagepub.com/home/arx"
+            authors:
+                - Luis Pineda
+                - Lisset Salinas
+                - Ivan Meza
+                - Caleb Rascón
+                - Gibran Fuentes
+            vol: 10
+            pages: "1-12"
+            links: !!omap
+                - link: "http://journals.sagepub.com/doi/full/10.5772/56906"
+                - pdf-old: "http://cdn.intechopen.com/pdfs/45781.pdf"
+                - pdf: "http://journals.sagepub.com/doi/pdf/10.5772/56906"
+       
+            copy: "pubs/2013/pineda-sitlog.pdf"
+            file: "pubs/2013/pineda-sitlog.pdf"
+            year: 2013
+            info:
+                ISSN:
+                    printed: "1729-8806"
+                    online: "1729-8814"
+                DOI: 10.5772/56906
+
+
+    - journal:
+        -   bibtex_label: mena17automatic
+            title: Automatic speech recognizers for Mexican Spanish and its open resources
+            book: 
+                title: Journal of Applied Research and Technology
+                link: "https://www.sciencedirect.com/science/journal/aip/16656423"
+            authors:
+                - Carlos Mena
+                - Ivan Meza
+                - Abel Herrera
+            vol: "15:3"
+            pages: "259-270"
+            links: !!omap
+                - link: "http://www.elsevier.es/es-revista-journal-applied-research-technology-jart-81-articulo-automatic-speech-recognizers-for-mexican-S166564231730038X"
+                - pdf: "http://www.elsevier.es/en-revista-journal-applied-research-technology-jart-81-pdf-S166564231730038X-S300"
+            file: ""
+            year: 2017
+            info:
+                ISSN: 
+                    printed: 1665-6423 
+                    online: 2448-6736
+                DOI: "10.1016/j.jart.2017.02.001"
+ 
+
+        -   bibtex_label: meza16indexicality
+            title: On Indexicality, Direction of Arrival of Sound Sources and Human-Robot Interaction
+            book: 
+                title: Journal of Robotics
+                link: "http://www.hindawi.com/journals/jr/aip/"
+            authors:
+                - Ivan Meza
+                - Caleb Rascón
+                - Gibran Fuentes
+                - Luis Pineda
+            vol: 56
+            pages: "32"
+            links: !!omap
+                - link: "http://www.hindawi.com/journals/jr/aip/3081048/"
+                - pdf: "http://downloads.hindawi.com/journals/jr/aip/3081048.pdf"
+            file: "pubs/2016/meza2016indexicality.pdf"
+            year: 2016
+            info:
+                ISSN: 
+                    printed: "1687-9600" 
+                    online: "1687-9619 (Online)"
+                DOI-journal: 10.1155/9140
+                DOI: 10.1155/2016/3081048
+ 
+        -   bibtex_label: jasso16character
+            title: Character and Word Baselines Systems for Irony Detection in Spanish Short Texts
+            book: 
+                title: Procesamiento del Lenguaje Natural
+                link: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/issue/view/218"
+            authors:
+                - Gabriela Jasso
+                - Ivan Meza
+            vol: 56
+            pages: "41-48"
+            links: !!omap
+                - link: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/5285/3079"
+                - pdf: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/download/5285/3079"
+            file: "pubs/2016/jasso2016character.pdf"
+            year: 2016
+            info:
+                ISSN:
+                    printed: "1135-5948"
+                    online: "1989-7553"
+ 
+
+        -   bibtex_label: pineda11ioca
+            title: "IOCA: Interaction-Oriented Cognitive Architecture"
+            book:
+                title: Research in Computer Science
+                link: "http://www.rcs.cic.ipn.mx/"
+            authors:
+                - Luis Pineda
+                - Ivan Meza
+                - Héctor Avilés
+                - Carlos Gershenson
+                - Caleb Rascón
+                - Montserrat Alvarado
+                - Lisset Salinas
+            vol: 54
+            pages: "274-284"
+            draft: "pubs/2011/pineda-ioca-micai-2011.pdf"
+            file: "pubs/2011/pineda-ioca-micai11.pdf"
+            year: 2011
+            links: !!omap
+                - preprint: "https://www.dropbox.com/s/28rr8fxji0zewag/pineda_ioca_micai-2011.pdf?dl=0"
+            info:
+                ISSN:
+                    printed: "1870-4096"
+
+        -   bibtex_label: briones10evaluation
+            title: Evaluation of a Dialogue System for Children based on an Interaction-Oriented Cognitive Architecture
+            book: 
+                title: Procesamiento del Lenguaje Natural
+                link: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/issue/view/42"
+            authors:
+                - Esther Briones
+                - Ivan Meza
+                - Luis Pineda
+            vol: 46
+            pages: "113-120"
+            links: !!omap
+                - link: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/issue/view/42"
+                - pdf: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/851/706"
+            draft: "pubs/2011/briones_meza_pineda-pln-2011.pdf"
+            file: "pubs/2011/851-1025-1-PB.pdf"
+            year: 2011
+            info:
+                ISSN:
+                    printed: "1135-5948"
+                    online: "1989-7553"
+ 
+        -   bibtex_label: tapia10language
+            title: Language Models for Name Recognition in Spanish Spoken Dialogue System
+            book:
+                title: Research in Computer Science
+                link: "http://www.rcs.cic.ipn.mx/"
+            authors:
+                - German Tapia
+                - Ivan Meza
+                - Luis Pineda
+            draft: "pubs/2010/tapia_meza_pineda-micai-2010.pdf"
+            file: "pubs/2010/tapia_meza_pineda.pdf"
+            links: !!omap
+                - preprint: "https://www.dropbox.com/s/q3nyjv38syj2h38/tapia_meza_pindea_micai10.pdf?dl=0"
+            year: 2010
+            vol: 49
+            pages: "145-154"
+            info:
+                ISSN: "1870-4069"
+
+        -   bibtex_label: meza10multimodal
+            title: A Multimodal Dialogue System for Playing the Game “Guess the card”
+            book: 
+                title: Procesamiento del Lenguaje Natural
+                link: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/issue/view/30"
+            authors:
+                - Ivan Meza
+                - Elia Pérez
+                - Lisset Salinas
+                - Héctor Avilés
+                - Luis Pineda
+            vol: 44
+            pages: "131-138"
+            links: !!omap
+                - issue: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/issue/view/30"
+                - pdf: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/292/155"
+            file: pubs/2010/revista4430.pdf
+            draft: "pubs/2010/meza_perez_salinas_aviles_pineda-pnl-2010.pdf"
+            year: 2010
+            info:
+                ISSN:
+                    printed: "1135-5948"
+                    online: "1989-7553"
+            
+        -   bibtex_label: meza05syntax
+            title:  "Syntax-driven bindings of Spanish clitic pronouns"
+            book: 
+                title: Procesamiento del Lenguaje Natural
+                link: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/issue/view/110"
+            authors:
+                - Ivan Meza
+                - Luis Pineda
+            vol: 35
+            pages: "253-258"
+            links: !!omap
+                - pdf: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/2975/1469"
+                - ussue: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/issue/view/110"
+            file: pubs/2005/31_PLN05-35.pdf
+            year: 2005
+            info:
+                ISSN:
+                    printed: "1135-5948"
+                    online: "1989-7553"
+
+        -   bibtex_label: meza05spanish
+            title: The spanish pronominal clitic system
+            book:
+                title: Procesamiento del Lenguaje Natural
+                link: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/issue/view/113"
+            authors:
+                    - Luis Pineda
+                    - Ivan Meza
+            vol: 34
+            pages: "34-71"
+            year: 2005
+            links: !!omap
+                - pdf: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/3042/1535"
+                - issue: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/issue/view/113"
+            file: pubs/2005/06_PLN05-34.pdf
+            info:
+                ISSN:
+                    printed: "1135-5948"
+                    online: "1989-7553"
+
+        -   bibtex_label: meza03modelo
+            title: Un modelo para la perifrasis española y el sistema de pronombres cliticos en HSPG
+            book: 
+                title: Estudios de Linguistica Aplicada
+                link: "http://ela.cele.unam.mx/#"
+            authors:
+                - Ivan Meza
+                - Luis Pineda
+            vol: "22:38"
+            pages: "45-67"
+            year: 2003
+            links: !!omap
+                - pdf: "http://www.redalyc.org/pdf/588/58803805.pdf"
+                - site: "http://ela.enallt.unam.mx/index.php/ela/article/view/748"
+            file: pubs/2003/58803805.pdf
+            info:
+                ISSN:
+                    printed: "0185-2647"
+
+    - ln:
+        -   bibtex_label: alvarez16evaluating
+            title: "Evaluating Topic-Based Representations for Author Profiling in Social Media"
+            book: 
+                title:  "Advances in Artificial Intelligence - IBERAMIA 2016"
+                link: "http://link.springer.com/book/10.1007/978-3-319-47955-2"
+            authors:
+                - Miguel Álvarez
+                - Pastor López
+                - Manuel Montes
+                - Luis Villaseñor
+                - Ivan Meza
+            vol:  10022
+            pages: "151-162"
+            year: 2016
+            links: !!omap
+                - site: "http://link.springer.com/chapter/10.1007/978-3-319-47955-2_13"
+                - pdf: "http://download.springer.com/static/pdf/24/chp%253A10.1007%252F978-3-319-47955-2_13.pdf"
+            info:
+                ISBN:
+                    printed: "978-3-319-47954-5"
+                    online: "978-3-319-47955-2"
+                DOI: "10.1007/978-3-319-47955-2_13"
+                ISSN: 
+                    printed: "0302-9743"
+                    electronic: "1611-3349"
+
+
+        -   bibtex_label: callejas16dialogue
+            title: "From Dialogue Corpora to Dialogue Systems: Generating a Chatbot with Teenager Personality for Preventing Cyber-Pedophilia"
+            book: 
+                title: Text, Speech, and Dialogue (19th International Conference, TSD 2016) 
+                link: "http://link.springer.com/book/10.1007/978-3-319-45510-5"
+            authors:
+                - Callejas Angel
+                - Esau Villatoro
+                - Ivan Meza
+                - Gabriela Ramirez
+            vol:  9924
+            pages: "531-539"
+            year: 2016
+            links: !!omap
+                - site: "http://link.springer.com/chapter/10.1007/978-3-319-45510-5_61"
+            info:
+                ISBN:
+                    printed: "978-3-319-45509-9"
+                    online: "978-3-319-45510-5"
+                DOI: "10.1007/978-3-319-45510-5"
+                ISSN: "0302-9743"
+
+        -   bibtex_label: reyes16positive
+            title: The Positive Effect of Negative Feedback in HRI Using a Facial Expression Robot
+            book: 
+                title: Cultural Robotics
+                link: "http://www.springer.com/us/book/9783319429441"
+            authors:
+                - Mauricio Reyes
+                - Ivan Meza
+                - Luis Pineda
+            vol:  9549
+            pages: "44-54"
+            year: 2016
+            links: !!omap
+                - site: "http://link.springer.com/chapter/10.1007/978-3-319-42945-8_4"
+            info:
+                ISBN:
+                    printed: "978-3-319-42944-1"
+                    online: "978-3-319-42945-8"
+                DOI: "10.1007/978-3-319-42945-8_4"
+                ISSN: "0302-9743"
+
+        -   bibtex_label: fuentes15sampled
+            title: Sampled Weighted Min-Hashing for Large-Scale Topic Mining
+            book: 
+                title: Pattern Recognition, 7th Mexican Conference, MCPR 2015
+                link: "http://link.springer.com/book/10.1007/978-3-319-19264-2"
+            authors:
+                - Gibran Fuentes-Pineda
+                - Ivan Meza
+            vol:  9116
+            pages: "203-213"
+            year: 2015
+            links: !!omap
+                - site: "http://link.springer.com/chapter/10.1007/978-3-319-19264"
+            info:
+                ISBN:
+                    printed: "978-3-319-19263-5"
+                    online: "978-3-319-19264-2"
+                DOI: "10.1007/978-3-319-19264-2_20"
+                ISSN: 0302-9743
+
+        -   bibtex_label: meza13practial
+            title: Emotion Based Features of Bird Singing for Turdus migratorius Identification
+            book: 
+                title: Proceedings MICAI 2013. LNCS (LNAI)
+                link: "http://link.springer.com/book/10.1007/978-3-642-45111-9"
+            authors:
+                - Toaki Villarreal
+                - Caleb Rascon
+                - Ivan Meza
+            vol: 8266
+            pages: "521-530"
+            year: 2013
+            links: !!omap
+                - site: "http://link.springer.com/chapter/10.1007/978-3-642-45111-9_45"
+            info:
+                ISSN: "0302-9743"
+                ISBN: "978-3-642-45110-2"
+                DOI: "10.1007/978-3-642-45111-9_45"
+
+
+        -   bibtex_label: meza13practial
+            title: Practical Speech Recognition for Contextualized Service Robots
+            book: 
+                title: Proceedings MICAI 2013. LNCS (LNAI)
+                link: "http://link.springer.com/book/10.1007/978-3-642-45111-9/page/3"
+            authors:
+                - Ivan Meza
+                - Caleb Rascon
+                - Luis Pineda
+            vol: 8266
+            pages: "423-434"
+            year: 2013
+            links: !!omap
+                - site: "http://link.springer.com/chapter/10.1007/978-3-642-45111-9_37"
+            info:
+                ISSN: "0302-9743"
+                ISBN: "978-3-642-45110-2"
+                DOI: "10.1007/978-3-642-45111-9_37"
+
+        -   bibtex_label: fabian11contextual
+            title: Contextual Semantic Processing for a Spanish Dialogue System Using Markov Logic
+            book: 
+                title: Proceedings MICAI 2011. LNCS (LNAI)
+                link: "http://www.springer.com/computer/ai/book/978-3-642-25323-2"
+            authors:
+                - Aldo Fabian
+                - Manuel Hernández
+                - Luis Pineda
+                - Ivan Meza
+            vol: 7094
+            pages: "258-266"
+            year: 2011
+            links: !!omap
+                - site: "http://dx.doi.org/10.1007/978-3-642-25324-9_22"
+            file: pubs/2010/LNAI7094258.pdf
+            info:
+                ISSN: "0302-9743"
+                ISBN: "978-3-642-25323-2"
+                DOI: "10.1007/978-3-642-25324-9_22"
+
+
+        -   bibtex_label: meza10specification
+            title: Specification and Evaluation of a Spanish Conversational System Using Dialogue Models
+            book: 
+                title: Proceedings IBERAMIA 2010. LNCS (LNAI)
+                link: "http://www.springer.com/computer/ai/book/978-3-642-16951-9"
+            authors:
+                - Ivan Meza
+                - Lisset Salinas
+                - Esther Venegas
+                - Castellanos Hayde
+                - Chavarria Alejandra
+                - Luis Pineda
+            vol: 6433
+            pages: "346-355"
+            year: 2010
+            links: !!omap
+                - site: "http://www.springerlink.com/content/j7255hu5422153p6/"
+            file: pubs/2010/LNAI64330346.pdf
+            info:
+                ISSN: "0302-9743"
+                ISBN: "978-3-642-16951-9"
+                DOI: "10.1007/978-3-642-16952-6_35"
+
+        -   bibtex_label: pineda10dialogue
+            title: Dialogue Model Specification and Interpretation for Intelligent Multimodal HCI
+            book: 
+                title: Proceedings IBERAMIA 2010. LNCS (LNAI)
+                link: "http://www.springer.com/computer/ai/book/978-3-642-16951-9"
+            authors:
+                - Luis Pineda
+                - Ivan Meza
+                - Lisset Salinas
+            vol: 6433
+            pages: "20-29"
+            year: 2010
+            links: !!omap
+                - site: "http://www.springerlink.com/content/g551708v568767tk/"
+            file: pubs/2010/LNAI64330020.pdf
+            info:
+                ISSN: "0302-9743"
+                ISBN: "978-3-642-16951-9"
+                DOI: "10.1007/978-3-642-16952-6_3"
+
+        -   bibtex_label: aviles10development
+            title: "Development of a Tour-Guide Robot Using Dialogue Models and a Cognitive Architecture"
+            book: 
+                title: Proceedings IBERAMIA 2010. LNCS (LNAI)
+                link: "http://www.springer.com/computer/ai/book/978-3-642-16951-9"
+            authors:
+                - Héctor Avilés
+                - Montserrat Alvarado
+                - Esther Venegas
+                - Caleb Rascón
+                - Ivan Meza
+                - Luis Pineda
+            vol: 6433
+            pages: "512-521"
+            year: 2010
+            links: !!omap
+                - site: "http://www.springerlink.com/content/r346x364u45v7gp3/"
+            file: pubs/2010/LNAI64330512.pdf
+            info:
+                ISSN: "0302-9743"
+                ISBN: "978-3-642-16951-9"
+                DOI: "10.1007/978-3-642-16952-6_52"
+
+        -   bibtex_label: pineda06balancing
+            title: Balancing Transactions in Practical Dialogues
+            book: 
+                title: Proceedings CICLing 2006. LNCS
+                link: "http://www.springer.com/computer/database+management+%26+information+retrieval/book/978-3-540-32205-4"
+            authors:
+                - Luis Pineda
+                - Hayde Castellanos
+                - Sergio Coria
+                - Varinia Estrada
+                - Fernanda López
+                - Isabel López
+                - Ivan Meza
+                - Iván Moreno
+                - Patricia Pérez
+                - Carlos Rodríguez
+            vol: 3878
+            pages: "331-342"
+            year: 2006
+            links: !!omap
+                - site: "http://www.springerlink.com/content/p61xq181600t5n74//"
+            file: pubs/2006/pineda06balancing.pdf
+            info:
+                ISSN: "0302-9743"
+                ISBN: "978-3-540-32205-4"
+                DOI: "10.1007/11671299_35"
+
+        -   bibtex_label: pineda05computational
+            title: A Computational Model of the Spanish Clitic System
+            book: 
+                title: Proceedings CICLing 2005. LNCS
+                link: "http://www.springer.com/computer/database+management+%26+information+retrieval/book/978-3-540-24523-0"
+            authors:
+                - Luis Pineda
+                - Ivan Meza
+            vol: 3406
+            pages: "73-82"
+            year: 2005
+            links: !!omap
+                - site: "http://www.springerlink.com/content/p61xq181600t5n74//"
+            file: pubs/2005/pineda06balancing.pdf
+            info:
+                ISSN: "0302-9743"
+                ISBN: "978-3-540-24523-0"
+                DOI: "10.1007/978-3-540-30586-6_6"
+
+        -   bibtex_label: pineda02dime
+            title: The Dime project
+            book: 
+                title: Proceedings of MICAI 2002, LNCS (LNAI)
+                link: "http://www.springer.com/computer/ai/book/978-3-540-43475-7"
+            authors:
+                - Luis Pineda
+                - Antonio Masse
+                - Ivan Meza
+                - Miguel Salas
+                - Eric Schwarz
+                - Esmeralda Uraga
+                - Luis Villaseñor
+            vol: 2313
+            pages: "85-94"
+            year: 2002
+            links: !!omap
+                - site: "http://www.springerlink.com/content/p6xhcmxtlq01llyp"
+            file: pubs/2002/pineda02dime.pdf
+            info:
+                ISSN: "0302-9743"
+                ISBN: "978-3-540-43475-7"
+                DOI: "10.1007/3-540-46016-0_18"
+
+        -   bibtex_label: meza02spanish
+            title: The Spanish Auxiliary Verb System in HPSG
+            book: 
+                title: Proceedings CICLING 2002, LNCS 2276
+                link: "http://www.springer.com/computer/ai/book/978-3-540-43219-7"
+            authors:
+                - Ivan Meza
+                - Luis Pineda
+            vol: 2276
+            pages: "200-209"
+            year: 2002
+            links: !!omap
+                - site: "http://www.springerlink.com/content/978-3-540-43219-7"
+            file: pubs/2002/meza02spanish.pdf
+            info:
+                ISSN: "0302-9743"
+                ISBN: "978-3-540-43219-7"
+                DOI: "10.1007/3-540-45715-1_18"
+
+    - chapter:
+        -   bibtex_label: meza06pronominal
+            title: Pronominal clitic composition and subsumption spanish
+            book: 
+                title: Linguistics in the twenty first century
+                link: "http://www.cambridgescholars.com/download/sample/59435"
+            authors:
+                - Ivan Meza
+                - Luis Pineda
+            vol: 2276
+            pages: "299-306"
+            year: 2006
+            info:
+                ISBN: "978-190-430-386-2"
+
+    - congress:
+        -   bibtex_label: kann18fortification
+            title: "Fortification of Neural Morphological Segmentation Models for Polysynthetic Minimal-Resource Languages"
+            book: 
+                title: "Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long Papers)"
+                link: "https://aclanthology.coli.uni-saarland.de/events/naacl-2018"
+            authors:
+                - Katharina Kann
+                - Jesus Mager
+                - Ivan Meza
+                - Hinrich Schütze
+            year: 2018
+            links: !!omap
+                - pdf: "http://aclweb.org/anthology/N18-1005"
+            vol: 1
+            pages: "47-57"
+            info:
+                ISBN:
+                    printed: "978-1-948087-27-8"
+
+        -   bibtex_label: monrraga18knee
+            title: "Knee-Ankle Sensor for Gait Characterization: Gender Identification Case"
+            book: 
+                title: "Intelligent Computing Systems. ISICS 2018. Communications in Computer and Information Science"
+                link: "https://link.springer.com/book/10.1007/978-3-319-76261-6"
+            authors:
+                - Fabiola Monrraga
+                - Eddy Sánchez
+                - Ivan Meza
+            year: 2018
+            links: !!omap
+                - site: "https://link.springer.com/chapter/10.1007/978-3-319-76261-6_3"
+            vol: 820
+            pages: "31-40"
+            info:
+                ISSN: 
+                    printed: "1865-0929"
+                    online: "1865-0937 (electronic)"
+                ISBN:
+                    printed: "978-3-319-76260-9"
+                    online: "978-3-319-76261-6 (online)"
+                DOI: "https://doi.org/10.1007/978-3-319-76261-6_3"
+
+
+        -   bibtex_label: mager16wixarika
+            title: Wixarika to Spanish Statistical Translation Based on Morphology using Scarce Resources
+            book: 
+                title: Proceedings of COMTEL 2016
+                link: "http://www.comtel.pe/"
+            authors:
+                - Jesus Mager
+                - Carlos Barrón
+                - Ivan Meza
+            year: 2016
+            links: !!omap
+                - site: "http://www.comtel.pe/memoria_comtel.html"
+                - pdf: "http://www.comtel.pe/memoriacomtel/COMTEL2016.pdf"
+            vol: 2276
+            pages: "63-68"
+            info:
+                ISSN: "2519-0679"
+                ISBN: "978-612-4340-07-9"
+
+        -   bibtex_label: robocup13golem
+            title: The Golem Team, RoboCup@Home 2013
+            book: 
+                title: Proceedings of RoboCup 2013
+            authors:
+                - Luis Pineda
+                - Grupo Golem
+            year: 2013
+            links: !!omap
+                - site: "http://robocup.rwth-aachen.de/athomewiki/index.php/Teams#G-L"
+        
+            draft: "pubs/2013/golem-TDP13.pdf"
+            file: "pubs/2013/golem-TDP13.pdf"
+
+
+        -   bibtex_label: robocup12golem
+            title: The Golem Team, RoboCup@Home 2012
+            book: 
+                title: Proceedings of RoboCup 2012
+            authors:
+                - Luis Pineda
+                - Grupo Golem
+            year: 2012
+            links: !!omap
+                - site: "http://robocup.rwth-aachen.de/athomewiki/index.php/Teams#G-L"
+        
+            draft: "pubs/2012/golem-TDP12.pdf"
+            file: "pubs/2012/golem-TDP12.pdf"
+
+
+        -   bibtex_label: moya11speech
+            title: Speech Recognition with Limited Resources for Children and Adult Speakers
+            book:
+                title: "Tenth Mexican International Conference on Artificial Intelligence - Special Session - Revised Papers"
+                link: "http://www.computer.org/csdl/proceedings/micai/2011/4605/00/index.html"
+            authors:
+                - Edith Moya
+                - Manuel Hernández
+                - Luis Pineda
+                - Ivan Meza
+            links: !!omap
+                - site: "http://doi.ieeecomputersociety.org/10.1109/MICAI.2011.30"
+            draft: "pubs/2011/moya_hernandez_pineda_meza-micai-2011.pdf"
+            file: "pubs/2011/moya_hernadez_pineda_meza-micai11.pdf"
+            year: 2011
+            vol: 2276
+            pages: "57-65"
+            info:
+                ISBN: "978-0-7695-4605-6/11"
+                DOI: "10.1109/MICAI.2011.30"
+
+
+        -   bibtex_label: robocup11golem
+            title: The Golem Team, RoboCup@Home 2011
+            book: 
+                title: Proceedings of Robocup 2001
+            authors:
+                - Luis Pineda
+                - Grupo Golem
+            year: 2011
+            links: !!omap
+                - site: "http://robocup.rwth-aachen.de/athomewiki/index.php/Teams#G-L"
+        
+            draft: "pubs/2011/golem-TDP11.pdf"
+            file: "pubs/2011/golem-TDP11.pdf"
+
+
+
+        -   bibtex_label: aviles10integrating
+            title: Integrating pointing gestures into a spanish–spoken dialog system for conversational service robots
+            book: 
+                title: Proceedings of ICAART-2010
+                link: "http://www.icaart.org/Abstracts/2010/ICAART_2010_Abstracts.htm"
+            authors:
+                - Héctor Avilés
+                - Ivan Meza
+                - Wendy Aguilar
+                - Luis Pineda
+            vol: 2276
+            pages: "585-589"
+            year: 2010
+            draft: pubs/2010/iccart2010.pdf
+            file: pubs/2010/iccart2010.pdf
+
+        -   bibtex_label: riedel09multilingual
+            title: Multilingual Semantic Role Labelling with Markov Logic
+            book: 
+                title: Proceedings of CONLL 2009 (Shared task)
+                link: "http://www.aclweb.org/anthology/W/W09/#1200"
+            authors:
+                - Ivan Meza
+                - Sebastian Riedel
+            pages: "85-90"
+            year: 2009
+            links: !!omap
+                - pdf: "http://www.aclweb.org/anthology/W/W09/W09-1213.pdf"
+            file: "pubs/2009/W09-1213-conll09.pdf"
+            info:
+                ISBN:"978-1-932432-29-9"
+
+
+        -   bibtex_label: meza09jointly
+            title: Jointly identifying predicates, arguments and senses using Markov Logic
+            book: 
+                title: Proceedings of NAACL-HLT
+                link: "http://www.aclweb.org/anthology/N/N09/#1000"
+            authors:
+                - Ivan Meza
+                - Sebastian Riedel
+            links: !!omap
+                - pdf: "http://www.aclweb.org/anthology/N/N09/N09-1018.pdf"
+            pages: "155-163"
+            year: 2009
+            file: "pubs/2009/N09-1018-naacl_hlt09.pdf"
+            info:
+                ISBN:"978-1-932432-41-1"
+
+        -   bibtex_label: riedel08collective
+            title: Collective Semantic Role Labelling with Markov Logic
+            book: 
+                title: Proceedings of CONLL-X (Shared task)
+                link: "http://www.aclweb.org/anthology/W/W08/#2100"
+            authors:
+                - Sebastian Riedel
+                - Ivan Meza
+            links: !!omap
+                - pdf: "http://www.aclweb.org/anthology/W/W08/W08-2125.pdf"
+            pages: "193-197"
+            year: 2008
+            file: "pubs/2008/9379-conll08.pdf"
+            info:
+                ISBN:"978-1-905593-48-4"
+
+        -   bibtex_label: meza08accurate
+            title: Accurate Statistical Spoken Language Understanding from Limited Development Resources
+            book: 
+                title: Proceedings of ICASSP-08
+                link: "http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=4505270"
+            authors:
+                - Ivan Meza
+                - Sebastian Riedel
+                - Oliver Lemon
+            links: !!omap
+                - pdf: "http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4518786"
+            pages: "5021-5024"
+            year: 2008
+            file: "pubs/2008/0005021-ICASSP.pdf"
+            info:
+                ISBN:"978-1-4244-1483-3"
+                ISSN:"1520-6149"
+                DOI:"10.1109/ICASSP.2008.4518786"
+
+        -   bibtex_label: riedel06multi
+            title: Multilingual Dependency Parsing with Incremental Integer Linear Programming
+            book: 
+                title: Proceedings of CoNLL 2006
+                link: "http://www.aclweb.org/anthology/W/W06/#2900"
+            authors:
+                - Sebastian Riedel
+                - Ruken Caciki
+                - Ivan Meza
+            links: !!omap
+                - pdf: "http://www.aclweb.org/anthology/W/W06/W06-2934.pdf"
+            pages: "226-230"
+            year: 2006
+            file: "pubs/2006/CoNLL-2006-Riedel.pdf"
+            info:
+                ISBN:"978-1-905593-48-4"
+
+        -   bibtex_label: pineda05computational
+            title: A Computational Model of the Spanish Clitic System
+            book: 
+                title: Actas del IX Simposio Internacional de Comunicación Social
+            authors:
+                - Luis Pineda
+                - Ivan Meza
+            pages: "605-608"
+            year: 2005
+
+    - workshop:
+        -   bibtex_label: murrieta18neuro
+            title: "NeuroSign: a Seq2Seq Model Proposal for Sign Language Translation"
+            book:
+                title: "WiNLP 2018 Workshop (co-located with NAACL)"
+                link: "http://www.winlp.org/winlp-2018-workshop/"
+            authors:
+                - Héctor Murrieta
+                - Ivan Meza
+            year: 2018
+            pages: "4"
+            links: !!omap
+                - site: "http://www.winlp.org/winlp-2018-workshop/accepted-papers/"
+
+        -   bibtex_label: kann18neural
+            title: "Neural Morphological Segmentation for Polysynthetic Minimal-Resource Languages"
+            book:
+                title: "WiNLP 2018 Workshop (co-located with NAACL)"
+                link: "http://www.winlp.org/winlp-2018-workshop/"
+            authors:
+                - Katharina Kann
+                - Jesús Mager
+                - Ivan Meza
+                - Hinrich Schütze
+            year: 2018
+            pages: "3"
+            links: !!omap
+                - site: "http://www.winlp.org/winlp-2018-workshop/accepted-papers/"
+                - pdf: "http://www.winlp.org/wp-content/uploads/2018/05/8_W18_Paper.pdf"
+
+        -   bibtex_label: arroyo18unam
+            title: "UNAM at SemEval-2018 Task 10: Unsupervised Semantic Discriminative Atribute Identification in Neural Word Embedding Cones"
+            book:
+                title: "Proceedings of the 12th International Workshop on Semantic Evaluation (SemEval-2017)"
+                link: "https://aclanthology.coli.uni-saarland.de/events/semeval-2018#S18-1"
+            authors:
+                - Ignacio Arroyo
+                - Ivan Meza
+                - Carlos Méndez
+            year: 2018
+            pages: "977-984"
+            links: !!omap
+                - pdf: "http://aclweb.org/anthology/S18-1161"
+            file: "pubs/2017/arroyo17subword.pdf"
+            info:
+                ISBN: "978-1-945626-55-5"
+
+
+        -   bibtex_label: kann17improving
+            title: "Improving Neural Morphological Segmentation for Polysynthetic Minimal-Resource Languages"
+            book:
+                title: "LLD Workshop 2017 (NIPS)"
+                link: "https://lld-workshop.github.io"
+            authors:
+                - Katharina Kann
+                - Jesús Mager
+                - Ivan Meza
+                - Hinrich Schütze
+            year: 2017
+            pages: "4"
+            links: !!omap
+                - site: "https://lld-workshop.github.io/index.html#papers"
+
+
+        -   bibtex_label: mager17wixnlp
+            title: "WixNLP: Probabilistic Finite-State morphological analyzer for Wixarika language"
+            book:
+                title: "WiNLP 2017 Workshop (co-located with ACL)"
+                link: "http://www.winlp.org"
+            authors:
+                - Jesús Mager
+                - Diónico Carrillo
+                - Ivan Meza
+            year: 2017
+            pages: "1"
+            links: !!omap
+                - site: "http://www.winlp.org/winlp-workshop/accepted-papers/"
+                - pdf: "http://www.winlp.org/wp-content/uploads/2017/final_papers_2017/64_Paper.pdf"
+
+
+        -   bibtex_label: arroyo17subword
+            title: "LIPN-IIMAS at SemEval-2017 Task 1: Subword embeddings, attention recurrent neural networks and cross word alignment for semantic textual similarity"
+            book:
+                title: "Proceedings of the 10th International Workshop on Semantic Evaluation (SemEval-2017)"
+                link: "http://nlp.arizona.edu/SemEval-2017/"
+            authors:
+                - Ignacio Arroyo
+                - Ivan Meza
+            year: 2017
+            pages: "208-212"
+            links: !!omap
+                - pdf: "http://nlp.arizona.edu/SemEval-2017/pdf/SemEval031.pdf"
+            file: "pubs/2017/arroyo17subword.pdf"
+            info:
+                ISBN: "978-1-945626-55-5"
+
+
+        -   bibtex_label: meza16towards
+            title: "Towards narrative generation of spatial experiences in service robots"
+            book:
+                title: "Proceedings of IJCAI 2016 WS Autonomous Mobile Service Robots"
+                link: "https://sites.google.com/site/ijcai2016wsrobots/program?pli=1"
+            authors:
+                - Ivan Meza
+                - Jorge Garcia-Flores
+                - Aldo Gangemi
+                - Luis Pineda
+            year: 2016
+            pages: "4"
+            links: !!omap
+                - link: "https://www.dropbox.com/sh/wp6abcswxstce3f/AAC4YKuAKYkE-Tgj3TB0zP1Sa/Meza.pdf"
+                - repository: "https://www.dropbox.com/sh/wp6abcswxstce3f/AADtfgehld7j0I9cNgZP2Zoua?dl=0"
+            file: "pubs/2016/meza16towards.pdf"
+
+        -   bibtex_label: lightgow16lipn
+            title: "LIPN-IIMAS at SemEval-2016 Task 1: Random Forest Regression Experiments on Align-and-Differentiate and Word Embeddings penalizing strategies"
+            book:
+                title: "Proceedings of the 10th International Workshop on Semantic Evaluation (SemEval-2016)"
+                link: "http://aclweb.org/anthology/S/S16/"
+            authors:
+                - Oscar Lightgow
+                - Ivan Meza
+                - Albert Orozco
+                - Jorge Garcia-Flores
+                - Davide Buscaldi
+            year: 2016
+            pages: "726-731"
+            links: !!omap
+                - pdf: "http://aclweb.org/anthology/S/S16/S16-1112.pdf"
+            file: "pubs/2016/lightgow16lipn.pdf"
+            info:
+                ISBN: "978-1-941643-95-2"
+
+        -   bibtex_label: reyes15positive
+            title: "The Positive Effect of Negative Feedback in HRI Using a Facial Expression Robot"
+            book:
+                title: "Social HRI: Overcoming Barriers Through Appearance, Behaviour and Context-Based Design"
+                link: "http://www.crl.niea.unsw.edu.au/research/social_hri_workshop/"
+            authors:
+                - Mauricio Reyes
+                - Ivan Meza
+                - Luis Pineda
+            year: 2015
+            pages: "4"
+            links: !!omap
+                - pdf: "http://www.crl.niea.unsw.edu.au/wp-content/uploads/2015/08/1-Reyes.pdf"
+            file: "pubs/2015/reyes15positive.pdf"
+            draft: "pubs/2015/reyes15positive.pdf"
+
+        -   bibtex_label: meza15fast
+            title: "A Fast Baseline System for Large Scale Bird Identification"
+            book:
+                title: "CLEF2015 Working Notes"
+                link: "http://ceur-ws.org/Vol-1391/"
+            authors:
+                - Ivan Meza
+                - Adrian Espino
+                - Frine Solano
+                - Toaki Villarreal
+            year: 2015
+            pages: "4"
+            links: !!omap
+                - pdf: "http://ceur-ws.org/Vol-1391/79-CR.pdf"
+            file: "pubs/2015/meza15fast.pdf"
+            draft: "pubs/2015/meza15fast.pdf"
+            info:
+                ISSN: "1613-0073"
+
+        -   bibtex_label: gutierrez15homotopy
+            title: "Homotopy Based Classification for Author Verification Task"
+            book:
+                title: "CLEF2015 Working Notes"
+                link: "http://ceur-ws.org/Vol-1391/"
+            authors:
+                - Josué Gutierrez
+                - José Casillas
+                - Paola Ledesma
+                - Gibran Fuentes
+                - Ivan Meza
+            year: 2015
+            pages: "6"
+            links: !!omap
+                - pdf: "http://ceur-ws.org/Vol-1391/74-CR.pdf"
+            file: "pubs/2015/gutierrez15homotopy.pdf"
+            draft: "pubs/2015/gutierrez15homotopy.pdf"
+            info:
+                ISSN: "1613-0073"
+
+        -   bibtex_label: garibay15random
+            title: "A Random Forest Approach for Authorship Profiling "
+            book:
+                title: "CLEF2015 Working Notes"
+                link: "http://ceur-ws.org/Vol-1391/"
+            authors:
+                - Alonso Palomino
+                - Adolfo Camacho
+                - Ricardo Fierro
+                - Irazú Hernandez
+                - Davide Buscaldi
+                - Ivan Meza
+            year: 2015
+            pages: "8"
+            links: !!omap
+                - pdf: "http://ceur-ws.org/Vol-1391/72-CR.pdf"
+            file: "pubs/2015/garibay15random.pdf"
+            draft: "pubs/2015/garibay15random.pdf"
+            info:
+                ISSN: "1613-0073"
+
+        -   bibtex_label: buscaldi15sopa
+            title: "SOPA: Random Forests Regression for the Semantic Textual Similarity task"
+            book:
+                title: "Proceedings of SemEval-2015"
+                link: "https://aclweb.org/anthology/S/S15/#2000"
+            authors:
+                - Davide Buscaldi
+                - Jorge Garcia Flores
+                - Ivan Meza
+                - Isaac Rodriguez
+            year: 2015
+            pages: "132--137"
+            links: !!omap
+                - pdf: "https://aclweb.org/anthology/S/S15/S15-2024.pdf"
+            file: "pubs/2015/buscaldi15sopa"
+            info:
+                ISBN: "978-1-941643-40-2"
+
+
+        -   bibtex_label: martinez14svm
+            title: "SVM Candidates and Sparse Representation for Bird Identification"
+            book:
+                title: "Working Notes for CLEF 2014 Conference "
+                link: "http://ceur-ws.org/Vol-1180/"
+            authors:
+                - Rodrigo Martinez
+                - Laura Silva
+                - Toaki Villarreal
+                - Gibran Fuentes
+                - Ivan Meza
+            year: 2014
+            pages: "662-669"
+            links: !!omap
+                - pdf: "http://ceur-ws.org/Vol-1180/CLEF2014wn-Life-MartinezEt2014.pdf"
+            file: "pubs/2014/martinez14svm.pdf"
+            draft: "pubs/2014/martinez14svm.pdf"
+            info:
+                ISSN: "1613-0073"
+
+        -   bibtex_label: mayor14single
+            title: "A Single Author Style Representation for the Author Verification Task"
+            book:
+                title: "Working Notes for CLEF 2014 Conference "
+                link: "http://ceur-ws.org/Vol-1180/"
+            authors:
+                - Cristhian Mayor
+                - Josue Gutierrez
+                - Angel Toledo
+                - Rodrigo Martinez
+                - Paola Ledesma
+                - Gibran Fuentes
+                - Ivan Meza
+            year: 2014
+            pages: "1079-1083"
+            links: !!omap
+                - pdf: "http://ceur-ws.org/Vol-1180/CLEF2014wn-Pan-MayorEt2014.pdf"
+            file: "pubs/2014/mayor14single.pdf"
+            draft: "pubs/2014/mayor14single.pdf"
+            info:
+                ISSN: "1613-0073"
+
+        -   bibtex_label: ledesma13distance
+            title: "Distance Learning for Author Verification"
+            book:
+                title: "CLEF 2013 Evaluation Labs and Workshop, Abstracts - Online Working Notes"
+                link: http://ceur-ws.org/Vol-1179/
+            authors:
+                - Paola Ledesma
+                - Gibran Fuentes
+                - Gabriela Jasso
+                - Angel Toledo
+                - Ivan Meza
+            year: 2013
+            pages: "8"
+            links: !!omap
+                - pdf: "http://www.clef-initiative.eu/documents/71612/61255b8a-2ca7-491d-bebd-3d874e54148a"
+            file: "pubs/2013/ledesma13distance.pdf"
+            draft: "pubs/2013/ledesma13distance.pdf"
+            info:
+                ISSN: "1613-0073"
+                ISBN: "978-88-907711-3-2"
+
+        -   bibtex_label: meza08spoken
+            title: "Spoken Language Understanding in Dialogue Systems, Using a 2-layer Markov Logic Network: Improving Semantic Accuracy"
+            book: 
+                title: "Late Breaking Abstracts of Londial '08: Workshop on the Semantics and Pragmatics of Dialogue'"
+            authors:
+                - Ivan Meza
+                - Sebastian Riedel
+                - Oliver Lemon
+            year: 2008
+
+        -   bibtex_label: meza05using
+            title: Using Dialogue Context to Improve Parsing Performance in Dialogue Systems
+            book: 
+                title: Proceedings of IWCS-6
+            authors:
+                - Ivan Meza
+                - Oliver Lemon
+            links: !!omap
+                - link: http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.329.6445 
+                - draft: "pubs/2005/meza15using.pdf"
+            year: 2005
+            pages: "21-27"
+
+        -   bibtex_label: meza02modelo
+            title: Un modelo para la integracion de verbos auxiliares y pronombres cliticos del espanol en HSPG
+            book: 
+                title: memories of workshop Multilingual Information Access and Natural Language Processing Iberamia-2002
+            authors:
+                - Ivan Meza
+                - Luis Pineda
+            year: 2002
+
+        -   bibtex_label: pineda01dime
+            title: El proyecto DIME
+            book: 
+                title: Proceedings of Second International Workshop in SLPLT
+            authors:
+                - Luis Pineda
+                - Antonio Masse
+                - Ivan Meza
+                - Miguel Salas
+                - Eric Schwarz
+                - Esmeralda Uraga
+                - Luis Villaseñor
+            year: 2001
+            pages: "41-45"
+
+    - abstract:
+        -   bibtex_label: caceres17steps
+            title: "Steps Towards a Computational Visualizer of Legal Globalization as a Complex Adaptive Network"
+            book:
+                title: "Booklet for the Conference on Complex Systems 2017"
+                link: "http://ccs17.unam.mx/"
+            authors:
+                - Enrique Caceres
+                - Ivan Meza
+            year: 2017
+            pages: "1"
+            links: !!omap
+                - site: "http://easychair.org/smart-program/CCS%2717/2017-09-19.html"
+                - booklet: "http://ccs17.unam.mx/booklet.pdf"
+            file: "pubs/2017/caceres17steps_abstract.pdf"
+
+
+        -   bibtex_label: meza17extraccion
+            title: "Extracción de red de conectividad: Caso sentencias de la Corte Interamericana de Derechos Humanos"
+            book:
+                title: "1er Simposio- seminario internacional sobre tecnologías del lenguaje humano en las ciencias sociales: experiencias en investigación aplicada"
+                link: "http://dccd.cua.uam.mx/difusion/tlh/"
+            authors:
+                - Ivan Meza
+                - Paul Aguilar
+                - Matías García-Constantino
+                - Carmen López
+                - Enrique Caceres
+            year: 2017
+            pages: "2"
+            links: !!omap
+                - site: "http://dccd.cua.uam.mx/difusion/tlh/"
+            file: "pubs/2017/meza17extraccion_abstract.pdf"
+
+
+        -   bibtex_label: identificacion13villareal
+            title: "Identificación del canto del Turdus migratorius utilizando un modelo acústico, estadístico y computacional"
+            book:
+                title: "XII Congreso para el estudio y conservación de las aves en México (CECAM)"
+                link: "http://www.ibiologia.unam.mx/cipamex/2013/congresos.html"
+            authors:
+                - Toaki Villarreal
+                - Ivan Meza
+                - Caleb Rascón
+            year: 2013
+            pages: "80"
+            links: !!omap
+                - site: "http://www.ibiologia.unam.mx/cipamex/2013/progr_cientifico.html"
+                - pdf: "http://www.ibiologia.unam.mx/cipamex/2013/pdf/XII_CECAM_Libro%20Resumenes.pdf"
+            file: "pubs/2013/villareal13identificacion.pdf"
+            draft: "pubs/2013/villareal13identificacion.pdf"
+
+        -   bibtex_label: ledesma13distanceA
+            title: "Distance Learning for Author Verification"
+            book:
+                title: "CLEF 2013 Evaluation Labs and Workshop, Abstracts - Working Notes"
+                link: "http://www.clef2013.org"
+            authors:
+                - Paola Ledesma
+                - Gibran Fuentes
+                - Gabriela Jasso
+                - Angel Toledo
+                - Ivan Meza
+            year: 2013
+            pages: "99"
+            links: !!omap
+                - site: "http://www.clef2013.org/index.php?page=Pages/proceedings.php"
+            file: "pubs/2013/ledesma13distanceA.pdf"
+            draft: "pubs/2013/ledesma13distanceA.pdf"
+
+
+    - tech:
+        -   bibtex_label: jasso16reporte
+            title: "Verificación de ironía en textos cortos"
+            book:
+                title: Reporte técnico, RTTL
+                link: "http://turing.iimas.unam.mx/ironia"
+            authors:
+                - Gabriela Jasso
+                - Fernanda Hernández
+                - Antonio Mora
+                - Ivan Meza
+            year: 2016
+            pages: "4"
+            links: !!omap
+                - site: "https://docs.google.com/document/d/10Eca97myF5XdUbT-GMMXztYJFEPcZKr1UW5PqWEHXyU/pub"
+            file: "pubs/2106/jasso16reporte.pdf"
+            draft: "pubs/2016/jasso16reporte.pdf"
+ 
+        -   bibtex_label: pineda14golem
+            title: "The Golem Team, RoboCup@Home 2014"
+            book:
+                title: Reporte técnico, DCC, IIMAS, UNAM
+            authors:
+                - Luis Pineda
+                - Caleb Rascon
+                - Gibran Fuentes
+                - Varinia Estrada
+                - Arturo Rodriguez
+                - Ivan Meza
+                - Hernando Ortega
+                - Mauricio Reyes
+                - Mario Peña
+                - Joel Duran
+                - Erandu Campos
+                - Sebastian Chimal
+                - Albert Orozco
+            year: 2014
+            pages: "8"
+            links: !!omap
+                - site: "http://golem.iimas.unam.mx/publications.php?lang=es&sec=publications"
+                - pdf: "http://golem.iimas.unam.mx/pubs/tdp_Golem-II+_2014.pdf"
+            file: "pubs/2014/pineda14golem.pdf"
+            draft: "pubs/2014/pineda14golem.pdf"
+    
+        -   bibtex_label: pineda12adivina
+            title: "El proyecto Golem-Universum: Adivina la carta"
+            book:
+                title: Reporte técnico, DCC, IIMAS, UNAM
+            authors:
+                - Luis Pineda
+                - Ivan Meza
+                - Esther Venegas
+                - Lisset Salinas
+                - Elia Pérez
+                - Hayde Castellanos
+                - Alejandra Chavarría
+                - Héctor Avilés
+                - Caleb Rascón
+            year: 2012
+            pages: "56"
+            links: !!omap
+                - site: "http://golem.iimas.unam.mx/gtc.php?lang=es&sec=robots"
+                - pdf: "http://golem.iimas.unam.mx/pubs/universum_tech.pdf"
+            file: "pubs/2012/universum_tech.pdf"
+            draft: "pubs/2012/universum_tech.pdf"
+        -   bibtex_label: lemon05talk
+            title: "D4.1: Integration of Learning and Adaptivity with the ISU approach"
+            book:
+                title: Technical report, TALK Project
+            authors:
+                - Oliver Lemon
+                - Kallirroi Georgila
+                - James Henderson
+                - Malte Gabsdil
+                - Ivan Meza
+                - Steve Young
+            year: 2005
+        -   bibtex_label: pineda04gramatica
+            title: "Una gramática básica del español en HPSG"
+            book:
+                title: Reporte técnico, DCC, IIMAS, UNAM
+                link: 
+            authors:
+                - Luis Pineda
+                - Ivan Meza
+            year: 2003
+            links: !!omap
+                - draft: "pubs/2003/pineda03gramatica.pdf"
+

@@ -1,0 +1,19 @@
+{{ define "main" }}
+	<div class="content">
+	<div class="content is-medium">
+
+	<p></p>
+	<h4 class="subtitle is-3 has-text-centered"> {{ .Params.title }} </h4>
+
+	<ol>
+	{{.Scratch.Set "lang" .Lang}}
+	{{.Scratch.Set "baseurl" .Site.BaseURL}}
+	{{ range .Site.Data.students.theses}}
+		{{partial "theses.html" (dict "context" . "lang" ($.Scratch.Get  "lang") "baseurl" ($.Scratch.Get "baseurl")) }}
+	{{ end }}
+
+	<p></p>
+
+	</div>
+	</div>
+{{ end }}

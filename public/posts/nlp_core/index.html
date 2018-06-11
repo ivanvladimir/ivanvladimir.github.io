@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="es">
+  <base>
+    <meta charset="utf-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+<meta property="og:title" content="Toolkit de Stanford CoreNLP" />
+<meta property="og:description" content="Estas notas se basan en la versión 3.5.0 del toolkit Stanford CoreNLP es un toolkit de herramientas para el procesamiento del lenguaje natural basada en modelos estadístico. Actualmente es muy interesante para nosotros porque poseé herramientas para el español.
+Requerimientos Requiere del JDK versión 1.8. Para verificar si tienen esta versión ejecutar:
+$ java -version java version &quot;1.8.0_31&quot; Java(TM) SE Runtime Environment (build 1.8.0_31-b13) Java HotSpot(TM) 64-Bit Server VM (build 25." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://turing.iimas.unam.mx/~ivanvladimir/posts/nlp_core/" />
+
+
+
+<meta property="article:published_time" content="2015-01-25T00:00:00&#43;00:00"/>
+
+<meta property="article:modified_time" content="2015-01-25T00:00:00&#43;00:00"/>
+
+
+
+
+
+
+
+
+
+
+
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Toolkit de Stanford CoreNLP"/>
+<meta name="twitter:description" content="Estas notas se basan en la versión 3.5.0 del toolkit Stanford CoreNLP es un toolkit de herramientas para el procesamiento del lenguaje natural basada en modelos estadístico. Actualmente es muy interesante para nosotros porque poseé herramientas para el español.
+Requerimientos Requiere del JDK versión 1.8. Para verificar si tienen esta versión ejecutar:
+$ java -version java version &quot;1.8.0_31&quot; Java(TM) SE Runtime Environment (build 1.8.0_31-b13) Java HotSpot(TM) 64-Bit Server VM (build 25."/>
+
+
+
+    <link rel="canonical" href="https://turing.iimas.unam.mx/~ivanvladimir/posts/nlp_core/">
+
+    <title>
+      
+        Toolkit de Stanford CoreNLP | Ivan Vladimir Meza Ruiz
+      
+    </title>
+
+    
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bulma/0.7.1/css/bulma.min.css">
+	<script defer src="https://use.fontawesome.com/releases/v5.0.7/js/all.js"></script>
+    <link href="https://turing.iimas.unam.mx/~ivanvladimircss/style.css" rel="stylesheet">
+
+    
+
+    
+
+    
+  </head>
+  <body>
+    
+      <header>
+<nav class="navbar is-dark">
+  <div class="navbar-brand">
+    <a class="navbar-item" href="https://turing.iimas.unam.mx/~ivanvladimir">Ivan Vladimir Meza Ruiz</a>
+    <div class="navbar-burger burger" data-target="navbarExampleTransparentExample">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <div id="navbarExampleTransparentExample" class="navbar-menu">
+    <div class="navbar-start">
+    	
+        
+        <a class="navbar-item " href="/~ivanvladimir/posts/">Blog</a>
+        
+        <a class="navbar-item " href="/~ivanvladimir/publications/">Publicaciones</a>
+        
+        <a class="navbar-item " href="/~ivanvladimir/teaching/">Cursos</a>
+        
+        <a class="navbar-item " href="/~ivanvladimir/contact/">Contacto</a>
+        
+	</div>
+
+    <div class="navbar-end">
+            
+			<div class="navbar-item has-dropdown is-hoverable">
+                <a class="navbar-link" href="#">Idioma</a>
+				<div class="navbar-dropdown is-boxed">
+                	
+                    	<a class="navbar-item" href="https://turing.iimas.unam.mx/~ivanvladimir/">Español</a>
+                    
+                    	<a class="navbar-item" href="https://turing.iimas.unam.mx/~ivanvladimir/en/">English</a>
+                    
+                </div>
+            </div>
+            
+    </div>
+	</div>
+</nav>
+
+<section class="hero">
+	<figure class="image">
+	<img src="https://turing.iimas.unam.mx/~ivanvladimir/cover.jpg">
+	</figure>
+</section>
+
+
+
+<script>
+	document.addEventListener('DOMContentLoaded', function () {
+
+  
+  var $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+
+  
+  if ($navbarBurgers.length > 0) {
+
+    
+    $navbarBurgers.forEach(function ($el) {
+      $el.addEventListener('click', function () {
+
+        
+        var target = $el.dataset.target;
+        var $target = document.getElementById(target);
+
+        
+        $el.classList.toggle('is-active');
+        $target.classList.toggle('is-active');
+
+      });
+    });
+  }
+
+});
+
+
+</script>
+
+
+</header>
+
+    
+
+	<section class="section">
+    	<div class="container">
+
+
+	
+	  
+
+
+	
+
+    
+	<section class="section">
+    	<div class="container">
+
+	<h3 class="title is-2">
+		<a class="text-dark" href="/~ivanvladimir/posts/nlp_core/">Toolkit de Stanford CoreNLP</a>
+	</h3>
+
+<nav class="level">
+  
+    <div class="level-left">
+	    <div class="level-item">
+
+
+
+<div class="blog-post-date text-secondary">
+    
+        25 Jan 2015
+    
+    
+        por <span rel="author">Ivan Vladimir Meza Ruiz</span>
+    
+</div>
+
+		</div>
+	</div>
+    <div class="level-right">
+	    <div class="level-item">
+
+
+	
+<div class="blog-post-tags text-secondary">
+    <strong>Etiquetas:</strong>
+    
+        <a class="badge badge-primary" href="/~ivanvladimir/tags/nlp">nlp</a>
+    
+        <a class="badge badge-primary" href="/~ivanvladimir/tags/corenlp">corenlp</a>
+    
+        <a class="badge badge-primary" href="/~ivanvladimir/tags/java">java</a>
+    
+</div>
+
+    
+		</div>
+	</div>
+</nav>
+
+	<p></p>
+    <hr>
+		  <div class="content">
+		  <div class="content is-large">
+		  
+
+<p><br/>
+<p class="panel">
+Estas notas se basan en la versión 3.5.0 del toolkit
+</p></p>
+
+<p><a href="http://nlp.stanford.edu/software/corenlp.shtml">Stanford CoreNLP</a> es un
+toolkit de herramientas para el procesamiento del lenguaje natural basada en
+modelos estadístico. Actualmente es muy interesante para nosotros porque poseé
+herramientas para el español.</p>
+
+<h1 id="requerimientos">Requerimientos</h1>
+
+<p>Requiere del JDK versión <em>1.8</em>. Para verificar si tienen esta versión
+ejecutar:</p>
+
+<pre><code class="language-bash">    $ java -version
+    java version &quot;1.8.0_31&quot;
+    Java(TM) SE Runtime Environment (build 1.8.0_31-b13)
+    Java HotSpot(TM) 64-Bit Server VM (build 25.31-b07, mixed mode)
+</code></pre>
+
+<p>Si la respuesta no coincide con la versión  <em>1.8</em> sigue las instrucciones
+<a href="http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa/">aquí</a></p>
+
+<h1 id="instalación">Instalación</h1>
+
+<p>Primero bajar el archivo con el código fuente de
+<a href="http://nlp.stanford.edu/software/stanford-corenlp-full-2014-10-31.zip">aquí</a></p>
+
+<p>Después descomprimir <em>.zip</em>:</p>
+
+<pre><code class="language-bash">    $ unzip stanford-corenlp-full-2014-10-31.zip
+    $ mv stanford-corenlp-full-2014-10-31 corenlp
+</code></pre>
+
+<p>Finalmente bajar los  <em>jars</em> adicionales y ponerlos en el directorio
+<em>corenlp</em>:</p>
+
+<ul>
+<li>Modelos para el
+<a href="http://nlp.stanford.edu/software/stanford-spanish-corenlp-2014-10-23-models.jar">español</a></li>
+<li>Modelos para el
+<a href="http://nlp.stanford.edu/software/stanford-srparser-2014-10-23-models.jar">parser</a></li>
+</ul>
+
+<h1 id="pruebas-con-español">Pruebas con español</h1>
+
+<p>Primero crear un archivo con frases en español, por ejemplo: <em>test.txt</em>.</p>
+
+<p>Después, ejecutar la siguiente línea:</p>
+
+<pre><code class="language-bash">    $ java -cp &quot;*&quot; -Xmx2g edu.stanford.nlp.pipeline.StanfordCoreNLP\
+    -annotators tokenize,ssplit,pos,parse -outputFormat &quot;text&quot; \
+    -parse.model edu/stanford/nlp/models/srparser/spanishSR.ser.gz \
+    -tokenize.language es
+</code></pre>
+
+<p>El significado de los parámetros son:</p>
+
+<ul>
+<li>Que cargue todos los paquetes de java <em>-cp &ldquo;*&rdquo;</em></li>
+<li>Que ejecute el programa principal StanfordCoreNLP</li>
+<li>Que encadene una secuencia de tareas <em>-annotatorstokenize,ssplit,pos,parse</em>
+:
+
+<ul>
+<li>tokenize: identificar las palabras</li>
+<li>ssplit: identificar la oraciones</li>
+<li>pos: asignar a cada palabra su categoria gramatical</li>
+<li>parse: identificar la estrucutra sintáctica principal</li>
+</ul></li>
+<li>Que el formato de la salida sea texto <em>-outputFormat &ldquo;text&rdquo;</em></li>
+<li>Que para el parser use el modelo de español <em>-parse.model</em>
+<em>edu/stanford/nlp/models/srparser/spanishSR.ser.gz</em></li>
+<li>Que para separar las palabras se base en español <em>-tokenize.language es</em></li>
+</ul>
+
+<p>Una vez ejecutada la línea aparecerá un prompt <em>NLP&gt;</em> puedes escribir un texto
+en español y te debe regresar el análisis sintáctico:</p>
+
+<pre><code class="language-bash">    NLP&gt; esta es una oración de prueba
+    Sentence #1 (6 tokens):
+    esta es una oración de prueba
+    [Text=esta CharacterOffsetBegin=0 CharacterOffsetEnd=4 PartOfSpeech=FW] 
+    [Text=es CharacterOffsetBegin=5 CharacterOffsetEnd=7 PartOfSpeech=FW] 
+    [Text=una CharacterOffsetBegin=8 CharacterOffsetEnd=11 PartOfSpeech=FW] 
+    [Text=oración CharacterOffsetBegin=12 CharacterOffsetEnd=19 
+    PartOfSpeech=FW] [Text=de CharacterOffsetBegin=20 CharacterOffsetEnd=22 
+    PartOfSpeech=FW] [Text=prueba CharacterOffsetBegin=23 
+    CharacterOffsetEnd=29 PartOfSpeech=FW] (ROOT
+      (sentence
+          (sn
+                (spec
+                        (grup.cc (FW esta) (FW es))
+                                (FW una))
+                      (grup.nom (FW oración)
+                              (s.a
+                                        (grup.a (FW de)))))
+              (FW prueba)))
+</code></pre>
+
+<h1 id="material-extra">Material Extra</h1>
+
+<ul>
+<li><a href="http://nlp.stanford.edu/pubs/StanfordCoreNlp2014.pdf">Artículo describiendo el
+sistema</a></li>
+<li><a href="http://nlp.stanford.edu/software/index.shtml">Página con más software</a></li>
+</ul>
+
+		  </div>
+		  </div>
+        
+
+    
+
+    <h4>Ver también</h4>
+    <ul>
+        
+            <li><a href="/~ivanvladimir/posts/intro_distancias_texto/">Distancias en texto</a></li>
+        
+    </ul>
+
+
+	</div>
+  	</section>
+
+
+
+		</div>
+	</section>
+
+    
+      
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <p>
+		<strong>Ivan Meza's homepage</strong>, <a href="#">Volver arriba</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+
+    
+  </body>
+</html>

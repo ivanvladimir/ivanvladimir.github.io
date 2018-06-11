@@ -1,0 +1,4 @@
+<li>
+	<strong>{{.context.name}}</strong> {{i18n "from"}} <a href="{{.context.school.link}}">{{.context.school.name}}</a>. {{i18n "working" }}: {{(index .context.topic .lang)}}; {{i18n "during" }} {{.context.year}}. {{if .context.now}}<strong>{{i18n "now"}}{{.context.now}}</strong>{{end}} {{if .context.previous}}{{i18n "previous"}}: {{.context.previous}}{{end}}  
+
+</li>

@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/teaching/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/publications/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/publications/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/publications/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/publications_year/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/publications_year/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/publications_year/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/theses/</loc>
+    <lastmod>2018-06-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/theses/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/theses/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/guia_deep_learning/</loc>
+    <lastmod>2018-01-12T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/gradient_descent/</loc>
+    <lastmod>2016-11-21T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/git-flow/</loc>
+    <lastmod>2015-01-27T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/nlp_core/</loc>
+    <lastmod>2015-01-25T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_extra/</loc>
+    <lastmod>2014-08-30T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_conclusion/</loc>
+    <lastmod>2014-08-27T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_correcciones/</loc>
+    <lastmod>2014-08-26T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_ritual/</loc>
+    <lastmod>2014-08-24T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_figs_refs_etc/</loc>
+    <lastmod>2014-08-23T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_lenguaje/</loc>
+    <lastmod>2014-08-22T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_intro/</loc>
+    <lastmod>2014-08-21T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_organizacion/</loc>
+    <lastmod>2014-08-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_latex/</loc>
+    <lastmod>2014-08-19T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis_backup/</loc>
+    <lastmod>2014-08-17T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_escribir_la_tesis/</loc>
+    <lastmod>2014-08-16T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/git_basico/</loc>
+    <lastmod>2014-06-30T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_instalar_python/</loc>
+    <lastmod>2014-06-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_leer_un_articulo/</loc>
+    <lastmod>2014-06-19T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/intro_distancias_texto/</loc>
+    <lastmod>2013-09-11T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/hello_world2/</loc>
+    <lastmod>2013-07-03T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/mfcc/</loc>
+    <lastmod>2013-03-28T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/audio_en_python/</loc>
+    <lastmod>2013-03-25T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/hello_world/</loc>
+    <lastmod>2013-03-03T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/article/</loc>
+    <lastmod>2014-06-19T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/audio/</loc>
+    <lastmod>2013-03-28T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/categories/</loc>
+    <priority>0</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/categories/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/categories/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/ciencia/</loc>
+    <lastmod>2014-06-19T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/computing/</loc>
+    <lastmod>2014-08-30T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/corenlp/</loc>
+    <lastmod>2015-01-25T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/deep/</loc>
+    <lastmod>2018-01-12T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/deep-learning/</loc>
+    <lastmod>2018-01-12T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/distances/</loc>
+    <lastmod>2013-09-11T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/flask/</loc>
+    <lastmod>2013-03-03T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/git/</loc>
+    <lastmod>2014-06-30T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/git-flow/</loc>
+    <lastmod>2015-01-27T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/github/</loc>
+    <lastmod>2015-01-27T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/gradient-descent/</loc>
+    <lastmod>2016-11-21T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/herramientas/</loc>
+    <lastmod>2015-01-27T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/java/</loc>
+    <lastmod>2015-01-25T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/machine-learning/</loc>
+    <lastmod>2018-01-12T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/methodology/</loc>
+    <lastmod>2014-08-30T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/metodologia/</loc>
+    <lastmod>2014-08-30T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/metrics/</loc>
+    <lastmod>2013-09-11T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/nlp/</loc>
+    <lastmod>2015-01-25T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/numpy/</loc>
+    <lastmod>2014-06-20T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/optimizaci%C3%B3n/</loc>
+    <lastmod>2016-11-21T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/</loc>
+    <lastmod>2018-01-12T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/python/</loc>
+    <lastmod>2014-06-20T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/redes-neuronales/</loc>
+    <lastmod>2016-11-21T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/respaldos/</loc>
+    <lastmod>2014-08-17T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/science/</loc>
+    <lastmod>2014-06-19T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/</loc>
+    <lastmod>2014-06-19T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/en/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://turing.iimas.unam.mx/~ivanvladimir/tags/"
+                />
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/tesis/</loc>
+    <lastmod>2014-08-17T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/tags/thesis/</loc>
+    <lastmod>2014-08-30T00:00:00+00:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+</urlset>
