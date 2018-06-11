@@ -10,7 +10,10 @@ paginatePath = "page"
 theme = "hugo-bulma"
 
 # Google analytics
-googleAnalytics = ""
+googleAnalytics = "UA-9640902-1"
+
+# Disqus
+disqusShortname = "ivanvladimir"
 
 # Languages
 defaultContentLanguage = "es"

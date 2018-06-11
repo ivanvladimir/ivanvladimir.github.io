@@ -72,13 +72,6 @@ basado en LSTMs bajo la metodología de aprendizaje automático</a></p>
 Como material de apoyo existe [este código](https://github.com/ivanvladimir/rnn_chatbot)
 
 
-Participantes
-=============
-
-<ul>
-<li><a href="{{<relref "chatbots_g2017">}}">Estancia de verano 2017</a></li>
-</ul>
-
 * * *
 
 Material Extra
