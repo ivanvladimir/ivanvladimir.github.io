@@ -1,11 +1,12 @@
----
 title: "Lenguajes Formales y Autómatas"
-date: 14-07-2016
+date: 2016-07-14
 page: True
-type: "info"
+type: teach
 author: Ivan Vladimir Meza Ruiz
+language: es
 license: ccbysa
----
+summary:
+   Formal Languages and Automata course
 
 Esta es la página para el curso de Lenguajes Formales y Autómatas, por el 
 momento está página está en constante actualización.

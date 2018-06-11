@@ -1,11 +1,12 @@
----
 title: "Lenguajes Formales y Autómatas"
-date: 07-08-2018
+date: 2018-08-07
 page: True
-type: "info"
+type: teach
 author: Ivan Vladimir Meza Ruiz
+language: es
 license: ccbysa
----
+summary:
+   Formal Languages and Automata course
 
 
 Esta es la página para el curso de Lenguajes Formales y Autómatas, por el
@@ -23,34 +24,36 @@ curso](https://docs.google.com/presentation/d/17IgxB8YCHNQJcLqhEx67wt_j0XptFDzEa
 
 * * *
 
+<a id="sessions"></a>
+
 Sesiones
 ========
 
-1. [Las máquinas que computan](http://www.slideshare.net/IvanVladimirMezaRuiz/las-mquinas-que-computan)
-2. [De lenguajes y 
-palabras](http://www.slideshare.net/IvanVladimirMezaRuiz/de-palabras-y-lenguajes-64045773)
-3. [La máquina sin 
-memoria](http://www.slideshare.net/IvanVladimirMezaRuiz/la-mquina-sin-memoria-64045833)
-4. [Las máquinas que están en varios 
-lugares](http://www.slideshare.net/IvanVladimirMezaRuiz/las-mquinas-que-estn-en-varios-lugares-64045831)
-5. [Abro paréntesis, abro paréntesis, cierro paréntesis, 
-...](http://www.slideshare.net/IvanVladimirMezaRuiz/abro-parntesis-abro-parntesis-cierro-parentesis-64045849)
-6. [Gramáticas libres de contexto en su 
-habitat](http://www.slideshare.net/IvanVladimirMezaRuiz/gramticas-libres-de-contexto-en-su-habitt-64045848)
-7. [Depende del 
-contexto](http://www.slideshare.net/IvanVladimirMezaRuiz/depende-del-contexto-64045870)
-8. [Revisando la jerarquía de 
-Chomsky](http://www.slideshare.net/IvanVladimirMezaRuiz/revisando-la-jerarqua-de-chomsky-64045869)
-9.  [Máquinas de Turing o máquinas con 
-cola](http://www.slideshare.net/IvanVladimirMezaRuiz/mquinas-de-turing-o-mquinas-con-cola-64045886)
-10. [Máquinas que comen 
-máquinas](http://www.slideshare.net/IvanVladimirMezaRuiz/mquinas-que-comen-mquinas-64045885)
-11. [La pregunta para la que no me puedo 
-decidir](http://www.slideshare.net/IvanVladimirMezaRuiz/la-pregunta-para-la-que-no-me-puedo-decidir-64045913)
-12.  [Problemas, problemas, 
-problemas](http://www.slideshare.net/IvanVladimirMezaRuiz/problemas-problemas-y-ms-problemas-64045911)
-13.  [Extra: 
-Recapitulación](http://www.slideshare.net/IvanVladimirMezaRuiz/recapitulacin-64045954)
+1. [Introducción](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/intro.html)
+2. [De lenguajes y
+palabras](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/lenguajes.html)
+3. [La máquina sin
+memoria](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/fsm.html)
+4. [Las máquinas que están en varios
+lugares](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/nfae.html)
+5. [Abro paréntesis, abro paréntesis, cierro paréntesis,
+...](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/glc.html)
+6. [Gramáticas libres de contexto en su
+habitat](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/glc_habitat.html)
+7. [Depende del
+contexto](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/ldc.html)
+8. [Revisando la jerarquía de
+Chomsky](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/chomsky.html)
+9.  [Máquinas de Turing o máquinas con
+cola](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/mt.html)
+10. [Máquinas que comen
+máquinas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/mt_mt.html)
+11. [La pregunta para la que no me puedo
+decidir](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/problems.html)
+12.  [Problemas, problemas,
+problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/np_p.html)
+13.  [Extra:
+Recapitulación](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/recapit.html)
 
 
 * * *
@@ -60,32 +63,32 @@ Recapitulación](http://www.slideshare.net/IvanVladimirMezaRuiz/recapitulacin-64
 Sesiones prácticas
 ==================
 
-1. [Problemas con 
-conjuntos](http://www.slideshare.net/IvanVladimirMezaRuiz/problemas-con-conjuntos-64046207)
-2. [Problemas con autómatas 
-finitos](http://www.slideshare.net/IvanVladimirMezaRuiz/autmatas-finitos-y-expresiones-regulares-64046206)
-3. [AFND, AFND-$\epsilon$ y 
-ER](http://www.slideshare.net/IvanVladimirMezaRuiz/afnd-afnd-e-y-er-64046233)
-4. [Gramáticas libres de 
-contexto](http://www.slideshare.net/IvanVladimirMezaRuiz/gramticas-libres-de-contexto)
-5. [Autómata de 
-pila](http://www.slideshare.net/IvanVladimirMezaRuiz/automata-de-pilas-y-sus-lmetes)
-6.  [Automatas de pila y sus 
-límites](http://www.slideshare.net/IvanVladimirMezaRuiz/autmatas-lineales-con-frontera-64046278)
-7. [Autómatas lineales con 
-frontera](http://www.slideshare.net/IvanVladimirMezaRuiz/autmata-de-pila-64046261)
-8. [Máquinas de 
-Turing](http://www.slideshare.net/IvanVladimirMezaRuiz/mquinas-de-turing-64046301)
-8. [Máquinas de Turing 
-Calculadora](http://www.slideshare.net/IvanVladimirMezaRuiz/mt-calculadora) 
-11. [¿Qué tan grande es mi 
-problema?](http://www.slideshare.net/IvanVladimirMezaRuiz/de-qu-tamao-es-mi-problema-64046331)
-12. [Revisión de 
-problemas](http://www.slideshare.net/IvanVladimirMezaRuiz/revisin-de-problemas-64046329)
+1. [Problemas con
+conjuntos](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/problems_sets.html)
+2. [Problemas con autómatas
+finitos](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/fsm_examples.html)
+3. [AFND, AFND-$\epsilon$ y
+ER](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/nfae_examples.html)
+4. [Gramáticas libres de
+contexto](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/glc_examples.html)
+5. [Autómata de
+pila](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/ap_examples.html)
+6.  [Automatas de pila y sus
+límites](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/ldc_examples.html)
+7. [Autómatas lineales con
+frontera](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/alf_examples.html)
+8. [Máquinas de
+Turing](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/mt_examples.html)
+8. [Máquinas de Turing
+Calculadora](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/mt_calculator.html)
+[Actividad](https://docs.google.com/document/d/1me6MlM9caQ2_RGlBeB1zCYPWLQQf7j_E2apqMy13y1w/pub)
+11. [¿Qué tan grande es mi
+problema?](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/problems_examples.html)
+12. [Revisión de
+problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/np_p_examples.html)
 
 
 * * *
-
 
 <a id="revisiones"></a>
 
