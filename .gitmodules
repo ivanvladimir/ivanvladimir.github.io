@@ -1,0 +1,3 @@
+[submodule "themes/hugo-bulma"]
+	path = themes/hugo-bulma
+	url = git@gitlab.com:ivanvladimir/hugo-bulma.git

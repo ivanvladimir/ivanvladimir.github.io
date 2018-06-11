@@ -1,0 +1,10 @@
+<li>
+<strong>{{index .context.codename .lang}}</strong>, {{.context.years}}<br/>
+{{index .context.name .lang}}<br/>
+{{if .context.agency}}{{i18n "supported"}} <a href="{{.context.agency.link}}">{{.context.agency.name}}</a>. {{if .context.agency.id}} <em>(id. {{.context.agency.id}})</em>. {{end}}{{end}}
+{{if .context.group }}{{i18n "in_collaboration"}}:<ul>{{range .context.group}}<li>{{.name | markdownify}}</li>{{end}}</ul>{{end}}
+{{if .context.role }}<br/>{{index .context.role .lang |markdownify}}.{{end}}
+</li>
+<p></p>
+
+

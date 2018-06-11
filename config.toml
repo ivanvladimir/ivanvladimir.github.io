@@ -38,9 +38,20 @@ defaultContentLanguage = "es"
     weight = 3
 
   [[languages.en.menu.main]]
+    url = "/en/projects/"
+    name = "Projects"
+    weight = 4
+
+  [[languages.en.menu.main]]
+    url = "/en/software/"
+    name = "Resources"
+    weight = 5
+
+
+  [[languages.en.menu.main]]
     url = "/en/contact/"
     name = "Contact"
-    weight = 4
+    weight = 6
 
 [languages.es]
   languageName = "Español"
@@ -61,9 +72,19 @@ defaultContentLanguage = "es"
     weight = 3
 
   [[languages.es.menu.main]]
+    url = "/projects/"
+    name = "Projectos"
+    weight = 4
+
+  [[languages.es.menu.main]]
+    url = "/software/"
+    name = "Recursos"
+    weight = 5
+
+  [[languages.es.menu.main]]
     url = "/contact/"
     name = "Contacto"
-    weight = 4
+    weight = 6
 
 # Links format
 [permalinks]

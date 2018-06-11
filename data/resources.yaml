@@ -1,0 +1,201 @@
+    -   name:
+            es: "Corpus 'tuits' irónicos"
+            en: "Ironic tweets corpus (spanish)"
+        type: corpus
+        codename:
+            es: Ironía tuits
+            en: Ironic tweets
+        link: "http://ivanvladimir.github.io/sitio-corpus-ironia/"
+        license:
+            name: Creative Commons
+            link: "https://creativecommons.org/licenses/by/4.0/"
+        description:
+            en: Spanish ironic tweets corpus
+            es: Corpus de tweets irónicos en español
+ 
+    -   name:
+            es: Descubrimiento de tópicos a gran escala
+            en: Large scale topic discovery
+        type: software
+        codename:
+            en: Topic discovery
+            es: Descubrimiento de tópicos
+        link: "https://github.com/gibranfp/SMH-Topic-Discovery"
+        license:
+            name: GPL 3.0
+            link: "http://www.gnu.org/licenses/gpl.html"
+        description:
+            en: Experiments for topic discovery with NIPS, 20 news group, Reuters and Wikipedia
+            es: Experimentos para descubrimiento de tópicos en NIPS, 20 news group, Reuters and Wikipedia
+    
+    -   name:
+            es: Librería de Sampled Min-Hashing
+            en: Sampled Min-Hashing library
+        type: software
+        codename:
+            en: Sampled-MinHashing
+            es: Sampled-MinHashing
+        link: "https://github.com/gibranfp/Sampled-MinHashing"
+        license:
+            name: GPL 3.0
+            link: "http://www.gnu.org/licenses/gpl.html"
+        description:
+            en: Library for Sampled Min-Hashing (c, command-line and python)
+            es: Librería para Sampled Min-Hashing (c, command-line y python)
+
+
+    -   name:
+            es: Sistema de análisis de tweets y blog posts para @menosdias
+            en: System of análisis of tweets and blog post for @menosdias
+        type: software
+        codename:
+            en: '@menosdias'
+            es: '@menosdias'
+        link: "https://github.com/ivanvladimir/menosdias"
+        license:
+            name: GPL 3.0
+            link: "http://www.gnu.org/licenses/gpl.html"
+        description:
+            en: Scripts to crawl, read and analyse @menosdias dataset
+            es: Scrips para obtener, leer y analisar el datset de @menosdias
+
+    -   name:
+            es: Librerias para Jakatón
+            en: Libreries for Jakaton
+        type: software
+        codename:
+            en: Jakatón PLN
+            es: Jakatón NLP
+        link: "https://github.com/jakaton"
+        license:
+            name: GPL 3.0
+            link: "http://www.gnu.org/licenses/gpl.html"
+        description:
+            en: Main libraries for NLP hackatón in México
+            es: Modulos principales para el hackatón de PLN en México 
+    
+
+    -   name:
+            es: Sistema para sacar encuestas sobre preferencia de cara robótica
+            en: Survey system for robot face preference
+        type: software
+        codename:
+            en: GolemPoll
+            es: GolemPoll
+        link: "https://github.com/ivanvladimir/golempoll"
+        license:
+            name: GPL 3.0
+            link: "http://www.gnu.org/licenses/gpl.html"
+        description:
+            en: Weve interface to survey users about the preference of a robot face
+            es: Interfaz web para encuestar sobre la preferencia de una cara robótica
+    
+    -   name:
+            es: Sistema de verificación manual de polaridad en tweets
+            en: Manual verification of polarity of tweets
+        type: software
+        codename:
+            es: IronyLabeller
+            en: IronyLabeller
+        link: "https://github.com/ivanvladimir/ironylabeller"
+        license:
+            name: GPL 3.0
+            link: "http://www.gnu.org/licenses/gpl.html"
+        description:
+            es: Interfaz web para etiquetar manualmente la polaridad de tweets
+            en: Web interface to label the polarity of tweets
+
+
+    -   name:
+            es: Sistema de Perfilado de Autor
+            en: Author Profiling System
+        type: software
+        link: "https://github.com/ivanvladimir/authorprof"
+        codename:
+            es: authorprof
+            en: authorprof
+        license:
+            name: GPL 3.0
+            link: "http://www.gnu.org/licenses/gpl.html"
+        description:
+            es: Sistema para la identificación de autores 
+            en: System for the author identification
+
+
+    -   name:
+            es: Libreria de audio de grupo Golem
+            en: Audio Golem Library
+        type: software
+        codename:
+            es: golemaudio
+            en: golemaudio
+        link: "https://golem.iimas.unam.mx/git/golemaudio"
+        license:
+            name: GPL 3.0
+            link: "http://www.gnu.org/licenses/gpl.html"
+        description:
+            es: Libreria para el procesamiento de audio en python usada en el Grupo Golem
+            en: Audio processing library in python. This library is extensively used in the Golem Group
+
+
+    -   name:
+            es: Ejemplos de SitLog
+            en: Examples of SitLog
+        link: "https://github.com/ivanvladimir/SitLogExamples"
+        type: software
+        codename:
+            es: SitLog ejemplos
+            en: SitLog examples
+        license:
+            name: GPL 3.0
+            link: "http://www.gnu.org/licenses/gpl.html"
+        description:
+            es: Ejemplos de modelos de diálogo par SitLog para clase de programación de Golem
+            en: Examples of dialogue models for SitLog for programing Golem course
+
+
+    -   name:
+            es: Sistema de Identificación de Autor
+            en: Author Identification System
+        link: "https://github.com/ivanvladimir/authorid"
+        type: software
+        codename:
+            es: authorid
+            en: authorid
+        license:
+            name: GPL 3.0
+            link: "http://www.gnu.org/licenses/gpl.html"
+        description:
+            es: Sistema para la identificación de autores 
+            en: System for the author identification
+
+
+    -   name:
+            en: Audio Corpus Recorder Tool
+            es: Herramienta de grabado de corpus de audio
+        link: "http://code.google.com/p/audio-corpus-recorder/"
+        type: software
+        codename:
+            en: Corpus Recorder
+            es: Grabador de corpus
+        license:
+            name: GPL 3.0
+            link: "http://www.gnu.org/licenses/gpl.html"
+        description:
+            es: Herramienta para la grabación de corpus de audio leido, proveé una arquitectura cliente/servidor para desplegar las oraciones a leer
+            en: Tool for recording a read corpus, it provides client/server fashion to display the sentences to be read 
+
+    -   name:
+            es: markov the beast
+            en: markov the beast
+        type: software
+        codename:
+            es: thebeast
+            en: thebeast
+        link: "http://code.google.com/p//"
+        license:
+            name: LGPL
+            link: "http://www.gnu.org/licenses/lgpl.html"
+        description:
+            en: markov the beast is a Statistical Relational Learning software based on Markov Logic, my contribution were the MLN models for semantic processing.
+            es: markov the beast es un software de aprendizaje estadístico relacional basado en Lógica de Markov, mi contribución fue en la creación de modelos MLN para procesamiento semántico.

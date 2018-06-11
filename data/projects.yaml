@@ -1,0 +1,391 @@
+-   type: oficial
+    codename:
+        es: "Diaspora"
+        en: "Diaspora"
+    name:
+        es: "Extracción de información semántica de la web para la detección de movilidad profesional en las diásporas del conocimiento"
+        en: "Semantic Information extraction from the web for the detection of diaspora of knowledge movility"
+    role:
+        es: Colaborator (Coordinador, Dr. Luis Pineda)
+        en: Colaborator (Cordinator, Dr. Luis Pineda)
+    agency: 
+        name: "SEP-CONACYT-ANUIES-ECOS NORD"
+        id: "279082"
+        link: "http://www.conacyt.mx/index.php/resultados-extranjero/convocatorias-conacyt/convocatoria-de-cooperacion-cientifica-con-francia-ecos-nord-2016"
+    years : 2016-2019
+
+-   type: oficial
+    codename:
+        es: "Conectividad en documentos legales"
+        en: "Connectivity in legal documents"
+    name:
+        es: "Constructivismo jurídico complejo: cognición, complejidad y derecho"
+        en: "Legal complex constructivism: cognition, complexity and law"
+    role:
+        es: Colaborator (Coordinador, Dr. Enrique Cáceres)
+        en: Colaborator (Cordinator, Dr. Enrique Cáceres)
+    agency: 
+        name: CONACYT Fronteras de la Ciencia
+        link: "http://conacyt.gob.mx/index.php/sni/convocatorias-conacyt/convocatorias-de-investigacion-en-fronteras-de-la-ciencia"
+    years : 2017-2018
+
+
+-   type: oficial
+    codename:
+        es: "Ironía en tweets en español"
+        en: "Irony in Spanish tweets"
+    name:
+        es: "Verificación de ironía en textos cortos"
+        en: "Verification of irnony in short texts"
+    role:
+        es: Coordinador
+        en: Cordinator
+    agency: 
+        name: Red de Temática en Tecnologías del Lenguaje
+        link: "http://ltl.inaoep.mx/RedTTL/index.html"
+    years : 2015
+
+-   type: oficial
+    codename:
+        es: "Golfred"
+        en: "Golfred"
+    name:
+        es: "Generación de relatos de experiencias espaciales en robots de servicio por extracción de conocimiento a partir de textos (PIRAT-AUF Latin)"
+        en: "Machine reading for narrative generation of spatial experiences in service robots (PIRAT-AUF)"
+    role:
+        es: Generación de textos (Coordinador, Dr. Luis Pineda)
+        en: Text generation (Cordinator, Dr. Luis Pineda)
+    agency: 
+        name: AUF Bureau Ameriques
+        link: "https://www.auf.org/bureau/bureau-ameriques/"
+    years : 2015-2016
+    link  : "http://lipn.univ-paris13.fr/rcln/wiki/index.php/Machine_reading_for_narrative_generation_of_spatial_experiences_in_service_robots"
+
+-   type: oficial
+    codename:
+        es: "Jakatón 2015"
+        en: "Jakatón 2015"
+    name:
+        es: "Primer hackatón de Procesamiento de Lenguaje Natural en México"
+        en: "First Natural Language Processing hackaton in Mexico"
+    role:
+        es: Organizador
+        en: Organizer
+    agency: 
+        name: NAACL Emerging Regions Funding
+        link: "http://naacl.org/calls/emerging_regions/"
+    years : 2015
+
+
+-   type: oficial
+    codename:
+        es: "Golem-III en Universum"
+        en: "Golem-III in Universum"
+    name:
+        es: "Golem-III: Un robot guía para el museo Universum (PICCO12-024)"
+        en: "Golem-III: A robot guide for the Universum museum (PICCO12-024)"
+    role:
+        es: Encargado de los módulos de lingüística computacional (Coordinador, Dr. Luis Pineda)
+        en: In charge of computational linguistic modules (Cordinator, Dr. Luis Pineda)
+    agency: 
+        name: SECITI (prev. ICYTDF)
+        link: "http://www.icyt.df.gob.mx/"
+    years : 2013-2015
+
+
+-   type: oficial
+    codename:
+        es: Visión y brazos en Golem-III
+        en: Vision and arms of Golem-III
+    name:
+        es: Sistema de reconocimeinto y manipulación de objetos para el robot Golem (IN107513) 
+        en: Object recognition and manipulation module for Golem (IN107513) 
+    role:
+        es: Encargado de los módulos de lingüística computacional (Coordinador, Dr. Luis Pineda)
+        en: Responsable of computational linguistic modules (Cordinator, Dr. Luis Pineda)
+    agency: 
+        name: PAPIIT-UNAM
+        link: "http://dgapa.unam.mx/html/papiit/papit.html"
+    years : 2013-2016
+
+
+-   type: oficial
+    codename:
+        es: Golem-II+
+        en: Golem-II+
+    name:
+        es: "El robot Golem-II: Un asistente conversacional situado con lenguaje hablado y visión computacional (81965)" 
+        en: "The Golem-II robot: A situated conversational assistant with spoken language and computer vision (81965)"
+    role:
+        es: Encargado de los módulos de lingüística computacional (Coordinador, Dr. Luis Pineda)
+        en: Responsable of computational linguistic modules (Cordinator, Dr. Luis Pineda)
+    agency: 
+        name: CONACyT
+        link: "http://www.conacyt.mx/"
+    link  : "http://golem.iimas.unam.mx/golemii.php?lang=en&sec=robots"
+    years : 2009-2012
+
+-   type: oficial
+    codename:
+        es: Lenguaje en Golem-II+
+        en: Language in Golem-II+
+    name:
+        es: Desarrollo de modelos de procesamiento estócastico para el robot Golem con un corpus con etiquetación mínima (IN115710-3) 
+        en: Development of a stochastic models for semantic processing in the Golem Robot with a minimum labelled corpus (IN115710-3) 
+    role:
+        es: Encargado de los módulos de lingüística computacional (Coordinador, Dr. Luis Pineda)
+        en: Responsable of computational linguistic modules (Cordinator, Dr. Luis Pineda)
+    agency: 
+        name: PAPIIT-UNAM
+        link: "http://dgapa.unam.mx/html/papiit/papit.html"
+    link  : "http://golem.iimas.unam.mx/golemii.php?lang=en&sec=robots"
+    years : 2010-2012
+
+-   type: oficial
+    codename:
+        es: Adivina la Carta
+        en: Guess the Card
+    name:
+        es: "Golem-Universum: Adivina la carta"
+        en: "Golem-Universum: Guess the card"
+    role:
+        es: Encargado de los módulos de lingüística computacional (Coordinador, Dr. Luis Pineda)
+        en: Responsable of computational linguistic modules (Cordinator, Dr. Luis Pineda)
+    extra_html:
+        es: 'en colaboración con el <a href="http://www.universum.unam.mx/">museo Universum</a>'
+        en: 'in colaboration with the <a href="http://www.universum.unam.mx/">Universum museum</a>'
+    link  : "http://golem.iimas.unam.mx/gtc.php?lang=en&sec=robots"
+    years : 2009-2010
+
+-   type: collaboration
+    codename:
+        es: 'SemEval 2016: LIPN-IIMAS'
+        en: 'SemEval 2016: LIPN-IIMAS'
+    group: 
+        - name: "Jorge Garcia/LIPN-Paris 13"
+        - name: "Davide Buscaldi/LIPN-Paris 13"
+    name:
+        es: "Similaridad semántica en SemEval 2016" 
+        en: "Semantic textual similarity for SemEval 2016"
+    years : 2015-2016
+    link: "http://lipn.univ-paris13.fr/rcln/wiki/index.php/Semeval_2015"
+
+-   type: collaboration
+    codename:
+        es: 'Inferencia en cadenas de  tópicos'
+        en: 'Inference in chain of topics'
+    group: 
+        - name: "Daniel Gonzáles/PCIC-UNAM"
+        - name: "Luis Pineda/IIMAS-UNAM"
+    name:
+        es: "Inferencia en cadenas de tópics " 
+        en: "Inference in chain of topics"
+    years : 2015-216
+
+
+-   type: collaboration
+    codename:
+        es: '@menosdias'
+        en: '@menosdias'
+    group: 
+        - name: "Jorge Garcia/LIPN-Paris 13"
+        - name: "Davide Buscaldi/LIPN-Paris 13"
+    name:
+        es: "Un método de extracción de información para cuantificar eventos violentos en México con organizaciones civiles" 
+        en: "Extraction of violent events in Mexico with civil organizations"
+    years : 2015-216
+    link: "http://lipn.univ-paris13.fr/rcln/wiki/index.php/An_information_extraction_method_for_assisting_a_citizen_count_of_violent_events_in_Mexico"
+
+-   type: collaboration
+    codename:
+        es: 'SemEval 2015: LIPN-IIMAS'
+        en: 'SemEval 2015: LIPN-IIMAS'
+    group: 
+        - name: "Jorge Garcia/LIPN-Paris 13"
+        - name: "Davide Buscaldi/LIPN-Paris 13"
+        - name: "Isaac Rodríguez/FC-UNAM"
+    name:
+        es: "SOPA: Similaridad semántica en SemEval 2015" 
+        en: "SOPA: Semantic similarity for SemEval 2015"
+    years : 2014-2015
+    link: "http://lipn.univ-paris13.fr/rcln/wiki/index.php/Semeval_2015"
+
+-   type: collaboration
+    codename:
+        es: 'Corpus para el reconocimiento de voz'
+        en: 'Corpora for speech recognition'
+    group: 
+        - name: Carlos Hernández/FI-UNAM
+    name:
+        es: 'Apoyo para la elaboración y evaluación de corpus de reconocimiento de voz'
+        en: 'Support for the recollection and evaluation of speech recognition corpora'
+    years : 2014-
+
+
+-   type: collaboration
+    codename:
+        es: 'Chatbot joven'
+        en: 'Young chatbot'
+    group: 
+        - name: Esaú Villatoro/UAM-Cuajimalpa
+        - name: Ángel Callejas/UAM-Cuajimalpa
+    name:
+        es: '"Chatbot" para el apoyo en la Identificación de Depredadores Sexuales en Internet'
+        en: '"Chatbot" to support the identification of sexual predators in Internet'
+    years : 2014-2015
+
+-   type: collaboration
+    codename:
+        es: 'Descubrimiento de tópics'
+        en: 'Topic discovery'
+    group: 
+        - name: "Gibran Fuentes/IIMAS-UNAM"
+    name:
+        es: "Sampled Min-Hashing" 
+        en: "Sampled Min-Hashing"
+    years : 2013-
+
+-   type: collaboration
+    codename:
+        es: 'Audición robótica'
+        en: 'Robot Audition'
+    group: 
+        - name: "Caleb Rascón/IIMAS-UNAM"
+        - name: "Gibran Fuentes/IIMAS-UNAM"
+    name:
+        es: "Seguidor ligero de multi direcciones de arribop" 
+        en: "Light multi-direction of arrival tracking"
+    years : 2013-
+
+
+
+-   type: student
+    codename:
+        es: Systema para gestos en el robot Golem-III
+        en: Gestures system for gestures in Golem-III
+    group: 
+        - name: Héctor Murrieta
+    name:
+        es: "Sistema para la identificación de gestos en el robot Golem-III" 
+        en: "Gestures identifications for robot Golem-III"
+    years : 2015
+
+
+-   type: student
+    codename:
+        es: Corpus de albur mexicano
+        en: Mexican double entendre corpus
+    group: 
+        - name: Michelle Gúzman
+    name:
+        es: "Recopilación de corpus del albur mexicano de diálogos de Facebook" 
+        en: "Recopilation of Mexican double entendre corpus from Facebook dialogues"
+    years : 2015
+
+
+-   type: student
+    codename:
+        es: Identificación de autor (2015)
+        en: Author Identification (2015)
+    group: 
+        - name: Josue Martinez
+        - name: Paola Ledesma
+        - name: Gibran Fuentes
+    name:
+        es: "Identificación de autor en el contexto de PAN15" 
+        en: "Author identication in the context of PAN15"
+    link  : "http://github.com/ivanvladimir/authorid"
+    years : 2015
+
+-   type: student
+    codename:
+        es: Perfilado de autor (2015)
+        en: Author Profilling (2015)
+    group: 
+        - name: Alonso Palomino
+        - name: Adolfo Camacho
+        - name: Ricardo Fierro
+        - name: Rodrígo Sanabria
+    name:
+        es: "Perfilado de autor en el contexto de PAN15" 
+        en: "Author profilling in the context of PAN15"
+    link  : "http://github.com/ivanvladimir/authorid"
+    years : 2015
+
+
+-   type: student
+    codename:
+        es: Identificación de autor (2014)
+        en: Author Identification (2014)
+    group: 
+        - name: Cristhian Mayor
+        - name: Josue Martinez
+        - name: Paola Ledesma
+        - name: Ángel Toledo
+        - name: Rodrigo Gutiérrez
+        - name: Gibran Fuentes
+    name:
+        es: "Identificación de autor en el contexto de PAN14" 
+        en: "Author identication in the context of PAN14"
+    link  : "http://github.com/ivanvladimir/authorid"
+    years : 2014
+
+
+-   type: student
+    codename:
+        es: Identificación de autor (2013)
+        en: Author Identification (2013)
+    group: 
+        - name: Paola Ledesma
+        - name: Gabriela Jasso
+        - name: Gibran Fuentes
+        - name: Ángel Toledo
+    name:
+        es: "Identificación de autor en el contexto de PAN13" 
+        en: "Author identication in the context of PAN13"
+    link  : "https://github.com/ivanvladimir/authorid/releases/tag/v0.1"
+    years : 2013
+
+-   type: student
+    codename:
+        es: "Identificación de aves a través de cantos en el contexto de LifeClef 2015"
+        en: "Bird singing idenfication in the context of LifeClef 2015"
+    group: 
+        - name: Esaú Villareal
+        - name: Frine Solano
+        - name: Adrian Espino
+    name:
+        es: "Se identifica a la especie de aves a través de sus cantos" 
+        en: "The bird specie is dientified by recordings of the singing"
+    link  : "http://golem.iimas.unam.mx/git/audiogolem"
+    years : 2015
+
+
+-   type: student
+    codename:
+        es: "Identificación de aves a través de cantos en el contexto de LifeClef 2014"
+        en: "Bird singing idenfication in the context of LifeClef 2014"
+    group: 
+        - name: Esaú Villareal
+        - name: Rodrígo Martínez
+        - name: Laura Silva
+        - name: Gibran Fuentes
+    name:
+        es: "Se identifica a la especie de aves a través de sus cantos" 
+        en: "The bird specie is dientified by recordings of the singing"
+    link  : "http://golem.iimas.unam.mx/git/audiogolem"
+    years : 2014
+
+-   type: student
+    codename:
+        es: Identificación de aves a través de cantos
+        en: Bird singing identification
+    group: 
+        - name: Esaú Villareal
+    name:
+        es: "Se identifica a la especie de aves a través de sus cantos, los cuales son capturados por el prototipo MIIA" 
+        en: "The bird specie is dientified by recordings of the singing. The prototipe MIAA is used to capture the singing"
+    link  : "http://golem.iimas.unam.mx/git/audiogolem"
+    years : 2013
+
+

@@ -1,0 +1,114 @@
+- id: by
+  translation: "por"
+
+- id: tags
+  translation: "Etiquetas"
+
+- id: categories
+  translation: "Categorías"
+
+- id: readMore
+  translation: "Lee Mas →"
+
+- id: translations
+  translation: "Traducciones"
+
+- id: related
+  translation: "Ver también"
+
+- id: recentPosts
+  translation: "Mensajes recientes"
+
+- id: backToTop
+  translation: "Volver arriba"
+
+- id: language
+  translation: "Idioma"
+
+- id: thanks
+  translation: "Plantilla de Hugo realizada con ❤ por {{.Xzya}}, inspirada en {{.HugoThemeBootstrap4Blog}}"
+
+- id: journal_jcr
+  translation: "Artículos JCR"
+
+- id: journal
+  translation: "Artículos indexados"
+
+- id: ln
+  translation: "Lecture Notes"
+
+- id: chapter
+  translation: "Capítulo en libro"
+
+- id: congress
+  translation: "Memoria en congreso"
+
+- id: workshop
+  translation: "Memoria en taller"
+
+- id: abstracts
+  translation: "Resúmenes"
+
+- id: tech
+  translation: "Reportes técnicos"
+
+- id: and_author
+  translation: "y"
+
+- id: year_pub
+  translation: "Por año"
+
+- id: type_pub
+  translation: "Por tipo"
+
+- id: scholar
+  translation: "Google scholar"
+
+- id: theses
+  translation: "Tesis"
+
+- id: supervised_theses
+  translation: "Tesis supervisadas"
+
+- id: students
+  translation: "Estudiantes"
+
+- id: presential
+  translation: "Presencial"
+
+- id: online
+  translation: "En línea"
+
+- id: of
+  translation: "de"
+
+- id: in
+  translation: "en"
+
+- id: from
+  translation: "de"
+
+- id: working
+  translation: "Trabajó en"
+
+- id: during
+  translation: "durante"
+
+- id: now
+  translation: "Ahora en"
+
+- id: previous
+  translation: "Anteriormente"
+
+- id: obtain
+  translation: "Para obtener el grado de"
+
+- id: with_thesis
+  translation: "con la tesis"
+
+- id: cosupervised
+  translation: "Supervisión junto con"
+
+- id: supported
+  translation: "Con apoyo de"
+
