@@ -1,4 +1,34 @@
 theses:
+    - name: Miguel Salvador Soriano Garcia
+      school: 
+        name: Centro Universitario de los Lagos -- UDG
+        link: "http://www.lagos.udg.mx/"
+      degree:
+        en: BsC Mecatronic Engineer
+        es: Ingeniero Mecatrónico
+      topic: 
+        es: "Traductor Automático Español-Purepecha Mediante OpenNMT"
+        en: "Spanish-Purepecha Machine Translation based on OpenNMY"
+      year: 2018
+      file: pubs/students/soriano18.pdf
+      supervisor: Dr. Jesús Ricardo Sevilla Escoboza
+      link: "https://www.dropbox.com/s/0t1lxyasof5wqeb/soriano18.pdf?dl=0"
+
+    - name: Héctor Murrieta Bello
+      school: 
+        name: Facultad de Ingeniría -- UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      degree:
+        en: BsC Computer Engineer
+        es: Ingeniero en Computación
+      topic: 
+        es: "Bibliotecas de interacción humano chatbot (Experiencia profesional)"
+        en: "Interaction libraries human-chatbot (Profesional experience)"
+      year: 2018
+      file: pubs/students/murrieta18bibliotecas.pdf
+      link: "https://www.dropbox.com/s/sloh9mbtoud0gqw/murrieta18biblioteca.pdf?dl=0"
+      now: "[mariachi.io](http://mariachi.io)"
+
     - name: Albert Manuel Orozco Camacho
       school: 
         name: Facultad de Ciencias -- UNAM
@@ -13,7 +43,6 @@ theses:
       now: "[mariachi.io](http://mariachi.io)"
       file: pubs/students/orozco18.pdf
       link: "http://132.248.9.195/ptd2018/febrero/0770173/"
-
 
     - name: Jesús Manuel Mager Hois
       school: 
@@ -30,7 +59,6 @@ theses:
       now:
       file: pubs/students/mager17.pdf
       link: "http://code.kiutz.com/tesism/tesis.pdf"
-
 
     - name: Rodrigo Martínez Arzate
       school: 
@@ -62,6 +90,38 @@ theses:
       previous: "[MsC Data Science, Edinburgh](https://www.ed.ac.uk/studying/postgraduate/degrees/index.php?r=site/view&edition=2018&id=902)"
       file: pubs/students/jasso16.pdf
       link: "http://132.248.9.195/ptd2016/abril/410025732/"
+      now: "[Thermofisher](https://www.thermofisher.com/mx/es/home.html)"
+
+    - name: José Antonio Mora Martínez
+      school: 
+        name: Universidad Politécnica de Tecámac
+        link: "http://uptecamac.edomex.gob.mx/"
+      degree:
+        en: BsC Software Engineer
+        es: Ingeniería de Software
+      topic: 
+        es: "Análisis automático de la red social Twitter para identificar textos cortos que invoquen un sentido irónico utilizando técnicas de Aprendizaje Automático (Estadía)"
+        en: "Automatic análisis of the social network Twitter to identify shot test that shows irony using techniques of Machine Leraning (Intership)"
+      year: 2015
+      file: pubs/students/hernandezmora5.pdf
+      link: "https://www.dropbox.com/s/70xrcmotjxc75fk/morahernandez15.pdf?dl=0"
+      supervisor: "M. en C. Homer Alberto Lara Luis"
+
+    - name: María Fernanda Hernández Chavarría
+      school: 
+        name: Universidad Politécnica de Tecámac
+        link: "http://uptecamac.edomex.gob.mx/"
+      degree:
+        en: BsC Software Engineer
+        es: Ingeniería de Software
+      topic: 
+        es: "Análisis automático de la red social Twitter para identificar textos cortos que invoquen un sentido irónico utilizando técnicas de Aprendizaje Automático (Estadía)"
+        en: "Automatic análisis of the social network Twitter to identify shot test that shows irony using techniques of Machine Leraning (Intership)"
+      year: 2015
+      file: pubs/students/hernandezmora5.pdf
+      link: "https://www.dropbox.com/s/70xrcmotjxc75fk/morahernandez15.pdf?dl=0"
+      supervisor: "M. en C. Homer Alberto Lara Luis"
+
 
     - name: Ángel Callejas Rodríguez
       school: 
@@ -77,6 +137,7 @@ theses:
       supervisor: Dr. Esaú Villatoro
       file: pubs/students/callejas15.pdf
       link: http://ccd.cua.uam.mx/~evillatoro/Suplements/Tesis/TesisAngelUAM.pdf
+      now: "[SAGARPA](https://www.gob.mx/sagarpa)"
 
 
     - name: Rogelio Adrian Romero Cordero
@@ -94,6 +155,20 @@ theses:
       link: "http://132.248.9.195/ptd2015/abril/306144860/"
 
 
+    - name: Guillermo Nieto Hernández
+      school: 
+        name: Instituto Tecnológico de Tolúca
+        link: "toluca.tecnm.mx"
+      degree:
+        en: BsC in Electronic
+        es: Licenciatura en Electrónica
+      topic: 
+        es: "Identificación de géneros musicales como habilidad para el robot de servicio Golem III (Residencia)"
+        en: "Identification of musical generes as a skill for the Golem-III service roboti (Intership)"
+      year: 2015
+      file: pubs/students/nieto15.pdf
+      link: "https://www.dropbox.com/s/7s8y3h2f1vls71p/nieto15.pdf?dl=0"
+
     - name: Esaú Toaki Villarreal Olvera
       school: 
         name: FES Zaragoza -- UNAM
@@ -108,6 +183,9 @@ theses:
       year: 2014
       file: pubs/students/villarreal14.pdf
       link: "http://132.248.9.195/ptd2014/abril/303301202/"
+      now: "[Ornitronik](http://www.ornitronik.com/)"
+
+ 
 
 
     - name: Edith Moya Garcia
@@ -143,6 +221,87 @@ theses:
       link: http://turing.iimas.unam.mx/~ivanvladimir/static/pubs/students/fabian11.pdf
 
 formal:
+    - name: José Velazquez
+      school: 
+        name: FI, UNAM
+        link: "www.ingenieria.unam.mx/"
+      year: 2018
+      topic:
+        en: "Social Service and Thesis"
+        es: "Servicio Social y tesis"
+
+    - name: Magnus Henkel
+      school: 
+        name: FI, UNAM
+        link: "www.ingenieria.unam.mx/"
+      year: 2018
+      topic:
+        en: "Social Service and Thesis"
+        es: "Servicio Social y tesis"
+
+    - name: Santiago Ley
+      school: 
+        name: Facultad de Ciencias
+        link: "http://www.fciencias.unam.mx"
+      year: 2018
+      topic:
+        en: "Social Service"
+        es: "Servicio Social"
+
+    - name: Luis Chacón
+      school: 
+        name: Facultad de Ciencias
+        link: "http://www.fciencias.unam.mx"
+      year: 2018
+      topic:
+        en: "Social Service"
+        es: "Servicio Social"
+
+    - name: Augusto Meza
+      school: 
+        name: FI, UNAM
+        link: "www.ingenieria.unam.mx/"
+      year: 2018
+      topic:
+        en: "Social Service"
+        es: "Servicio Social"
+
+    - name: Rosa María Muñoz
+      school: 
+        name: FI, UNAM
+        link: "www.ingenieria.unam.mx/"
+      year: 2018
+      topic:
+        en: "Social Service"
+        es: "Servicio Social"
+
+    - name: Alan Rodríguez
+      school: 
+        name: FI, UNAM
+        link: "www.ingenieria.unam.mx/"
+      year: 2018
+      topic:
+        en: "Social Service"
+        es: "Servicio Social"
+
+    - name: Marlón Jiménez
+      school: 
+        name: FI, UNAM
+        link: "www.ingenieria.unam.mx/"
+      year: 2018
+      topic:
+        en: "Social Service"
+        es: "Servicio Social"
+
+    - name: Marlón Ochoa
+      school: 
+        name: FI, UNAM
+        link: "www.ingenieria.unam.mx/"
+      year: 2018
+      topic:
+        en: "Social Service"
+        es: "Servicio Social"
+
     - name: Julio Miranda
       school: 
         name: FES Zaragoza, UNAM
@@ -150,7 +309,16 @@ formal:
       year: 2017-2018
       topic:
         en: "Social Service and Thesis"
-        es: "Servicio Social y Tesis"
+        es: "Servicio Social y tesis"
+
+    - name: Julio Miranda
+      school: 
+        name: FES Zaragoza, UNAM
+        link: "https://www.zaragoza.unam.mx/"
+      year: 2017-2018
+      topic:
+        en: "Social Service and Thesis"
+        es: "Servicio Social y tesis"
 
     - name: Rafael Gómez
       school: 
