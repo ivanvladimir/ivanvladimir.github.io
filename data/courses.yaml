@@ -3,6 +3,22 @@
     es: Maestro
     en: Lecturer 
   class: 
+    en: Formal Languages and Automata
+    es: Lenguajes formales y autómatas
+  school: 
+    name:
+        en: "Engineering School, UNAM"
+        es: "Facultad de ingeniría, UNAM"
+    link:
+        "http://www.ingenieria.unam.mx/"
+  link: "curso_lfya_2018II"
+  year: 2018
+
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer 
+  class: 
     es: Reconocimiento de Patrones y Aprendizaje Automático
     en: Pattern Recognition and Machine Learning
   school: 
@@ -13,6 +29,7 @@
         "http://www.fciencias.unam.mx/"
   link: "curso_rpyaa_2018I"
   year: 2017
+
 - type: normal
   role:
     es: Maestro
