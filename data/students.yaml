@@ -238,7 +238,7 @@ formal:
 
     - name: Santiago Ley
       school: 
-        name: Facultad de Ciencias
+        name: FC
         link: "http://www.fciencias.unam.mx"
       year: 2018
       topic:
@@ -247,7 +247,7 @@ formal:
 
     - name: Luis Chacón
       school: 
-        name: Facultad de Ciencias
+        name: FC
         link: "http://www.fciencias.unam.mx"
       year: 2018
       topic:

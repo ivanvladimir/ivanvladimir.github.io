@@ -1320,6 +1320,22 @@
             pages: "41-45"
 
     - abstract:
+        -   bibtex_label: mager18hacia
+            title: "Hacia la Traducción Automática de las Lenguas Indígenas de México"
+            book:
+                title: "Digital Humanities 2018 Puentes-Bridges Book of Abstracts"
+                link: "https://dh2018.adho.org/abstracts/"
+            authors:
+                - Manuel Mager
+                - Ivan Meza
+            year: 2018
+            pages: "637-639"
+            links: !!omap
+                - link: "https://dh2018.adho.org/hacia-la-traduccion-automatica-de-las-lenguas-indigenas-de-mexico/"
+                - booklet: "https://dh2018.adho.org/wp-content/uploads/2018/06/dh2018_abstracts.pdf"
+            file: "pubs/2018/mager18hacia.pdf"
+
+
         -   bibtex_label: caceres17steps
             title: "Steps Towards a Computational Visualizer of Legal Globalization as a Complex Adaptive Network"
             book:
