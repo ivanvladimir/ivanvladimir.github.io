@@ -185,9 +185,6 @@ theses:
       link: "http://132.248.9.195/ptd2014/abril/303301202/"
       now: "[Ornitronik](http://www.ornitronik.com/)"
 
- 
-
-
     - name: Edith Moya Garcia
       school: 
         name: Universidad Tecnológica de la Mixteca
@@ -284,7 +281,7 @@ formal:
         en: "Social Service"
         es: "Servicio Social"
 
-    - name: Marlón Jiménez
+    - name: Bruno Jiménez
       school: 
         name: FI, UNAM
         link: "www.ingenieria.unam.mx/"
@@ -301,15 +298,6 @@ formal:
       topic:
         en: "Social Service"
         es: "Servicio Social"
-
-    - name: Julio Miranda
-      school: 
-        name: FES Zaragoza, UNAM
-        link: "https://www.zaragoza.unam.mx/"
-      year: 2017-2018
-      topic:
-        en: "Social Service and Thesis"
-        es: "Servicio Social y tesis"
 
     - name: Julio Miranda
       school: 

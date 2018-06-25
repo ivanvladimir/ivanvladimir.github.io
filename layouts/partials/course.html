@@ -1,6 +1,6 @@
 {{if (eq .type "presential")}}
 <li>
-	{{ (index .context.role .lang) }} {{i18n "of" }} <em><a href="{{if .context.link}}{{.baseurl}}page/{{.context.link | lower}}{{else}}{{.context.link_external}}{{end}}">{{(index .context.class .lang)}}</a></em>, {{i18n "in"}} <a href="{{.context.school.link}}">{{(index .context.school.name .lang)}}</a>, {{.context.year}}.
+	{{ (index .context.role .lang) }} {{i18n "of" }} <em><a href="{{if .context.link}}{{.baseurl}}/page/{{.context.link | lower}}{{else}}{{.context.link_external}}{{end}}">{{(index .context.class .lang)}}</a></em>, {{i18n "in"}} <a href="{{.context.school.link}}">{{(index .context.school.name .lang)}}</a>, {{.context.year}}.
 </li>
 {{end}}
 {{if (eq .type "online")}}
