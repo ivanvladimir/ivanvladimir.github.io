@@ -1065,7 +1065,7 @@
             title: "LIPN-IIMAS at SemEval-2017 Task 1: Subword embeddings, attention recurrent neural networks and cross word alignment for semantic textual similarity"
             book:
                 title: "Proceedings of the 10th International Workshop on Semantic Evaluation (SemEval-2017)"
-                link: "http://nlp.arizona.edu/SemEval-2017/"
+                link: "https://aclweb.org/anthology/S/S17/S17-2031.pdf"
             authors:
                 - Ignacio Arroyo
                 - Ivan Meza

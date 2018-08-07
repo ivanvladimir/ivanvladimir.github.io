@@ -1,13 +1,11 @@
+---
 title: "Lenguajes Formales y Autómatas"
 date: 2018-08-07
 page: True
-type: teach
+type: info
 author: Ivan Vladimir Meza Ruiz
 language: es
-license: ccbysa
-summary:
-   Formal Languages and Automata course
-
+---
 
 Esta es la página para el curso de Lenguajes Formales y Autómatas, por el
 momento está página está en constante actualización.
@@ -15,8 +13,8 @@ momento está página está en constante actualización.
 # Información general
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
-* [El calendario de la clases](https://drive.google.com/open?id=1sFSTDngrcUdK59u-Clww5cOMnbCmCkSrU7t4zl7XmoI)
-* [Presentación del curso](https://docs.google.com/presentation/d/1OkOi24-91mz6n1HH9P_jKOluh2DJKkCrLGVD6YAKBmE/edit?usp=sharing)
+* [El calendario de la clases](https://docs.google.com/document/d/1mBjrRMmcLap2Qb1VLPOsqZZWDX8V_-ZjjRuvOlFIn5o/edit?usp=sharing)
+* [Presentación del curso](https://docs.google.com/presentation/d/1T5puSxwXg3g4qKR2PfasBlHOsNI1cCf8oiZBdvcZ2D8/edit?usp=sharing)
 * [Bibliografía](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
 
 
@@ -93,25 +91,13 @@ problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/12_2_np_p_examp
 Revisiones
 ==========
 
-
 <a id="biblio"></a>
 
 ## Revisión 1
 
-* [Problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/2018_revision_uno.html) </br>
-[Rúbrica](https://docs.google.com/document/d/1bKWKzOGyhjNO0RCNpkRben1NeP3Ijix8R7mfgT-BDMg/edit?usp=sharing)
-
 ## Revisión 2
 
-* [Problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/2018_revision_dos.html) </br>
-[Rúbrica](https://docs.google.com/document/d/1j-KzDBhUbrz1kNIi8KVpw5AYw1A5SaWFjM1FF1PN9Jw/edit?usp=sharing)
-
 ## Revisión 3
-
-* [Problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/2018_revision_tres.html) </br>
-[Rúbrica](https://docs.google.com/document/d/1L3qqs1RpmK3Gy0OkeBh0x1FL1Uo5_gtTespJt2Prlf0/edit?usp=sharing)
-
-
 
 
 Bibliografía
@@ -159,21 +145,23 @@ Recursos externos
 =================
 
 1. [Jerarquía de Chomsky extendidas hechas por el curso
-2018-I](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2018-i)
-1. [Jerarquía de Chomsky extendidas hechas por el curso
-2017-II](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2017-ii)
+2018-II](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquias-de-chomsky-2018ii)
 2. [Jerarquía de Chomsky extendidas hechas por el curso
-2016-II](http://www.slideshare.net/IvanVladimirMezaRuiz/jerarquias-de-chomsky-2016ii)
+2018-I](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2018-i)
 3. [Jerarquía de Chomsky extendidas hechas por el curso
+2017-II](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2017-ii)
+4. [Jerarquía de Chomsky extendidas hechas por el curso
+2016-II](http://www.slideshare.net/IvanVladimirMezaRuiz/jerarquias-de-chomsky-2016ii)
+5. [Jerarquía de Chomsky extendidas hechas por el curso
 2016-I](http://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2016-i)
-4. [JFLAP](http://www.jflap.org/)
-5. [Dibuja autómatas](http://madebyevan.com/fsm/)
-6. [Dibuja un árbol](http://yohasebe.com/rsyntaxtree/)
-7. [Máquina de Turing](https://martinugarte.com/turingmachine/)
-8. [Aplicaciones android para
-autómatas](https://play.google.com/store/search?q=automata&c=apps)
+6. [JFLAP](http://www.jflap.org/)
+7. [Dibuja autómatas](http://madebyevan.com/fsm/)
+8. [Dibuja un árbol](http://yohasebe.com/rsyntaxtree/)
 9. [Máquina de Turing](https://martinugarte.com/turingmachine/)
-10. [Links interesantes en el tema](http://ivanvladimir.tumblr.com/tagged/lfya)
+10. [Aplicaciones android para
+autómatas](https://play.google.com/store/search?q=automata&c=apps)
+11. [Máquina de Turing](https://martinugarte.com/turingmachine/)
+12. [Links interesantes en el tema](http://ivanvladimir.tumblr.com/tagged/lfya)
 
 
 * * *
@@ -183,9 +171,10 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 Cursos anteriores
 =================
 
-* <a onclick="my.toPage('curso_lfya_2018I')">2018-I</a>
-* <a onclick="my.toPage('curso_lfya_2017II')">2017-II</a>
-* <a onclick="my.toPage('curso_lfya_2016II')">2016-II</a>
-* <a onclick="my.toPage('curso_lfya_2016I')">2016-I</a>
+* <a href='{{< relref "curso_lfya_2018II" >}}'>2018-II</a>
+* <a href='{{< relref "curso_lfya_2018I" >}}'>2018-I</a>
+* <a href='{{< relref "curso_lfya_2017II" >}}'>2017-II</a>
+* <a href='{{< relref "curso_lfya_2016II" >}}'>2016-II</a>
+* <a href='{{< relref "curso_lfya_2016I" >}}'>2016-I</a>
 
 

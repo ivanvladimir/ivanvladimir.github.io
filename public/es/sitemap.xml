@@ -3,6 +3,21 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya/</loc>
+    <lastmod>2018-08-07T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2018i/</loc>
+    <lastmod>2018-08-07T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2018ii/</loc>
+    <lastmod>2018-08-07T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
     <loc>https://turing.iimas.unam.mx/~ivanvladimir/collaborations/</loc>
     <lastmod>2018-06-08T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -228,6 +243,21 @@
   </url>
   
   <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2016ii/</loc>
+    <lastmod>2016-07-14T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2016i/</loc>
+    <lastmod>2015-08-10T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2017ii/</loc>
+    <lastmod>2015-08-10T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
     <loc>https://turing.iimas.unam.mx/~ivanvladimir/posts/git-flow/</loc>
     <lastmod>2015-01-27T00:00:00+00:00</lastmod>
   </url>
@@ -425,30 +455,6 @@
   </url>
   
   <url>
-    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya/</loc>
-  </url>
-  
-  <url>
-    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2016i/</loc>
-  </url>
-  
-  <url>
-    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2016ii/</loc>
-  </url>
-  
-  <url>
-    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2017ii/</loc>
-  </url>
-  
-  <url>
-    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2018i/</loc>
-  </url>
-  
-  <url>
-    <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya_2018ii/</loc>
-  </url>
-  
-  <url>
     <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_programacion_golem/</loc>
   </url>
   
@@ -625,7 +631,7 @@
   
   <url>
     <loc>https://turing.iimas.unam.mx/~ivanvladimir/page/</loc>
-    <lastmod>2017-07-26T00:00:00+00:00</lastmod>
+    <lastmod>2018-08-07T00:00:00+00:00</lastmod>
     <priority>0</priority>
   </url>
   
