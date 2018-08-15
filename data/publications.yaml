@@ -741,6 +741,27 @@
 
     - congress:
         -   bibtex_label: kann18fortification
+            title: "Challenges of language technologies for the indigenous languages of the Americas"
+            book: 
+                title: "Proceedings of the 27th International Conference on Computational Linguistics"
+                link: "https://aclanthology.coli.uni-saarland.de/events/coling-2018"
+            authors:
+                - Jesus Mager
+                - Ximena Gutierrez
+                - Gerardo Sierra
+                - Ivan Meza
+            year: 2018
+            links: !!omap
+                - resume: "https://aclanthology.coli.uni-saarland.de/papers/C18-1006/c18-1006"
+                - pdf: "http://aclweb.org/anthology/C18-1006"
+            vol: 1
+            pages: "55-69"
+            info:
+                ISBN:
+                    printed: "978-1-948087-27-8"
+
+
+        -   bibtex_label: kann18fortification
             title: "Fortification of Neural Morphological Segmentation Models for Polysynthetic Minimal-Resource Languages"
             book: 
                 title: "Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long Papers)"
@@ -982,6 +1003,25 @@
             year: 2005
 
     - workshop:
+        -   bibtex_label: magger18lost
+            title: "Lost in Translation: Analysis of Information Loss During Machine Translation Between Polysynthetic and Fusional Languages"
+            book: 
+                title: "Proceedings of the Workshop on Computational Modeling of Polysynthetic Languages "
+                link: "https://aclanthology.info/volumes/proceedings-of-the-workshop-on-computational-modeling-of-polysynthetic-languages"
+            authors:
+                - Jesus Mager
+                - Elisabeth Mager
+                - Alfonso Medina-Urrea
+                - Ivan Meza
+                - Katharina Kann
+            year: 2018
+            links: !!omap
+                - pdf: "http://aclweb.org/anthology/W18-4808"
+                - resumen: "https://aclanthology.info/papers/W18-4808/w18-4808"
+            vol: 1
+            pages: "73–83"
+
+
         -   bibtex_label: murrieta18neuro
             title: "NeuroSign: a Seq2Seq Model Proposal for Sign Language Translation"
             book:
