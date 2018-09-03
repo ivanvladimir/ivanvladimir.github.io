@@ -1,4 +1,20 @@
 theses:
+    - name: Fabiola Monrraga Bernardino
+      school: 
+        name: Instituto Tecnológico Superior de Misantla
+        link: "http://www.itsm.edu.mx/"
+      degree:
+        en: MsC Computing Sistems
+        es: Maestría en Sistemas Computacionales
+      topic: 
+        es: "Machine Learning para clasificacion de neuropatía diabetica a través de biomarcadores de la marcha"
+        en: "Machine Learning for the classification for the diabetic neurophaty using gait biomarkers"
+      year: 2018
+      supervisor: Dr. Eddy Sánchez de la Cruz
+      now:
+      file: pubs/students/monrraga18machine.pdf
+      link: "Pronto/soon"
+
     - name: Miguel Salvador Soriano Garcia
       school: 
         name: Centro Universitario de los Lagos -- UDG
