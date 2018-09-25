@@ -1,13 +1,12 @@
+---
 title: "¿Qué es el aprendizaje automático?"
 date: 2014-06-23
 page: True
-type: teach
+type: info
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
-summary:
-   Discuses the general concepts of Machine Learning
-
+---
 
 El aprendizaje automático es un área de la computación que estudia la creación 
 de sistemas que toman decisiones basadas en la "experiencia". Por el momento, 

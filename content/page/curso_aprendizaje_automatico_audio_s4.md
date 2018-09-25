@@ -1,13 +1,12 @@
+---
 title: "Python para expertos"
 date: 2015-07-03
 page: True
-type: teach
+type: info
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
-summary:
-    This is a introductory course for programmers into python
-
+---
 
 Python es un lenguaje de programación procedural con una sintaxis muy limpia y 
 bonita. Además tiene una gran cantidad de recursos que lo han convertido en 

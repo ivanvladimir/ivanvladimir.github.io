@@ -1,14 +1,12 @@
+--.
 title: "Curso de Aprendizaje Automático: Música"
 date: 2015-06-22
 page: True
-type: teach
+type: info
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
-summary:
-   This is an introductory course for machine learning oriented to audio and 
-   music.
-
+---
 
 Este curso es una introducción al aprendizaje automático. En esta ocasión nos 
 enfocaremos al aprendizaje automático para la detección de géneros musicales.
@@ -29,7 +27,7 @@ Introducción al fenómeno del sonido y ondas
 
 Material:
 <ul>
-<li><a onclick="my.toPage('curso_aprendizaje_automatico_audio_s1')">Notas</a></li>
+<li><a href='{{< relref "curso_aprendizaje_automatico_audio_s1" >}}'>Notas</a></li>
 </ul>
 
 
@@ -41,7 +39,7 @@ Introducción al aprendizaje automático
 
 Material:
 <ul>
-<li><a onclick="my.toPage('curso_aprendizaje_automatico_audio_s2')">Notas</a></li>
+<li><a href='{{< relref "curso_aprendizaje_automatico_audio_s2" >}}'>Notas</a></li>
 </ul>
 
 Echando volados
@@ -52,7 +50,7 @@ una moneda sospechosa?
 
 Material:
 <ul>
-<li><a onclick="my.toPage('curso_aprendizaje_automatico_audio_s3')">Notas</a></li>
+<li><a href='{{< relref "curso_aprendizaje_automatico_audio_s3" >}}'>Notas</a></li>
 </ul>
 
 
@@ -64,7 +62,7 @@ programadores
 
 Material:
 <ul>
-<li><a onclick="my.toPage('curso_aprendizaje_automatico_audio_s4')">Notas</a></li>
+<li><a href='{{< relref "curso_aprendizaje_automatico_audio_s4" >}}'>Notas</a></li>
 </ul>
 
 
@@ -75,7 +73,7 @@ Explicamos como abrir archivos de audio
 
 Material:
 <ul>
-<li><a onclick="my.toPage('curso_aprendizaje_automatico_audio_s5')">Notas</a></li>
+<li><a href='{{< relref "curso_aprendizaje_automatico_audio_s5" >}}'>Notas</a></li>
 </ul>
 
 Representación de un archivo de audio
@@ -85,7 +83,7 @@ Explicamos la alternativa de MFCC para representar audio
 
 Material:
 <ul>
-<li><a onclick="my.toPage('curso_aprendizaje_automatico_audio_s6')">Notas</a></li>
+<li><a  href='{{< relref "curso_aprendizaje_automatico_audio_s6" >}}'>Notas</a></li>
 </ul>
 
 
@@ -96,7 +94,7 @@ Explicamos el proceso para crear modelos usando scikit-learn
 
 Material:
 <ul>
-<li><a onclick="my.toPage('curso_aprendizaje_automatico_audio_s7')">Notas</a></li>
+<li><a href='{{< relref "curso_aprendizaje_automatico_audio_s7" >}}'>Notas</a></li>
 </ul>
 
 

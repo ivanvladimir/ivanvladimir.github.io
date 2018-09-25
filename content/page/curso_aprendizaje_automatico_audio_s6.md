@@ -1,12 +1,12 @@
+---
 title: "Representación de un archivo de audio"
 date: 2015-07-10
 page: True
-type: teach
+type: info
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
-summary:
-    This is an introduction to numpy and MFCCn
+---
 
 <script type="text/x-mathjax-config">
   MathJax.Hub.Config({tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});

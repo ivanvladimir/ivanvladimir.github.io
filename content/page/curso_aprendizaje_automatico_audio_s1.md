@@ -1,13 +1,14 @@
+---
 title: "Ondas y sonidos"
 date: 2015-06-22
 page: True
-type: teach
+type: info
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
 summary:
    Discuses the general concepts of sound and waves
-
+---
 
 El sonido es un fenómeno natural que consiste de perturbaciones en la presión 
 del aire. Aunque no lo parezca vivimos de forma similar que una ballena azul 

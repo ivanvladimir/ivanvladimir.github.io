@@ -1,12 +1,12 @@
+---
 title: "Aprendizaje automático con scikit-learn"
 date: 2015-07-17
 page: True
-type: teach
+type: info
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
-summary:
-    This is an introduction to scikit-learn 
+---
 
 <script type="text/x-mathjax-config">
   MathJax.Hub.Config({tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});

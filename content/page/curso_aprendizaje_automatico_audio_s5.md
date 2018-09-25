@@ -1,13 +1,12 @@
+---
 title: "Archivos de audio"
 date: 2015-07-06
 page: True
-type: teach
+type: info
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
-summary:
-    This is an introduction to handling audio files in python
-
+---
 
 Como estableciemos el audio son variaciones de la presión en el aire, y el 
 trabajo de un archivo de audio es capturar estas variaciones. En las primeras 

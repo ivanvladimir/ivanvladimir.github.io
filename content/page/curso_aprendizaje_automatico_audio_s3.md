@@ -1,12 +1,12 @@
+---
 title: "Echando volados"
 date: 2014-06-26
 page: True
-type: teach
+type: info
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
-summary:
-   Presents an example of a machine learning problem
+---
 
 
 <script type="text/x-mathjax-config">
