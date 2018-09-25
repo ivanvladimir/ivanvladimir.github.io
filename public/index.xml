@@ -276,6 +276,71 @@ Sesiones  Introducción De lenguajes y palabras La máquina sin memoria Las máq
     </item>
     
     <item>
+      <title>Aprendizaje automático con scikit-learn</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s7/</link>
+      <pubDate>Fri, 17 Jul 2015 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s7/</guid>
+      <description>MathJax.Hub.Config({tex2jax: {inlineMath: [[&#39;$&#39;,&#39;$&#39;], [&#39;\\(&#39;,&#39;\\)&#39;]]}});   Scikit-learn es una librería que contiene varias implementaciones de algoritmos de aprendizaje automático. En particular nosotros nos vamos a enfocar en los denominados clasificadores: Maquinas de soporte vectorial (SVM, support vector machine) y Bosques aleatorios (RF, Random Forest).
+Instalacón de scikit-learn Si ya tienen instalado pip es muy fácil:
+#!bash pip install -U scikit-learn  Datos para audio El objetivo de clasificación es crear un modelo basado en la representación de un fenómeno de forma vectorial (es decir como un vector) y su clase correspondiente.</description>
+    </item>
+    
+    <item>
+      <title>Representación de un archivo de audio</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s6/</link>
+      <pubDate>Fri, 10 Jul 2015 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s6/</guid>
+      <description>MathJax.Hub.Config({tex2jax: {inlineMath: [[&#39;$&#39;,&#39;$&#39;], [&#39;\\(&#39;,&#39;\\)&#39;]]}});   ¿Cuando escuchamos un audio, qué es lo que hace que suene de cierta forma familar?
+Para hacer un sistema que identifique el género de música de una canción tenemos que solucionar el problema de como comparar dos sonidos entre si. Sin embargo, hemo visto que el audio en la señal de amplitud es muy varible y que realmente lo que se codifica ahí es el volumen de ésta.</description>
+    </item>
+    
+    <item>
+      <title>Archivos de audio</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s5/</link>
+      <pubDate>Mon, 06 Jul 2015 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s5/</guid>
+      <description>Como estableciemos el audio son variaciones de la presión en el aire, y el trabajo de un archivo de audio es capturar estas variaciones. En las primeras versiones de archivos para audio, y que todavía son muy comunes, la información del archivo es exactamente eso, una secuencia de números que capturan la forma de la onda. Sin embargo existen muchas configuraciones que hacen posible que una señal de audio se guarde en archivo.</description>
+    </item>
+    
+    <item>
+      <title>Python para expertos</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s4/</link>
+      <pubDate>Fri, 03 Jul 2015 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s4/</guid>
+      <description>Python es un lenguaje de programación procedural con una sintaxis muy limpia y bonita. Además tiene una gran cantidad de recursos que lo han convertido en uno de los lenguajes de programación predilecto entre programadores. A continuación presentaremos algunas de sus características esenciales.
+Tipos Python cuenta con los tipos básicos comunes en otros lenguajes: boleanos, enteros, flotantes y cadenas:
+True False 1 2 1.3 0.34 &amp;quot;hola&amp;quot; &amp;quot;mundo&amp;quot;  En Python las variables no son tipificadas, son más bien contenedores y uno puede re-asignarle cualquier tipo de valor en ellas:</description>
+    </item>
+    
+    <item>
+      <title>Curso de Aprendizaje Automático: Música</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio/</link>
+      <pubDate>Mon, 22 Jun 2015 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio/</guid>
+      <description>Este curso es una introducción al aprendizaje automático. En esta ocasión nos enfocaremos al aprendizaje automático para la detección de géneros musicales.
+Se busca presentar conceptos generales de aprendizaje automático, la metodología, diferentes técnicas, etc. En particular en el curso utilizamos el lenguaje de programación Python.
+
+Ondas y sonidos Introducción al fenómeno del sonido y ondas
+Material:  Notas 
+¿Qué es el aprendizaje automático? Introducción al aprendizaje automático</description>
+    </item>
+    
+    <item>
+      <title>Ondas y sonidos</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s1/</link>
+      <pubDate>Mon, 22 Jun 2015 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s1/</guid>
+      <description>El sonido es un fenómeno natural que consiste de perturbaciones en la presión del aire. Aunque no lo parezca vivimos de forma similar que una ballena azul que vive en un océano de agua, nosotros en un océano de aire. Éste océano de aire lo conocemos como la atmósfera y tiene funciones muy especiales para nuestro ecosistema como:
+ Absorber la luz ultravioleta Controla cambios de temperatura entre día y noche Y está compuesto de químicos que sustentan la vida  Pero además tiene la propiedad que es el medio por el cual se trasmite el sonido.</description>
+    </item>
+    
+    <item>
       <title>git-flow para contribuir features</title>
       <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/git-flow/</link>
       <pubDate>Tue, 27 Jan 2015 00:00:00 +0000</pubDate>
@@ -418,6 +483,27 @@ Git es una herramienta que nos ayuda a tener un registro de las diferentes versi
     </item>
     
     <item>
+      <title>Echando volados</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s3/</link>
+      <pubDate>Thu, 26 Jun 2014 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s3/</guid>
+      <description>MathJax.Hub.Config({tex2jax: {inlineMath: [[&#39;$&#39;,&#39;$&#39;], [&#39;\\(&#39;,&#39;\\)&#39;]]}});   Supongamos el siguiente escenario: un personaje misterioso, pero sospechoso, se encuentra echando volados, siempre apuesta sol y parece muy afortunado con su decisión. En los diez volados que hemos visto esto fue lo que le salió:
+ Sol, sol, sol, águila, sol, sol, águila, águila, sol, sol  Con estos resultados, lleva ganado siete de diez volados.
+¿Si quisiéramos imitar la decisión qué el toma con que qué evidencia cuentas?</description>
+    </item>
+    
+    <item>
+      <title>¿Qué es el aprendizaje automático?</title>
+      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s2/</link>
+      <pubDate>Mon, 23 Jun 2014 00:00:00 +0000</pubDate>
+      
+      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s2/</guid>
+      <description>El aprendizaje automático es un área de la computación que estudia la creación de sistemas que toman decisiones basadas en la &amp;ldquo;experiencia&amp;rdquo;. Por el momento, estos sistemas no experimentan el mundo como nosotros, y más bien los sometemos a una cantidad gigantesca de información para que aprendan la estructura básica de un problema específico. Algunos ejemplos de problemas que hoy se basan en soluciones con aprendizaje automático son:
+ Clasificar nuestro correo en spam y no spam En una fotografía o un video identificar rostros [Clasificación de géneros musicales]()  Conceptos básicos Hay varios elementos que considerar en un sistema de aprendizaje automático.</description>
+    </item>
+    
+    <item>
       <title>Instalando Python</title>
       <link>https://turing.iimas.unam.mx/~ivanvladimir/posts/como_instalar_python/</link>
       <pubDate>Fri, 20 Jun 2014 00:00:00 +0000</pubDate>
@@ -498,88 +584,6 @@ print &amp;quot;hello world&amp;quot;  This is an simple example.</description>
       <description>title: &amp;ldquo;Curso de Aprendizaje Automático&amp;rdquo; date: 2014-06-16 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: This is an introductory course for machine learning oriented to computer vision for robots
 Este curso es una introducción al aprendizaje automático. En esta ocasión nos enfocaremos al aprendizaje automático para la visión de robots.
 Se busca presentar conceptos generales de aprendizaje automático, la metodología, diferentes técnicas, etc. En particular en el curso utilizamos el lenguaje de programación Python.</description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio/</guid>
-      <description>title: &amp;ldquo;Curso de Aprendizaje Automático: Música&amp;rdquo; date: 2015-06-22 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: This is an introductory course for machine learning oriented to audio and music.
-Este curso es una introducción al aprendizaje automático. En esta ocasión nos enfocaremos al aprendizaje automático para la detección de géneros musicales.
-Se busca presentar conceptos generales de aprendizaje automático, la metodología, diferentes técnicas, etc.</description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s1/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s1/</guid>
-      <description>title: &amp;ldquo;Ondas y sonidos&amp;rdquo; date: 2015-06-22 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: Discuses the general concepts of sound and waves
-El sonido es un fenómeno natural que consiste de perturbaciones en la presión del aire. Aunque no lo parezca vivimos de forma similar que una ballena azul que vive en un océano de agua, nosotros en un océano de aire. Éste océano de aire lo conocemos como la atmósfera y tiene funciones muy especiales para nuestro ecosistema como:</description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s2/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s2/</guid>
-      <description>title: &amp;ldquo;¿Qué es el aprendizaje automático?&amp;rdquo; date: 2014-06-23 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: Discuses the general concepts of Machine Learning
-El aprendizaje automático es un área de la computación que estudia la creación de sistemas que toman decisiones basadas en la &amp;ldquo;experiencia&amp;rdquo;. Por el momento, estos sistemas no experimentan el mundo como nosotros, y más bien los sometemos a una cantidad gigantesca de información para que aprendan la estructura básica de un problema específico.</description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s3/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s3/</guid>
-      <description>title: &amp;ldquo;Echando volados&amp;rdquo; date: 2014-06-26 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: Presents an example of a machine learning problem
-MathJax.Hub.Config({tex2jax: {inlineMath: [[&#39;$&#39;,&#39;$&#39;], [&#39;\\(&#39;,&#39;\\)&#39;]]}});   Supongamos el siguiente escenario: un personaje misterioso, pero sospechoso, se encuentra echando volados, siempre apuesta sol y parece muy afortunado con su decisión. En los diez volados que hemos visto esto fue lo que le salió:</description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s4/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s4/</guid>
-      <description>title: &amp;ldquo;Python para expertos&amp;rdquo; date: 2015-07-03 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: This is a introductory course for programmers into python
-Python es un lenguaje de programación procedural con una sintaxis muy limpia y bonita. Además tiene una gran cantidad de recursos que lo han convertido en uno de los lenguajes de programación predilecto entre programadores. A continuación presentaremos algunas de sus características esenciales.</description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s5/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s5/</guid>
-      <description>title: &amp;ldquo;Archivos de audio&amp;rdquo; date: 2015-07-06 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: This is an introduction to handling audio files in python
-Como estableciemos el audio son variaciones de la presión en el aire, y el trabajo de un archivo de audio es capturar estas variaciones. En las primeras versiones de archivos para audio, y que todavía son muy comunes, la información del archivo es exactamente eso, una secuencia de números que capturan la forma de la onda.</description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s6/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s6/</guid>
-      <description>title: &amp;ldquo;Representación de un archivo de audio&amp;rdquo; date: 2015-07-10 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: This is an introduction to numpy and MFCCn
-MathJax.Hub.Config({tex2jax: {inlineMath: [[&#39;$&#39;,&#39;$&#39;], [&#39;\\(&#39;,&#39;\\)&#39;]]}});   ¿Cuando escuchamos un audio, qué es lo que hace que suene de cierta forma familar?
-Para hacer un sistema que identifique el género de música de una canción tenemos que solucionar el problema de como comparar dos sonidos entre si.</description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s7/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_audio_s7/</guid>
-      <description>title: &amp;ldquo;Aprendizaje automático con scikit-learn&amp;rdquo; date: 2015-07-17 page: True type: teach author: Ivan Vladimir Meza Ruiz language: es license: ccbysa summary: This is an introduction to scikit-learn
-MathJax.Hub.Config({tex2jax: {inlineMath: [[&#39;$&#39;,&#39;$&#39;], [&#39;\\(&#39;,&#39;\\)&#39;]]}});   Scikit-learn es una librería que contiene varias implementaciones de algoritmos de aprendizaje automático. En particular nosotros nos vamos a enfocar en los denominados clasificadores: Maquinas de soporte vectorial (SVM, support vector machine) y Bosques aleatorios (RF, Random Forest).</description>
     </item>
     
     <item>

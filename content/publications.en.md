@@ -11,6 +11,7 @@ type= "publications"
   href="/publications_year/" 
   [extra_options.scholar]
   href="https://scholar.google.com.mx/citations?hl=en&user=r4oJo3kAAAAJ&view_op=list_works"
+  external=true
   [extra_options.scholar.args]
   target="_blank" 
   [extra_options.theses]

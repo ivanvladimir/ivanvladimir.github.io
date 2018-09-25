@@ -5,6 +5,6 @@
 {{end}}
 {{if (eq .type "online")}}
 <li>
-	{{ (index .context.role .lang) }} {{i18n "of" }} <em><a href="{{if .context.link}}{{.baseurl}}page/{{.context.link | lower}}{{else}}{{.context.link_external}}{{end}}">{{(index .context.class .lang)}}</a></em>, {{.context.year}}.
+	{{ (index .context.role .lang) }} {{i18n "of" }} <em><a href="{{if .context.link}}{{.baseurl}}/page/{{.context.link | lower}}{{else}}{{.context.link_external}}{{end}}">{{(index .context.class .lang)}}</a></em>, {{.context.year}}.
 </li>
 {{end}}

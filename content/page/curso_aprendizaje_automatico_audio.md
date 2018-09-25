@@ -1,4 +1,4 @@
---.
+---
 title: "Curso de Aprendizaje Automático: Música"
 date: 2015-06-22
 page: True
