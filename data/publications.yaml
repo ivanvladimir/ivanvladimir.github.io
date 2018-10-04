@@ -1360,6 +1360,22 @@
             pages: "41-45"
 
     - abstract:
+        -   bibtex_label: mager
+            title: "The Wixarika-Spanish Parallel Corpus"
+            book:
+                title: ""
+                link: "https://opencor.gitlab.io/accepted-opencor-2018/"
+            authors:
+                - Manuel Mager
+                - Dionico Carrillo
+                - Ivan Meza
+            year: 2018
+            pages: "2"
+            links: !!omap
+                - link: "https://www.dropbox.com/s/356o1wtegmtgiss/mager18wixarika.pdf?dl=0"
+            file: "pubs/2018/mager18wixarika.pdf"
+
+
         -   bibtex_label: mager18hacia
             title: "Hacia la Traducción Automática de las Lenguas Indígenas de México"
             book:
