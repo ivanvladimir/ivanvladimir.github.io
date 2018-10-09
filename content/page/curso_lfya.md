@@ -101,6 +101,10 @@ Revisiones
 
 ## Revisión 2
 
+* [Batería de ejercicios](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/2019i_revision_dos.html#/)
+  [Rúbrica de evaluación](https://docs.google.com/document/d/15h02Zh9nyapGsxIINfKS-RisN_vzoBs1EUDzPCCwB4U/edit?usp=sharing)
+
+
 ## Revisión 3
 
 
