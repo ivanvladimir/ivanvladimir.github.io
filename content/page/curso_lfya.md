@@ -96,13 +96,13 @@ Revisiones
 ## Revisión 1
 
 * [Batería de ejercicios](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/2019i_revision_uno.html#/)
-  [Rúbrica de evaluación](https://docs.google.com/document/d/1bf3VJssSfRKtM_8Rz-GoHX51uhDssUGTPmU0h-5MwBE/edit?usp=sharing)
+* [Rúbrica de evaluación](https://docs.google.com/document/d/1bf3VJssSfRKtM_8Rz-GoHX51uhDssUGTPmU0h-5MwBE/edit?usp=sharing)
 
 
 ## Revisión 2
 
 * [Batería de ejercicios](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/2019i_revision_dos.html#/)
-  [Rúbrica de evaluación](https://docs.google.com/document/d/15h02Zh9nyapGsxIINfKS-RisN_vzoBs1EUDzPCCwB4U/edit?usp=sharing)
+* [Rúbrica de evaluación](https://docs.google.com/document/d/15h02Zh9nyapGsxIINfKS-RisN_vzoBs1EUDzPCCwB4U/edit?usp=sharing)
 
 
 ## Revisión 3
