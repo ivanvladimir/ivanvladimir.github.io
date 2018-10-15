@@ -1360,10 +1360,10 @@
             pages: "41-45"
 
     - abstract:
-        -   bibtex_label: mager
+        -   bibtex_label: mager18wixarika
             title: "The Wixarika-Spanish Parallel Corpus"
             book:
-                title: ""
+                title: "Latin American and Iberian Languages Open Corpora Forum 2018"
                 link: "https://opencor.gitlab.io/accepted-opencor-2018/"
             authors:
                 - Manuel Mager
@@ -1374,6 +1374,23 @@
             links: !!omap
                 - link: "https://www.dropbox.com/s/356o1wtegmtgiss/mager18wixarika.pdf?dl=0"
             file: "pubs/2018/mager18wixarika.pdf"
+
+        -   bibtex_label: meza18traduccion
+            title: "Traducción automática de las lenguas indígenas de México basada en aprendizaje profundo"
+            book:
+                title: "Primer Coloquio del Centro Virtual de Computación, UNAM"
+                link: "https://cvicom.unam.mx/coloquio2018/"
+            authors:
+                - Ivan Meza
+                - Manuel Mager
+                - Jorge Flores
+                - Nadi Tomeh
+                - Juan Amador
+            year: 2018
+            pages: "108-110"
+            links: !!omap
+                - proceedings: "https://www.iimas.unam.mx/Informe/CVICOM/offline/download.pdf"
+            file: "pubs/2018/meza18traduccion.pdf"
 
 
         -   bibtex_label: mager18hacia
