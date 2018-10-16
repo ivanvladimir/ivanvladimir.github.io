@@ -1,14 +1,12 @@
+---
 title: "Procesamiento de Lenguaje Natural"
 date: 2016-07-04
 page: True
-type: teach
+type: info
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
-summary:
-     Basic PLN with python and NLTK
-   
-
+---
 
 El [Procesamiento del Lenguaje 
 Natural](https://es.wikipedia.org/wiki/Procesamiento_de_lenguajes_naturales) 
