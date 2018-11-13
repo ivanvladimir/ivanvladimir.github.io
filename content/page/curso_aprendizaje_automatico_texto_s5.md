@@ -1,13 +1,12 @@
+---
 title: "Clasificación de textos"
 date: 2016-07-16
 page: True
-type: teach
+type: info
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
-summary:
-     Some simple classification of texts using sklearn
-   
+---
 
 
 Una tarea común del [Procesamiento del Lenguaje 

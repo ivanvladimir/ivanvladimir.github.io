@@ -1,3 +1,4 @@
+---
 title: "La API de twitter"
 date: 2016-07-19
 page: True
@@ -5,9 +6,9 @@ type: teach
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
-library: ["//platform.twitter.com/widgets.js"]
-summary:
-     Twitter API from python
+---
+
+<script id="twitter-wjs" type="text/javascript" async defer src="//platform.twitter.com/widgets.js"></script>
 
 Una fuente invaluable de lenguaje _in the wild_ es 
 [Twitter](https://twitter.com/), una red social de  microbloging donde los 

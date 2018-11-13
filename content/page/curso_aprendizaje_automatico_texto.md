@@ -1,3 +1,4 @@
+---
 title: "Curso de Aprendizaje Automático: Texto (PLN)"
 date: 2016-07-18
 page: True
@@ -5,9 +6,7 @@ type: teach
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
-summary:
-   This is an introductory course for machine learning oriented to text classification.
-
+---
 
 Este curso es una introducción al aprendizaje automático. En esta ocasión nos 
 enfocaremos al aprendizaje automático para la clasificación de textos.
@@ -27,7 +26,7 @@ Introducción al aprendizaje automático
 
 Material:
 <ul>
-<li><a onclick="my.toPage('curso_aprendizaje_automatico_audio_s2')">Notas</a></li>
+<li><a href='{{< relref "curso_aprendizaje_automatico_audio_s2" >}}'>Notas</a></li>
 </ul>
 
 Echando volados
@@ -38,7 +37,7 @@ una moneda sospechosa?
 
 Material:
 <ul>
-<li><a onclick="my.toPage('curso_aprendizaje_automatico_audio_s3')">Notas</a></li>
+<li><a href='{{< relref "curso_aprendizaje_automatico_audio_s3" >}}'>Notas</a></li>
 </ul>
 
 
@@ -50,7 +49,7 @@ programadores
 
 Material:
 <ul>
-<li><a onclick="my.toPage('curso_aprendizaje_automatico_audio_s4')">Notas</a></li>
+<li><a href='{{< relref "curso_aprendizaje_automatico_audio_s4" >}}'>Notas</a></li>
 </ul>
 
 
@@ -61,7 +60,7 @@ Explicamos aspectos básicos del Procesamiento del Lenguaje Natural
 
 Material:
 <ul>
-<li><a onclick="my.toPage('curso_aprendizaje_automatico_texto_s4')">Notas</a></li>
+<li><a href='{{< relref "curso_aprendizaje_automatico_texto_s4" >}}'>Notas</a></li>
 </ul>
 
 Clasificación de textos
@@ -71,7 +70,7 @@ Explicamos como realizar clasificación de textos basada en aprendizaje automát
 
 Material:
 <ul>
-<li><a onclick="my.toPage('curso_aprendizaje_automatico_texto_s5')">Notas</a></li>
+<li><a href='{{< relref "curso_aprendizaje_automatico_texto_s5" >}}'>Notas</a></li>
 </ul>
 
 
@@ -82,7 +81,7 @@ Explicamos la API de Twitter y como minar datos con ella
 
 Material:
 <ul>
-<li><a onclick="my.toPage('curso_aprendizaje_automatico_texto_s5')">Notas</a></li>
+<li><a href='{{< relref "curso_aprendizaje_automatico_texto_s6" >}}'>Notas</a></li>
 </ul>
 
 
