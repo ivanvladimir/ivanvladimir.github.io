@@ -1,6 +1,34 @@
 ---
 !!omap
     - journal_jcr:
+        -   bibtex_label: rascon18acoustic
+            title: "Acoustic interactions for robot audition: A corpus of real auditory scenes"
+            book:
+                title: "The Journal of the Acoustical Society of America (EL399)"
+                link: "https://asa.scitation.org/toc/jas/"
+            authors:
+                - Caleb Rascon
+                - Ivan Meza
+                - Aldo Millan
+                - Ivette Velez
+                - Gibran Fuentes
+                - Dennis Mendoza
+                - Oscar Ruiz
+            pages: "144"
+            links: !!omap
+                - link: "https://asa.scitation.org/doi/10.1121/1.5078769"
+                - pdf: "https://asa.scitation.org/doi/pdf/10.1121/1.5078769?class=pdf"
+            copy: "pubs/2018/rascon18acoustic.pdf"
+            file: "pubs/2018/rascon18acoustic.pdf"
+            year: 2018
+            vol: "144, num 5"
+            info:
+                ISSN:
+                    print: "0001-4966"
+                    online: "1520-8524"
+                    linking: "001-4966"
+                DOI: "https://doi.org/10.1121/1.5078769"
+
         -   bibtex_label: mager18probabilistic
             title: "Probabilistic Finite-State morphological segmenter for Wixarika (huichol) language"
             book:
@@ -22,6 +50,8 @@
                     print: "1064-1246"
                     online: "1875-8967"
                 DOI: "10.3233/JIFS-169492"
+
+
 
 
         -   bibtex_label: garcia18robotexperience
