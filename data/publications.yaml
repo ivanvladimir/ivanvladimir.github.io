@@ -1390,6 +1390,23 @@
             pages: "41-45"
 
     - abstract:
+        -   bibtex_label: villareal18conteo
+            title: "FlaminGo! Conteo automatizado de aves a partir de imágenes obtenidas de drones: consideraciones y evaluación"
+            book:
+                title: "XVI Congreso para el estudio y conservación de las aves en México"
+                link: ""
+            authors:
+                - Esaú  Villarreal
+                - Patricia Bastida
+                - Nidiyare Hevia
+                - Ivan Meza
+            year: 2018
+            pages: "46"
+            links: !!omap
+                - link: ""
+            file: "pubs/2018/esau18conteo.pdf"
+
+
         -   bibtex_label: mager18wixarika
             title: "The Wixarika-Spanish Parallel Corpus"
             book:
