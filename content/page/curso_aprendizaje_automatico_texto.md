@@ -2,10 +2,9 @@
 title: "Curso de Aprendizaje Automático: Texto (PLN)"
 date: 2016-07-18
 page: True
-type: teach
+type: info
 author: Ivan Vladimir Meza Ruiz
 language: es
-license: ccbysa
 ---
 
 Este curso es una introducción al aprendizaje automático. En esta ocasión nos 
