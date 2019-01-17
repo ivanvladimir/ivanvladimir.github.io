@@ -1,6 +1,31 @@
 ---
 !!omap
     - journal_jcr:
+        -   bibtex_label: reyes19robotics
+            title: "Robotics facial expression of anger in collaborative human–robot interaction"
+            book:
+                title: "International Journal of Advanced Robotic Systems"
+                link: "https://journals.sagepub.com/home/arx"
+            authors:
+                - Mauricio Reyes
+                - Ivan Meza
+                - Luis Pineda
+            pages: "13"
+            links: !!omap
+                - link: "https://journals.sagepub.com/doi/10.1177/1729881418817972"
+                - pdf: "https://journals.sagepub.com/doi/pdf/10.1177/1729881418817972"
+            copy: "pubs/2018/reyes19robotics.pdf"
+            file: "pubs/2018/reyes19robotics.pdf"
+            year: 2019
+            vol: "January-February 2019"
+            info:
+                ISSN:
+                    print: "1729-8814"
+                    online: "1729-8814"
+                    linking: "001-4966"
+                DOI: "https://doi.org/10.1177/1729881418817972"
+
+
         -   bibtex_label: rascon18acoustic
             title: "Acoustic interactions for robot audition: A corpus of real auditory scenes"
             book:
