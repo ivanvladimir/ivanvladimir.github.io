@@ -13,8 +13,8 @@ momento está página está en constante actualización.
 # Información general
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
-* [El calendario de la clases](https://docs.google.com/document/d/1mBjrRMmcLap2Qb1VLPOsqZZWDX8V_-ZjjRuvOlFIn5o/edit?usp=sharing)
-* [Presentación del curso](https://docs.google.com/presentation/d/1T5puSxwXg3g4qKR2PfasBlHOsNI1cCf8oiZBdvcZ2D8/edit?usp=sharing)
+* [El calendario de la clases](https://docs.google.com/document/d/17jrz9Xf_vOqjHrQOxAKnMNDVerdS63RIukchlqclM9I/edit?usp=sharing)
+* [Presentación del curso](https://docs.google.com/presentation/d/10GL5_lhkwiHAasKPGpDA52wi9LvC5e_ZxeznfwJ-0Is/edit?usp=sharing)
 * [Bibliografía](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
 
 
@@ -26,29 +26,30 @@ Sesiones
 ========
 
 1. [Introducción](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/01_1_intro.html)
-2. [De lenguajes y
+2. [Repaso conjuntos]()
+3. [De lenguajes y
 palabras](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/02_1_lenguajes.html)
-3. [La máquina sin
+4. [La máquina sin
 memoria](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/03_1_fsm.html)
-4. [Las máquinas que están en varios
+5. [Las máquinas que están en varios
 lugares](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/04_1_nfae.html)
-5. [Abro paréntesis, abro paréntesis, cierro paréntesis,
+6. [Abro paréntesis, abro paréntesis, cierro paréntesis,
 ...](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/05_1_glc.html)
-6. [Gramáticas libres de contexto en su
+7. [Gramáticas libres de contexto en su
 habitat](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/06_1_glc_habitat.html)
-7. [Depende del
+8. [Depende del
 contexto](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/07_1_ldc.html)
-8. [Revisando la jerarquía de
+9. [Revisando la jerarquía de
 Chomsky](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/08_1_chomsky.html)
-9.  [Máquinas de Turing o máquinas con
+10.  [Máquinas de Turing o máquinas con
 cola](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/09_1_mt.html)
-10. [Máquinas que comen
+11. [Máquinas que comen
 máquinas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/10_1_mt_mt.html)
-11. [La pregunta para la que no me puedo
+12. [La pregunta para la que no me puedo
 decidir](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/11_1_problems.html)
-12.  [Problemas, problemas,
+13.  [Problemas, problemas,
 problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/12_1_np_p.html)
-13.  [Extra:
+14.  [Extra:
 Recapitulación](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/13_1_recapit.html)
 
 
@@ -61,21 +62,22 @@ Sesiones prácticas
 
 1. [Problemas con
 conjuntos](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/02_2_problems_sets.html)
-2. [Problemas con autómatas
+2. [Problemas con conjuntos](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/03_2_fsm_examples.html)
+3. [Problemas con autómatas
 finitos](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/03_2_fsm_examples.html)
-3. [AFND, AFND-$\epsilon$ y
+4. [AFND, AFND-$\epsilon$ y
 ER](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/04_2_nfae_examples.html)
-4. [Gramáticas libres de
+5. [Gramáticas libres de
 contexto](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/05_2_glc_examples.html)
-5. [Autómata de
+6. [Autómata de
 pila](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/06_2_ap_examples.html)
-6.  [Automatas de pila y sus
+7.  [Automatas de pila y sus
 límites](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/07_2_ldc_examples.html)
-7. [Autómatas lineales con
+8. [Autómatas lineales con
 frontera](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/08_2_alf_examples.html)
-8. [Máquinas de
+9. [Máquinas de
 Turing](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/09_2_mt_examples.html)
-8. [Máquinas de Turing
+10. [Máquinas de Turing
 Calculadora](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/10_2_mt_calculator.html)
 [Actividad](https://docs.google.com/document/d/1me6MlM9caQ2_RGlBeB1zCYPWLQQf7j_E2apqMy13y1w/pub)
 11. [¿Qué tan grande es mi
@@ -95,20 +97,10 @@ Revisiones
 
 ## Revisión 1
 
-* [Batería de ejercicios](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/2019i_revision_uno.html#/)
-* [Rúbrica de evaluación](https://docs.google.com/document/d/1bf3VJssSfRKtM_8Rz-GoHX51uhDssUGTPmU0h-5MwBE/edit?usp=sharing)
-
 
 ## Revisión 2
 
-* [Batería de ejercicios](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/2019i_revision_dos.html#/)
-* [Rúbrica de evaluación](https://docs.google.com/document/d/15h02Zh9nyapGsxIINfKS-RisN_vzoBs1EUDzPCCwB4U/edit?usp=sharing)
-
-
 ## Revisión 3
-
-* [Batería de ejercicios](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/2019i_revision_tres.html#/)
-* [Rúbrica de evaluación](https://docs.google.com/document/d/1YtFF5lcuUG7ifqgjTHz4_PY9iujt3skNZuFGg-VCZOo/edit?usp=sharing)
 
 
 Bibliografía
@@ -182,6 +174,7 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 Cursos anteriores
 =================
 
+* <a href='{{< relref "curso_lfya_2019I" >}}'>2018-II</a>
 * <a href='{{< relref "curso_lfya_2018II" >}}'>2018-II</a>
 * <a href='{{< relref "curso_lfya_2018I" >}}'>2018-I</a>
 * <a href='{{< relref "curso_lfya_2017II" >}}'>2017-II</a>
