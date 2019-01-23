@@ -17,6 +17,10 @@ momento está página está en constante actualización.
 * [Presentación del curso](https://docs.google.com/presentation/d/10GL5_lhkwiHAasKPGpDA52wi9LvC5e_ZxeznfwJ-0Is/edit?usp=sharing)
 * [Bibliografía](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
 
+## Ayudante de clase
+
+* Mateo Torres
+
 
 * * *
 
@@ -26,7 +30,7 @@ Sesiones
 ========
 
 1. [Introducción](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/01_1_intro.html)
-2. [Repaso conjuntos]()
+2. Repaso conjuntos
 3. [De lenguajes y
 palabras](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/02_1_lenguajes.html)
 4. [La máquina sin
@@ -62,7 +66,7 @@ Sesiones prácticas
 
 1. [Problemas con
 conjuntos](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/02_2_problems_sets.html)
-2. [Problemas con conjuntos](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/03_2_fsm_examples.html)
+2. Problemas con conjuntos
 3. [Problemas con autómatas
 finitos](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/03_2_fsm_examples.html)
 4. [AFND, AFND-$\epsilon$ y
@@ -96,7 +100,6 @@ Revisiones
 <a id="biblio"></a>
 
 ## Revisión 1
-
 
 ## Revisión 2
 
@@ -174,11 +177,10 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 Cursos anteriores
 =================
 
-* <a href='{{< relref "curso_lfya_2019I" >}}'>2018-II</a>
+* <a href='{{< relref "curso_lfya_2019I" >}}'>2019-I</a>
 * <a href='{{< relref "curso_lfya_2018II" >}}'>2018-II</a>
 * <a href='{{< relref "curso_lfya_2018I" >}}'>2018-I</a>
 * <a href='{{< relref "curso_lfya_2017II" >}}'>2017-II</a>
 * <a href='{{< relref "curso_lfya_2016II" >}}'>2016-II</a>
 * <a href='{{< relref "curso_lfya_2016I" >}}'>2016-I</a>
-
 
