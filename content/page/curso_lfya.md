@@ -29,8 +29,8 @@ momento está página está en constante actualización.
 Sesiones
 ========
 
-1. [Introducción](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/01_1_intro.html)
-2. Repaso conjuntos
+1. [Introducción](https://docs.google.com/presentation/d/1YRmLJBYDbYMhOYeI-kskZnkneFsQeCu_VysOrQOp_yc/edit?usp=sharing)
+2. [Breve introducción a la teoría de conjuntos](https://drive.google.com/file/d/1h8p0yPRFOdNv0355aD4-zyvoO3BTaCxp/view)
 3. [De lenguajes y
 palabras](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/02_1_lenguajes.html)
 4. [La máquina sin
