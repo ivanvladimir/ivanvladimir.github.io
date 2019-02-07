@@ -64,9 +64,9 @@ Recapitulación](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/13_1_reca
 Sesiones prácticas
 ==================
 
-1. [Problemas con
-conjuntos](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/02_2_problems_sets.html)
-2. Problemas con conjuntos
+1. [Problemas con conjuntos](https://drive.google.com/file/d/1HrMgcp4jqow1thPTIPgXC8IidnnPggcB/view)
+2. [Problemas con
+lenguajes](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/02_2_problems_sets.html)
 3. [Problemas con autómatas
 finitos](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/03_2_fsm_examples.html)
 4. [AFND, AFND-$\epsilon$ y
