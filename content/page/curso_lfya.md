@@ -32,7 +32,7 @@ Sesiones
 1. [Introducción](https://docs.google.com/presentation/d/1YRmLJBYDbYMhOYeI-kskZnkneFsQeCu_VysOrQOp_yc/edit?usp=sharing)
 2. [Breve introducción a la teoría de conjuntos](https://drive.google.com/file/d/1h8p0yPRFOdNv0355aD4-zyvoO3BTaCxp/view)
 3. [De lenguajes y
-palabras](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/02_1_lenguajes.html)
+palabras](https://docs.google.com/presentation/d/1vAbw3hsth-_KpnJ9s0C6OgUUbTpV7f8AWTLjhic0m0I/edit?usp=sharing)
 4. [La máquina sin
 memoria](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/03_1_fsm.html)
 5. [Las máquinas que están en varios
