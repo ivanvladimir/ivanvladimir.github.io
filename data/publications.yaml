@@ -1419,7 +1419,7 @@
             title: "FlaminGo! Conteo automatizado de aves a partir de imágenes obtenidas de drones: consideraciones y evaluación"
             book:
                 title: "XVI Congreso para el estudio y conservación de las aves en México"
-                link: ""
+                link: "https://drive.google.com/file/d/1J24l4QhVhHFSzp42Z0t-YwOI2vOid3pM/view"
             authors:
                 - Esaú  Villarreal
                 - Patricia Bastida
@@ -1428,7 +1428,7 @@
             year: 2018
             pages: "46"
             links: !!omap
-                - link: ""
+                - link: "https://drive.google.com/file/d/1J24l4QhVhHFSzp42Z0t-YwOI2vOid3pM/view"
             file: "pubs/2018/esau18conteo.pdf"
 
 
