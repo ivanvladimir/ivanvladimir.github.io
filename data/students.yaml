@@ -1,4 +1,19 @@
 theses:
+    - name: Frine Anaid Solano Hernandez
+      school: 
+        name: Facultad de Ingeniría -- UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      degree:
+        en: BsC Computer Engineer
+        es: Ingeniero en Computación
+      topic: 
+        es: "Identificación de géneros musicales"
+        en: "Identification of music genres"
+      year: 2019
+      file: pubs/students/solano19.pdf
+      link: "https://www.dropbox.com/s/vx3hberlogz992y/solano19.pdf?dl=0"
+      now: "[ITAM]()"
+
     - name: Fabiola Monrraga Bernardino
       school: 
         name: Instituto Tecnológico Superior de Misantla
@@ -11,9 +26,9 @@ theses:
         en: "Machine Learning for the classification for the diabetic neurophaty using gait biomarkers"
       year: 2018
       supervisor: Dr. Eddy Sánchez de la Cruz
-      now:
       file: pubs/students/monrraga18machine.pdf
-      link: "Pronto/soon"
+      link: "https://www.dropbox.com/s/sxxkslloh147n84/monrraga18machine.pdf?dl=0"
+      now:
 
     - name: Miguel Salvador Soriano Garcia
       school: 
