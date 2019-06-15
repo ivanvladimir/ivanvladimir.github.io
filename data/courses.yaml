@@ -1,11 +1,43 @@
 - type: normal
   role:
     es: Maestro
-    en: Lecturer 
-  class: 
+    en: Lecturer
+  class:
     en: Formal Languages and Automata
     es: Lenguajes formales y autómatas
-  school: 
+  school:
+    name:
+        en: "Engineering School, UNAM"
+        es: "Facultad de ingeniría, UNAM"
+    link:
+        "http://www.ingenieria.unam.mx/"
+  link: "curso_lfya_2019II"
+  year: "2019II"
+
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer
+  class:
+    en: Formal Languages and Automata
+    es: Lenguajes formales y autómatas
+  school:
+    name:
+        en: "Engineering School, UNAM"
+        es: "Facultad de ingeniría, UNAM"
+    link:
+        "http://www.ingenieria.unam.mx/"
+  link: "curso_lfya_2019I"
+  year: "2019I"
+
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer
+  class:
+    en: Formal Languages and Automata
+    es: Lenguajes formales y autómatas
+  school:
     name:
         en: "Engineering School, UNAM"
         es: "Facultad de ingeniría, UNAM"
@@ -17,11 +49,11 @@
 - type: normal
   role:
     es: Maestro
-    en: Lecturer 
-  class: 
+    en: Lecturer
+  class:
     es: Reconocimiento de Patrones y Aprendizaje Automático
     en: Pattern Recognition and Machine Learning
-  school: 
+  school:
     name:
         en: "Science School, UNAM"
         es: "Facultad de ciencias, UNAM"
@@ -33,11 +65,11 @@
 - type: normal
   role:
     es: Maestro
-    en: Lecturer 
-  class: 
+    en: Lecturer
+  class:
     en: Formal Languages and Automata
     es: Lenguajes formales y autómatas
-  school: 
+  school:
     name:
         en: "Engineering School, UNAM"
         es: "Facultad de ingeniería, UNAM"
@@ -49,11 +81,11 @@
 - type: normal
   role:
     es: Maestro
-    en: Lecturer 
-  class: 
+    en: Lecturer
+  class:
     en: Formal Languages and Automata
     es: Lenguajes formales y autómatas
-  school: 
+  school:
     name:
         en: "Engineering School, UNAM"
         es: "Facultad de ingeniría, UNAM"
@@ -65,11 +97,11 @@
 - type: normal
   role:
     es: Maestro
-    en: Lecturer 
-  class: 
+    en: Lecturer
+  class:
     en: Formal Languages and Automata
     es: Lenguajes formales y autómatas
-  school: 
+  school:
     name:
         en: "Engineering School, UNAM"
         es: "Facultad de ingeniría, UNAM"
@@ -81,11 +113,11 @@
 - type: normal
   role:
     es: Maestro
-    en: Lecturer 
-  class: 
+    en: Lecturer
+  class:
     en: Formal Languages and Automata
     es: Lenguajes formales y autómatas
-  school: 
+  school:
     name:
         en: "Engineering School, UNAM"
         es: "Facultad de ingeniría, UNAM"
@@ -98,8 +130,8 @@
   role:
     es: Curso en línea
     en: Online Course
-  class: 
-    es: "Introducción a chatbots" 
+  class:
+    es: "Introducción a chatbots"
     en: "Introduction to chatbots"
   link: "curso_chatbots"
   year: 2017
@@ -108,8 +140,8 @@
   role:
     es: Curso en línea
     en: Online Course
-  class: 
-    es: "Aprendizaje automático: Procesamiento de Lenguaje Natural" 
+  class:
+    es: "Aprendizaje automático: Procesamiento de Lenguaje Natural"
     en: "Machine Learning: NLP (Spanish)"
   link: "curso_aprendizaje_automatico_texto"
   year: 2016
@@ -118,8 +150,8 @@
   role:
     es: Curso en línea
     en: Online Course
-  class: 
-    es: "Aprendizaje automático: audio" 
+  class:
+    es: "Aprendizaje automático: audio"
     en: "Machine Learning: Sound (Spanish)"
   link: "curso_aprendizaje_automatico_audio"
   year: 2015
@@ -127,11 +159,11 @@
 - type: normal
   role:
     es: Maestro
-    en: Lecturer 
-  class: 
+    en: Lecturer
+  class:
     en: Forensic fonology
     es: Fonología forense
-  school: 
+  school:
     name:
         en: "Linguistics, ENAH"
         es: "Lingüística, ENAH"
@@ -145,7 +177,7 @@
   role:
     es: Curso en línea
     en: Online Course
-  class: 
+  class:
     es: Aprendizaje automático
     en: Machine Learning (Spanish)
   link: "curso_aprendizaje_automatico"
@@ -155,7 +187,7 @@
   role:
     es: Curso en línea
     en: Online Course
-  class: 
+  class:
     es: Programación de Golem
     en: Programming Golem (Spanish)
   link: "curso_programacion_golem"
@@ -164,11 +196,11 @@
 - type: normal
   role:
     es: Maestro
-    en: Lecturer 
-  class: 
+    en: Lecturer
+  class:
     en: Formal Languages and Automata
     es: Lenguaes formales y autómatas
-  school: 
+  school:
     name:
         en: "Master of Computer Science and Engineering, UNAM"
         es: "Posgrado de Ciencia e Ingeniría de la Computación, UNAM"
@@ -178,13 +210,13 @@
   year: 2010
 
 - type: normal
-  role: 
+  role:
     es: Maestro
-    en: Lecturer 
-  class: 
+    en: Lecturer
+  class:
     en: Artificial Intelligence
     es: Inteligencia Artificial
-  school: 
+  school:
     name:
         en: "Computer Science and Engineering Master, UNAM"
         es: "Posgrado de Ciencia e Ingeniría de la Computación, UNAM"
@@ -196,11 +228,11 @@
 - type: normal
   role:
     es: Maestro
-    en: Lecturer 
-  class: 
+    en: Lecturer
+  class:
     en: Artificial Intelligence
     es: Inteligencia Artificial
-  school: 
+  school:
     name:
         en: "Computer Science and Engineering Master, UNAM"
         es: "Posgrado de Ciencia e Ingeniría de la Computación, UNAM"
@@ -213,11 +245,11 @@
   role:
     es: Tutor
     en: Tutor
-  class: 
+  class:
     en: Informatics 1A
     es: Informatica 1A
-  school: 
-    name: 
+  school:
+    name:
         en: "School of Informatics, University of Edinburgh"
         es: "Escuela de Informática, Universidad de Edimburgo"
   link_external: "#"
@@ -226,11 +258,11 @@
 - type: normal
   role:
     es: Maestro
-    en: Lecturer 
-  class: 
+    en: Lecturer
+  class:
     en: Automata and Formal Languages
     es: Lenguaje Formales y Autómatas
-  school: 
+  school:
     name:
         en: "Engineering School, UNAM"
         es: "Facultad de Ingeniería, UNAM"
