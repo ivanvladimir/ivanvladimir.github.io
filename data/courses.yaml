@@ -1,3 +1,13 @@
+- type: material
+  role:
+    es: Curso en línea
+    en: Online Course
+  class:
+    es: "Introducción a chatbots"
+    en: "Introduction to chatbots"
+  link: "curso_chatbots2019"
+  year: 2019
+
 - type: normal
   role:
     es: Maestro
