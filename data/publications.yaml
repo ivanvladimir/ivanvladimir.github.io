@@ -253,6 +253,26 @@
             year: 2005
 
     - journal_jcr:
+        -   bibtex_label: fuentes19
+            title: "Topic discovery in massive text corpora based on Min-Hashing"
+            book:
+                title: "Expert Systems with Applications"
+                link: "https://www.sciencedirect.com/journal/expert-systems-with-applications"
+            authors:
+                - Gibran Fuentes
+                - Ivan Meza
+            pages: "62-72"
+            links: !!omap
+                - link: "https://www.sciencedirect.com/science/article/pii/S0957417419304245"
+            copy: "pubs/2019/fuentes19topic.pdf"
+            file: "pubs/2019/fuentes19topic.pdf"
+            year: 2019
+            vol: "136"
+            info:
+                ISSN:
+                    print: "0957-4174"
+                DOI: "10.1016/j.eswa.2019.06.024"
+
         -   bibtex_label: mager18probabilistic
             title: "Low-resource neural character-based noisy text normalization"
             book:
@@ -265,7 +285,7 @@
                 - Ivan Meza
             pages: "4921-4929"
             links: !!omap
-                - link: "10.3233/JIFS-179039"
+                - link: "https://content.iospress.com/articles/journal-of-intelligent-and-fuzzy-systems/ifs179039"
             copy: "pubs/2019/mager19low.pdf"
             file: "pubs/2019/mager19low.pdf"
             year: 2019

@@ -1,4 +1,18 @@
 theses:
+    - name: Max Armando Sánchez Hernández
+      school:
+        name: Facultad de Ingeniría -- UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      degree:
+        en: BsC Computer Engineer
+        es: Ingeniero en Computación
+      topic:
+        es: "Detección de ironía en textos cortos usando redes neuronales"
+        en: "Irony detection in short texts using neural networks"
+      year: 2019
+      file: pubs/students/sancez19.pdf
+      link: "https://www.dropbox.com/s/bs8fs4achk5my6n/sanchez19.pdf?dl=0"
+
     - name: Frine Anaid Solano Hernandez
       school: 
         name: Facultad de Ingeniría -- UNAM
