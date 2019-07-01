@@ -1,5 +1,51 @@
 -   type: oficial
     codename:
+        es: "Intercambios Oceánicos"
+        en: "Oceanic Exchanges"
+    name:
+        es: "Intercambios oceánicos: Trazando redes de información global en repositorios de periódicos históricos, 1840-1914"
+        en: "Oceanic Exchanges: Tracing Global Information Networks In Historical Newspaper Repositories, 1840-1914"
+    role:
+        es: Experto en PLN (Coordinadora, Dra. Isabel Galina y Dr. Ernesto Priani)
+        en: NLP expert (Cordinators, Dr. Isabel Galina and Dr. Ernesto Priani)
+    agency: 
+        name: "CONACYT-Transatlantic Partnership for Social Sciences and Humanities 2016 Digging Into Data Challenge"
+        id: "FONCICYT 274861"
+    years : 2017-2019
+
+-   type: oficial
+    codename:
+        es: "Voz forense"
+        en: "Forensic Voice"
+    name:
+        es: "Definición de parámetros lingüísticos para la clasificación de un banco de voces con fines de identificación forense"
+        en: "Definition of linguistic parameters for the classificatio of a speech dataset for forensic identification"
+    role:
+        es: Experto en ML (Coordinadora, Dra. Fernanda López)
+        en: ML expert (Cordinator, Dr. Fernanda López)
+    agency: 
+        name: "PAPIIT-UNAM"
+        id: "IA401517 "
+    years : 2016-2018
+
+
+-   type: oficial
+    codename:
+        es: "Caracterización de marcha "
+        en: "Gait characterization"
+    name:
+        es: "Redes de sensores para caracterización la marcha humana"
+        en: "Sensor Network for the characterizacion of human gait"
+    role:
+        es: Experto en ML (Coordinador, Dr. Eddy Sánchez, ITSM)
+        en: ML expert (Cordinator, Dr. Eddy Sanchez, ITSM)
+    agency: 
+        name: "CONACYT Beca mixta Fabiola Monrraga"
+    years : 2017-2018
+
+
+-   type: oficial
+    codename:
         es: "Diaspora"
         en: "Diaspora"
     name:
