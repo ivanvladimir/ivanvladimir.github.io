@@ -1,4 +1,34 @@
     -   name:
+            es: API Intercambios Oceanicos
+            en: API Oceanic Exchanges
+        type: software
+        codename:
+            en: API Oceanicex
+            es: API Oceanicex
+            link: "https://gitlab.com/ivanvladimir/oceanicex_mx_embedding_api"
+        license:
+            name: GPL 3.0
+            link: "http://www.gnu.org/licenses/gpl.html"
+        description:
+            en: Embeedings through time for Oceanic Exchanges
+            es: Embeedinga a través del tiempo para el projecto Intercambios Oceanicos
+
+    -   name:
+            es: Plataforma chatvoice
+            en: Chatvoice platform
+        type: software
+        codename:
+            en: Chatvoice
+            es: Chatvoice
+            link: "https://github.com/ivanvladimir/chatvoice"
+        license:
+            name: GPL 3.0
+            link: "http://www.gnu.org/licenses/gpl.html"
+        description:
+            en: Language and platform to develop voice chatbots
+            es: Plataforma y lenguaje para hacer chatbots de voz 
+
+    -   name:
             es: "Corpus 'tuits' irónicos"
             en: "Ironic tweets corpus (spanish)"
         type: corpus
@@ -33,8 +63,8 @@
             en: Sampled Min-Hashing library
         type: software
         codename:
-            en: Sampled-MinHashing
-            es: Sampled-MinHashing
+            en: Sampled Min-Hashing
+            es: Sampled Min-Hashing
         link: "https://github.com/gibranfp/Sampled-MinHashing"
         license:
             name: GPL 3.0
@@ -43,6 +73,20 @@
             en: Library for Sampled Min-Hashing (c, command-line and python)
             es: Librería para Sampled Min-Hashing (c, command-line y python)
 
+    -   name:
+            es: Minado de wikipedia croslingual
+            en: Crosslingual mining of Wikipedia
+        type: software
+        codename:
+            en: Cross Lingual SMH
+            es: Croslingual SMH
+            link: "https://github.com/gibranfp/Sampled-MinHashing"
+        license:
+            name: GPL 3.0
+            link: "http://www.gnu.org/licenses/gpl.html"
+        description:
+            en: Topic mining from wikipedia using Sampled Min-Hashing
+            es: Minado de tópicos de wikipedia usando Sampled Min-Hashing
 
     -   name:
             es: Sistema de análisis de tweets y blog posts para @menosdias
