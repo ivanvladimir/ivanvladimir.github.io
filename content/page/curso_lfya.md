@@ -13,13 +13,13 @@ momento está página está en constante actualización.
 # Información general
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
-* [El calendario de la clases](https://docs.google.com/document/d/17jrz9Xf_vOqjHrQOxAKnMNDVerdS63RIukchlqclM9I/edit?usp=sharing)
-* [Presentación del curso](https://docs.google.com/presentation/d/10GL5_lhkwiHAasKPGpDA52wi9LvC5e_ZxeznfwJ-0Is/edit?usp=sharing)
+* [El calendario de la clases](https://docs.google.com/document/d/1F7xbg3jr3Deia6HHgwqFGHnSnM5RmNDrPk_RAd56lQQ/edit?usp=sharing)
+* [Presentación del curso](https://docs.google.com/presentation/d/1sP2PoDpZwbi3mJSt663eOELyaCOwxNPFeqYm7hYnNLg/edit?usp=sharing)
 * [Bibliografía](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
 
 ## Ayudante de clase
 
-* Mateo Torres
+* ??
 
 
 * * *
@@ -34,27 +34,22 @@ Sesiones
 3. [De lenguajes y
 palabras](https://docs.google.com/presentation/d/1vAbw3hsth-_KpnJ9s0C6OgUUbTpV7f8AWTLjhic0m0I/edit?usp=sharing)
 4. [La máquina sin
-memoria](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/03_1_fsm.html)
+memoria](https://docs.google.com/presentation/d/1sP2PoDpZwbi3mJSt663eOELyaCOwxNPFeqYm7hYnNLg/edit?usp=sharing)
 5. [Las máquinas que están en varios
-lugares](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/04_1_nfae.html)
+lugares](https://docs.google.com/presentation/d/1S62eD4fXmraEjoRW_N4FkGpsjWPLeQNax6-84oaF-Gs/edit?usp=sharing)
 6. [Abro paréntesis, abro paréntesis, cierro paréntesis,
-...](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/05_1_glc.html)
+...](https://docs.google.com/presentation/d/1hOlBc1Z26_IDlg9V7C5z_HIHUNDA31g_1TcrGnPHPgU/edit?usp=sharing)
 7. [Gramáticas libres de contexto en su
-habitat](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/06_1_glc_habitat.html)
+habitat](https://docs.google.com/presentation/d/1KDf5OzgD1_g5UnKBmAkeW9gy5fV9DLT9h4My-ThhGVk/edit?usp=sharing)
 8. [Depende del
-contexto](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/07_1_ldc.html)
+contexto](https://docs.google.com/presentation/d/1Fs7NWu3Q9FfiGQlmKK2WL2ykGUXRzBc_I7QEt47FGIs/edit?usp=sharing)
 9. [Revisando la jerarquía de
-Chomsky](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/08_1_chomsky.html)
-10.  [Máquinas de Turing o máquinas con
-cola](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/09_1_mt.html)
+Chomsky](https://docs.google.com/presentation/d/159yu87NnVezzCKiGerxDAdcd__H-EYldh8JoX9eRowc/edit?usp=sharing)
+10.  [Máquinas de Turing](https://docs.google.com/presentation/d/1Tpj0lPvy1Hp-FPKztnAL4TFxSPnAf87cZMNjjVz38RQ/edit?usp=sharing)
 11. [Máquinas que comen
-máquinas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/10_1_mt_mt.html)
-12. [La pregunta para la que no me puedo
-decidir](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/11_1_problems.html)
-13.  [Problemas, problemas,
-problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/12_1_np_p.html)
-14.  [Extra:
-Recapitulación](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/13_1_recapit.html)
+máquinas](https://docs.google.com/presentation/d/1Tpj0lPvy1Hp-FPKztnAL4TFxSPnAf87cZMNjjVz38RQ/edit?usp=sharing)
+12.  [Extra:
+Recapitulación](https://docs.google.com/presentation/d/1Tpj0lPvy1Hp-FPKztnAL4TFxSPnAf87cZMNjjVz38RQ/edit?usp=sharing)
 
 
 * * *
@@ -84,10 +79,6 @@ Turing](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/09_2_mt_examples.h
 10. [Máquinas de Turing
 Calculadora](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/10_2_mt_calculator.html)
 [Actividad](https://docs.google.com/document/d/1me6MlM9caQ2_RGlBeB1zCYPWLQQf7j_E2apqMy13y1w/pub)
-11. [¿Qué tan grande es mi
-problema?](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/11_2_problems_examples.html)
-12. [Revisión de
-problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/12_2_np_p_examples.html)
 
 
 * * *
@@ -100,8 +91,6 @@ Revisiones
 <a id="biblio"></a>
 
 ## Revisión 1
-
-* [Batería de ejercicios](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/2019ii_revision_uno.html ), aquí la [Rúbrica](https://docs.google.com/document/d/1gyeqoMKuvISjbq_pwKNWG_mMuE__x3lUvwCpDTLIvw4/edit?usp=sharing)
 
 ## Revisión 2
 
@@ -153,23 +142,25 @@ Recursos externos
 =================
 
 1. [Jerarquía de Chomsky extendidas hechas por el curso
-2018-II](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquias-de-chomsky-2018ii)
+2019-I](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquias-de-chomsky-2019i)
 2. [Jerarquía de Chomsky extendidas hechas por el curso
-2018-I](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2018-i)
+2018-II](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquias-de-chomsky-2018ii)
 3. [Jerarquía de Chomsky extendidas hechas por el curso
-2017-II](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2017-ii)
+2018-I](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2018-i)
 4. [Jerarquía de Chomsky extendidas hechas por el curso
-2016-II](http://www.slideshare.net/IvanVladimirMezaRuiz/jerarquias-de-chomsky-2016ii)
+2017-II](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2017-ii)
 5. [Jerarquía de Chomsky extendidas hechas por el curso
+2016-II](http://www.slideshare.net/IvanVladimirMezaRuiz/jerarquias-de-chomsky-2016ii)
+6. [Jerarquía de Chomsky extendidas hechas por el curso
 2016-I](http://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2016-i)
-6. [JFLAP](http://www.jflap.org/)
-7. [Dibuja autómatas](http://madebyevan.com/fsm/)
-8. [Dibuja un árbol](http://yohasebe.com/rsyntaxtree/)
-9. [Máquina de Turing](https://martinugarte.com/turingmachine/)
-10. [Aplicaciones android para
+7. [JFLAP](http://www.jflap.org/)
+8. [Dibuja autómatas](http://madebyevan.com/fsm/)
+9. [Dibuja un árbol](http://yohasebe.com/rsyntaxtree/)
+10. [Máquina de Turing](https://martinugarte.com/turingmachine/)
+11. [Aplicaciones android para
 autómatas](https://play.google.com/store/search?q=automata&c=apps)
-11. [Máquina de Turing](https://martinugarte.com/turingmachine/)
-12. [Links interesantes en el tema](http://ivanvladimir.tumblr.com/tagged/lfya)
+12. [Máquina de Turing](https://martinugarte.com/turingmachine/)
+13. [Links interesantes en el tema](http://ivanvladimir.tumblr.com/tagged/lfya)
 
 
 * * *
