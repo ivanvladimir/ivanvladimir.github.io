@@ -1,4 +1,18 @@
 theses:
+    - name: Magnus Henkel
+      school:
+        name: Facultad de Ingeniría -- UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      degree:
+        en: BsC Computer Engineer
+        es: Ingeniero en Computación
+      topic:
+        es: "Seguimiento de beat in grabaciones musicales con Redes Neuronales"
+        en: "Beat Tracking in Musical Recordings with Neural Networks"
+      year: 2019
+      file: pubs/students/henkel19beat.pdf
+      link: "https://www.dropbox.com/s/tq7g93g6phykwfk/henkel19beat.pdf?dl=0"
+
     - name: Max Armando Sánchez Hernández
       school:
         name: Facultad de Ingeniría -- UNAM
