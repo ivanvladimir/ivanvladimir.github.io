@@ -1,7 +1,7 @@
 theses:
     - name: Magnus Henkel
       school:
-        name: Facultad de Ingeniría -- UNAM
+        name: Facultad de Ingeniería -- UNAM
         link: "http://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -15,7 +15,7 @@ theses:
 
     - name: Max Armando Sánchez Hernández
       school:
-        name: Facultad de Ingeniría -- UNAM
+        name: Facultad de Ingeniería -- UNAM
         link: "http://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -29,7 +29,7 @@ theses:
 
     - name: Frine Anaid Solano Hernandez
       school: 
-        name: Facultad de Ingeniría -- UNAM
+        name: Facultad de Ingeniería -- UNAM
         link: "http://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -75,7 +75,7 @@ theses:
 
     - name: Héctor Murrieta Bello
       school: 
-        name: Facultad de Ingeniría -- UNAM
+        name: Facultad de Ingeniería -- UNAM
         link: "http://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -137,7 +137,7 @@ theses:
 
     - name: Gabriela Jasso López
       school: 
-        name: Facultad de Ingeniría -- UNAM
+        name: Facultad de Ingeniería -- UNAM
         link: "http://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -200,13 +200,13 @@ theses:
 
 
     - name: Rogelio Adrian Romero Cordero
-      school: 
-        name: Facultad de Ingeniría -- UNAM
+      school:
+        name: Facultad de Ingeniería -- UNAM
         link: "http://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
         es: Ingeniero en Computación
-      topic: 
+      topic:
         es: "Sistema de detección y rastreo de personas en tiempo real para el robot Golem-II+"
         en: "Real time detection and tracking of persons for the Golem-II+ robot"
       year: 2015
