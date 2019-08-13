@@ -34,7 +34,7 @@ Sesiones
 3. [De lenguajes y
 palabras](https://docs.google.com/presentation/d/1vAbw3hsth-_KpnJ9s0C6OgUUbTpV7f8AWTLjhic0m0I/edit?usp=sharing)
 4. [La máquina sin
-memoria](https://docs.google.com/presentation/d/1sP2PoDpZwbi3mJSt663eOELyaCOwxNPFeqYm7hYnNLg/edit?usp=sharing)
+memoria](https://docs.google.com/presentation/d/12sj-kWhzWgBTurEZ5_pZfNh02btsmxjrXMzzJ5l-an8/edit?usp=sharing)
 5. [Las máquinas que están en varios
 lugares](https://docs.google.com/presentation/d/1S62eD4fXmraEjoRW_N4FkGpsjWPLeQNax6-84oaF-Gs/edit?usp=sharing)
 6. [Abro paréntesis, abro paréntesis, cierro paréntesis,
@@ -47,9 +47,9 @@ contexto](https://docs.google.com/presentation/d/1Fs7NWu3Q9FfiGQlmKK2WL2ykGUXRzB
 Chomsky](https://docs.google.com/presentation/d/159yu87NnVezzCKiGerxDAdcd__H-EYldh8JoX9eRowc/edit?usp=sharing)
 10.  [Máquinas de Turing](https://docs.google.com/presentation/d/1Tpj0lPvy1Hp-FPKztnAL4TFxSPnAf87cZMNjjVz38RQ/edit?usp=sharing)
 11. [Máquinas que comen
-máquinas](https://docs.google.com/presentation/d/1Tpj0lPvy1Hp-FPKztnAL4TFxSPnAf87cZMNjjVz38RQ/edit?usp=sharing)
+máquinas](https://docs.google.com/presentation/d/1v5tsZEjqee8JL1SmIwPvWcN0VKUnWQmD7bSNVu27x1Y/edit?usp=sharing)
 12.  [Extra:
-Recapitulación](https://docs.google.com/presentation/d/1Tpj0lPvy1Hp-FPKztnAL4TFxSPnAf87cZMNjjVz38RQ/edit?usp=sharing)
+Recapitulación](https://docs.google.com/presentation/d/1gsCdlgHemzynpYY7bkAVTbECXtZIOmwl7dYkNfXRlFI/edit?usp=sharing)
 
 
 * * *
