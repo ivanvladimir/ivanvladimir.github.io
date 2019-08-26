@@ -19,7 +19,7 @@ momento está página está en constante actualización.
 
 ## Ayudante de clase
 
-* ??
+* Alejandro M. Hérnandez
 
 
 * * *
@@ -88,14 +88,16 @@ Calculadora](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/10_2_mt_calcu
 Revisiones
 ==========
 
-<a id="biblio"></a>
-
 ## Revisión 1
+
+* [Batería de ejercicios](https://paper.dropbox.com/doc/Serie-1-LFYA-2020-IBateria-de-preguntas--Ajktp~eR1bqcAGlKTDNvYXZfAQ-DMKQeDfx33DlovjGfdLhC)
+* [Rúbrica por secciones](https://paper.dropbox.com/doc/Serie-1-LFYA-2020-I-Rubrica--Ajh6JlmeTJNQ_JksifR_0w0tAQ-VDRr53wbq0OB8hiJa5Umu)
 
 ## Revisión 2
 
 ## Revisión 3
 
+<a id="biblio"></a>
 
 Bibliografía
 =============

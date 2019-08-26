@@ -40,29 +40,6 @@
                 ISBN:
                     printed: "978-1-948087-27-8"
 
-        -   bibtex_label: monrraga18knee
-            title: "Knee-Ankle Sensor for Gait Characterization: Gender Identification Case"
-            book: 
-                title: "Intelligent Computing Systems. ISICS 2018. Communications in Computer and Information Science"
-                link: "https://link.springer.com/book/10.1007/978-3-319-76261-6"
-            authors:
-                - Fabiola Monrraga
-                - Eddy Sánchez
-                - Ivan Meza
-            year: 2018
-            links: !!omap
-                - site: "https://link.springer.com/chapter/10.1007/978-3-319-76261-6_3"
-            vol: 820
-            pages: "31-40"
-            info:
-                ISSN: 
-                    printed: "1865-0929"
-                    online: "1865-0937 (electronic)"
-                ISBN:
-                    printed: "978-3-319-76260-9"
-                    online: "978-3-319-76261-6 (online)"
-                DOI: "https://doi.org/10.1007/978-3-319-76261-6_3"
-
         -   bibtex_label: mager16wixarika
             title: Wixarika to Spanish Statistical Translation Based on Morphology using Scarce Resources
             book: 
@@ -765,6 +742,30 @@
                     printed: "0185-2647"
 
     - ln:
+        -   bibtex_label: monrraga18knee
+            title: "Knee-Ankle Sensor for Gait Characterization: Gender Identification Case"
+            book: 
+                title: "Intelligent Computing Systems. ISICS 2018. Communications in Computer and Information Science"
+                link: "https://link.springer.com/book/10.1007/978-3-319-76261-6"
+            authors:
+                - Fabiola Monrraga
+                - Eddy Sánchez
+                - Ivan Meza
+            year: 2018
+            links: !!omap
+                - site: "https://link.springer.com/chapter/10.1007/978-3-319-76261-6_3"
+            vol: 820
+            pages: "31-40"
+            info:
+                ISSN: 
+                    printed: "1865-0929"
+                    online: "1865-0937 (electronic)"
+                ISBN:
+                    printed: "978-3-319-76260-9"
+                    online: "978-3-319-76261-6 (online)"
+                DOI: "https://doi.org/10.1007/978-3-319-76261-6_3"
+
+
         -   bibtex_label: alvarez16evaluating
             title: "Evaluating Topic-Based Representations for Author Profiling in Social Media"
             book: 

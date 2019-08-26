@@ -277,6 +277,132 @@ theses:
       link: http://turing.iimas.unam.mx/~ivanvladimir/static/pubs/students/fabian11.pdf
 
 formal:
+    - name: Janine González
+      school:
+        name: FES Acatlan
+        link: "https://www.acatlan.unam.mx/"
+      year: 2019
+      topic:
+        en: "Profesional intership"
+        es: "Práctica profesional"
+
+    - name: Carmen Olivares
+      school:
+        name: FES Acatlan
+        link: "https://www.acatlan.unam.mx/"
+      year: 2019
+      topic:
+        en: "Profesional intership"
+        es: "Práctica profesional"
+
+    - name: Jesús Martínez
+      school:
+        name: UAA
+        link: "https://www.uaa.mx/"
+      year: 2019
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+    - name: Aracely Hernández
+      school:
+        name: ITSR
+        link: "http://www.itsr.edu.mx/"
+      year: "2017, 2019"
+      topic:
+        en: "Summer intership: Delfin & AMC"
+        es: "Verano científico: Programa Delfín y AMC"
+
+    - name: Alejandro Alemon
+      school:
+        name: "CECyT 1"
+        link: "https://www.cecyt1.ipn.mx/"
+      year: "2019"
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+
+    - name: Lizbeth De La Cruz
+      school:
+        name: TESJO
+        link: "https://tesjo.edomex.gob.mx/"
+      year: "2019"
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+
+    - name: David Savedra
+      school:
+        name: BUAP
+        link: "https://www.buap.mx/"
+      year: "2019"
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+
+    - name: Omar López
+      school:
+        name: TNMSZ
+        link: "https://www.teczamora.mx/"
+      year: "2019"
+      topic:
+        en: "Summer intership: Delfin"
+        es: "Verano científico: Programa Delfín"
+
+    - name: Pedro Sáncez
+      school:
+        name: FC
+        link: "http://www.fciencias.unam.mx"
+      year: 2019
+      topic:
+        en: "Social Service"
+        es: "Servicio Social"
+
+    - name: Sandra Vázquez
+      school:
+        name: FC
+        link: "http://www.fciencias.unam.mx"
+      year: 2019
+      topic:
+        en: "Intership: forensic models"
+        es: "Estancia: modelos forenses"
+
+    - name: Victor Reza
+      school:
+        name: FC
+        link: "http://www.fciencias.unam.mx"
+      year: 2019
+      topic:
+        en: "Social Service"
+        es: "Servicio Social"
+
+    - name: Fernando Fortanel
+      school:
+        name: FC
+        link: "http://www.fciencias.unam.mx"
+      year: 2019
+      topic:
+        en: "Social Service"
+        es: "Servicio Social"
+
+    - name: Andŕes Flores
+      school:
+        name: FC
+        link: "http://www.fciencias.unam.mx"
+      year: 2019
+      topic:
+        en: "Social Service"
+        es: "Servicio Social"
+
+    - name: Mateo Torres
+      school: 
+        name: FI, UNAM
+        link: "www.ingenieria.unam.mx/"
+      year: 2019
+      topic:
+        en: "Social Service and Thesis"
+        es: "Servicio Social y tesis"
+
     - name: José Velazquez
       school: 
         name: FI, UNAM
@@ -438,16 +564,6 @@ formal:
       topic:
         en: "Summer intership: Delfin, Estadía"
         es: "Verano científico: Programa Delfín, Estadía"
-
-    - name: Rosa Hernández
-      school: 
-        name: ITSR
-        link: "http://www.itsr.edu.mx/"
-      year: 2017
-      topic:
-        en: "Summer intership: Delfin"
-        es: "Verano científico: Programa Delfín"
-
 
     - name: Darivel Luna
       school: 
