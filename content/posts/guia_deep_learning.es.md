@@ -118,7 +118,7 @@ No soy el √∫nico que ha estado recolectando lista de recursos, hace un par de a√
 
 - [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) por ChristosChristofidis
 - [Awesome Deep Learning Resources](https://github.com/guillaume-chevalier/Awesome-Deep-Learning-Resources) por guillaume-chevalier
-[](https://github.com/kjw0612/awesome-deep-vision)- [Awesome Deep Vision](https://github.com/kjw0612/awesome-deep-vision) por kjw0612
+- [Awesome Deep Vision](https://github.com/kjw0612/awesome-deep-vision) por kjw0612
 - [Awesome TensorFlow](https://github.com/jtoy/awesome-tensorflow) por jtoy
 - [Awesome Recurrent Neural Networks](https://github.com/kjw0612/awesome-rnn) por myungsub 
 - [Awesome Artificial Intelligence (AI)](https://github.com/owainlewis/awesome-artificial-intelligence) por owainlewis
