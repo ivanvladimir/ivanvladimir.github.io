@@ -95,6 +95,9 @@ Revisiones
 
 ## Revisión 2
 
+* [Batería de ejercicios](https://paper.dropbox.com/doc/Serie-2-LFYA-2020-IBateria-de-preguntas--AmkVKdI83oV5_kkOcmhfe7ibAQ-2TsMcgaDBNv7HjXDzeSf7)
+* [Rúbrica por secciones](https://paper.dropbox.com/doc/Serie-2-LFYA-2020-I-Rubrica--AmmotYWo2cXYkV~QpHmkWmQlAQ-YYLUwff1ujAebkbYQjKz8)
+
 ## Revisión 3
 
 <a id="biblio"></a>
