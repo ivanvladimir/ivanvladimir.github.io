@@ -1446,6 +1446,22 @@
             pages: "41-45"
 
     - abstract:
+        -   bibtex_label: murrieta19towards
+            title: "Towards Identifying for Evidence of Drain Brain fromWeb Search Results using Reinforcement Learning"
+            book:
+                title: "LatinX in AI Research at NeurIPS 2019"
+                link: "https://www.latinxinai.org/neurips-2019"
+            authors:
+                - Hector Murrieta
+                - Ivan Meza
+                - Pegah Alizadeh
+                - Jorge García
+            year: 2019
+            pages: "3"
+            links: !!omap
+                - pdf: "https://www.dropbox.com/s/gqrxzc0z1bwimqk/murrieta19towards.pdf?dl=0"
+            file: "pubs/2018/murrieta19towards.pdf"
+
         -   bibtex_label: villareal18conteo
             title: "FlaminGo! Conteo automatizado de aves a partir de imágenes obtenidas de drones: consideraciones y evaluación"
             book:
