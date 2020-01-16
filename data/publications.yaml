@@ -1445,7 +1445,7 @@
             year: 2001
             pages: "41-45"
 
-    - abstract:
+    - abstracts:
         -   bibtex_label: murrieta19towards
             title: "Towards Identifying for Evidence of Drain Brain fromWeb Search Results using Reinforcement Learning"
             book:
@@ -1461,6 +1461,23 @@
             links: !!omap
                 - pdf: "https://www.dropbox.com/s/gqrxzc0z1bwimqk/murrieta19towards.pdf?dl=0"
             file: "pubs/2018/murrieta19towards.pdf"
+
+        -   bibtex_label: jasso19towards
+            title: "Towards Towards a twitter corpus of the indigenous languages of the Americas"
+            book:
+                title: "OpenCor 2019"
+                link: "https://opencor.gitlab.io/accepted-talks-opencor-2019/"
+            authors:
+                - Mónica Jasso
+                - Mamuel Mager
+                - Ivan Meza
+            year: 2019
+            pages: "2"
+            links: !!omap
+                - pdf: "https://www.dropbox.com/s/zysyck66suro0t3/jasso19towards.pdf?dl=0"
+            file: "pubs/2018/murrieta19towards.pdf"
+
+
 
         -   bibtex_label: villareal18conteo
             title: "FlaminGo! Conteo automatizado de aves a partir de imágenes obtenidas de drones: consideraciones y evaluación"

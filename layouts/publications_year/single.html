@@ -14,8 +14,8 @@
 
 	<ol>
 	{{ .Scratch.Set "year" (index ($.Scratch.Get "pub_year" ) 1).year }}
-	<h4 class="subtitle is-3 has-text-centered"> {{ .Scratch.Get "year" }} </h4>
-
+	<!--- <h4 class="subtitle is-3 has-text-centered"> {{ .Scratch.Get "year" }} </h4>
+     --->
 	{{ range sort ($.Scratch.Get "pub_year") "year" "desc"}}
 			{{ if (ne ($.Scratch.Get "year") .year)}}
 				<h4 class="subtitle is-3 has-text-centered"> {{ .year }} </h4>
