@@ -17,6 +17,12 @@ momento está página está en constante actualización.
 * [Presentación del curso](https://docs.google.com/presentation/d/1zN0GkR-M--b8rCbNjBIbAPG0OchV41Z5nIWBdzVhJ8w/edit?usp=sharing)
 * [Bibliografía](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
 
+Adicionalmente recomiendo la lectura de estos documentos:
+
+* [Código de ética de la Universidad Nacional Autónoma de México](http://www.ifc.unam.mx/pdf/codigo-etica-unam.pdf)
+* [Guía de derechos y deberes de los estudiantes de la UNAM](https://archivos.juridicas.unam.mx/www/bjv/libros/10/4603/2.pdf)
+
+
 ## Ayudante de clase
 
 * _
