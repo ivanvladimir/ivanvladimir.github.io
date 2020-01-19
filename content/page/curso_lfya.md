@@ -1,6 +1,6 @@
 ---
 title: "Lenguajes Formales y Autómatas"
-date: 2018-08-07
+date: 2020-01-19
 page: True
 type: info
 author: Ivan Vladimir Meza Ruiz
@@ -13,13 +13,13 @@ momento está página está en constante actualización.
 # Información general
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
-* [El calendario de la clases](https://docs.google.com/document/d/1F7xbg3jr3Deia6HHgwqFGHnSnM5RmNDrPk_RAd56lQQ/edit?usp=sharing)
-* [Presentación del curso](https://docs.google.com/presentation/d/1sP2PoDpZwbi3mJSt663eOELyaCOwxNPFeqYm7hYnNLg/edit?usp=sharing)
+* [El calendario de la clases](https://docs.google.com/document/d/1TwXNXQpTYJudDBdbgeTlWysqOHGTYibxmXUX9UBjrDc/edit?usp=sharing)
+* [Presentación del curso](https://docs.google.com/presentation/d/1zN0GkR-M--b8rCbNjBIbAPG0OchV41Z5nIWBdzVhJ8w/edit?usp=sharing)
 * [Bibliografía](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
 
 ## Ayudante de clase
 
-* Alejandro M. Hérnandez
+* _
 
 
 * * *
@@ -90,20 +90,15 @@ Revisiones
 
 ## Revisión 1
 
-* [Batería de ejercicios](https://paper.dropbox.com/doc/Serie-1-LFYA-2020-IBateria-de-preguntas--Ajktp~eR1bqcAGlKTDNvYXZfAQ-DMKQeDfx33DlovjGfdLhC)
-* [Rúbrica por secciones](https://paper.dropbox.com/doc/Serie-1-LFYA-2020-I-Rubrica--Ajh6JlmeTJNQ_JksifR_0w0tAQ-VDRr53wbq0OB8hiJa5Umu)
+Pronto
 
 ## Revisión 2
 
-* [Batería de ejercicios](https://paper.dropbox.com/doc/Serie-2-LFYA-2020-IBateria-de-preguntas--AmkVKdI83oV5_kkOcmhfe7ibAQ-2TsMcgaDBNv7HjXDzeSf7)
-* [Rúbrica por secciones](https://paper.dropbox.com/doc/Serie-2-LFYA-2020-I-Rubrica--AmmotYWo2cXYkV~QpHmkWmQlAQ-YYLUwff1ujAebkbYQjKz8)
+Pronto
 
 ## Revisión 3
 
-* [Batería de ejercicios](https://paper.dropbox.com/doc/Serie-3-LFYA-2020-IBateria-de-preguntas--AoGLVFrZSOw4cHY71nMilp_FAQ-hnBreQ7RASpRANazivizR)
-* [Rúbrica por secciones](https://paper.dropbox.com/doc/Serie-3-LFYA-2020-I-Rubrica--AoE48VIOPIG9WKCF1Sn~XEAyAQ-isdoXMqrD1coYjqYNgbNt)
-
-
+Pronto
 
 <a id="biblio"></a>
 
@@ -182,6 +177,8 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 Cursos anteriores
 =================
 
+* <a href='{{< relref "curso_lfya_2020I" >}}'>2020-I</a>
+* <a href='{{< relref "curso_lfya_2019II" >}}'>2019-II</a>
 * <a href='{{< relref "curso_lfya_2019I" >}}'>2019-I</a>
 * <a href='{{< relref "curso_lfya_2018II" >}}'>2018-II</a>
 * <a href='{{< relref "curso_lfya_2018I" >}}'>2018-I</a>
