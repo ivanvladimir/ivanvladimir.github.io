@@ -20,7 +20,6 @@ Recently I have been working on the following topics:
 * Narrative generation
 * Computational linguistic forensics
 
-
 This is my contact information:
 
 * Telephone: +52 55 5622-3573

@@ -23,6 +23,8 @@ Recientemente he estado trabajando los siguientes temas:
 * Generación narrativa
 * Lingüística forense
 
+Además doy el curso de <a href='{{< relref "curso_lfya" >}}'>Lenguajes Formales y Autómatas</a> en la Facultad de Ingeniería.
+
 Esta es mi información de contacto
 
 * Teléfono: +52 55 5622-3573
