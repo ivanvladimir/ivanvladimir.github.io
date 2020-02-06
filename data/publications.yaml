@@ -1073,6 +1073,23 @@
                 DOI: "10.1007/3-540-45715-1_18"
 
     - chapter:
+        -   bibtex_label: meza19extraccion
+            title: Extracción automática de información jurídica de sentencias
+            book: 
+                title: "MADIC a cinco años de su creación: pasado presente y futuro"
+                link: "http://pronto"
+            authors:
+                - Ivan Meza
+                - Enrique Cáceres
+                - Carmen López
+                - Paul Aguilar
+                - Matías Garcia
+            vol: 1 
+            pages: "41-60"
+            year: 2019
+            info:
+                ISBN: "978-607-28-1700-5"
+
         -   bibtex_label: meza06pronominal
             title: Pronominal clitic composition and subsumption spanish
             book: 
@@ -1086,7 +1103,6 @@
             year: 2006
             info:
                 ISBN: "978-190-430-386-2"
-
 
     - workshop:
         -   bibtex_label: magger18lost
