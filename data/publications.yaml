@@ -1089,6 +1089,10 @@
             year: 2019
             info:
                 ISBN: "978-607-28-1700-5"
+            links: !!omap
+                - pdf: "http://dccd.cua.uam.mx/libros/cuadernoinv/MADIC-cinco-anios.pdf"
+
+
 
         -   bibtex_label: meza06pronominal
             title: Pronominal clitic composition and subsumption spanish
