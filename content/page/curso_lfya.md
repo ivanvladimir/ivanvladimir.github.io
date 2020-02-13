@@ -25,7 +25,7 @@ Adicionalmente recomiendo la lectura de estos documentos:
 
 ## Ayudante de clase
 
-* _
+* Alejandro Hernández
 
 
 * * *
