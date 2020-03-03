@@ -99,7 +99,6 @@ Revisiones
 * [Batería de preguntas](https://paper.dropbox.com/doc/Revision-1-LFYA-2020-II--AulrspJVTgQ0nyuxrSTBk0xyAQ-HzhACWjn6GNAFlxrxJNlE)
 * [Rúbrica](https://paper.dropbox.com/doc/Serie-1-LFYA-2020-I-Rubrica--AumgKtD8CvHC7NRFxKTZ_H6OAQ-28BZJGYKhPB2x3iUBtCIF)
 
-
 ## Revisión 2
 
 Pronto

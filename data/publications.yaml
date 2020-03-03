@@ -742,6 +742,29 @@
                     printed: "0185-2647"
 
     - ln:
+        -   bibtex_label: herrera19twitter
+            title: "Twitter Opinion Analysis About Topic 5G Technology"
+            book: 
+                title: "Applied Technologies. ICAT 2019. Communications in Computer and Information Science"
+                link: "https://link.springer.com/book/10.1007/978-3-030-42517-3"
+            authors:
+                - Anibal Herrera-Contreras"
+                - Eddy Sánchez
+                - Ivan Meza
+            year: 2019
+            links: !!omap
+                - site: "https://link.springer.com/chapter/10.1007%2F978-3-030-42517-3_15"
+            vol: 1193
+            pages: "31-40"
+            info:
+                ISSN: 
+                    printed: "1865-0929"
+                    online: "1865-0937 (electronic)"
+                ISBN:
+                    printed: "978-3-030-42516-6"
+                    online: "978-3-030-42517-3 (online)"
+                DOI: "https://doi.org/10.1007/978-3-030-42517-3_15"
+
         -   bibtex_label: monrraga18knee
             title: "Knee-Ankle Sensor for Gait Characterization: Gender Identification Case"
             book: 
