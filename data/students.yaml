@@ -12,6 +12,7 @@ theses:
       year: 2019
       file: pubs/students/henkel19beat.pdf
       link: "https://www.dropbox.com/s/tq7g93g6phykwfk/henkel19beat.pdf?dl=0"
+      now: Pixtunes GmbH (Alemania)
 
     - name: Max Armando Sánchez Hernández
       school:
@@ -26,6 +27,7 @@ theses:
       year: 2019
       file: pubs/students/sancez19.pdf
       link: "https://www.dropbox.com/s/bs8fs4achk5my6n/sanchez19.pdf?dl=0"
+      now: Yeltic
 
     - name: Frine Anaid Solano Hernandez
       school: 
@@ -40,7 +42,7 @@ theses:
       year: 2019
       file: pubs/students/solano19.pdf
       link: "https://www.dropbox.com/s/vx3hberlogz992y/solano19.pdf?dl=0"
-      now: "[ITAM]()"
+      now: "[ITAM](https://www.itam.mx/)"
 
     - name: Fabiola Monrraga Bernardino
       school: 
@@ -56,7 +58,6 @@ theses:
       supervisor: Dr. Eddy Sánchez de la Cruz
       file: pubs/students/monrraga18machine.pdf
       link: "https://www.dropbox.com/s/sxxkslloh147n84/monrraga18machine.pdf?dl=0"
-      now:
 
     - name: Miguel Salvador Soriano Garcia
       school: 
@@ -99,7 +100,8 @@ theses:
         es: "Generación automática de memes de Internet a través de una red neuronal profunda"
         en: "Automatic Generation of Intenet Memes using a Deep Neural Network"
       year: 2018
-      now: "[mariachi.io](http://mariachi.io)"
+      now: "MsC [McGill](https://www.mcgill.ca/) Cánada"
+      before: "[mariachi.io](http://mariachi.io)"
       file: pubs/students/orozco18.pdf
       link: "http://132.248.9.195/ptd2018/febrero/0770173/"
 
@@ -118,6 +120,7 @@ theses:
       now:
       file: pubs/students/mager17.pdf
       link: "http://code.kiutz.com/tesism/tesis.pdf"
+      now: "PhD [Universität Stuttgart](https://www.uni-stuttgart.de/), Alemania"
 
     - name: Rodrigo Martínez Arzate
       school: 
@@ -134,6 +137,7 @@ theses:
       previous: "[Cognitiva](https://www.cognitiva.la/)"
       file: pubs/students/martinez16.pdf
       link: "http://132.248.9.195/ptd2016/octubre/099200695/"
+      now: "[Welocalize](https://www.welocalize.com/)"
 
     - name: Gabriela Jasso López
       school: 
@@ -165,6 +169,7 @@ theses:
       file: pubs/students/hernandezmora5.pdf
       link: "https://www.dropbox.com/s/70xrcmotjxc75fk/morahernandez15.pdf?dl=0"
       supervisor: "M. en C. Homer Alberto Lara Luis"
+      now: "[Deloitte México](https://www2.deloitte.com/mx/)"
 
     - name: María Fernanda Hernández Chavarría
       school: 
@@ -181,7 +186,6 @@ theses:
       link: "https://www.dropbox.com/s/70xrcmotjxc75fk/morahernandez15.pdf?dl=0"
       supervisor: "M. en C. Homer Alberto Lara Luis"
 
-
     - name: Ángel Callejas Rodríguez
       school: 
         name: División de Ciencias de la Comunicación y Diseño - UAM Cuajimalpa
@@ -196,8 +200,7 @@ theses:
       supervisor: Dr. Esaú Villatoro
       file: pubs/students/callejas15.pdf
       link: http://ccd.cua.uam.mx/~evillatoro/Suplements/Tesis/TesisAngelUAM.pdf
-      now: "[SAGARPA](https://www.gob.mx/sagarpa)"
-
+      now: "[Colegio Atid](https://www.atid.edu.mx/)"
 
     - name: Rogelio Adrian Romero Cordero
       school:
@@ -212,6 +215,7 @@ theses:
       year: 2015
       file: pubs/students/romero15.pdf
       link: "http://132.248.9.195/ptd2015/abril/306144860/"
+      now: "[Telcel](https://www.telcel.com)"
 
 
     - name: Guillermo Nieto Hernández
@@ -227,6 +231,7 @@ theses:
       year: 2015
       file: pubs/students/nieto15.pdf
       link: "https://www.dropbox.com/s/7s8y3h2f1vls71p/nieto15.pdf?dl=0"
+      now: "[Deihl Controls](https://www.diehl.com/controls/en/)"
 
     - name: Esaú Toaki Villarreal Olvera
       school: 
@@ -275,16 +280,35 @@ theses:
       now:
       file: pubs/students/fabian11.pdf
       link: http://turing.iimas.unam.mx/~ivanvladimir/static/pubs/students/fabian11.pdf
+      now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Fernanda Aguirre
+      school: 
+        name: FFyL
+        link: "http://www.filos.unam.mx/"
+      topic:
+        en: "Social Service: Irony with BERT"
+        es: "Servicio Social: Ironía con BERT"
+      year: 2019/2020
+
+    - name: Adrían Hernández
+      school: 
+        name: FI, UNAM
+        link: "www.ingenieria.unam.mx/"
+      year: 2019/2020
+      topic:
+        en: "Social Service: Bird detection"
+        es: "Servicio Social: Bird detection"
+
     - name: Janine González
       school:
         name: FES Acatlan
         link: "https://www.acatlan.unam.mx/"
       year: 2019
       topic:
-        en: "Profesional intership"
-        es: "Práctica profesional"
+        en: "Profesional intership: Bella chatbot"
+        es: "Práctica profesional: Bella chatbot"
 
     - name: Carmen Olivares
       school:
@@ -292,8 +316,8 @@ formal:
         link: "https://www.acatlan.unam.mx/"
       year: 2019
       topic:
-        en: "Profesional intership"
-        es: "Práctica profesional"
+          en: "Profesional intership: Bella chatbot"
+          es: "Práctica profesional: Bella chatbot"
 
     - name: Jesús Martínez
       school:
@@ -349,14 +373,14 @@ formal:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
 
-    - name: Pedro Sáncez
+    - name: Pedro Sánchez
       school:
         name: FC
         link: "http://www.fciencias.unam.mx"
       year: 2019
       topic:
-        en: "Social Service"
-        es: "Servicio Social"
+          en: "Social Service: DNA and CNN"
+          es: "Servicio Social: DNA y CNN"
 
     - name: Sandra Vázquez
       school:
@@ -373,8 +397,8 @@ formal:
         link: "http://www.fciencias.unam.mx"
       year: 2019
       topic:
-        en: "Social Service"
-        es: "Servicio Social"
+          en: "Social Service: gait dataset"
+          es: "Servicio Social: dataset de caminata"
 
     - name: Fernando Fortanel
       school:
@@ -382,8 +406,8 @@ formal:
         link: "http://www.fciencias.unam.mx"
       year: 2019
       topic:
-        en: "Social Service"
-        es: "Servicio Social"
+          en: "Social Service: Irony detection"
+          es: "Servicio Social: Irony detection"
 
     - name: Andŕes Flores
       school:
@@ -391,8 +415,8 @@ formal:
         link: "http://www.fciencias.unam.mx"
       year: 2019
       topic:
-        en: "Social Service"
-        es: "Servicio Social"
+          en: "Social Service: DNA and CNN"
+          es: "Servicio Social: DNA y CNN"
 
     - name: Mateo Torres
       school: 
@@ -400,8 +424,8 @@ formal:
         link: "www.ingenieria.unam.mx/"
       year: 2019
       topic:
-        en: "Social Service and Thesis"
-        es: "Servicio Social y tesis"
+          en: "Social Service: Automata induction"
+          es: "Servicio Social: Inducción de autómatas"
 
     - name: José Velazquez
       school: 
@@ -409,8 +433,8 @@ formal:
         link: "www.ingenieria.unam.mx/"
       year: 2018
       topic:
-        en: "Social Service and Thesis"
-        es: "Servicio Social y tesis"
+          en: "Social Service: Topic Mining"
+          es: "Servicio Social: Mining topics"
 
     - name: Magnus Henkel
       school: 
@@ -418,8 +442,8 @@ formal:
         link: "www.ingenieria.unam.mx/"
       year: 2018
       topic:
-        en: "Social Service and Thesis"
-        es: "Servicio Social y tesis"
+          en: "Social Service and Thesis: Beat detection"
+          es: "Servicio Social y tesis: Detección de beat"
 
     - name: Santiago Ley
       school: 
@@ -427,8 +451,8 @@ formal:
         link: "http://www.fciencias.unam.mx"
       year: 2018
       topic:
-        en: "Social Service"
-        es: "Servicio Social"
+          en: "Social Service: Bird signing detection"
+          es: "Servicio Social: Detección de cantos de aves"
 
     - name: Luis Chacón
       school: 
@@ -436,8 +460,8 @@ formal:
         link: "http://www.fciencias.unam.mx"
       year: 2018
       topic:
-        en: "Social Service"
-        es: "Servicio Social"
+          en: "Social Service: chatbots para el diseño"
+          es: "Servicio Social: chatbots para el diseño"
 
     - name: Augusto Meza
       school: 
@@ -445,8 +469,8 @@ formal:
         link: "www.ingenieria.unam.mx/"
       year: 2018
       topic:
-        en: "Social Service"
-        es: "Servicio Social"
+          en: "Social Service: chatbots para el diseño"
+          es: "Servicio Social: chatbots para el diseño"
 
     - name: Rosa María Muñoz
       school: 
@@ -454,8 +478,8 @@ formal:
         link: "www.ingenieria.unam.mx/"
       year: 2018
       topic:
-        en: "Social Service"
-        es: "Servicio Social"
+          en: "Social Service: bird signing detection"
+          es: "Servicio Social: detección de cantos de aves"
 
     - name: Alan Rodríguez
       school: 
@@ -463,8 +487,8 @@ formal:
         link: "www.ingenieria.unam.mx/"
       year: 2018
       topic:
-        en: "Social Service"
-        es: "Servicio Social"
+          en: "Social Service: Irony detection"
+          es: "Servicio Social: Detección de ironía"
 
     - name: Bruno Jiménez
       school: 
@@ -472,8 +496,8 @@ formal:
         link: "www.ingenieria.unam.mx/"
       year: 2018
       topic:
-        en: "Social Service"
-        es: "Servicio Social"
+          en: "Social Service: Irony detection"
+          es: "Servicio Social: Detección de ironía"
 
     - name: Marlón Ochoa
       school: 
@@ -481,8 +505,8 @@ formal:
         link: "www.ingenieria.unam.mx/"
       year: 2018
       topic:
-        en: "Social Service"
-        es: "Servicio Social"
+          en: "Social Service: bird signing detection"
+          es: "Servicio Social: detección de cantos de aves"
 
     - name: Julio Miranda
       school: 
@@ -490,8 +514,8 @@ formal:
         link: "https://www.zaragoza.unam.mx/"
       year: 2017-2018
       topic:
-        en: "Social Service and Thesis"
-        es: "Servicio Social y tesis"
+          en: "Social Service and Thesis: catalogue of mangroves"
+          es: "Servicio Social y tesis: catalogo de manglares"
 
     - name: Rafael Gómez
       school: 
@@ -499,8 +523,8 @@ formal:
         link: "http://www.psicologia.unam.mx/"
       year: 2017
       topic:
-        en: "Social Service"
-        es: "Servicio Social"
+          en: "Social Service: evaluation"
+          es: "Servicio Social: evaluation"
 
     - name: Josue Urbina
       school: 
@@ -508,8 +532,8 @@ formal:
         link: "www.ingenieria.unam.mx/"
       year: 2017
       topic:
-        en: "Social Service and Intership"
-        es: "Servicio Social y Estáncia"
+          en: "Social Service and Intership: Diaspora detecion"
+          es: "Servicio Social y Estáncia: Medición de Diaspora"
 
     - name: Carl Posthuma
       school: 
@@ -517,8 +541,8 @@ formal:
         link: "www.ingenieria.unam.mx/"
       year: 2017
       topic:
-        en: "Social Service and Intership"
-        es: "Servicio Social y Estáncia"
+          en: "Social Service and Intership: Diaspora detection"
+          es: "Servicio Social y Estáncia: Medición de Diaspora"
 
     - name: Isaac Rodríguez
       school: 

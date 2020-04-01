@@ -101,7 +101,8 @@ Revisiones
 
 ## Revisión 2
 
-Pronto
+* [Batería de preguntas](https://paper.dropbox.com/doc/Revision-2-LFYA-2020-II-ejercicios--AxR3SD~47~BfTipkv5jIapT5AQ-43FjXyzE3YY07soQsfI5P)
+* [Rúbrica](https://paper.dropbox.com/doc/Revision-2-LFYA-2020-II-Rubrica--AxTcblGgwVkQdyIv7Qa2eMTBAQ-L1wdpsh24GPoE5a9riisy)
 
 ## Revisión 3
 

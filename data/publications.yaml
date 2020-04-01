@@ -1,6 +1,25 @@
 ---
 !!omap
     - congress:
+        -   bibtex_label: alizadeh20apprentissage
+            title: "Apprentissage par renforcement pour la recherche dexperts sur le web"
+            book: 
+                title: "Extraction et Gestion des Connaissances 2020"
+                link: "https://editions-rnti.fr/?procid=100179"
+            authors:
+                - Pegah Alizadeh
+                - Jorge Garcia
+                - Ivan Meza
+            year: 2020
+            links: !!omap
+                - resume: "https://editions-rnti.fr/?inprocid=1002580"
+            vol: "RNTI-E-36"
+            pages: "261-268"
+            info:
+                ISBN:
+                    printed: "979-10-96289-12-7"
+
+
         -   bibtex_label: kann18fortification
             title: "Challenges of language technologies for the indigenous languages of the Americas"
             book: 
@@ -513,7 +532,6 @@
                 - link: "http://journals.sagepub.com/doi/full/10.5772/56906"
                 - pdf-old: "http://cdn.intechopen.com/pdfs/45781.pdf"
                 - pdf: "http://journals.sagepub.com/doi/pdf/10.5772/56906"
-       
             copy: "pubs/2013/pineda-sitlog.pdf"
             file: "pubs/2013/pineda-sitlog.pdf"
             year: 2013
@@ -522,7 +540,6 @@
                     printed: "1729-8806"
                     online: "1729-8814"
                 DOI: 10.5772/56906
-
 
     - journal:
         -   bibtex_label: mena17automatic
@@ -546,7 +563,6 @@
                     printed: 1665-6423 
                     online: 2448-6736
                 DOI: "10.1016/j.jart.2017.02.001"
- 
 
         -   bibtex_label: meza16indexicality
             title: On Indexicality, Direction of Arrival of Sound Sources and Human-Robot Interaction
@@ -748,10 +764,10 @@
                 title: "Applied Technologies. ICAT 2019. Communications in Computer and Information Science"
                 link: "https://link.springer.com/book/10.1007/978-3-030-42517-3"
             authors:
-                - Anibal Herrera-Contreras"
+                - Anibal Herrera-Contreras
                 - Eddy Sánchez
                 - Ivan Meza
-            year: 2019
+            year: 2020
             links: !!omap
                 - site: "https://link.springer.com/chapter/10.1007%2F978-3-030-42517-3_15"
             vol: 1193
