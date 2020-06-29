@@ -106,7 +106,8 @@ Revisiones
 
 ## Revisión 3
 
-Pronto
+* [Batería de preguntas](https://paper.dropbox.com/doc/Revision-3-LFYA-2020-II-ejercicios--AzTLmRxGlnUXRe4hyi65omlyAQ-9UN7HyL20mv69zTtdR24c)
+* [Rúbrica](https://paper.dropbox.com/doc/Serie-3-LFYA-2020-II-Rubrica--AzQ8HOzX5xLHIK~Y9ODIFCecAQ-kYYK0CMaN1IlCJKPCYAYZ)
 
 <a id="biblio"></a>
 
@@ -155,27 +156,29 @@ Recursos externos
 =================
 
 1. [Jerarquía de Chomsky extendidas hechas por el curso
-2019-II](https://speakerdeck.com/ivanvladimir/jerarquias-de-chomsky-2019-ii)
+2019-II](https://speakerdeck.com/ivanvladimir/jerarquias-de-chomsky-2020-i)
 2. [Jerarquía de Chomsky extendidas hechas por el curso
-2019-I](https://speakerdeck.com/ivanvladimir/jerarquias-de-chomsky-2019-i)
+2019-II](https://speakerdeck.com/ivanvladimir/jerarquias-de-chomsky-2019-ii)
 3. [Jerarquía de Chomsky extendidas hechas por el curso
-2018-II](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquias-de-chomsky-2018ii)
+2019-I](https://speakerdeck.com/ivanvladimir/jerarquias-de-chomsky-2019-i)
 4. [Jerarquía de Chomsky extendidas hechas por el curso
-2018-I](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2018-i)
+2018-II](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquias-de-chomsky-2018ii)
 5. [Jerarquía de Chomsky extendidas hechas por el curso
-2017-II](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2017-ii)
+2018-I](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2018-i)
 6. [Jerarquía de Chomsky extendidas hechas por el curso
-2016-II](http://www.slideshare.net/IvanVladimirMezaRuiz/jerarquias-de-chomsky-2016ii)
+2017-II](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2017-ii)
 7. [Jerarquía de Chomsky extendidas hechas por el curso
+2016-II](http://www.slideshare.net/IvanVladimirMezaRuiz/jerarquias-de-chomsky-2016ii)
+8. [Jerarquía de Chomsky extendidas hechas por el curso
 2016-I](http://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2016-i)
-8. [JFLAP](http://www.jflap.org/)
-9. [Dibuja autómatas](http://madebyevan.com/fsm/)
-10. [Dibuja un árbol](http://yohasebe.com/rsyntaxtree/)
-11. [Máquina de Turing](https://martinugarte.com/turingmachine/)
-12. [Aplicaciones android para
+9. [JFLAP](http://www.jflap.org/)
+10. [Dibuja autómatas](http://madebyevan.com/fsm/)
+11. [Dibuja un árbol](http://yohasebe.com/rsyntaxtree/)
+12. [Máquina de Turing](https://martinugarte.com/turingmachine/)
+13. [Aplicaciones android para
 autómatas](https://play.google.com/store/search?q=automata&c=apps)
-13. [Máquina de Turing](https://martinugarte.com/turingmachine/)
-14. [Links interesantes en el tema](http://ivanvladimir.tumblr.com/tagged/lfya)
+14. [Máquina de Turing](https://martinugarte.com/turingmachine/)
+15. [Links interesantes en el tema](http://ivanvladimir.tumblr.com/tagged/lfya)
 
 
 * * *

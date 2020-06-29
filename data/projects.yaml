@@ -1,18 +1,34 @@
 -   type: oficial
     codename:
+        es: "Traducción automática para lenguas indígenas de México"
+        en: "Machine Translation for Indigenous Languages of Mexico"
+    name:
+        es: "Traducción automática para lenguas indígenas de México"
+        en: "Machine Translation for Indigenous Languages of Mexico"
+    role:
+        es: Responsable Técnico
+        en: Responsable Técnico
+    agency:
+        link: "https://dgapa.unam.mx/index.php/impulso-a-la-investigacion/papiit"
+        name: "PAPIIT-UNAM: Programa de Apoyo a Proyectos de Investigación e Innovación Tecnológica UNAM"
+        id: "PAPIIT IA104420"
+    years : 2020-2021
+
+-   type: oficial
+    codename:
         es: "Intercambios Oceánicos"
         en: "Oceanic Exchanges"
     name:
-        es: "Intercambios oceánicos: Trazando redes de información global en repositorios de periódicos históricos, 1840-1914"
-        en: "Oceanic Exchanges: Tracing Global Information Networks In Historical Newspaper Repositories, 1840-1914"
+        es: "Diseño de un programa de estudios para la capacitación en programación y habilidades en tecnologías de información y comunicación para la escuela de código dentro de PILARES de la Ciudad de México"
+        en: "Design of study programs for training and skills in programming in information and communication technologies for the code school within PILARES of Mexico City"
     role:
-        es: Experto en PLN (Coordinadora, Dra. Isabel Galina y Dr. Ernesto Priani)
-        en: NLP expert (Cordinators, Dr. Isabel Galina and Dr. Ernesto Priani)
-    agency: 
-        name: "CONACYT-Transatlantic Partnership for Social Sciences and Humanities 2016 Digging Into Data Challenge"
-        id: "FONCICYT 274861"
-    years : 2017-2019
-
+        es: Responsable Técnico
+        en: Responsable Técnico
+    agency:
+        link: "https://www.sectei.cdmx.gob.mx/"
+        name: "SECTEI/284/2019"
+        id: "SECTEI/284/2019"
+    years : "2019-2021"
 -   type: oficial
     codename:
         es: "Voz forense"
