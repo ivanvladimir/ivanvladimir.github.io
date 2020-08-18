@@ -345,7 +345,7 @@ Para saber más sobre el modulo podemos pedir que se imprima la ayuda:
 
 ``` python
     help(time)
-
+```
 
 Si únicamente necesitamos importar una función podemos usar la construcción 
 _from_ ... _import_:

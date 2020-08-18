@@ -283,6 +283,106 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Gerardo Martínez
+      school:
+        name: ITSM
+        link: http://www.itsmante.edu.mx/
+      year: 2020
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+    - name: Roberto Hernández
+      school:
+        name: ITSM
+        link: http://www.itsmante.edu.mx/
+      year: 2020
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+    - name: Luis de la Vega
+      school:
+        name: ITSG 
+        link: http://www.guasave.tecnm.mx/
+      year: 2020
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+    - name: Miguel Santiago
+      school:
+        name: ITSM
+        link: http://www.itsmante.edu.mx/
+      year: 2020
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+   - name: Ciro Canales
+      school:
+        name: ITESA
+        link: https://www.itesa.edu.mx/
+      year: 2020
+      topic:
+        en: "Summer intership: AMC"
+        es: "Verano científico: AMC"
+
+
+    - name: Benjamín Torres
+      school:
+        name: IPN
+        link: https://www.ipn.mx/
+      year: 2020
+      topic:
+        en: "Summer intership: Delfín"
+        es: "Verano científico: Delfín"
+
+    - name: Ángel Rodriguez
+      school:
+        name: IPN-CECyT 9
+        link: https://www.cecyt9.ipn.mx/
+      year: 2020
+      topic:
+        en: "Summer intership: Delfín"
+        es: "Verano científico: Delfín"
+
+    - name: Efrén Pazzi
+      school:
+        name: ITSX
+        link: https://www.itsx.edu.mx/
+      year: 2020
+      topic:
+        en: "Summer intership: Delfín"
+        es: "Verano científico: Delfín"
+
+    - name: Efrén Pazzi
+      school:
+        name: ITSX
+        link: https://www.itsx.edu.mx/
+      year: 2020
+      topic:
+        en: "Summer intership: Delfín"
+        es: "Verano científico: Delfín"
+
+    - name: Heber Moreno
+      school:
+        name: ITQ
+        link: http://www.itq.edu.mx/
+      year: 2020
+      topic:
+        en: "Summer intership: Delfín"
+        es: "Verano científico: Delfín"
+
+    - name: Victor Díaz
+      school:
+        name: ITR
+        link: http://www.itreynosa.edu.mx/
+      year: 2020
+      topic:
+        en: "Summer intership: Delfín"
+        es: "Verano científico: Delfín"
+
     - name: Fernanda Aguirre
       school: 
         name: FFyL
