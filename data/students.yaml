@@ -355,15 +355,6 @@ formal:
         en: "Summer intership: Delfín"
         es: "Verano científico: Delfín"
 
-    - name: Efrén Pazzi
-      school:
-        name: ITSX
-        link: 'https://www.itsx.edu.mx/'
-      year: 2020
-      topic:
-        en: "Summer intership: Delfín"
-        es: "Verano científico: Delfín"
-
     - name: Heber Moreno
       school:
         name: ITQ

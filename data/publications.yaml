@@ -249,6 +249,30 @@
             year: 2005
 
     - journal_jcr:
+        -   bibtex_label: hernandez20
+            title: "Algoritmos fonéticos para la detección de palabras fonéticamente similares en el español del centro de México"
+            book:
+                title: "Revista Española de Lingüística Aplicada/Spanish Journal of Applied Linguistics"
+                link: "https://www.jbe-platform.com/content/journals/22546774"
+            authors:
+                - Carlos Hernández
+                - Ivan Meza
+                - Juan Ramírez
+                - José Herrera
+            pages: "140-170"
+            links: !!omap
+                - link: "https://www.jbe-platform.com/content/journals/10.1075/resla.18002.her"
+            copy: "pubs/2020/hernandez20algoritmos.pdf"
+            file: "pubs/2020/hernanzez20algoritmos.pdf"
+            year: 2020
+            vol: "33:1"
+            info:
+                ISSN:
+                    print: "0213-2028"
+                    e-print: "2254-6774"
+                DOI: "https://doi.org/10.1075/resla.18002.her"
+
+
         -   bibtex_label: fuentes19
             title: "Topic discovery in massive text corpora based on Min-Hashing"
             book:
