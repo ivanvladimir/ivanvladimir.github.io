@@ -18,6 +18,10 @@ disqusShortname = "ivanvladimir"
 # Languages
 defaultContentLanguage = "es"
 
+[markup.goldmark.renderer]
+unsafe= true
+
+
 [taxonomies]
   tag = "tags"
   category = "categories"

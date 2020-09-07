@@ -13,19 +13,14 @@ momento está página está en constante actualización.
 # Información general
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
-* [El calendario de la clases](https://docs.google.com/document/d/1TwXNXQpTYJudDBdbgeTlWysqOHGTYibxmXUX9UBjrDc/edit?usp=sharing)
-* [Presentación del curso](https://docs.google.com/presentation/d/1zN0GkR-M--b8rCbNjBIbAPG0OchV41Z5nIWBdzVhJ8w/edit?usp=sharing)
+* [El calendario de la clases](https://docs.google.com/document/d/1O_WnBQPlCCBwGewEbCxtMKOF8PhQnJxuySONQ2jMX6w/edit?usp=sharing)
+* [Presentación del curso](https://docs.google.com/presentation/d/1sLJ-iqG06V5tNn5c0AOfT9qSf0W5FTGKFIF4-A5MWjI/edit?usp=sharing)
 * [Bibliografía](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
 
 Adicionalmente recomiendo la lectura de estos documentos:
 
 * [Código de ética de la Universidad Nacional Autónoma de México](http://www.ifc.unam.mx/pdf/codigo-etica-unam.pdf)
 * [Guía de derechos y deberes de los estudiantes de la UNAM](https://archivos.juridicas.unam.mx/www/bjv/libros/10/4603/2.pdf)
-
-
-## Ayudante de clase
-
-* Alejandro Hernández
 
 
 * * *
@@ -96,18 +91,18 @@ Revisiones
 
 ## Revisión 1
 
-* [Batería de preguntas](https://paper.dropbox.com/doc/Revision-1-LFYA-2020-II--AulrspJVTgQ0nyuxrSTBk0xyAQ-HzhACWjn6GNAFlxrxJNlE)
-* [Rúbrica](https://paper.dropbox.com/doc/Serie-1-LFYA-2020-I-Rubrica--AumgKtD8CvHC7NRFxKTZ_H6OAQ-28BZJGYKhPB2x3iUBtCIF)
+* [Batería de preguntas]()
+* [Rúbrica]()
 
 ## Revisión 2
 
-* [Batería de preguntas](https://paper.dropbox.com/doc/Revision-2-LFYA-2020-II-ejercicios--AxR3SD~47~BfTipkv5jIapT5AQ-43FjXyzE3YY07soQsfI5P)
-* [Rúbrica](https://paper.dropbox.com/doc/Revision-2-LFYA-2020-II-Rubrica--AxTcblGgwVkQdyIv7Qa2eMTBAQ-L1wdpsh24GPoE5a9riisy)
+* [Batería de preguntas]()
+* [Rúbrica]()
 
 ## Revisión 3
 
-* [Batería de preguntas](https://paper.dropbox.com/doc/Revision-3-LFYA-2020-II-ejercicios--AzTLmRxGlnUXRe4hyi65omlyAQ-9UN7HyL20mv69zTtdR24c)
-* [Rúbrica](https://paper.dropbox.com/doc/Serie-3-LFYA-2020-II-Rubrica--AzQ8HOzX5xLHIK~Y9ODIFCecAQ-kYYK0CMaN1IlCJKPCYAYZ)
+* [Batería de preguntas]()
+* [Rúbrica]()
 
 <a id="biblio"></a>
 
@@ -188,12 +183,13 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 Cursos anteriores
 =================
 
-* <a href='{{< relref "curso_lfya_2020I" >}}'>2020-I</a>
-* <a href='{{< relref "curso_lfya_2019II" >}}'>2019-II</a>
-* <a href='{{< relref "curso_lfya_2019I" >}}'>2019-I</a>
-* <a href='{{< relref "curso_lfya_2018II" >}}'>2018-II</a>
-* <a href='{{< relref "curso_lfya_2018I" >}}'>2018-I</a>
-* <a href='{{< relref "curso_lfya_2017II" >}}'>2017-II</a>
-* <a href='{{< relref "curso_lfya_2016II" >}}'>2016-II</a>
-* <a href='{{< relref "curso_lfya_2016I" >}}'>2016-I</a>
+* <a href='{{< ref "page/curso_lfya_2020II" >}}'>2020-II</a>
+* <a href='{{< ref "page/curso_lfya_2020I" >}}'>2020-I</a>
+* <a href='{{< ref "page/curso_lfya_2019II" >}}'>2019-II</a>
+* <a href='{{< ref "page/curso_lfya_2019I" >}}'>2019-I</a>
+* <a href='{{< ref "curso_lfya_2018II" >}}'>2018-II</a>
+* <a href='{{< ref "curso_lfya_2018I" >}}'>2018-I</a>
+* <a href='{{< ref "curso_lfya_2017II" >}}'>2017-II</a>
+* <a href='{{< ref "curso_lfya_2016II" >}}'>2016-II</a>
+* <a href='{{< ref "curso_lfya_2016I" >}}'>2016-I</a>
 
