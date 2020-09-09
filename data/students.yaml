@@ -44,6 +44,38 @@ theses:
       link: "https://www.dropbox.com/s/vx3hberlogz992y/solano19.pdf?dl=0"
       now: "[ITAM](https://www.itam.mx/)"
 
+    - name: Francisco Ruben Frías Valderrama
+      school: 
+        name: Instituto Tecnológico de Tlahuac
+        link: "https://tlahuac.tecnm.mx/"
+      degree:
+        en: Computer Systems Engineer
+        es: Ingeniero en Sistemas Computacionales
+      topic: 
+        es: "Creación de chatbot (Agentes Conversacionales)"
+        en: "Building of Chatbot (Conversation agent)"
+      year: 2018
+      supervisor: Ing. Alejandro Castañeda Pacheco
+      file: pubs/students/garcesfrias18.pdf
+      link: "https://www.dropbox.com/s/09cv3v7v3ufn5n4/friasgarces18chatbots.pdf?dl=0"
+
+
+
+    - name: Garcés Barragán Laura
+      school: 
+        name: Instituto Tecnológico de Tlahuac
+        link: "https://tlahuac.tecnm.mx/"
+      degree:
+        en: Computer Systems Engineer
+        es: Ingeniera en Sistemas Computacionales
+      topic: 
+        es: "Creación de chatbot (Agentes Conversacionales)"
+        en: "Building of Chatbot (Conversation agent)"
+      year: 2018
+      supervisor: Ing. Alejandro Castañeda Pacheco
+      file: pubs/students/garcesfrias18.pdf
+      link: "https://www.dropbox.com/s/09cv3v7v3ufn5n4/friasgarces18chatbots.pdf?dl=0"
+
     - name: Fabiola Monrraga Bernardino
       school: 
         name: Instituto Tecnológico Superior de Misantla
