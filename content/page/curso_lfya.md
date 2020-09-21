@@ -29,28 +29,20 @@ Adicionalmente recomiendo la lectura de estos documentos:
 
 Sesiones
 ========
+| Semana | Tema     | Presentaciones | Notas   | Vídeos  |
+|--------|:---------|:--------------:|:-------:|:-------:|
+| 1  | Introducción | [🖥️](https://docs.google.com/presentation/d/1YRmLJBYDbYMhOYeI-kskZnkneFsQeCu_VysOrQOp_yc/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/00intro/) | [📺]() |
+| 2  | De lenguajes y palabras | [🖥️](https://docs.google.com/presentation/d/1vAbw3hsth-_KpnJ9s0C6OgUUbTpV7f8AWTLjhic0m0I/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/01delenguajesypalabras/) | [📺]() |
+| 3  | La máquina sin memoria | [🖥️](https://docs.google.com/presentation/d/12sj-kWhzWgBTurEZ5_pZfNh02btsmxjrXMzzJ5l-an8/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/02lam%C3%A1quinasinmemoria/) | [📺]() |
+| 4  | Las máquinas que están en varios lugares | [🖥️](https://docs.google.com/presentation/d/1S62eD4fXmraEjoRW_N4FkGpsjWPLeQNax6-84oaF-Gs/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/03maquinasqueest%C3%A1nenvarioslugares/) | [📺]() |
+| 5  | Abro paréntesis, abro paréntesis, cierro paréntesis, ... | [🖥️](https://docs.google.com/presentation/d/1hOlBc1Z26_IDlg9V7C5z_HIHUNDA31g_1TcrGnPHPgU/edit?usp=sharing) | [📓]() | [📺]() |
+| 6  | Gramáticas libres de contexto en su habitat | [🖥️](https://docs.google.com/presentation/d/1KDf5OzgD1_g5UnKBmAkeW9gy5fV9DLT9h4My-ThhGVk/edit?usp=sharing) | [📓]() | [📺]() |
+| 7  | Depende del contexto | [🖥️](https://docs.google.com/presentation/d/1Fs7NWu3Q9FfiGQlmKK2WL2ykGUXRzBc_I7QEt47FGIs/edit?usp=sharing) | [📓]() | [📺]() |
+| 8  | Revisando la jerarquía de Chomsky | [🖥️](https://docs.google.com/presentation/d/159yu87NnVezzCKiGerxDAdcd__H-EYldh8JoX9eRowc/edit?usp=sharing) | [📓]() | [📺]() |
+| 9  | Máquinas de Turing | [🖥️](https://docs.google.com/presentation/d/1Tpj0lPvy1Hp-FPKztnAL4TFxSPnAf87cZMNjjVz38RQ/edit?usp=sharing) | [📓]() | [📺]() |
+| 10 | Máquinas que comen máquinas | [🖥️](https://docs.google.com/presentation/d/1v5tsZEjqee8JL1SmIwPvWcN0VKUnWQmD7bSNVu27x1Y/edit?usp=sharing) | [📓]() | [📺]() |
+| 11 | Extra: Recapitulación | [🖥️](https://docs.google.com/presentation/d/1gsCdlgHemzynpYY7bkAVTbECXtZIOmwl7dYkNfXRlFI/edit?usp=sharing) | [📓]() | [📺]() |
 
-1. [Introducción](https://docs.google.com/presentation/d/1YRmLJBYDbYMhOYeI-kskZnkneFsQeCu_VysOrQOp_yc/edit?usp=sharing)
-2. [Breve introducción a la teoría de conjuntos](https://drive.google.com/file/d/1h8p0yPRFOdNv0355aD4-zyvoO3BTaCxp/view)
-3. [De lenguajes y
-palabras](https://docs.google.com/presentation/d/1vAbw3hsth-_KpnJ9s0C6OgUUbTpV7f8AWTLjhic0m0I/edit?usp=sharing)
-4. [La máquina sin
-memoria](https://docs.google.com/presentation/d/12sj-kWhzWgBTurEZ5_pZfNh02btsmxjrXMzzJ5l-an8/edit?usp=sharing)
-5. [Las máquinas que están en varios
-lugares](https://docs.google.com/presentation/d/1S62eD4fXmraEjoRW_N4FkGpsjWPLeQNax6-84oaF-Gs/edit?usp=sharing)
-6. [Abro paréntesis, abro paréntesis, cierro paréntesis,
-...](https://docs.google.com/presentation/d/1hOlBc1Z26_IDlg9V7C5z_HIHUNDA31g_1TcrGnPHPgU/edit?usp=sharing)
-7. [Gramáticas libres de contexto en su
-habitat](https://docs.google.com/presentation/d/1KDf5OzgD1_g5UnKBmAkeW9gy5fV9DLT9h4My-ThhGVk/edit?usp=sharing)
-8. [Depende del
-contexto](https://docs.google.com/presentation/d/1Fs7NWu3Q9FfiGQlmKK2WL2ykGUXRzBc_I7QEt47FGIs/edit?usp=sharing)
-9. [Revisando la jerarquía de
-Chomsky](https://docs.google.com/presentation/d/159yu87NnVezzCKiGerxDAdcd__H-EYldh8JoX9eRowc/edit?usp=sharing)
-10.  [Máquinas de Turing](https://docs.google.com/presentation/d/1Tpj0lPvy1Hp-FPKztnAL4TFxSPnAf87cZMNjjVz38RQ/edit?usp=sharing)
-11. [Máquinas que comen
-máquinas](https://docs.google.com/presentation/d/1v5tsZEjqee8JL1SmIwPvWcN0VKUnWQmD7bSNVu27x1Y/edit?usp=sharing)
-12.  [Extra:
-Recapitulación](https://docs.google.com/presentation/d/1gsCdlgHemzynpYY7bkAVTbECXtZIOmwl7dYkNfXRlFI/edit?usp=sharing)
 
 
 * * *
