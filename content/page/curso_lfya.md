@@ -23,6 +23,15 @@ Adicionalmente recomiendo la lectura de estos documentos:
 * [Guía de derechos y deberes de los estudiantes de la UNAM](https://archivos.juridicas.unam.mx/www/bjv/libros/10/4603/2.pdf)
 
 
+* * * 
+<a id="forms"></a>
+
+Solicitudes
+===========
+
+<a class="button is-link is-outlined" href="https://forms.gle/4fxD7CzdkZBymd8q9">Reposición de inasistencia</a>
+
+
 * * *
 
 <a id="sessions"></a>
