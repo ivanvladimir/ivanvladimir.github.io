@@ -29,7 +29,7 @@ Adicionalmente recomiendo la lectura de estos documentos:
 Solicitudes
 ===========
 
-<a class="button is-link is-outlined" href="">Asistencia</a>
+<a class="button is-link is-outlined" href="https://docs.google.com/document/d/1ONXRIFMi0n5Rq9yWOk3dGkqdiaMunVDJaZQ7b67jCUI/edit?usp=sharing">Asistencia</a>
 
 <a class="button is-primary is-outlined" href="https://forms.gle/4fxD7CzdkZBymd8q9">Reposición de inasistencia</a>
 
@@ -41,7 +41,7 @@ Sesiones
 ========
 | Semana | Tema     | Presentaciones | Notas   | Vídeos  |
 |--------|:---------|:--------------:|:-------:|:-------:|
-| 1  | Introducción | [🖥️](https://docs.google.com/presentation/d/1YRmLJBYDbYMhOYeI-kskZnkneFsQeCu_VysOrQOp_yc/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/00intro/)   [📺](https://www.youtube.com/watch?v=vxQGicbsdFQ) |
+| 1  | Introducción | [🖥️](https://docs.google.com/presentation/d/1YRmLJBYDbYMhOYeI-kskZnkneFsQeCu_VysOrQOp_yc/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/00intro/) |  [📺](https://www.youtube.com/watch?v=vxQGicbsdFQ) |
 | 2  | De lenguajes y palabras | [🖥️](https://docs.google.com/presentation/d/1vAbw3hsth-_KpnJ9s0C6OgUUbTpV7f8AWTLjhic0m0I/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/01delenguajesypalabras/) | [📺](https://youtu.be/tMnkkgth5Ao) |
 | 3  | La máquina sin memoria | [🖥️](https://docs.google.com/presentation/d/12sj-kWhzWgBTurEZ5_pZfNh02btsmxjrXMzzJ5l-an8/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/02lam%C3%A1quinasinmemoria/) | [📺]() |
 | 4  | Las máquinas que están en varios lugares | [🖥️](https://docs.google.com/presentation/d/1S62eD4fXmraEjoRW_N4FkGpsjWPLeQNax6-84oaF-Gs/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/03maquinasqueest%C3%A1nenvarioslugares/) | [📺]() |
