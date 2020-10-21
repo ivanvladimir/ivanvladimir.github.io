@@ -30,7 +30,7 @@ Solicitudes
 ===========
 
 <a class="button is-link is-outlined"
-href="https://docs.google.com/document/d/1LI2PcVcoHX1A6b-mS9eYsOFwj-o9OmPnPBcZAHtYCS4/edit?usp=sharing">Asistencia</a>
+href="https://docs.google.com/document/d/1dlzBsKjodSmZ2gHYDc-e7mc1fnno-QdPgTPB9eb_SxI/edit?usp=sharing">Asistencia</a>
 
 <a class="button is-primary is-outlined" href="https://forms.gle/4fxD7CzdkZBymd8q9">Reposición de inasistencia</a>
 
@@ -45,7 +45,8 @@ Sesiones
 | 1  | Introducción | [🖥️](https://docs.google.com/presentation/d/1YRmLJBYDbYMhOYeI-kskZnkneFsQeCu_VysOrQOp_yc/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/00intro/) |  [📺](https://www.youtube.com/watch?v=vxQGicbsdFQ) |
 | 2  | De lenguajes y palabras | [🖥️](https://docs.google.com/presentation/d/1vAbw3hsth-_KpnJ9s0C6OgUUbTpV7f8AWTLjhic0m0I/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/01delenguajesypalabras/) | [📺](https://youtu.be/tMnkkgth5Ao) |
 | 3  | La máquina sin memoria | [🖥️](https://docs.google.com/presentation/d/12sj-kWhzWgBTurEZ5_pZfNh02btsmxjrXMzzJ5l-an8/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/02lam%C3%A1quinasinmemoria/) | [📺](https://youtu.be/1zxzk5p-_eY) |
-| 4  | Las máquinas que están en varios lugares | [🖥️](https://docs.google.com/presentation/d/1S62eD4fXmraEjoRW_N4FkGpsjWPLeQNax6-84oaF-Gs/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/03maquinasqueest%C3%A1nenvarioslugares/) | [📺]() |
+| 4  | Las máquinas que están en varios lugares | [🖥️](https://docs.google.com/presentation/d/1S62eD4fXmraEjoRW_N4FkGpsjWPLeQNax6-84oaF-Gs/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/03maquinasqueest%C3%A1nenvarioslugares/) | [📺](https://www.youtube.com/watch?v=dCW4DKmAq8s) |
+| 5  | Las máquinas que están en varios lugares | [🖥️](https://docs.google.com/presentation/d/1hOlBc1Z26_IDlg9V7C5z_HIHUNDA31g_1TcrGnPHPgU/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/04abropar%C3%A9ntesisabropar%C3%A9ntesiscierropar%C3%A9ntesis/) | [📺](https://www.youtube.com/watch?v=hBkctmGZTzQ) |
 | 6  | Gramáticas libres de contexto en su habitat | [🖥️](https://docs.google.com/presentation/d/1KDf5OzgD1_g5UnKBmAkeW9gy5fV9DLT9h4My-ThhGVk/edit?usp=sharing) | [📓]() | [📺]() |
 | 7  | Depende del contexto | [🖥️](https://docs.google.com/presentation/d/1Fs7NWu3Q9FfiGQlmKK2WL2ykGUXRzBc_I7QEt47FGIs/edit?usp=sharing) | [📓]() | [📺]() |
 | 8  | Revisando la jerarquía de Chomsky | [🖥️](https://docs.google.com/presentation/d/159yu87NnVezzCKiGerxDAdcd__H-EYldh8JoX9eRowc/edit?usp=sharing) | [📓]() | [📺]() |
