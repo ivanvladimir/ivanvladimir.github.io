@@ -30,7 +30,7 @@ Solicitudes
 ===========
 
 <a class="button is-link is-outlined"
-href="https://docs.google.com/document/d/1-OOk1GrF1HBDjD4CKlROoMHx8AmZU8SQOFPKca20-Vo/edit?usp=sharing">Asistencia</a>
+href="https://docs.google.com/document/d/1p8FDIDUHaTf52e_DO9yrz8kexqu-XPCaXZ6V5k7xW4Q/edit?usp=sharing">Asistencia</a>
 
 <a class="button is-primary is-outlined" href="https://forms.gle/4fxD7CzdkZBymd8q9">Reposición de inasistencia</a>
 
@@ -48,7 +48,7 @@ Sesiones
 | 4  | Las máquinas que están en varios lugares | [🖥️](https://docs.google.com/presentation/d/1S62eD4fXmraEjoRW_N4FkGpsjWPLeQNax6-84oaF-Gs/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/03maquinasqueest%C3%A1nenvarioslugares/) | [📺](https://www.youtube.com/watch?v=dCW4DKmAq8s) |
 | 5  | Abro paréntesis, abro paréntesis, cierro paréntesis, ... | [🖥️](https://docs.google.com/presentation/d/1hOlBc1Z26_IDlg9V7C5z_HIHUNDA31g_1TcrGnPHPgU/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/04abropar%C3%A9ntesisabropar%C3%A9ntesiscierropar%C3%A9ntesis/) | [📺](https://www.youtube.com/watch?v=hBkctmGZTzQ) |
 | 6  | Gramáticas libres de contexto en su habitat | [🖥️](https://docs.google.com/presentation/d/1KDf5OzgD1_g5UnKBmAkeW9gy5fV9DLT9h4My-ThhGVk/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/05gram%C3%A1ticaslibresdecontextoensuh%C3%A1bitatyap/) | [📺](https://www.youtube.com/watch?v=dX_t2s266OM&feature=youtu.be) |
-| 7  | Depende del contexto | [🖥️](https://docs.google.com/presentation/d/1Fs7NWu3Q9FfiGQlmKK2WL2ykGUXRzBc_I7QEt47FGIs/edit?usp=sharing) | [📓]() | [📺](https://www.youtube.com/watch?v=dRt4us4Asl0) |
+| 7  | Depende del contexto | [🖥️](https://docs.google.com/presentation/d/1Fs7NWu3Q9FfiGQlmKK2WL2ykGUXRzBc_I7QEt47FGIs/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/06dependedelcontexto/) | [📺](https://www.youtube.com/watch?v=dRt4us4Asl0) |
 | 8  | Revisando la jerarquía de Chomsky | [🖥️](https://docs.google.com/presentation/d/159yu87NnVezzCKiGerxDAdcd__H-EYldh8JoX9eRowc/edit?usp=sharing) | [📓]() | [📺](https://www.youtube.com/watch?v=fPjTMbV8Z4A&t=1s) |
 | 9  | Máquinas de Turing | [🖥️](https://docs.google.com/presentation/d/1Tpj0lPvy1Hp-FPKztnAL4TFxSPnAf87cZMNjjVz38RQ/edit?usp=sharing) | [📓]() | [📺](https://www.youtube.com/watch?v=E2j91b4MoQw) |
 | 10 | Máquinas que comen máquinas | [🖥️](https://docs.google.com/presentation/d/1v5tsZEjqee8JL1SmIwPvWcN0VKUnWQmD7bSNVu27x1Y/edit?usp=sharing) | [📓]() | [📺](https://www.youtube.com/watch?v=vIsyjCCcrZA) |
