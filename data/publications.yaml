@@ -1529,6 +1529,21 @@
             pages: "41-45"
 
     - abstracts:
+        -   bibtex_label: maqueda20towards
+            title: "Towards forensic speaker identification in Spanish using triplet loss"
+            book:
+                title: "LatinX in AI Research at NeurIPS 2020"
+                link: "https://www.latinxinai.org/neurips-2020"
+            authors:
+                - Emmanuel Maqueda
+                - Jvier Álvarez
+                - Ivan Meza
+            year: 2020
+            pages: "2"
+            links: !!omap
+                - pdf: "https://www.dropbox.com/s/5qfcozqkmknx6yt/maqueda20towards.pdf?dl=0"
+            file: "pubs/2018/maqueda20towards.pdf"
+
         -   bibtex_label: murrieta19towards
             title: "Towards Identifying for Evidence of Drain Brain fromWeb Search Results using Reinforcement Learning"
             book:
@@ -1711,10 +1726,10 @@
                 - Ana Martín del Campo
                 - Ivan Meza
             year: 2020
-            pages: "40"
+            pages: "44-75"
             links: !!omap
                 - pdf: "https://www.dropbox.com/s/bzqrax90s9gojnm/delpozo20etica.pdf?dl=0"
-                - site: https://www.ia2030.mx/
+                - site: "https://www.ia2030.mx/"
                 - pdf-full: "https://36dc704c-0d61-4da0-87fa-917581cbce16.filesusr.com/ugd/7be025_6f45f669e2fa4910b32671a001074987.pdf"
             file: "pubs/2020/delpozo20etica.pdf"
             draft: "pubs/2020/delpozo20etica.pdf"

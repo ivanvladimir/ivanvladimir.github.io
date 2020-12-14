@@ -1,4 +1,18 @@
 theses:
+    - name: Anibal Armando Herrera Contreras
+      school: 
+        name: Instituto Tecnológico Superior de Misantla
+        link: "http://www.itsm.edu.mx/"
+      degree:
+        en: MsC Computing Sistems
+        es: Maestría en Sistemas Computacionales
+      topic:
+        es: "Un modelo para análisis de sentimiento utilizando Aprendizaje Automatico"
+        en: "A model for setiment analysis using Machine Learning"
+      year: 2020
+      supervisor: Dr. Eddy Sánchez de la Cruz
+      file: pubs/students/herrera20modelo.pdf
+      #link: "https://www.dropbox.com/s/sxxkslloh147n84/monrraga18machine.pdf?dl=0"
     - name: Magnus Henkel
       school:
         name: Facultad de Ingeniería -- UNAM
@@ -58,8 +72,6 @@ theses:
       supervisor: Ing. Alejandro Castañeda Pacheco
       file: pubs/students/garcesfrias18.pdf
       link: "https://www.dropbox.com/s/09cv3v7v3ufn5n4/friasgarces18chatbots.pdf?dl=0"
-
-
 
     - name: Garcés Barragán Laura
       school: 
@@ -315,6 +327,123 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Mayra Cid
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      topic:
+        en: "Social Service: Mining galaxies"
+        es: "Servicio Social: Minado de galaxias"
+      year: 2020
+
+    - name: Ángel Guadarrama
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      topic:
+        en: "Social Service: Mining galaxies"
+        es: "Servicio Social: Minado de galaxias"
+      year: 2020
+
+    - name: Ricardo García
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Mining galaxies"
+        es: "Servicio Social: Minado de galaxias"
+      year: 2020
+
+    - name: Cesar Cruz
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Translation original languages"
+        es: "Servicio Social: Traducción de lenguas originarias"
+      year: 2020
+
+    - name: Diego Salinas
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Humor detection"
+        es: "Servicio Social: Detección de Humor"
+      year: 2020
+
+    - name: Miguel Hernández
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Humor detection"
+        es: "Servicio Social: Detección de Humor"
+      year: 2020
+
+    - name: Daniel Martinez
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Humor detection"
+        es: "Servicio Social: Detección de Humor"
+      year: 2020
+
+    - name: Alejandra Monroy
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Modules for Code School at PILARES"
+        es: "Servicio Social: Módulos para Escuela de Código en PILARES"
+      year: 2020
+
+    - name: Gerardo Arjona
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Mining original language in Twitter"
+        es: "Servicio Social: Minado de lenguas originarias en Twitter"
+      year: 2020
+
+    - name: Pedro Sánchez
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      topic:
+        en: "Social Service: DNA Analysis"
+        es: "Servicio Social: Analisis DNA"
+      year: 2019/2020
+
+    - name: Jorge Nava
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      topic:
+        en: "Social Service: Review classification"
+        es: "Servicio Social: Clasificación de reseñas"
+      year: 2019/2020
+
+    - name: Jorge Lázaro
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      topic:
+        en: "Social Service: Irony with BERT"
+        es: "Servicio Social: Ironía con BERT"
+      year: 2019/2020
+
+    - name: Daniel Barcenas
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Speech recognition"
+        es: "Servicio Social: Reconocimiento de Voz"
+      year: 2019/2020
+
     - name: Gerardo Martínez
       school:
         name: ITSM
@@ -406,7 +535,7 @@ formal:
         es: "Verano científico: Delfín"
 
     - name: Fernanda Aguirre
-      school: 
+      school:
         name: FFyL
         link: "http://www.filos.unam.mx/"
       topic:
@@ -415,7 +544,7 @@ formal:
       year: 2019/2020
 
     - name: Adrían Hernández
-      school: 
+      school:
         name: FI, UNAM
         link: "www.ingenieria.unam.mx/"
       year: 2019/2020

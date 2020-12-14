@@ -1,5 +1,21 @@
 -   type: oficial
     codename:
+        es: "Voz, traducción y texto"
+        en: "Speech, translation and text"
+    name:
+        es: "Experimentos con voz, traducción y clasificación de textos"
+        en: "Experimentation with speech, translation and clasification of text"
+    role:
+        es: Responsable Técnico
+        en: Coordinator
+    agency:
+        link: "Plataforma de Aprendizaje Profundo para Tecnogías del Lenguaje, INAOE"
+        name: "Plataforma de Aprendizaje Profundo para Tecnogías del Lenguaje, INAOE"
+        id: "PAPTL 01-008"
+    years : 2020-2021
+
+-   type: oficial
+    codename:
         es: "Traducción automática para lenguas indígenas de México"
         en: "Machine Translation for Indigenous Languages of Mexico"
     name:
