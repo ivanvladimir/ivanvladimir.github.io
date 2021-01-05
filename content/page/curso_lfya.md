@@ -29,8 +29,7 @@ Adicionalmente recomiendo la lectura de estos documentos:
 Solicitudes
 ===========
 
-<a class="button is-link is-outlined"
-href="https://docs.google.com/document/d/1L9zcfBR3qolb9YaqwE4p4XckeHLwV8VDsqZacao3Ki0/edit?usp=sharing">Asistencia</a>
+<a class="button is-outlined" href="https://docs.google.com/document/d/1GvAwDlI1PwlHPalZ1vz2pWpx_Jc5BnYsuBKggEmCv18/edit?usp=sharing">Asistencia</a>
 
 <a class="button is-primary is-outlined" href="https://forms.gle/4fxD7CzdkZBymd8q9">Reposición de inasistencia</a>
 
@@ -52,7 +51,7 @@ Sesiones
 | 8  | Revisando la jerarquía de Chomsky |[🖥️](https://docs.google.com/presentation/d/159yu87NnVezzCKiGerxDAdcd__H-EYldh8JoX9eRowc/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/07revisandolajerarqu%C3%ADadechomsky/) | [📺](https://www.youtube.com/watch?v=fPjTMbV8Z4A&t=1s) |
 | 9  | La máquina con cinta | [🖥️](https://docs.google.com/presentation/d/1Tpj0lPvy1Hp-FPKztnAL4TFxSPnAf87cZMNjjVz38RQ/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/08lam%C3%A1quinaconcinta/) | [📺](https://www.youtube.com/watch?v=E2j91b4MoQw) |
 | 10 | Máquinas que comen máquinas | [🖥️](https://docs.google.com/presentation/d/1v5tsZEjqee8JL1SmIwPvWcN0VKUnWQmD7bSNVu27x1Y/edit?usp=sharing) | [📓]() | [📺](https://www.youtube.com/watch?v=vIsyjCCcrZA) |
-| 11 | Extra: Recapitulación | [🖥️](https://docs.google.com/presentation/d/1gsCdlgHemzynpYY7bkAVTbECXtZIOmwl7dYkNfXRlFI/edit?usp=sharing) | [📓]() | [📺]() |
+| 11 | Extra: Recapitulación | [🖥️](https://docs.google.com/presentation/d/1gsCdlgHemzynpYY7bkAVTbECXtZIOmwl7dYkNfXRlFI/edit?usp=sharing) | [📓]() | [📺]( ) |
 
 
 
@@ -104,8 +103,8 @@ Revisiones
 
 ## Revisión 3
 
-* [Batería de preguntas]()
-* [Rúbrica]()
+* [Batería de preguntas](https://paper.dropbox.com/doc/Serie-3-Lenguajes-recursivamente-enumerables-y-Jerarquia-extendida-de-Chomsky--BCh~d3Mud9oZI~3yfeN3Yw~GAQ-RhtOEDSAbpcqh1UixMeBl)
+* [Rúbrica](https://paper.dropbox.com/doc/Rubrica-serie-3--BCiSw3fD4mrZ5j6PApPJ2rV8AQ-7sH8p1NdMlYghsgzLcS18)
 
 <a id="biblio"></a>
 
