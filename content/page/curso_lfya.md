@@ -29,7 +29,7 @@ Adicionalmente recomiendo la lectura de estos documentos:
 Solicitudes
 ===========
 
-<a class="button is-outlined" href="https://docs.google.com/document/d/1GvAwDlI1PwlHPalZ1vz2pWpx_Jc5BnYsuBKggEmCv18/edit?usp=sharing">Asistencia</a>
+<a class="button is-outlined" href="https://docs.google.com/document/d/1IewPPCM-NX7hv98A76fXZKq-9kk58f917NoO30yLqaM/edit?usp=sharing">Asistencia</a>
 
 <a class="button is-primary is-outlined" href="https://forms.gle/4fxD7CzdkZBymd8q9">Reposición de inasistencia</a>
 
@@ -39,20 +39,19 @@ Solicitudes
 
 Sesiones
 ========
-| Semana | Tema     | Presentaciones | Notas   | Vídeos  |
-|--------|:---------|:--------------:|:-------:|:-------:|
-| 1  | Introducción | [🖥️](https://docs.google.com/presentation/d/1YRmLJBYDbYMhOYeI-kskZnkneFsQeCu_VysOrQOp_yc/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/00intro/) |  [📺](https://www.youtube.com/watch?v=vxQGicbsdFQ) |
-| 2  | De lenguajes y palabras | [🖥️](https://docs.google.com/presentation/d/1vAbw3hsth-_KpnJ9s0C6OgUUbTpV7f8AWTLjhic0m0I/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/01delenguajesypalabras/) | [📺](https://youtu.be/tMnkkgth5Ao) |
-| 3  | La máquina sin memoria | [🖥️](https://docs.google.com/presentation/d/12sj-kWhzWgBTurEZ5_pZfNh02btsmxjrXMzzJ5l-an8/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/02lam%C3%A1quinasinmemoria/) | [📺](https://youtu.be/1zxzk5p-_eY) |
-| 4  | Las máquinas que están en varios lugares | [🖥️](https://docs.google.com/presentation/d/1S62eD4fXmraEjoRW_N4FkGpsjWPLeQNax6-84oaF-Gs/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/03maquinasqueest%C3%A1nenvarioslugares/) | [📺](https://www.youtube.com/watch?v=dCW4DKmAq8s) |
-| 5  | Abro paréntesis, abro paréntesis, cierro paréntesis, ... | [🖥️](https://docs.google.com/presentation/d/1hOlBc1Z26_IDlg9V7C5z_HIHUNDA31g_1TcrGnPHPgU/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/04abropar%C3%A9ntesisabropar%C3%A9ntesiscierropar%C3%A9ntesis/) | [📺](https://www.youtube.com/watch?v=hBkctmGZTzQ) |
-| 6  | Gramáticas libres de contexto en su habitat | [🖥️](https://docs.google.com/presentation/d/1KDf5OzgD1_g5UnKBmAkeW9gy5fV9DLT9h4My-ThhGVk/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/05gram%C3%A1ticaslibresdecontextoensuh%C3%A1bitatyap/) | [📺](https://www.youtube.com/watch?v=dX_t2s266OM&feature=youtu.be) |
-| 7  | Depende del contexto | [🖥️](https://docs.google.com/presentation/d/1Fs7NWu3Q9FfiGQlmKK2WL2ykGUXRzBc_I7QEt47FGIs/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/06dependedelcontexto/) | [📺](https://www.youtube.com/watch?v=dRt4us4Asl0) |
-| 8  | Revisando la jerarquía de Chomsky |[🖥️](https://docs.google.com/presentation/d/159yu87NnVezzCKiGerxDAdcd__H-EYldh8JoX9eRowc/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/07revisandolajerarqu%C3%ADadechomsky/) | [📺](https://www.youtube.com/watch?v=fPjTMbV8Z4A&t=1s) |
-| 9  | La máquina con cinta | [🖥️](https://docs.google.com/presentation/d/1Tpj0lPvy1Hp-FPKztnAL4TFxSPnAf87cZMNjjVz38RQ/edit?usp=sharing) | [📓](https://ivanvladimir.gitlab.io/lfya_book/docs/08lam%C3%A1quinaconcinta/) | [📺](https://www.youtube.com/watch?v=E2j91b4MoQw) |
-| 10 | Máquinas que comen máquinas | [🖥️](https://docs.google.com/presentation/d/1v5tsZEjqee8JL1SmIwPvWcN0VKUnWQmD7bSNVu27x1Y/edit?usp=sharing) | [📓]() | [📺](https://www.youtube.com/watch?v=vIsyjCCcrZA) |
-| 11 | Extra: Recapitulación | [🖥️](https://docs.google.com/presentation/d/1gsCdlgHemzynpYY7bkAVTbECXtZIOmwl7dYkNfXRlFI/edit?usp=sharing) | [📓]() | [📺]( ) |
-
+| Semana | Tema     | Presentaciones | Notas   | Vídeos  | Notebook |
+|--------|:---------|:--------------:|:-------:|:-------:|:--------:|
+| 1  | Introducción | [🖥️](https://docs.google.com/presentation/d/1YRmLJBYDbYMhOYeI-kskZnkneFsQeCu_VysOrQOp_yc/edit?usp=sharing) | [🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/00intro/) | [📺](https://www.youtube.com/watch?v=vxQGicbsdFQ) | |
+| 2  | De lenguajes y palabras | [🖥️](https://docs.google.com/presentation/d/1vAbw3hsth-_KpnJ9s0C6OgUUbTpV7f8AWTLjhic0m0I/edit?usp=sharing) | [🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/01delenguajesypalabras/) | [📺](https://youtu.be/tMnkkgth5Ao) | [📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/01%20De%20lenguajes%20y%20palabras.ipynb) |
+| 3  | La máquina sin memoria | [🖥️](https://docs.google.com/presentation/d/12sj-kWhzWgBTurEZ5_pZfNh02btsmxjrXMzzJ5l-an8/edit?usp=sharing) | [🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/02lam%C3%A1quinasinmemoria/) | [📺](https://youtu.be/1zxzk5p-_eY) | [📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/02%20La%20m%C3%A1quina%20sin%20memoria.ipynb) |
+| 4  | Las máquinas que están en varios lugares | [🖥️](https://docs.google.com/presentation/d/1S62eD4fXmraEjoRW_N4FkGpsjWPLeQNax6-84oaF-Gs/edit?usp=sharing) | [🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/03maquinasqueest%C3%A1nenvarioslugares/) | [📺](https://www.youtube.com/watch?v=dCW4DKmAq8s) | [📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/03%20Las%20m%C3%A1quina%20que%20est%C3%A1n%20en%20varios%20lugares.ipynb) |
+| 5  | Abro paréntesis, abro paréntesis, cierro paréntesis, ... | [🖥️](https://docs.google.com/presentation/d/1hOlBc1Z26_IDlg9V7C5z_HIHUNDA31g_1TcrGnPHPgU/edit?usp=sharing) | [🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/04abropar%C3%A9ntesisabropar%C3%A9ntesiscierropar%C3%A9ntesis/) | [📺](https://www.youtube.com/watch?v=hBkctmGZTzQ) | [📓](https://camo.githubusercontent.com/52feade06f2fecbf006889a904d221e6a730c194/68747470733a2f2f636f6c61622e72657365617263682e676f6f676c652e636f6d2f6173736574732f636f6c61622d62616467652e737667) |
+| 6  | Gramáticas libres de contexto en su habitat | [🖥️](https://docs.google.com/presentation/d/1KDf5OzgD1_g5UnKBmAkeW9gy5fV9DLT9h4My-ThhGVk/edit?usp=sharing) | [🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/05gram%C3%A1ticaslibresdecontextoensuh%C3%A1bitatyap/) | [📺](https://www.youtube.com/watch?v=dX_t2s266OM&feature=youtu.be) | [📓](https://camo.githubusercontent.com/52feade06f2fecbf006889a904d221e6a730c194/68747470733a2f2f636f6c61622e72657365617263682e676f6f676c652e636f6d2f6173736574732f636f6c61622d62616467652e737667) |
+| 7  | Depende del contexto | [🖥️](https://docs.google.com/presentation/d/1Fs7NWu3Q9FfiGQlmKK2WL2ykGUXRzBc_I7QEt47FGIs/edit?usp=sharing) | [🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/06dependedelcontexto/) | [📺](https://www.youtube.com/watch?v=dRt4us4Asl0) | [📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/06%20Depende%20del%20contexto.ipynb) |
+| 8  | Revisando la jerarquía de Chomsky |[🖥️](https://docs.google.com/presentation/d/159yu87NnVezzCKiGerxDAdcd__H-EYldh8JoX9eRowc/edit?usp=sharing) | [🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/07revisandolajerarqu%C3%ADadechomsky/) | [📺](https://www.youtube.com/watch?v=fPjTMbV8Z4A&t=1s) | [📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/07%20Revisando%20la%20jerarqu%C3%ADa%20de%20Chomsky.ipynb) |
+| 9  | La máquina con cinta | [🖥️](https://docs.google.com/presentation/d/1Tpj0lPvy1Hp-FPKztnAL4TFxSPnAf87cZMNjjVz38RQ/edit?usp=sharing) | [🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/08lam%C3%A1quinaconcinta/) | [📺](https://www.youtube.com/watch?v=E2j91b4MoQw) | [📓](://github.com/ivanvladimir/maquinas_notebooks/blob/main/lfya/08%20Maquinas%20de%20Turing%20ejercicios.ipynb) |
+| 10 | Máquinas que comen máquinas | [🖥️](https://docs.google.com/presentation/d/1v5tsZEjqee8JL1SmIwPvWcN0VKUnWQmD7bSNVu27x1Y/edit?usp=sharing) | [🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/09m%C3%A1quinasquecomenotrasm%C3%A1quinas/) | [📺](https://www.youtube.com/watch?v=vIsyjCCcrZA) [📺](https://www.youtube.com/watch?v=_RXz6Sqa9Sc)  |  |
+| 11 | Extra: Recapitulación | [🖥️](https://docs.google.com/presentation/d/1gsCdlgHemzynpYY7bkAVTbECXtZIOmwl7dYkNfXRlFI/edit?usp=sharing) | | | |
 
 
 * * *

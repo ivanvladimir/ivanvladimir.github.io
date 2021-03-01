@@ -1172,6 +1172,21 @@
                 ISBN: "978-190-430-386-2"
 
     - workshop:
+        -   bibtex_label: lopez21saucissonnage
+            title: "Saucissonnage of Long Sequences into a Multi-encoder
+for Neural Text Summarization with Transformers"
+            book: 
+                title: "Proceedings Deep Learning pour le traitement automatique des langues EGC 2021"
+                link: "https://www.dl-nlp-egc2021.ml/accueil"
+            authors:
+                - Jessica Lopez
+                - Gaël de Chalendar
+                - Thierry Charnois
+                - Jorge Garcia
+                - Ivan Meza
+            year: 2021
+            pages: "13"
+
         -   bibtex_label: magger18lost
             title: "Lost in Translation: Analysis of Information Loss During Machine Translation Between Polysynthetic and Fusional Languages"
             book: 

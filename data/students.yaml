@@ -1,4 +1,20 @@
 theses:
+    - name: Yunuen Saraduadi Acosta Meza
+      school: 
+        name: Escuela Nacional de Antropología e Historia
+        link: "https://enah.edu.mx/"
+      degree:
+        en: Linguistic Bachelor
+        es: Licenciada en Lingüística
+      topic:
+        es: "Estudio de la vocal /a/ como parámetro para realizar comparación forense de voz en habla del español de México"
+        en: "Study of /a/ vowel as parameter for forensic speech voice comparison in Mexican spoken Spanish"
+      year: 2021
+      date: "9 de febrero 2021"
+      supervisor: Dra. Fernanda López Escobedo
+      file: pubs/students/acosta21estudio.pdf
+      #link: "https://www.dropbox.com/s/rtt9p12de5x1vek/acosta21estudio.pdf?dl=0"
+
     - name: Anibal Armando Herrera Contreras
       school: 
         name: Instituto Tecnológico Superior de Misantla
@@ -12,7 +28,8 @@ theses:
       year: 2020
       supervisor: Dr. Eddy Sánchez de la Cruz
       file: pubs/students/herrera20modelo.pdf
-      #link: "https://www.dropbox.com/s/sxxkslloh147n84/monrraga18machine.pdf?dl=0"
+      #link: "https://www.dropbox.com/s/2r2nuoen3hzeag9/herrera20modelo.pdf?dl=0"
+
     - name: Magnus Henkel
       school:
         name: Facultad de Ingeniería -- UNAM
