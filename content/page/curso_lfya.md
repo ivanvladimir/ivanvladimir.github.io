@@ -29,7 +29,7 @@ Adicionalmente recomiendo la lectura de estos documentos:
 Solicitudes
 ===========
 
-<a class="button is-outlined" href="https://docs.google.com/document/d/1IewPPCM-NX7hv98A76fXZKq-9kk58f917NoO30yLqaM/edit?usp=sharing">Asistencia</a>
+<a class="button is-outlined" href="https://docs.google.com/document/d/1nk_iFamlJQgYSZjO_X2j3s6pPncBsNzNMGySmCsme2I/edit?usp=sharing">Asistencia</a>
 
 <a class="button is-primary is-outlined" href="https://forms.gle/4fxD7CzdkZBymd8q9">Reposición de inasistencia</a>
 
