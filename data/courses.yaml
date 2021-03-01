@@ -11,8 +11,40 @@
         es: "Facultad de ingeniría, UNAM"
     link:
         "http://www.ingenieria.unam.mx/"
+  link: "curso_lfya_2021I"
+  year: "2021I"
+
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer
+  class:
+    en: Formal Languages and Automata
+    es: Lenguajes formales y autómatas
+  school:
+    name:
+        en: "Engineering School, UNAM"
+        es: "Facultad de ingeniría, UNAM"
+    link:
+        "http://www.ingenieria.unam.mx/"
+  link: "curso_lfya_2020II"
+  year: "2020II"
+
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer
+  class:
+    en: Formal Languages and Automata
+    es: Lenguajes formales y autómatas
+  school:
+    name:
+        en: "Engineering School, UNAM"
+        es: "Facultad de ingeniría, UNAM"
+    link:
+        "http://www.ingenieria.unam.mx/"
   link: "curso_lfya_2020I"
-  year: "2020"
+  year: "2020I"
 
 - type: material
   role:
@@ -70,7 +102,7 @@
     link:
         "http://www.ingenieria.unam.mx/"
   link: "curso_lfya_2018II"
-  year: 2018
+  year: 2018II
 
 - type: normal
   role:
@@ -86,7 +118,7 @@
     link:
         "http://www.fciencias.unam.mx/"
   link: "curso_rpyaa_2018I"
-  year: 2017
+  year: 2018I
 
 - type: normal
   role:
@@ -102,7 +134,7 @@
     link:
         "http://www.ingenieria.unam.mx/"
   link: "curso_lfya_2018I"
-  year: 2017
+  year: 2018I
 
 - type: normal
   role:
@@ -118,7 +150,7 @@
     link:
         "http://www.ingenieria.unam.mx/"
   link: "curso_lfya_2017II"
-  year: 2017
+  year: 2017II
 
 - type: normal
   role:
@@ -134,7 +166,7 @@
     link:
         "http://www.ingenieria.unam.mx/"
   link: "curso_lfya_2016II"
-  year: 2016
+  year: 2016II
 
 - type: normal
   role:
@@ -150,7 +182,7 @@
     link:
         "http://www.ingenieria.unam.mx/"
   link: "curso_lfya_2016I"
-  year: 2015
+  year: 2016I
 
 - type: material
   role:
