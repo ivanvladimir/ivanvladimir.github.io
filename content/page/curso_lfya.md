@@ -29,7 +29,8 @@ Adicionalmente recomiendo la lectura de estos documentos:
 Solicitudes
 ===========
 
-<a class="button is-outlined" href="https://docs.google.com/document/d/1nk_iFamlJQgYSZjO_X2j3s6pPncBsNzNMGySmCsme2I/edit?usp=sharing">Asistencia</a>
+<a class="button is-outlined"
+href="https://docs.google.com/document/d/17xqwlAmTzrK6roPenb78q_3g2aNWCgyW4QfhPDq8ZWw/edit?usp=sharing">Asistencia</a>
 
 <a class="button is-primary is-outlined" href="https://forms.gle/4fxD7CzdkZBymd8q9">Reposición de inasistencia</a>
 
@@ -92,8 +93,9 @@ Revisiones
 
 ## Revisión 1
 
-* [Batería de preguntas]()
-* [Rúbrica]()
+* [Batería de
+    preguntas](https://paper.dropbox.com/doc/Revision-1-Lenguajes-Regulares--BG0O8gUGLRmSTG_fM2TIlCXdAQ-03qT11svQ2ShxJxDHSeWb)
+* [Rúbrica](https://paper.dropbox.com/doc/Rubrica-revision--BG54WaepTSwaGjt010VflhpEAQ-ybQazfyd4jOnfLIAwJU3j)
 
 ## Revisión 2
 
