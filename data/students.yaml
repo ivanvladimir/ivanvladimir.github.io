@@ -344,6 +344,24 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Jorge Ramos
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Conversational Agentes"
+        es: "Servicio Social: Agentes conversacionales"
+      year: 2021
+
+    - name: Omar Silva
+      school:
+        name: FES Acatlań
+        link: "https://www.acatlan.unam.mx/"
+      topic:
+        en: "Social Service: DNA Analysis"
+        es: "Servicio Social: Analisis de DNA"
+      year: 2021
+
     - name: Mayra Cid
       school:
         name: FC-UNAM
