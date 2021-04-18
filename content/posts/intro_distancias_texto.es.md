@@ -6,8 +6,11 @@ tags: [distances, metrics, python, nlp]
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
-library: ['/~ivanvladimir/json/js/textvector.js'] 
+library: ['/~ivanvladimir/js/textvector.js'] 
 ---
+
+<script src="https://d3js.org/d3.v6.min.js"></script>
+<script src="/~ivanvladimir/js/textvector.js"></script>
 
 Para entrar en ambiente comenzamos con 
 [Cake](http://en.wikipedia.org/wiki/Cake_(band)) y su éxito "The Distance" ;-)
@@ -156,10 +159,8 @@ El resto son distancias pesadas y sí toman los toman en cuenta, aunque también
 vamos a mostrar versiones pesadas de estas distancias. Adicionalmente, se 
 presenta *overlap* que no es una *pseudo-métrica*.
 
-<center>
 <a id="jaccard"></a>
 **Jaccard**
-</center>
 
 Una idea central es medir que tantos elementos comparten ambos vectores.
 La métrica Jaccard sigue esta intuición. La fórmula se representa de la forma 
@@ -207,8 +208,7 @@ Para calcular esta distancia entre los documentos oprime el botón:
 <div id="jaccard-result"></div>
 
 
-<center>
-**Jaccard pesado** </center>
+**Jaccard pesado**
 
 En la versión anterior de la distancia de Jaccard no se tomó en cuenta los 
 escalares de los vectores, sino solamente los índicesi (lo anterior porque 
@@ -234,9 +234,8 @@ Para calcular esta distancia entre los documentos oprime el botón:
 
 <div id="wjaccard-result"></div>
 
-<center>
 <a id="sorensen"></a>
-**Sorensen** </center>
+**Sorensen** 
 
 Sorensen propone una relación parecida a Jaccard, pero ahora en relación a 
 la cantidad de índices involucrados, la fórmula luce así:
@@ -264,8 +263,7 @@ Para calcular esta distancia entre los documentos oprime el botón:
 <div id="sorensen-result"></div>
 
 
-<center>
-**Sorensen pesado** </center>
+**Sorensen pesado**
 
 Si pensamos que las cantidades de los vectores se suman a una masa de 
 valores, Sorensen pesado se traduce en la relación que existe entre la 
@@ -289,10 +287,8 @@ Para calcular esta distancia entre los documentos oprime el botón:
 
 <div id="wsorensen-result"></div>
 
-<center>
 <a id="overlap"></a>
 **Overlap**
-</center>
 
 Con Jaccard y Sorensen surge el problema que cuando uno de los vectores tiene 
 mucho más componentes que el otro causa que las distancia tienda a cero 
@@ -324,8 +320,7 @@ documento.
 <div id="overlap-result"></div>
 
 
-<center>
-**Overlap pesado** </center>
+**Overlap pesado**
 
 Regresando a nuestra intuición de masa, esta versión de overlap divide la masa 
 común entre vectores, entre la masa más pequeña correspondiente a uno de los 
@@ -348,9 +343,8 @@ Para calcular esta distancia entre los documentos oprime el botón:
 <div id="woverlap-result"></div>
 
 
-<center>
 <a id="masi"></a>
-**Masi** </center>
+**Masi** 
 
 Masi (Measuring Agreement on Set-Valued Items) sigue un esquema similar al de overlap, pero considerá al vector "más 
 grande".
@@ -371,8 +365,8 @@ Para calcular esta distancia entre los documentos oprime el botón:
 
 <div id="masi-result"></div>
 
-<center>
-**Masi pesado** </center>
+
+**Masi pesado**
 
 De forma similar Masi divide la masa común entre vectores entre la masa del 
 vector con mayor masa.
@@ -395,9 +389,8 @@ Para calcular esta distancia entre los documentos oprime el botón:
 <div id="wmasi-result"></div>
 
 
-<center>
 <a id="h0"></a>
-** h0 ** </center>
+** h0 ** 
 
 h<sub>0</sub> no tiene una versión binaria. Mezcla Sorensen y la intuición 
 de dividir la masa compartida y dividirla entre la masa potencialmente 
@@ -421,9 +414,8 @@ Para calcular esta distancia entre los documentos oprime el botón:
 <div id="wh0-result"></div>
 
 
-<center>
 <a id="euclidiana"></a>
-** Euclidiana ** </center>
+** Euclidiana **
 
 La distancia euclidiana es la que estamos acostumbrados y usamos 
 habitualmente. Corresponde a la longitud de una línea recta entre dos 
@@ -449,10 +441,8 @@ Para calcular esta distancia entre los documentos oprime el botón:
 
 <div id="weuclidian-result"></div>
 
-<center>
 <a id="coseno"></a>
 ** Coseno **
-</center>
 
 Coseno es menos popular que la euclidiana pero también tiene su fundamento 
 en aspectos geométricos. Esta distancia codifica el ángulo entre vectores, 
@@ -475,9 +465,8 @@ Para calcular esta distancia entre los documentos oprime el botón:
 <div id="wcosine-result"></div>
 
 
-<center>
 <a id="ochai"></a>
-**Ochai** </center>
+**Ochai**
 
 La métrica Ochai se puede pensar como la versión binaria de la coseno. 
 
