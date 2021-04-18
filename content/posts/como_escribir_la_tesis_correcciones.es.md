@@ -24,24 +24,20 @@ sentimiento y poner en perspectiva esas correcciones, y entender que las
 correcciones buscan complementar tu trabajo no sustituirlo, y la siguiente 
 versión será sin lugar a dudas mejor. 
 
-<center>
-<a href="http://www.phdcomics.com/comics/archive.php?comicid=690">
-<img class='center'
-src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/phd030706s.gif' 
-title="Respalda ante todo"/></a>
-</center>
-
+<a href="http://www.phdcomics.com/comics/archive.php?comicid=690" >
+{{< figure src="/~ivanvladimir/images/phd030706s.gif" >}}
+</a>
 
 Tipos de corrección
-===================
+-------------------
 
 En el documento corregido habrá varios correcciones que las podemos clasificar 
 de las siguiente forma de menor a mayor _gravedad_:
 
 * *Errores de dedo*: Estos son pequeños errores generalmente de ortografía o 
-puntuación. En las primeras versiones de tu tesis tendrás muchisimos de éstos, 
+puntuación. En las primeras versiones de tu tesis tendrás muchísimos de éstos, 
 pero conforme avances irán siendo menores. Si un error persiste es 
-recomendable leer sobre las reglas de ortografía o puntucación.
+recomendable leer sobre las reglas de ortografía o puntuación.
 * *De estilo*: Estas son correcciones sobre el formato de tu documento, uso de 
 marcas como cursivas, citas, formatos de figuras, tablas, etc.
 * *De estructura*: Estas correcciones piden que re-estructures secciones o 
@@ -62,7 +58,7 @@ contradicción, o si algún argumento en realidad no contribuye a tu discusión.
 un lenguaje coloquial, rebuscado o de plano no se te entiende.
 
 Como corregir
-=============
+-------------
 
 Una vez que te entregan las correcciones conviene que las repases con tu 
 supervisor, sobretodo él te debe hacer comentarios sobre cuales cree que sean 
@@ -99,7 +95,7 @@ veces el mismo error, así que evita esa situación en la medida de lo posible.
 
 
 Relación con tu supervisor
-==========================
+--------------------------
 
 Una vez que tienes corregido tu texto puedes continuar con la escritura de 
 nuevos capítulos y secciones, pero es recomendable que envíes la versión de tu 

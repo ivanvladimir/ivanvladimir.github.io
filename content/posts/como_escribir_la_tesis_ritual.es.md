@@ -21,15 +21,11 @@ proceso sumamente doloroso.  Afortunadamente podemos "hackearnos" en adquirir
 la disciplina y hacer del proceso una experiencia agradable, aquí algunas 
 ideas. 
 
-<center>
-<img class='center' 
-src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/cat_ritual.jpg' 
-title="Respalda ante todo"/>
-</center>
+{{< figure src="/~ivanvladimir/images/cat_ritual.jpg" >}}
 
 
 Errores comunes
-===============
+---------------
 
 Antes de hablar de las sugerencias es bueno mencionar las estrategias que 
 harán dolorosa la escritura:
@@ -64,7 +60,7 @@ perfecta y exhaustiva, la tesis es solo un documento en extenso de la
 investigación.
 
 Rituales
-========
+--------
 
 Mi recomendación para adquirir la disciplina de escribir es crear un ritual al 
 rededor del proceso. El propósito de este ritual debe indicarnos que en esa 

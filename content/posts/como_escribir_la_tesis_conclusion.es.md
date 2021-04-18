@@ -14,12 +14,7 @@ cover: cover_tesis.jpg
 de los capítulos más importantes de tu escrito, en realidad no es muy difícil 
 de escribirlas.
 
-<center>
-<img class='center' 
-src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/keep-calm-and-backup-the-files.png' 
-title="Escribiendo la tesis"/>
-</center>
-
+{{< figure src="/~ivanvladimir/images/keep-calm-and-backup-the-files.png" >}}
 
 El capítulo se divide en dos partes. En la primera describes de manera concisa 
 los resultados que alcanzaste, nada más que en lugar de verlos de forma 
@@ -28,7 +23,7 @@ común encontrarnos con una explicación de como los resultados obtenidos
 demuestran que logramos los objetivos planteados en tu introducción. Esta 
 parte puede ser muy repetitiva ya que se menciona de nuevo los logros 
 alcanzados nada más con ese sabor que en lugar de ser una secuencia de pasos 
-son uno sole elemento.  También puedes incluir una lista de tus contribuciones 
+son uno solo elemento.  También puedes incluir una lista de tus contribuciones 
 al campo como: publicaciones, sistemas, código, conclusiones, etc.  Estas son 
 cosas que no estaban antes de que comenzaras la tesis y que ahora al final, ya 
 existen al beneficio de todos.
@@ -42,5 +37,4 @@ dado lo que alcanzaste.  Puedes argumentar desde pasos lógicos como nuevos
 experimentos, hasta otro tipo de investigación. Por supuesto, aunque 
 especulativo debe estar argumentado y basado en la honestidad de que realmente 
 ves una relación entre tu trabajo y lo expuesto.
-
-
+o

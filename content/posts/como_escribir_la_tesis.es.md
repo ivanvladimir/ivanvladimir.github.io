@@ -26,20 +26,17 @@ pueden extrapolar a otras áreas y campos de estudios.
 
 Algunos ejemplos de tesis en esta área las puedes encontrar aquí:
 
-* <a onclick="toLink('/thesis')">Tesis que he dirigido</a>
-* [Tesis en el grupo Golem, buscar sección 
-Tesis](http://golem.iimas.unam.mx/publications.php?lang=es&sec=publications&order=topic)
+* [Tesis que he dirigido]({{< ref "/supervised_theses" >}})
 
 Esta serie de posts esta compuesto por las siguientes entradas:
 
-* <a onclick="my.toPost('como_escribir_la_tesis_backup')">¿Dónde quedo mi tesis, 
-dude?</a>
-* <a onclick="my.toPost('como_escribir_la_tesis_latex')">LaTex or not Latex</a>
-* <a onclick="my.toPost('como_escribir_la_tesis_organizacion')">Las partes de la tesis</a>
-* <a onclick="my.toPost('como_escribir_la_tesis_intro')">La introducción</a>
-* <a onclick="my.toPost('como_escribir_la_tesis_lenguaje')">El lenguaje en la tesis</a>
-* <a onclick="my.toPost('como_escribir_la_tesis_figs_refs_etc')">Figuras, tablas y referencias</a>
-* <a onclick="my.toPost('como_escribir_la_tesis_ritual')">El ritural de escribir</a>
-* <a onclick="my.toPost('como_escribir_la_tesis_correcciones')">Correcciones y lecturas</a>
-* <a onclick="my.toPost('como_escribir_la_tesis_conclusion')">La conclusión</a>
-* <a onclick="my.toPost('como_escribir_la_tesis_extra')">Actividades extra</a>
+* [¿Dónde quedo mi tesis, dude?]({{<ref "/posts/como_escribir_la_tesis_backup" >}})
+* [LaTex or not Latex]({{<ref "/posts/como_escribir_la_tesis_latex" >}})
+* [Las partes de la tesis]({{<ref "/posts/como_escribir_la_tesis_organizacion" >}})
+* [La introducción]({{<ref "/posts/como_escribir_la_tesis_intro" >}})
+* [El lenguaje en la tesis]({{<ref "/posts/como_escribir_la_tesis_lenguaje" >}})
+* [Figuras, tablas y referencias]({{<ref "/posts/como_escribir_la_tesis_figs_refs_etc" >}})
+* [El ritural de escribir]({{<ref "/posts/como_escribir_la_tesis_ritual" >}})
+* [Correcciones y lecturas]({{<ref "/posts/como_escribir_la_tesis_correcciones" >}})
+* [La conclusión]({{<ref "/posts/como_escribir_la_tesis_conclusion" >}})
+* [Actividades extra]({{<ref "/posts/como_escribir_la_tesis_extra" >}})

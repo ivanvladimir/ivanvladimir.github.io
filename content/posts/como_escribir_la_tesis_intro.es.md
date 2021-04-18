@@ -12,9 +12,9 @@ cover: cover_tesis.jpg
 ---
 
 
-Como dijimos en el post de las <a onclick="my.toPost('como_escribir_la_tesis_organizacion')">partes de la 
-tesis</a>, la introducción es la parte más difícil de escribir. Algunos aspectos que la 
-hacen difícil son:
+Como dijimos en el post de las [partes de la
+tesis](/posts/como_escribir_la_tesis_organizacion), la introducción es la parte
+más difícil de escribir. Algunos aspectos que la  hacen difícil son:
 
 * La introducción presenta al trabajo en su totalidad, pero no podemos 
 recurrir al detalle porque no se le ha presentado al lector los elementos 
@@ -25,14 +25,10 @@ presentar de manera intuitiva nuestra propuesta para solucionarlo.
 código o formulas, sino que en lugar usa argumentos para presentar nuestro 
 tema.
 
-<center>
-<img class='center' 
-src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/baby_intro.jpg' 
-title="Introducción de la tesis"/>
-</center>
+{{< figure src="/~ivanvladimir/images/baby_intro.jpg" >}}
 
 Partes de la introducción
-=========================
+-------------------------
 
 A pesar de los aspectos que hacen difícil escribir la introducción ésta
 tienen algunas secciones que restringen, enfocan y facilitan su escritura.
@@ -100,7 +96,7 @@ presentados y los capítulos donde se abordarán.
 
 
 Estrategia
-==========
+----------
 
 Mi recomendación para este capítulo es escribirlo en dos pasadas:
 
