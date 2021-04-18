@@ -7,15 +7,15 @@ author: Ivan Vladimir Meza Ruiz
 language: es
 ---
 
-Esta es la página para el curso de Lenguajes Formales y Autómatas, por el
-momento está página está en constante actualización.
+Esta es la página para el curso de Lenguajes Formales y Autómatas, por el momento está página está en constante actualización.
 
 # Información general
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
-* [El calendario de la clases](https://docs.google.com/document/d/1O_WnBQPlCCBwGewEbCxtMKOF8PhQnJxuySONQ2jMX6w/edit?usp=sharing)
-* [Presentación del curso](https://docs.google.com/presentation/d/1sLJ-iqG06V5tNn5c0AOfT9qSf0W5FTGKFIF4-A5MWjI/edit?usp=sharing)
+* [El calendario de la clases](https://docs.google.com/document/d/1SXlt1p9a_BWdiQgb0d9UsQrMOKFvmhvkms5-LRe10PA/edit?usp=sharing)
+* [Presentación del curso](https://docs.google.com/presentation/d/1pOKCJZbGmzNQpia3uc6BQGQxmISrhmbmyeD-YgD8hdY/edit?usp=sharing)
 * [Bibliografía](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
+* [Espacio en Piazza](https://piazza.com/unam.mx/spring2021/c9b2/home)
 
 Adicionalmente recomiendo la lectura de estos documentos:
 
@@ -29,7 +29,8 @@ Adicionalmente recomiendo la lectura de estos documentos:
 Solicitudes
 ===========
 
-<a class="button is-outlined" href="https://docs.google.com/document/d/1nk_iFamlJQgYSZjO_X2j3s6pPncBsNzNMGySmCsme2I/edit?usp=sharing">Asistencia</a>
+<a class="button is-outlined"
+href="https://docs.google.com/document/d/17xqwlAmTzrK6roPenb78q_3g2aNWCgyW4QfhPDq8ZWw/edit?usp=sharing">Asistencia</a>
 
 <a class="button is-primary is-outlined" href="https://forms.gle/4fxD7CzdkZBymd8q9">Reposición de inasistencia</a>
 
@@ -92,18 +93,19 @@ Revisiones
 
 ## Revisión 1
 
-* [Batería de preguntas](https://paper.dropbox.com/doc/Serie-1-Lenguajes-regulares--A9RQtQhhjrr68odXxSi4tVx5AQ-QQRf0bKIU7DS5CB2smm2K)
-* [Rúbrica](https://paper.dropbox.com/doc/Rubrica-serie-1--A9Qn4Ge1ddAf3ZIevhtWZ2EfAQ-i4gMWXZI2bR8gqfnwMHA1)
+* [Batería de
+    preguntas](https://paper.dropbox.com/doc/Revision-1-Lenguajes-Regulares--BG0O8gUGLRmSTG_fM2TIlCXdAQ-03qT11svQ2ShxJxDHSeWb)
+* [Rúbrica](https://paper.dropbox.com/doc/Rubrica-revision--BG54WaepTSwaGjt010VflhpEAQ-ybQazfyd4jOnfLIAwJU3j)
 
 ## Revisión 2
 
-* [Batería de preguntas](https://paper.dropbox.com/doc/Serie-2-Lenguajes-libres-y-dependientes-del-contexto--A_87W93d6rprQDJ40WOmjICAAQ-xB2t0OouNpabHxE11h3oJ)
-* [Rúbrica](https://paper.dropbox.com/doc/Rubrica-serie-2--A__J6mJb9x4oDF5odMKJEbdTAQ-SoSXrT3HUy79RVURc4nfL)
+* [Batería de preguntas]()
+* [Rúbrica]()
 
 ## Revisión 3
 
-* [Batería de preguntas](https://paper.dropbox.com/doc/Serie-3-Lenguajes-recursivamente-enumerables-y-Jerarquia-extendida-de-Chomsky--BCh~d3Mud9oZI~3yfeN3Yw~GAQ-RhtOEDSAbpcqh1UixMeBl)
-* [Rúbrica](https://paper.dropbox.com/doc/Rubrica-serie-3--BCiSw3fD4mrZ5j6PApPJ2rV8AQ-7sH8p1NdMlYghsgzLcS18)
+* [Batería de preguntas]()
+* [Rúbrica]()
 
 <a id="biblio"></a>
 
