@@ -344,6 +344,114 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Citlalli Sánchez
+      school:
+        name: Universidad Latina Campus Sur
+        link: "https://www.unila.edu.mx/campus/unila-campus-sur/"
+      topic:
+        en: "Social Service: Coding school"
+        es: "Servicio Social: Escuela de código"
+      year: 2021
+
+    - name: Daniela Garrido
+      school:
+        name: FES Acatlán-UNAM
+        link: "https://www.acatlan.unam.mx/"
+      topic:
+        en: "Social Service: Coding school"
+        es: "Servicio Social: Escuela de código"
+      year: 2021
+
+    - name: Daniel Guerrero
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Coding school"
+        es: "Servicio Social: Escuela de código"
+      year: 2021
+
+    - name: Andrés Moreno
+      school:
+        name: FES Acatlán-UNAM
+        link: "https://www.acatlan.unam.mx/"
+      topic:
+        en: "Social Service: DNA Analisis"
+        es: "Servicio Social: Análisis DNA"
+      year: 2021
+
+    - name: Dialid Ceron
+      school:
+        name: FES Aragón-UNAM
+        link: "https://www.aragon.unam.mx/"
+      topic:
+        en: "Social Service: IOT ASR"
+        es: "Servicio Social: IOT Reconocimiento de voz"
+      year: 2021
+
+    - name: Moises Díaz
+      school:
+        name: FES Aragón-UNAM
+        link: "https://www.aragon.unam.mx/"
+      topic:
+        en: "Social Service: DNA Analisis"
+        es: "Servicio Social: Análisis DNA"
+      year: 2021
+
+    - name: Erika Téllez
+      school:
+        name: Unicersidad de Negocios ISEC
+        link: "https://uneg.edu.mx/"
+      topic:
+        en: "Social Service: Conversational agentes"
+        es: "Servicio Social: Agentes conversacionales"
+      year: 2021
+
+    - name: Meliza Martínez
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      topic:
+        en: "Social Service: Conversational agentes"
+        es: "Servicio Social: Agentes conversacionales"
+      year: 2021
+
+    - name: Luis Vicente Ruiz
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      topic:
+        en: "Social Service: Learning to surf"
+        es: "Servicio Social: Aprendiendo a navegar"
+      year: 2021
+
+    - name: Juan Carlos Aviles
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      topic:
+        en: "Social Service: Conectividad"
+        es: "Servicio Social: Conectividad"
+      year: 2021
+
+    - name: Miguel Ángel López
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Brain signals"
+        es: "Servicio Social: Señales cerebrales"
+      year: 2021
+
+    - name: Enriqure Guerrero
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Conversational Agents"
+        es: "Servicio Social: Agentes conversacionales"
+      year: 2021
+
     - name: Jorge Ramos
       school:
         name: FI-UNAM
