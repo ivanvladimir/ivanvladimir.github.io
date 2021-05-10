@@ -389,7 +389,7 @@ formal:
         es: "Servicio Social: IOT Reconocimiento de voz"
       year: 2021
 
-    - name: Moises Díaz
+    - name: Moisés Díaz
       school:
         name: FES Aragón-UNAM
         link: "https://www.aragon.unam.mx/"
@@ -400,7 +400,7 @@ formal:
 
     - name: Erika Téllez
       school:
-        name: Unicersidad de Negocios ISEC
+        name: Universidad de Negocios ISEC
         link: "https://uneg.edu.mx/"
       topic:
         en: "Social Service: Conversational agentes"
@@ -443,7 +443,7 @@ formal:
         es: "Servicio Social: Señales cerebrales"
       year: 2021
 
-    - name: Enriqure Guerrero
+    - name: Enrique Guerrero
       school:
         name: FI-UNAM
         link: "http://www.ingenieria.unam.mx/"

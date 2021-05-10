@@ -272,7 +272,6 @@
                     e-print: "2254-6774"
                 DOI: "https://doi.org/10.1075/resla.18002.her"
 
-
         -   bibtex_label: fuentes19
             title: "Topic discovery in massive text corpora based on Min-Hashing"
             book:
@@ -1576,9 +1575,9 @@ for Neural Text Summarization with Transformers"
             file: "pubs/2018/murrieta19towards.pdf"
 
         -   bibtex_label: jasso19towards
-            title: "Towards Towards a twitter corpus of the indigenous languages of the Americas"
+            title: "Towards a twitter corpus of the indigenous languages of the Americas"
             book:
-                title: "OpenCor 2019"
+                title: "Latin American and Iberian Languages Open Corpora Forum 2019"
                 link: "https://opencor.gitlab.io/accepted-talks-opencor-2019/"
             authors:
                 - Mónica Jasso
