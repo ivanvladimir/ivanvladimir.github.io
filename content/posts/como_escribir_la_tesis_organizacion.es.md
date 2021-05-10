@@ -23,20 +23,14 @@ tesis en este campo:
 * Conclusiones
 * Apéndices
 
-<center>
-<img class='center' 
-src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/tesis_flow.jpg' 
-title="Organización de la tesis"/>
-</center>
-
-
+{{< figure src="/~ivanvladimir/images/tesis_flow.jpg" >}}
 
 Introducción
-============
+------------
 
 Esta parte generalmente es capítulo inicial y en el que se presenta al trabajo 
 en términos de qué se trata, qué problema se resuelve, la motivación de 
-resover dicho problema y cual es la idea principal para resolverlo. Este es 
+resolver dicho problema y cual es la idea principal para resolverlo. Este es 
 sin lugar a dudas el capítulo más difícil de escribir, dado que se tiene que 
 hablar de todo pero sin recurrir a mucho detalle ya que este capítulo está 
 dirigido a cualquier persona que tenga interés en nuestro trabajo pero no es 
@@ -50,7 +44,7 @@ posteriores.
 
 
 Trabajo anterior
-================
+----------------
 
 Esta parte generalmente es el segundo capítulo y en él se presenta un resumen 
 del trabajo relacionado a nuestra tesis. No tenemos que hablar de todo el 
@@ -66,7 +60,7 @@ en comparación al resto.  En este capítulo se tiene que ser muy honesto pero
 crítico sobre lo que proponen los otros trabajos. 
 
 Metodología
-===========
+-----------
 
 Esta parte en realidad pueden ser uno o más capítulos. Si nuestro trabajo se 
 basa en alguna metodología establecida, agregamos un capítulo que hable a 
@@ -87,7 +81,7 @@ son adecuados. Por ende este capítulo es más argumentativo y riguroso. Podemos
 seguir una estrategia didáctica, o describir nuestra posición de forma formal.
 
 Corpus
-======
+------
 
 Si tu tesis es en aprendizaje automático, muy probablemente uses una base de 
 datos, corpus o colección para demostrar tu metodología. Para describir esta 
@@ -100,7 +94,7 @@ trabajo.  Estadísticas sobre el recurso ayudan a dar una imagen más completa
 sobre éste.
 
 Experimentos
-============
+------------
 
 Este parte es muy importante, primero hay que describir en general los 
 experimentos a realizar y porque son adecuados para tu trabajo, sobretodo 
@@ -122,7 +116,7 @@ En trabajos muy extensos es posible separar este capítulo en dos: experimentos
 y resultados; o aún más si hay una evolución de los experimentos.
 
 Conclusiones
-============
+------------
 
 Está es la última parte de la tesis, y se presenta como un capítulo que 
 recapitula los puntos más importante de la tesis. Retoma los puntos descritos 
@@ -132,11 +126,12 @@ problema fue adecuada. Una vez hecho esta recapitulación podemos discutir cual
 es el impacto del nuevo conocimiento que generamos y a partir de esta que 
 otras investigaciones podríamos hacer. En resumen este capítulo es concreto 
 cuando hablamos del trabajo hecho, y especulativo cuando mencionamos el 
-trabajo futuro (para más detalle revisa <a onclick="my.toPost('como_escribir_la_tesis_conclusion')">este post</a>.
+trabajo futuro (para más detalle revisa [este
+post]({{< ref "/posts/como_escribir_la_tesis_conclusion" >}}).
 
 
 Apéndices
-=========
+---------
 
 Aspectos muy específicos de nuestro trabajo pueden incluirse como apéndices.
 Estos representa detalle que contribuye a la validez de nuestros argumentos, 
@@ -149,7 +144,7 @@ Algunos aspectos comunes que se incluyen como apéndices son:
 
 
 Partes extras
-=============
+-------------
 
 Además de las partes anteriores es común incluir:
 
@@ -163,7 +158,7 @@ aspectos formales.
 
 
 Longitud de la tesis
-====================
+--------------------
 
 Una tesis generalmente está arriba de 50 cuartillas en su totalidad, en 
 cómputo las tesis son algo extensas llegando hasta más de cien hojas. La 

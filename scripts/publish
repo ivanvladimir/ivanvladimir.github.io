@@ -1,4 +1,6 @@
 #!/bin/bash
 
 hugo
+cp -r static/images public/
+cp -r static/js public/
 rsync -rtuv --checksum ssh --progress public/* ivanvladimir@turing.iimas.unam.mx:~/public_html

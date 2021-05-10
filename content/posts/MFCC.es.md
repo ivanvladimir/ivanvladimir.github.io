@@ -115,7 +115,7 @@ Este código guarda los primeros 10 segundos de la grabación en la variable
 <hr/>
 <center>
 <img class='center' 
-src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/mfcc_fig1.png'>
+src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig1.png'>
 </center>
 
 Lo que nos muestra un total de 160,000 valores por los 10 segundos de la 
@@ -161,7 +161,7 @@ grabación de manera continua con diferentes colores.
 ```
 
 <center>
-<img src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/mfcc_fig1.png'/>
+<img src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig1.png'/>
 </center>
 
 Como pueden observar ambas ventanas se sobre imponen y de hecho comparten 
@@ -187,7 +187,7 @@ pasarla por la ventana Hamming:
 ```
 
 <center>
-<img src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/mfcc_fig3.png'
+<img src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig3.png'
 title="Grabación de audio en amplitud"/>
 </center>
 
@@ -220,7 +220,7 @@ resulta en la figura:
 
 <hr/>
 <center>
-<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/mfcc_fig4.png'
+<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig4.png'
 title="Grabación de audio en amplitud"/>
 </center>
 
@@ -233,7 +233,7 @@ las ventanas en nuestra señal y la graficamos con respecto al tiempo se
 obtiene la siguiente figura:
 
 <center>
-<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/mfcc_fig42.png'
+<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig42.png'
 title="Grabación de audio en amplitud"/>
 </center>
 
@@ -261,7 +261,7 @@ de frecuencias:
 
 <hr/>
 <center>
-<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/mfcc_fig5.png'
+<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig5.png'
 title="Grabación de audio en amplitud"/>
 </center>
 
@@ -286,7 +286,7 @@ Adelante se muestra el efecto de este proceso en una ventana de la señal.
 ```
 
 <center>
-<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/mfcc_fig6.png'
+<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig6.png'
 title="Energía en 26 bandas de frecuencias"/>
 </center>
 
@@ -295,7 +295,7 @@ Podemos hacer este cáculo para todos los periodogramas de nuestra señal,
 lo que nos da la siguiente figura:
 
 <center>
-<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/mfcc_fig62.png'
+<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig62.png'
 title="Energía en 26 bandas de frecuencias"/>
 </center>
 
@@ -306,7 +306,7 @@ periodograma y de los coeficientes Mel.
 
 <hr/>
 <center>
-<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/mfcc_fig63.png'
+<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig63.png'
 itle="Energía en 26 bandas de frecuencias"/>
 </center>
 
@@ -336,7 +336,7 @@ escala log de los coeficiente Mel con los MFFCs para esa ventana :
 ```
 
 <center>
-<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/mfcc_fig7.png'
+<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig7.png'
 title="MFCCs para una ventana de audio"/>
 </center>
 
@@ -344,7 +344,7 @@ Finalmente, podemos calcular las MFCCs para todas las ventanas de audio,
 el resultado es el siguiente para el primer segundo de la grabación:
 
 <center>
-<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/mfcc_fig72.png'
+<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig72.png'
 title="MFCCs para el primer segundo de audio"/>
 </center>
 

@@ -28,16 +28,11 @@ HTML, Markdown, XML, etc.  En particular Latex es muy popular entre la gente
 de computo para crear documentos, no solo porque es programático sino porque 
 realmente los documentos generados quedan bonitos.
 
-<center>
-<img class='center' 
-src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/philosoraptor.jpg' 
-title="Respalda ante todo"/>
-</center>
-
+{{< figure src="/~ivanvladimir/images/philosoraptor.jpg" >}}
 
 
 Archivos fuente
-===============
+---------------
 
 Literalmente nuestro documento está contenido en uno o varios archivos fuente 
 como si fuera un programa.  Por usos y costumbres estos documentos tienen la 
@@ -95,22 +90,12 @@ nuestro contenido, aquí vemos *chapter*, *section* y *subsection*.  En la
 línea 26 cambiamos la naturaleza de esos comandos indicándole que a partir de 
 ahora se trata de apéndices, finalmente la linea 34 termina nuestro documento.
 
-[//] # (El documento fuente y generado usando el comando _pdflatex_ si encuentran 
-aquí:
-
-* [Documento fuente]({{url_for('static',filename="files/latex_basico.tex")}})
-* [PDF generado]({{url_for('static',filename="files/latex_basico.pdf")}})
-)
-
 
 Actualmente existen varias liberias y recursos para que la tesis sea en el 
 formato adecuado de varias facultades y universidades:
 
-* [Facultad de Ciencias-UNAM](http://tezcatl.fciencias.unam.mx/latex/)
-* [Facultad de Ingeniería-UNAM](https://github.com/Tepexic/Tesis-FI-UNAM)
+* [UNAM por Tepexic](https://github.com/Tepexic/Tesis-FI-UNAM)
 * [UNAM](http://www.ctan.org/tex-archive/macros/latex/contrib/unamthesis)
-* [UAM](http://mcyti.izt.uam.mx/index.php/guias-y-templetes-)
-* [IPN](http://www.upiita.ipn.mx/index.php/descargas/category/28-latex)
 
 La curva de aprendizaje de Latex es bastante empinada y puede llevarte un buen 
 rato acostumbrarte al ciclo de: edición y compilación. Para tener una idea de 
@@ -129,7 +114,7 @@ Donde se muestran entre otras cosas:
 * Como incluir: algoritmos, código y fórmulas. 
 
 El editor
-=========
+---------
 
 Un aspecto que puede facilitar el uso y la programación de tu texto usando 
 Latex es utilizar un editor adecuado. Muchos editores e IDEs de programación 
@@ -141,7 +126,7 @@ incluyen extensiones para Latex. De los más comunes en ambiente Linux son:
 
 Para Windows existen [múltiples 
 soluciones](https://www.google.com/search?q=latex+editor+windows). Además de 
-soluciones en línea como: [ShareLatex](https://www.sharelatex.com/).
+soluciones en línea como: [Overleaf](https://www.overleaf.com/).
 
 Ante esta situación regreso a mi recomendación original:
 

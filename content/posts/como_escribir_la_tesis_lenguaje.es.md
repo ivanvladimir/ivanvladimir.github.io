@@ -11,11 +11,8 @@ license: ccbysa
 cover: cover_tesis.jpg
 ---
 
-<center>
-<img class='center' 
-src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/cat_language.jpg' 
-title="Introducción de la tesis"/>
-</center>
+{{< figure src="/~ivanvladimir/images/cat_language.jpg" >}}
+
 
 La tesis es un documento formal del cual se espera que el lenguaje también lo 
 sea. Estas son buenas noticias si escribir no está en tu naturaleza ya que del 
@@ -61,7 +58,7 @@ surge de la interpretación de las palabras que la componen.  En su conjunto
 todas las palabras contribuyen al significado total de la oración.
 
 Por supuesto recaer mucho en oraciones cortas puede producir un texto un tanto 
-robótico. Sin embargo, es mucho más fácil editar este tipo de texto ya que las 
+robotico. Sin embargo, es mucho más fácil editar este tipo de texto ya que las 
 ideas principales ya están ahí y solo hay que entrelazarlas.
 
 En términos prácticos, si ves que una oración se alarga más de cuatro 
@@ -73,7 +70,7 @@ dejarla en el texto.
 Lenguaje sencillo
 -----------------
 
-Dependiendo de los hábitos de lectura de cada quien recurre a patrónes o 
+Dependiendo de los hábitos de lectura de cada quien recurre a patrones o 
 frases que uno a leído con frecuencia; otras veces estos provienen de lo que 
 percibimos que es formal. Estos patrones generalmente son complejos e incluyen 
 construcciones rebuscadas. En general la recomendación es recurrir a lenguaje 
@@ -142,7 +139,7 @@ la tesis, sin embargo generalmente se aprecian ya que ayuda a una lectura
 dirigida.
 
 El proceso de escritura
-========================
+------------------------
 
 Durante este texto hemos hablado de algunos aspectos a los que hay que ponerle 
 atención durante la escritura de la tesis. Sin embargo, mientras escribimos es 

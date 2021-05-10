@@ -11,11 +11,8 @@ license: ccbysa
 cover: cover_tesis.jpg
 ---
 
-<center>
-<img class='center' 
-src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/keep-calm-and-backup-the-files.png' 
-title="Respalda ante todo"/>
-</center>
+{{< figure src="/~ivanvladimir/images/keep-calm-and-backup-the-files.png"
+title="Respalda ante todo" >}}
 
 La tesis es un documento extenso, de mínimo de cincuenta páginas, por lo que 
 su perdida puede ser una tragedia mayor. Pero dadas las herramientas 
@@ -37,10 +34,8 @@ proceso muy fácil.  Algunas alternativas son:
 
 * [Dropbox](https://www.dropbox.com/)
 * [Google drive](https://drive.google.com/)
-* [OneDrive](https://onedrive.live.com/about/en-us/)
-* [Box](https://www.box.com/)
-* [Copy](https://www.copy.com/home/)
-* [SpiderOak](https://spideroak.com/)
+* [OneDrive](https://onedrive.live.com/about/)
+* [Box](https://www.box.com/drive)
 
 Versiones
 ---------
@@ -60,7 +55,7 @@ Otra opción muy ad hoc en el aspecto computación es usar un sistema de control
 de versiones como lo son: [subversion](http://subversion.apache.org/) o 
 [git](http://git-scm.com/), para llevar el control de versiones de nuestros 
 documentos. Esta opción funciona muy bien si está escrita en algún _markup 
-language_ o en <a onclick="my.toPost('como_escribir_la_tesis_latex')">LaTeX</a> 
+language_ o en [LaTeX]({{< ref "/posts/como_escribir_la_tesis_latex" >}}) 
 donde los cambios son muy locales en nuestros archivos _fuente_.
 
 Resumen

@@ -1,6 +1,8 @@
 baseurl = "https://turing.iimas.unam.mx/~ivanvladimir"
 title = "Ivan Vladimir Meza Ruiz"
 languageCode = "en-us"
+staticDir = ['statistaticc']
+
 
 # Pagination
 paginate = 7
