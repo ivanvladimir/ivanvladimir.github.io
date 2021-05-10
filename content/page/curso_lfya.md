@@ -30,7 +30,7 @@ Solicitudes
 ===========
 
 <a class="button is-outlined"
-href="https://docs.google.com/document/d/17xqwlAmTzrK6roPenb78q_3g2aNWCgyW4QfhPDq8ZWw/edit?usp=sharing">Asistencia</a>
+href="https://docs.google.com/document/d/1H8pIcydEu3kEDQabMbziLByBl6fHUuQ1G2fHGMaElLA/edit?usp=sharing">Asistencia</a>
 
 <a class="button is-primary is-outlined" href="https://forms.gle/4fxD7CzdkZBymd8q9">Reposición de inasistencia</a>
 
