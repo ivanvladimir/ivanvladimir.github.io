@@ -1563,8 +1563,8 @@ for Neural Text Summarization with Transformers"
                 title: "Congreso Estudiantil de Inteligencia Artificial Aplicada a la Ingeniería y Tecnología"
                 link: "https://www.latinxinai.org/neurips-2020"
             authors:
-                - Emmanuel Maqueda
                 - Ivan Meza
+                - Emmanuel Maqueda
             year: 2020
             pages: "2"
             links: !!omap
