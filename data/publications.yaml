@@ -1135,6 +1135,25 @@
                 DOI: "10.1007/3-540-45715-1_18"
 
     - chapter:
+        -   bibtex_label: meza21traductores
+            title: Traductores Wixária-Español
+            book: 
+                title: "Procesamiento de Lenguaje Natural para las Lenguas Indígenas"
+                link: "https://fie.umich.mx/PLNindigenas/"
+            authors:
+                - Ivan Meza
+                - Jorge Flores
+                - Carmen López
+                - Paul Aguilar
+                - Matías Garcia
+            vol: 1 
+            pages: "41-60"
+            year: 2019
+            info:
+                ISBN: "978-607-542-182-7"
+            links: !!omap
+                - link: "https://www.academia.edu/47473462/Hacia_el_desarrollo_de_un_corpus_paralelo_en_lengua_amuzga?from=cover_page"
+
         -   bibtex_label: meza19extraccion
             title: Extracción automática de información jurídica de sentencias
             book: 
@@ -1153,8 +1172,6 @@
                 ISBN: "978-607-28-1700-5"
             links: !!omap
                 - pdf: "http://dccd.cua.uam.mx/libros/cuadernoinv/MADIC-cinco-anios.pdf"
-
-
 
         -   bibtex_label: meza06pronominal
             title: Pronominal clitic composition and subsumption spanish
@@ -1543,6 +1560,21 @@ for Neural Text Summarization with Transformers"
             pages: "41-45"
 
     - abstracts:
+        -   bibtex_label: meza20identificacion
+            title: "Identificación forense de hablantes en español usando triplet loss"
+            book:
+                title: "Congreso Estudiantil de Inteligencia Artificial Aplicada a la Ingeniería y Tecnología"
+                link: "https://www.latinxinai.org/neurips-2020"
+            authors:
+                - Emmanuel Maqueda
+                - Ivan Meza
+            year: 2020
+            pages: "2"
+            links: !!omap
+                - pdf: "http://virtual.cuautitlan.unam.mx/intar/ceiaait/wp-content/uploads/sites/14/2021/03/10-Art%C3%ADculos-editados-79-80.pdf"
+            file: "pubs/2020/meza20identificacion.pdf"
+
+
         -   bibtex_label: maqueda20towards
             title: "Towards forensic speaker identification in Spanish using triplet loss"
             book:
@@ -1550,7 +1582,7 @@ for Neural Text Summarization with Transformers"
                 link: "https://www.latinxinai.org/neurips-2020"
             authors:
                 - Emmanuel Maqueda
-                - Jvier Álvarez
+                - Javier Álvarez
                 - Ivan Meza
             year: 2020
             pages: "2"
