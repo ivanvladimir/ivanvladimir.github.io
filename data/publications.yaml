@@ -1136,19 +1136,16 @@
 
     - chapter:
         -   bibtex_label: meza21traductores
-            title: Traductores Wixária-Español
+            title: Traductores Wixárika-Español
             book: 
                 title: "Procesamiento de Lenguaje Natural para las Lenguas Indígenas"
                 link: "https://fie.umich.mx/PLNindigenas/"
             authors:
                 - Ivan Meza
+                - Manuel Mager
                 - Jorge Flores
-                - Carmen López
-                - Paul Aguilar
-                - Matías Garcia
-            vol: 1 
-            pages: "41-60"
-            year: 2019
+            pages: "173-184"
+            year: 2020
             info:
                 ISBN: "978-607-542-182-7"
             links: !!omap
