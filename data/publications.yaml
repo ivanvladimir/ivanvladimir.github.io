@@ -1,6 +1,7 @@
 ---
 !!omap
     - congress:
+
         -   bibtex_label: alizadeh20apprentissage
             title: "Apprentissage par renforcement pour la recherche dexperts sur le web"
             book: 
@@ -249,6 +250,25 @@
             year: 2005
 
     - journal_jcr:
+        -   bibtex_label: mager21retos
+            title: Retos en construcción de traductores automáticos para lenguas indígenas de México 
+            book: 
+                title: Digital Scholarship in the Humanities
+                link: "https://academic.oup.com/dsh"
+            authors:
+                - Manuel Mager
+                - Ivan Meza
+            pages: "1-6"
+            links: !!omap
+              - link: "https://academic.oup.com/dsh/advance-article-abstract/doi/10.1093/llc/fqz093/6262069"
+              - pdf: "https://academic.oup.com/dsh/advance-article-pdf/doi/10.1093/llc/fqz093/37767573/fqz093.pdf"
+            file: ""
+            year: 2021
+            info:
+                ISSN: 
+                    printed: 2055-7671
+                DOI: "https://doi.org/10.1093/llc/fqz093"
+
         -   bibtex_label: hernandez20
             title: "Algoritmos fonéticos para la detección de palabras fonéticamente similares en el español del centro de México"
             book:
@@ -565,6 +585,7 @@
                 DOI: 10.5772/56906
 
     - journal:
+
         -   bibtex_label: mena17automatic
             title: Automatic speech recognizers for Mexican Spanish and its open resources
             book: 
@@ -1145,7 +1166,7 @@
                 - Manuel Mager
                 - Jorge Flores
             pages: "173-184"
-            year: 2020
+            year: 2021
             info:
                 ISBN: "978-607-542-182-7"
             links: !!omap
