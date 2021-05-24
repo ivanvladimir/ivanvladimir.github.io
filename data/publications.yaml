@@ -1,7 +1,6 @@
 ---
 !!omap
     - congress:
-
         -   bibtex_label: alizadeh20apprentissage
             title: "Apprentissage par renforcement pour la recherche dexperts sur le web"
             book: 
@@ -1206,6 +1205,20 @@
                 ISBN: "978-190-430-386-2"
 
     - workshop:
+        -   bibtex_label: zacarias21ayuuk
+            title: "Ayuuk-Spanish Neural Machine Translator"
+            book: 
+                title: "Proceedings of the First Workshop on Natural Language Processing for Indigenous Languages of the Americas"
+                link: "https://www.aclweb.org/anthology/volumes/2021.americasnlp-1/"
+            authors:
+                - Delfino Zacarías
+                - Ivan Meza
+            year: 2021
+            links: !!omap
+                - pdf: "https://www.aclweb.org/anthology/2021.americasnlp-1.19.pdf"
+                - resumen: "https://www.aclweb.org/anthology/2021.americasnlp-1.19/"
+            pages: "168-172"
+
         -   bibtex_label: lopez21saucissonnage
             title: "Saucissonnage of Long Sequences into a Multi-encoder
 for Neural Text Summarization with Transformers"
