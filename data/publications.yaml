@@ -434,7 +434,6 @@
                     online: "1875-8967"
                 DOI: "10.3233/JIFS-169511"
 
-
         -   bibtex_label: rascon17review
             title: "Localization of sound sources in robotics: A review"
             book:
@@ -556,7 +555,6 @@
                     online: "1729-8814"
                 DOI: 10.5772/60026
 
-
         -   bibtex_label: pineda13sitlog
             title: "SitLog: A Programming Language for Service Robot Tasks"
             book:
@@ -584,6 +582,17 @@
                 DOI: 10.5772/56906
 
     - journal:
+        -   bibtex_label: zacarias21traductor
+            title: "Traductor Automático Neuronal Ayuuk-Español"
+            book:
+                title: "Research in Computer Science special issue: Proceedings of COMIA"
+                link: "http://www.rcs.cic.ipn.mx/"
+            authors:
+                - Delfino Zacarías
+                - Ivan Meza
+            year: 2021
+            pages: "10"
+            note: Por aparecer
 
         -   bibtex_label: mena17automatic
             title: Automatic speech recognizers for Mexican Spanish and its open resources
@@ -1218,6 +1227,37 @@
                 - pdf: "https://www.aclweb.org/anthology/2021.americasnlp-1.19.pdf"
                 - resumen: "https://www.aclweb.org/anthology/2021.americasnlp-1.19/"
             pages: "168-172"
+  
+        -   bibtex_label: mager21findings
+            title: "Findings of the AmericasNLP 2021 Shared Task on Open Machine Translation for Indigenous Languages of the Americas"
+            book: 
+                title: "Proceedings of the First Workshop on Natural Language Processing for Indigenous Languages of the Americas"
+                link: "https://www.aclweb.org/anthology/volumes/2021.americasnlp-1/"
+            authors:
+                - Manuel Mager
+                - Arturo Oncevay
+                - Abteen Ebrahimi
+                - John Ortega
+                - Annette Rios
+                - Angela Fan
+                - Ximena Gutierrez-Vasques
+                - Luis Chiruzzo
+                - Gustavo Giménez
+                - Ricardo Ramos
+                - Ivan Meza
+                - Rolando Coto
+                - Alexis Palmer
+                - Elisabeth Mager-Hois
+                - Vishrav Chaudhary
+                - Graham Neubig
+                - Ngoc Thang
+                - Katharina Kann
+                - Ivan Meza
+            year: 2021
+            links: !!omap
+                - pdf: "https://www.aclweb.org/anthology/2021.americasnlp-1.23.pdf"
+                - resumen: "https://www.aclweb.org/anthology/2021.americasnlp-1.23/"
+            pages: "202-217"
 
         -   bibtex_label: lopez21saucissonnage
             title: "Saucissonnage of Long Sequences into a Multi-encoder
