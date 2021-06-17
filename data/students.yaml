@@ -1,4 +1,19 @@
 theses:
+    - name: Ernesto López Cacho
+      school: 
+        name: Facultad de Ciencias, UNAM
+        link: "http://www.fciencias.unam.mx/"
+      degree:
+        en: Mathematician
+        es: Licenciada en Matemáticas
+      topic:
+        es: "Minado de tópicos usando min-Hashing en Tesis UNAM y su visualización"
+        en: "Topic mining and visualization in Tesis UNAM using min-Hashing"
+      year: 2021
+      date: "16 de junio de 2021"
+      file: pubs/students/lopez21cacho.pdf
+      backup: "https://www.dropbox.com/s/q9r37cmtixu4mvj/lopez21minado.pdf?dl=0"
+
     - name: Yunuen Saraduadi Acosta Meza
       school: 
         name: Escuela Nacional de Antropología e Historia
@@ -13,7 +28,7 @@ theses:
       date: "9 de febrero 2021"
       supervisor: Dra. Fernanda López Escobedo
       file: pubs/students/acosta21estudio.pdf
-      link: "https://www.dropbox.com/s/rtt9p12de5x1vek/acosta21estudio.pdf?dl=0"
+      backup: "https://www.dropbox.com/s/rtt9p12de5x1vek/acosta21estudio.pdf?dl=0"
 
     - name: Anibal Armando Herrera Contreras
       school: 
@@ -28,7 +43,7 @@ theses:
       year: 2020
       supervisor: Dr. Eddy Sánchez de la Cruz
       file: pubs/students/herrera20modelo.pdf
-      #link: "https://www.dropbox.com/s/2r2nuoen3hzeag9/herrera20modelo.pdf?dl=0"
+      link: "https://www.dropbox.com/s/2r2nuoen3hzeag9/herrera20modelo.pdf?dl=0"
 
     - name: Magnus Henkel
       school:
