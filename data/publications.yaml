@@ -1829,7 +1829,6 @@ for Neural Text Summarization with Transformers"
             file: "pubs/2013/ledesma13distanceA.pdf"
             draft: "pubs/2013/ledesma13distanceA.pdf"
 
-
     - tech:
         -   bibtex_label: delpozo20etica
             title: "Ética"
@@ -1938,4 +1937,22 @@ for Neural Text Summarization with Transformers"
             year: 2003
             links: !!omap
                 - draft: "pubs/2003/pineda03gramatica.pdf"
+
+    - divulgation:
+        -   bibtex_label: trejo21quien
+            title: "¿Quién controla los sistemas de Inteligencia Artificial?"
+            book:
+                title: Anfibia
+                link: "http://revistaanfibia.com/"
+            authors:
+                - Sofía Trejo
+                - Fernanda López
+                - Ivan Meza
+                - Gastón González-(Ilustrador)
+            year: 2021
+            pages: "20"
+            links: !!omap
+                - online: "http://revistaanfibia.com/ensayo/quien-controla-los-sistemas-inteligencia-artificial/"
+            draft: "pubs/2021/trejo21quien.pdf"
+
 
