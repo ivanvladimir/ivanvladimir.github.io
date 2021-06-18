@@ -1951,6 +1951,8 @@ for Neural Text Summarization with Transformers"
                 - Gastón González-(Ilustrador)
             year: 2021
             pages: "20"
+            info:
+                ISSN: "2344-9365"
             links: !!omap
                 - online: "http://revistaanfibia.com/ensayo/quien-controla-los-sistemas-inteligencia-artificial/"
             draft: "pubs/2021/trejo21quien.pdf"
