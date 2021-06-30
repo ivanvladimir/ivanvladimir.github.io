@@ -259,8 +259,8 @@
                 - Ivan Meza
             pages: "1-6"
             links: !!omap
+              - abstract: "https://academic.oup.com/dsh/article-abstract/36/Supplement_1/i43/6262069"
               - link: "https://academic.oup.com/dsh/advance-article-abstract/doi/10.1093/llc/fqz093/6262069"
-              - pdf: "https://academic.oup.com/dsh/advance-article-pdf/doi/10.1093/llc/fqz093/37767573/fqz093.pdf"
             file: ""
             year: 2021
             info:
