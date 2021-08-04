@@ -359,6 +359,33 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Emiliano Galeama
+      school:
+        name: FC-UNAM
+        link: "www.fciencias.unam.mx"
+      topic:
+        en: "Social Service: Conversational Agentes"
+        es: "Servicio Social: Agentes conversacionales"
+      year: 2021
+
+    - name: Kevin Miranda
+      school:
+        name: FC-UNAM
+        link: "www.fciencias.unam.mx"
+      topic:
+        en: "Social Service: Conversational Agentes"
+        es: "Servicio Social: Agentes conversacionales"
+      year: 2021
+
+    - name: Erick Espinosa
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      topic:
+        en: "Social Service: DNA Analysis"
+        es: "Servicio Social: Analisis DNA"
+      year: 2021
+
     - name: Citlalli Sánchez
       school:
         name: Universidad Latina Campus Sur
