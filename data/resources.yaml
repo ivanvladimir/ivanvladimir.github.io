@@ -1,4 +1,19 @@
     -   name:
+            es: "Transcripción y grabaciones de Wikipedia Grabada"
+            en: "Wikipedia Spanish Speech and Transcripts"
+        type: corpus
+        codename:
+            es: Wikipedia brabada
+            en: Wikipedia spanish
+        link: "https://catalog.ldc.upenn.edu/LDC2021S07/"
+        license:
+            name: Creative Commons
+            link: "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        description:
+            en: Recordings and manual transcription, utterance lebel, of readings of Spanish Recordings of Wikipedia
+            es: Grabaciones y transcripciones manuales, a nivel elocución, de las lecturas de páginas en español de "Wikipedia grabada."
+
+    -   name:
             es: API Intercambios Oceanicos
             en: API Oceanic Exchanges
         type: software
