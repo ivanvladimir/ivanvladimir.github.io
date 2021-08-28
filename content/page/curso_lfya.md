@@ -12,8 +12,8 @@ Esta es la página para el curso de Lenguajes Formales y Autómatas, por el mome
 # Información general
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
-* [El calendario de la clases](https://docs.google.com/document/d/1SXlt1p9a_BWdiQgb0d9UsQrMOKFvmhvkms5-LRe10PA/edit?usp=sharing)
-* [Presentación del curso](https://docs.google.com/presentation/d/1pOKCJZbGmzNQpia3uc6BQGQxmISrhmbmyeD-YgD8hdY/edit?usp=sharing)
+* [El calendario de la clases](https://docs.google.com/document/d/1YJT7ennf8wPFTkYrDC079ZT41Z6swMGdz01AP7gaCX4/edit?usp=sharing)
+* [Presentación del curso](https://docs.google.com/presentation/d/1Au8WPg1FykkYub_dnHoNcUJn0y6r9K94NPYcdnPE6vY/edit?usp=sharing)
 * [Bibliografía](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
 * [Espacio en Piazza](https://piazza.com/unam.mx/spring2021/c9b2/home)
 
