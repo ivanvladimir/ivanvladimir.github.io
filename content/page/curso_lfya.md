@@ -15,7 +15,6 @@ Esta es la página para el curso de Lenguajes Formales y Autómatas, por el mome
 * [El calendario de la clases](https://docs.google.com/document/d/1YJT7ennf8wPFTkYrDC079ZT41Z6swMGdz01AP7gaCX4/edit?usp=sharing)
 * [Presentación del curso](https://docs.google.com/presentation/d/1Au8WPg1FykkYub_dnHoNcUJn0y6r9K94NPYcdnPE6vY/edit?usp=sharing)
 * [Bibliografía](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
-* [Espacio en Piazza](https://piazza.com/unam.mx/spring2021/c9b2/home)
 
 Adicionalmente recomiendo la lectura de estos documentos:
 
