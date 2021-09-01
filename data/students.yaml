@@ -1,4 +1,18 @@
 theses:
+    - name: Liber Adrian Hernández Abad
+      school:
+        name: Facultad de Ingeniería -- UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      degree:
+        en: BsC Computer Engineer
+        es: Ingeniero en Computación
+      topic:
+        es: "PreBird: Biblioteca Open Source de Python para el pre-procesamiento de audio, orientado a canto de aves"
+        en: "PreBird: Open Source Python Library for the Preprocessing of audio for bird songs"
+      year: 2021
+      file: pubs/students/hernandez21prebird.pdf
+      link: ""
+
     - name: Ernesto López Cacho
       school: 
         name: Facultad de Ciencias, UNAM
@@ -29,7 +43,6 @@ theses:
       supervisor: Dra. Fernanda López Escobedo
       file: pubs/students/acosta21estudio.pdf
       backup: "https://www.dropbox.com/s/rtt9p12de5x1vek/acosta21estudio.pdf?dl=0"
-
     - name: Anibal Armando Herrera Contreras
       school: 
         name: Instituto Tecnológico Superior de Misantla
