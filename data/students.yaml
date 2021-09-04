@@ -10,6 +10,7 @@ theses:
         es: "PreBird: Biblioteca Open Source de Python para el pre-procesamiento de audio, orientado a canto de aves"
         en: "PreBird: Open Source Python Library for the Preprocessing of audio for bird songs"
       year: 2021
+      date: "31 de agosto de 2021"
       file: pubs/students/hernandez21prebird.pdf
       link: ""
 

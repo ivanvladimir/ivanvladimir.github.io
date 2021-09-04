@@ -249,6 +249,31 @@
             year: 2005
 
     - journal_jcr:
+        -   bibtex_label: maqueda21tripletloss
+            title: Triplet loss-based embeddings for forensic speaker identification in Spanish
+            book: 
+                title: Neural Computing and Applications, Special Issue on LatinX in AI Research
+                link: "https://www.springer.com/journal/521"
+            authors:
+                - Emmanuel Maqueda
+                - Javier Alvarez-Jimenez
+                - Carlos Mena
+                - Ivan Meza
+            pages: "1-10"
+            links: !!omap
+              - link: "https://link.springer.com/article/10.1007%2Fs00521-021-06408-6"
+              - doi: "https://doi.org/10.1007/s00521-021-06408-6"
+            file: ""
+            year: 2021
+            received: 01 February 2021
+            accepted: 17 August 2021
+            Published: 04 September 2021
+            info:
+                ISSN: 
+                    printed: 0941-0643
+                    e-printed: 1433-3058
+                DOI: "https://doi.org/10.1007/s00521-021-06408-6"
+
         -   bibtex_label: mager21retos
             title: Retos en construcción de traductores automáticos para lenguas indígenas de México 
             book: 
