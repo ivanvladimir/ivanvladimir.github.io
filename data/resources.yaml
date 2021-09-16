@@ -21,8 +21,8 @@
             es: Wixarika Corpora
             en: Wixarika Corpora
         link: "https://github.com/pywirrarika/wixarikacorpora"
-        extra-links:
-            - "https://portulanclarin.net/repository/browse/485f2204aa3c11eab4a302420a000403b3baf9acead24103ad5311c978f71efa/"
+        extra_links: !omap
+            - CLARIN: "https://portulanclarin.net/repository/browse/485f2204aa3c11eab4a302420a000403b3baf9acead24103ad5311c978f71efa/"
         license:
             name: Creative Commons
             link: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
