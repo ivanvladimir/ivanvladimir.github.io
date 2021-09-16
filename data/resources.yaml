@@ -3,7 +3,7 @@
             en: "Wikipedia Spanish Speech and Transcripts"
         type: corpus
         codename:
-            es: Wikipedia brabada
+            es: Wikipedia grabada
             en: Wikipedia spanish
         link: "https://catalog.ldc.upenn.edu/LDC2021S07/"
         license:
@@ -12,6 +12,23 @@
         description:
             en: Recordings and manual transcription, utterance lebel, of readings of Spanish Recordings of Wikipedia
             es: Grabaciones y transcripciones manuales, a nivel elocución, de las lecturas de páginas en español de "Wikipedia grabada."
+
+    -   name:
+            es: "Wixarika Corpora"
+            en: "Wixarika Corpora"
+        type: corpus
+        codename:
+            es: Wixarika Corpora
+            en: Wixarika Corpora
+        link: "https://github.com/pywirrarika/wixarikacorpora"
+        extra-links:
+            - "https://portulanclarin.net/repository/browse/485f2204aa3c11eab4a302420a000403b3baf9acead24103ad5311c978f71efa/"
+        license:
+            name: Creative Commons
+            link: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        description:
+            en: Translation for many Grimm and Anderssen stories in Public Domain to Spanish. This work was donde by Dionio Carrilloi 2016. 
+            es: Traducción de varias historias de Grimm y Anderssen en el dominio público. La traducción fue hecha por Dionio Carrillo en 2016.
 
     -   name:
             es: API Intercambios Oceanicos
