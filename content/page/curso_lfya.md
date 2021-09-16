@@ -12,10 +12,9 @@ Esta es la página para el curso de Lenguajes Formales y Autómatas, por el mome
 # Información general
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
-* [El calendario de la clases](https://docs.google.com/document/d/1SXlt1p9a_BWdiQgb0d9UsQrMOKFvmhvkms5-LRe10PA/edit?usp=sharing)
-* [Presentación del curso](https://docs.google.com/presentation/d/1pOKCJZbGmzNQpia3uc6BQGQxmISrhmbmyeD-YgD8hdY/edit?usp=sharing)
+* [El calendario de la clases](https://docs.google.com/document/d/1YJT7ennf8wPFTkYrDC079ZT41Z6swMGdz01AP7gaCX4/edit?usp=sharing)
+* [Presentación del curso](https://docs.google.com/presentation/d/1Au8WPg1FykkYub_dnHoNcUJn0y6r9K94NPYcdnPE6vY/edit?usp=sharing)
 * [Bibliografía](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
-* [Espacio en Piazza](https://piazza.com/unam.mx/spring2021/c9b2/home)
 
 Adicionalmente recomiendo la lectura de estos documentos:
 
@@ -93,19 +92,18 @@ Revisiones
 
 ## Revisión 1
 
-* [Batería de
-    preguntas](https://paper.dropbox.com/doc/Revision-1-Lenguajes-Regulares--BG0O8gUGLRmSTG_fM2TIlCXdAQ-03qT11svQ2ShxJxDHSeWb)
-* [Rúbrica](https://paper.dropbox.com/doc/Rubrica-revision--BG54WaepTSwaGjt010VflhpEAQ-ybQazfyd4jOnfLIAwJU3j)
+* [Batería de preguntas]()
+* [Rúbrica]
 
 ## Revisión 2
 
-* [Batería de preguntas]()
-* [Rúbrica]()
+* [Batería de  preguntas]()
+* [Rúbrica]
 
 ## Revisión 3
 
 * [Batería de preguntas]()
-* [Rúbrica]()
+* [Rúbrica]
 
 <a id="biblio"></a>
 
@@ -186,6 +184,8 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 Cursos anteriores
 =================
 
+* <a href='{{< ref "page/curso_lfya_2021II" >}}'>2021-II</a>
+* <a href='{{< ref "page/curso_lfya_2021I" >}}'>2021-I</a>
 * <a href='{{< ref "page/curso_lfya_2020II" >}}'>2020-II</a>
 * <a href='{{< ref "page/curso_lfya_2020I" >}}'>2020-I</a>
 * <a href='{{< ref "page/curso_lfya_2019II" >}}'>2019-II</a>
