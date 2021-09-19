@@ -1875,6 +1875,19 @@ for Neural Text Summarization with Transformers"
             file: "pubs/2020/delpozo20etica.pdf"
             draft: "pubs/2020/delpozo20etica.pdf"
 
+        -   bibtex_label: meza19haacia
+            title: "Hacia análisis de voz forense basado deep learning"
+            book:
+                title: Proyecto PAPIIT IA40151, Responsable: Dra. Fernanda López Escobedo
+            authors:
+                - Ivan Meza
+            year: 2019
+            pages: "10"
+            links: !!omap
+                - site: "https://docs.google.com/document/d/e/2PACX-1vQ4MbovafhoWvbaFyY7sLdyJXZgsl-25cfFJGjjXPhssgNhGF85amuueznpsDv3T7IWucxE916y0-VX/pub"
+            file: "pubs/2019/meza19hacia.pdf"
+            draft: "pubs/2019/meza19hacia.pdf"
+
         -   bibtex_label: jasso16reporte
             title: "Verificación de ironía en textos cortos"
             book:
