@@ -551,7 +551,7 @@
             links: !!omap
                 - link: "http://asmp.eurasipjournals.com/content/2015/1/11"
                 - pdf: "http://asmp.eurasipjournals.com/content/pdf/s13636-015-0055-8.pdf"
-                - dpi: "https://doi.org/10.1186/s13636-015-0055-8"
+                - doi: "https://doi.org/10.1186/s13636-015-0055-8"
             copy: "pubs/2015/rascon15integration.pdf"
             file: "pubs/2015/rascon15integration.pdf"
             year: 2015
@@ -632,7 +632,7 @@
                 - link: "http://journals.sagepub.com/doi/full/10.5772/56906"
                 - pdf-old: "http://cdn.intechopen.com/pdfs/45781.pdf"
                 - pdf: "http://journals.sagepub.com/doi/pdf/10.5772/56906"
-                - DOI: "https://doi.orgs/10.5772/56906"
+                - doi: "https://doi.orgs/10.5772/56906"
             copy: "pubs/2013/pineda-sitlog.pdf"
             file: "pubs/2013/pineda-sitlog.pdf"
             year: 2013
