@@ -2,6 +2,28 @@
 !!omap
     - congress:
         -   bibtex_label: alizadeh20apprentissage
+            title: "GeSERA: General-domain Summary Evaluation by Relevance Analysis"
+            book:
+                title: "Recent Advances in Natural Language Processing"
+                link: "http://ranlp.org/ranlp2021/"
+            authors:
+                - Jessica López
+                - Gaël de Chalendar
+                - Jorge Garcia
+                - Thierry Charnois
+                - Ivan Meza
+            year: 2021
+            links: !!omap
+                - proceedings: "http://ranlp.org/ranlp2021/proceedings.php"
+            pages: "261-268"
+            info:
+                ISBN:
+                    online: "978-954-452-072-4"
+                    ISSN: "1313-8502"
+                    ISSN-onile: "2603-2813"
+
+
+        -   bibtex_label: alizadeh20apprentissage
             title: "Apprentissage par renforcement pour la recherche dexperts sur le web"
             book: 
                 title: "Extraction et Gestion des Connaissances 2020"
