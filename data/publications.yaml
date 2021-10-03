@@ -308,6 +308,7 @@
             links: !!omap
               - abstract: "https://academic.oup.com/dsh/article-abstract/36/Supplement_1/i43/6262069"
               - link: "https://academic.oup.com/dsh/advance-article-abstract/doi/10.1093/llc/fqz093/6262069"
+              - doi: "https://doi.org/10.1093/llc/fqz093"
             file: ""
             year: 2021
             info:
@@ -328,6 +329,7 @@
             pages: "140-170"
             links: !!omap
                 - link: "https://www.jbe-platform.com/content/journals/10.1075/resla.18002.her"
+                - doi: "https://doi.org/10.1075/resla.18002.her"
             copy: "pubs/2020/hernandez20algoritmos.pdf"
             file: "pubs/2020/hernanzez20algoritmos.pdf"
             year: 2020
@@ -349,6 +351,7 @@
             pages: "62-72"
             links: !!omap
                 - link: "https://www.sciencedirect.com/science/article/pii/S0957417419304245"
+                - doi: "https://doi.org/10.1016/j.eswa.2019.06.024"
             copy: "pubs/2019/fuentes19topic.pdf"
             file: "pubs/2019/fuentes19topic.pdf"
             year: 2019
@@ -371,6 +374,7 @@
             pages: "4921-4929"
             links: !!omap
                 - link: "https://content.iospress.com/articles/journal-of-intelligent-and-fuzzy-systems/ifs179039"
+                - doi: "https://doi.org/10.3233/JIFS-179039"
             copy: "pubs/2019/mager19low.pdf"
             file: "pubs/2019/mager19low.pdf"
             year: 2019
@@ -394,6 +398,7 @@
             links: !!omap
                 - link: "https://journals.sagepub.com/doi/10.1177/1729881418817972"
                 - pdf: "https://journals.sagepub.com/doi/pdf/10.1177/1729881418817972"
+                - doi: "https://doi.org/10.1177/1729881418817972"
             copy: "pubs/2018/reyes19robotics.pdf"
             file: "pubs/2018/reyes19robotics.pdf"
             year: 2019
@@ -423,6 +428,7 @@
             links: !!omap
                 - link: "https://asa.scitation.org/doi/10.1121/1.5078769"
                 - pdf: "https://asa.scitation.org/doi/pdf/10.1121/1.5078769?class=pdf"
+                - doi: "https://doi.org/10.1121/1.5078769"
             copy: "pubs/2018/rascon18acoustic.pdf"
             file: "pubs/2018/rascon18acoustic.pdf"
             year: 2018
@@ -446,6 +452,7 @@
             pages: "3081-3087"
             links: !!omap
                 - link: "https://content.iospress.com/articles/journal-of-intelligent-and-fuzzy-systems/ifs169492"
+                - doi: "https://doi.org/10.3233/JIFS-169492"
             copy: "pubs/2018/mager18probabilistic.pdf"
             file: "pubs/2018/mager18probabilistic.pdf"
             year: 2018
@@ -471,6 +478,7 @@
             pages: "3291-3300"
             links: !!omap
                 - link: "https://content.iospress.com/articles/journal-of-intelligent-and-fuzzy-systems/ifs169511"
+                - doi: "https://doi.org/10.3233/JIFS-169511"
             copy: "pubs/2018/garcia18robotexperience.pdf"
             file: "pubs/2018/garcia18robotexperience.pdf"
             year: 2018
@@ -493,6 +501,7 @@
             links: !!omap
                 - link: "http://www.sciencedirect.com/science/article/pii/S0921889016304742"
                 - pdf: "http://www.sciencedirect.com/science/article/pii/S0921889016304742/pdfft?md5=e9028cd8c3fe8a0695de9647ac304cd5&pid=1-s2.0-S0921889016304742-main.pdf"
+                - doi: "https://doi.org/10.1016/j.robot.2017.07.011"
             copy: "pubs/2017/rascon17review.pdf"
             file: "pubs/2017/rascon17review.pdf"
             year: 2017
@@ -518,6 +527,7 @@
             links: !!omap
                 - link: "http://link.springer.com/article/10.1007/s11370-017-0216-y"
                 - pdf: "http://www.readcube.com/articles/10.1007/s11370-017-0216-y?author_access_token=G1vJw2_8dPdweg4jqgkEQPe4RwlQNchNByi7wbcMAY7jVmzgSrRGLFj9Ry_GK763JUdI9rIItxmrmOyg9Euj2MduEmcASE232OVmq6zHXgqc5UM42X6znypeiBanZyRCo1wi5pKG4-X1T4aVNsbUaA%3D%3D"
+                - doi: "https://doi.org/10.1007/s11370-017-0216-y"
             copy: "pubs/2015/pineda17light.pdf"
             file: "pubs/2015/pineda17light.pdf"
             year: 2017
@@ -541,6 +551,7 @@
             links: !!omap
                 - link: "http://asmp.eurasipjournals.com/content/2015/1/11"
                 - pdf: "http://asmp.eurasipjournals.com/content/pdf/s13636-015-0055-8.pdf"
+                - dpi: "https://doi.org/10.1186/s13636-015-0055-8"
             copy: "pubs/2015/rascon15integration.pdf"
             file: "pubs/2015/rascon15integration.pdf"
             year: 2015
@@ -566,6 +577,7 @@
                 - link: "http://journals.sagepub.com/doi/full/10.5772/59993"
                 - pdf-old: "http://cdn.intechopen.com/pdfs-wm/48240.pdf"
                 - pdf: "http://journals.sagepub.com/doi/pdf/10.5772/59993"
+                - doi: "https://doi.org/10.5772/59993"
             copy: "pubs/2015/rascon15integration.pdf"
             file: "pubs/2015/rascon15integration.pdf"
             year: 2015
@@ -593,6 +605,7 @@
                 - link: "http://journals.sagepub.com/doi/full/10.5772/60026"
                 - pdf-old: "http://cdn.intechopen.com/pdfs-wm/48233.pdf"
                 - pdf: "http://journals.sagepub.com/doi/pdf/10.5772/60026"
+                - doi: "http://doi.org/10.5772/60026"   
             copy: "pubs/2015/pineda15concept.pdf"
             file: "pubs/2015/pindea15concept.pdf"
             year: 2015 
@@ -619,6 +632,7 @@
                 - link: "http://journals.sagepub.com/doi/full/10.5772/56906"
                 - pdf-old: "http://cdn.intechopen.com/pdfs/45781.pdf"
                 - pdf: "http://journals.sagepub.com/doi/pdf/10.5772/56906"
+                - DOI: "https://doi.orgs/10.5772/56906"
             copy: "pubs/2013/pineda-sitlog.pdf"
             file: "pubs/2013/pineda-sitlog.pdf"
             year: 2013
@@ -655,6 +669,7 @@
             links: !!omap
                 - link: "http://www.elsevier.es/es-revista-journal-applied-research-technology-jart-81-articulo-automatic-speech-recognizers-for-mexican-S166564231730038X"
                 - pdf: "http://www.elsevier.es/en-revista-journal-applied-research-technology-jart-81-pdf-S166564231730038X-S300"
+                - doi: "https://doi.orgs/10.5772/56906"
             file: ""
             year: 2017
             info:
@@ -678,6 +693,7 @@
             links: !!omap
                 - link: "http://www.hindawi.com/journals/jr/aip/3081048/"
                 - pdf: "http://downloads.hindawi.com/journals/jr/aip/3081048.pdf"
+                - doi: "https://doi.org/10.1155/2016/3081048"
             file: "pubs/2016/meza2016indexicality.pdf"
             year: 2016
             info:
@@ -686,7 +702,7 @@
                     online: "1687-9619 (Online)"
                 DOI-journal: 10.1155/9140
                 DOI: 10.1155/2016/3081048
- 
+
         -   bibtex_label: jasso16character
             title: Character and Word Baselines Systems for Irony Detection in Spanish Short Texts
             book: 
@@ -706,7 +722,6 @@
                 ISSN:
                     printed: "1135-5948"
                     online: "1989-7553"
- 
 
         -   bibtex_label: pineda11ioca
             title: "IOCA: Interaction-Oriented Cognitive Architecture"
