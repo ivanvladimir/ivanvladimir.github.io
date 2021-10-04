@@ -34,7 +34,7 @@
                 - Ivan Meza
             year: 2020
             links: !!omap
-                - resume: "https://editions-rnti.fr/?inprocid=1002580"
+                - summary: "https://editions-rnti.fr/?inprocid=1002580"
             vol: "RNTI-E-36"
             pages: "261-268"
             info:
@@ -46,7 +46,7 @@
             title: "Challenges of language technologies for the indigenous languages of the Americas"
             book: 
                 title: "Proceedings of the 27th International Conference on Computational Linguistics"
-                link: "https://aclanthology.coli.uni-saarland.de/events/coling-2018"
+                link: "https://aclanthology.org/volumes/C18-1/"
             authors:
                 - Jesus Mager
                 - Ximena Gutierrez
@@ -54,8 +54,8 @@
                 - Ivan Meza
             year: 2018
             links: !!omap
-                - resume: "https://aclanthology.coli.uni-saarland.de/papers/C18-1006/c18-1006"
-                - pdf: "http://aclweb.org/anthology/C18-1006"
+                - summary: "https://aclanthology.org/C18-1006/"
+                - pdf: "https://aclanthology.org/C18-1006.pdf"
             vol: 1
             pages: "55-69"
             info:
@@ -66,7 +66,7 @@
             title: "Fortification of Neural Morphological Segmentation Models for Polysynthetic Minimal-Resource Languages"
             book: 
                 title: "Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long Papers)"
-                link: "https://aclanthology.coli.uni-saarland.de/events/naacl-2018"
+                link: "https://aclanthology.org/volumes/N18-1/"
             authors:
                 - Katharina Kann
                 - Jesus Mager
@@ -74,7 +74,8 @@
                 - Hinrich Schütze
             year: 2018
             links: !!omap
-                - pdf: "http://aclweb.org/anthology/N18-1005"
+              - summary: "https://aclanthology.org/N18-1005/" 
+              - pdf: "https://aclanthology.org/N18-1005.pdf"
             vol: 1
             pages: "47-57"
             info:
@@ -179,15 +180,16 @@
         -   bibtex_label: riedel09multilingual
             title: Multilingual Semantic Role Labelling with Markov Logic
             book: 
-                title: Proceedings of CONLL 2009 (Shared task)
-                link: "http://www.aclweb.org/anthology/W/W09/#1200"
+                title: "Proceedings of the Thirteenth Conference on Computational Natural Language Learning (CoNLL 2009): Shared Task"
+                link: "https://aclanthology.org/volumes/W09-12/"
             authors:
                 - Ivan Meza
                 - Sebastian Riedel
             pages: "85-90"
             year: 2009
             links: !!omap
-                - pdf: "http://www.aclweb.org/anthology/W/W09/W09-1213.pdf"
+                - summary: "https://aclanthology.org/W09-1213/" 
+                - pdf: "https://aclanthology.org/W09-1213.pdf"
             file: "pubs/2009/W09-1213-conll09.pdf"
             info:
                 ISBN:"978-1-932432-29-9"
@@ -195,13 +197,14 @@
         -   bibtex_label: meza09jointly
             title: Jointly identifying predicates, arguments and senses using Markov Logic
             book: 
-                title: Proceedings of NAACL-HLT
-                link: "http://www.aclweb.org/anthology/N/N09/#1000"
+                title: "Proceedings of Human Language Technologies: The 2009 Annual Conference of the North American Chapter of the Association for Computational Linguistics"
+                link: "https://aclanthology.org/volumes/N09-1/"
             authors:
                 - Ivan Meza
                 - Sebastian Riedel
             links: !!omap
-                - pdf: "http://www.aclweb.org/anthology/N/N09/N09-1018.pdf"
+                - summary: "https://aclanthology.org/N09-1018/"
+                - pdf: "https://aclanthology.org/N09-1018.pdf"
             pages: "155-163"
             year: 2009
             file: "pubs/2009/N09-1018-naacl_hlt09.pdf"
@@ -211,13 +214,14 @@
         -   bibtex_label: riedel08collective
             title: Collective Semantic Role Labelling with Markov Logic
             book: 
-                title: Proceedings of CONLL-X (Shared task)
-                link: "http://www.aclweb.org/anthology/W/W08/#2100"
+                title: "CoNLL 2008: Proceedings of the Twelfth Conference on Computational Natural Language Learning"
+                link: "https://aclanthology.org/volumes/W08-21/"
             authors:
                 - Sebastian Riedel
                 - Ivan Meza
             links: !!omap
-                - pdf: "http://www.aclweb.org/anthology/W/W08/W08-2125.pdf"
+                - summary: "https://aclanthology.org/W08-2125/"
+                - pdf: "https://aclanthology.org/W08-2125.pdf"
             pages: "193-197"
             year: 2008
             file: "pubs/2008/9379-conll08.pdf"
@@ -246,14 +250,15 @@
         -   bibtex_label: riedel06multi
             title: Multilingual Dependency Parsing with Incremental Integer Linear Programming
             book: 
-                title: Proceedings of CoNLL 2006
-                link: "http://www.aclweb.org/anthology/W/W06/#2900"
+                title: Proceedings of the Tenth Conference on Computational Natural Language Learning (CoNLL-X)
+                link: "https://aclanthology.org/volumes/W06-29/"
             authors:
                 - Sebastian Riedel
                 - Ruken Caciki
                 - Ivan Meza
             links: !!omap
-                - pdf: "http://www.aclweb.org/anthology/W/W06/W06-2934.pdf"
+              - summary: "https://aclanthology.org/W06-2934/"
+              - pdf: "https://aclanthology.org/W06-2934.pdf"
             pages: "226-230"
             year: 2006
             file: "pubs/2006/CoNLL-2006-Riedel.pdf"
@@ -1339,8 +1344,8 @@ for Neural Text Summarization with Transformers"
         -   bibtex_label: magger18lost
             title: "Lost in Translation: Analysis of Information Loss During Machine Translation Between Polysynthetic and Fusional Languages"
             book: 
-                title: "Proceedings of the Workshop on Computational Modeling of Polysynthetic Languages "
-                link: "https://aclanthology.info/volumes/proceedings-of-the-workshop-on-computational-modeling-of-polysynthetic-languages"
+                title: "Proceedings of the Workshop on Computational Modeling of Polysynthetic Languages"
+                link: "https://aclanthology.org/volumes/W18-48/"
             authors:
                 - Jesus Mager
                 - Elisabeth Mager
@@ -1349,8 +1354,8 @@ for Neural Text Summarization with Transformers"
                 - Katharina Kann
             year: 2018
             links: !!omap
-                - pdf: "http://aclweb.org/anthology/W18-4808"
-                - resumen: "https://aclanthology.info/papers/W18-4808/w18-4808"
+                - pdf: "https://aclanthology.org/W18-4808.pdf"
+                - resumen: "https://aclanthology.org/W18-4808/"
             vol: 1
             pages: "73–83"
 
@@ -1387,8 +1392,8 @@ for Neural Text Summarization with Transformers"
         -   bibtex_label: arroyo18unam
             title: "UNAM at SemEval-2018 Task 10: Unsupervised Semantic Discriminative Atribute Identification in Neural Word Embedding Cones"
             book:
-                title: "Proceedings of the 12th International Workshop on Semantic Evaluation (SemEval-2017)"
-                link: "https://aclanthology.coli.uni-saarland.de/events/semeval-2018#S18-1"
+                title: "Proceedings of The 12th International Workshop on Semantic Evaluation"
+                link: "https://aclanthology.org/volumes/S18-1/"
             authors:
                 - Ignacio Arroyo
                 - Ivan Meza
@@ -1396,7 +1401,8 @@ for Neural Text Summarization with Transformers"
             year: 2018
             pages: "977-984"
             links: !!omap
-                - pdf: "http://aclweb.org/anthology/S18-1161"
+                - summary: "https://aclanthology.org/S18-1161/"
+                - pdf: "https://aclanthology.org/S18-1161.pdf"
             file: "pubs/2017/arroyo17subword.pdf"
             info:
                 ISBN: "978-1-945626-55-5"
@@ -1445,7 +1451,8 @@ for Neural Text Summarization with Transformers"
             year: 2017
             pages: "208-212"
             links: !!omap
-                - pdf: "http://nlp.arizona.edu/SemEval-2017/pdf/SemEval031.pdf"
+                - summary: "https://aclanthology.org/S17-2031/"
+                - pdf: "https://aclanthology.org/S17-2031.pdf"
             file: "pubs/2017/arroyo17subword.pdf"
             info:
                 ISBN: "978-1-945626-55-5"
@@ -1482,7 +1489,8 @@ for Neural Text Summarization with Transformers"
             year: 2016
             pages: "726-731"
             links: !!omap
-                - pdf: "http://aclweb.org/anthology/S/S16/S16-1112.pdf"
+                - summary: "https://aclanthology.org/S16-1112/"
+                - pdf: "https://aclanthology.org/S16-1112.pdf"
             file: "pubs/2016/lightgow16lipn.pdf"
             info:
                 ISBN: "978-1-941643-95-2"
@@ -1576,7 +1584,8 @@ for Neural Text Summarization with Transformers"
             year: 2015
             pages: "132--137"
             links: !!omap
-                - pdf: "https://aclweb.org/anthology/S/S15/S15-2024.pdf"
+                - summary: "https://aclanthology.org/S15-2024/"
+                - pdf: "https://aclanthology.org/S15-2024.pdf"
             file: "pubs/2015/buscaldi15sopa"
             info:
                 ISBN: "978-1-941643-40-2"
