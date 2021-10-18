@@ -2023,7 +2023,7 @@ for Neural Text Summarization with Transformers"
                 - draft: "pubs/2003/pineda03gramatica.pdf"
 
     - divulgation:
-      -   bibtex_label: herrera21sastuit
+        -   bibtex_label: herrera21sastuit
             title: "SASTuit, software de análisis de sentimiento utilizando aprendizaje automático"
             book:
                 title: Komputer Sapiens
