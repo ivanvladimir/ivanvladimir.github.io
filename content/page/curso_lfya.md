@@ -98,8 +98,9 @@ Revisiones
 
 ## Revisión 2
 
-* [Batería de  preguntas]()
-* [Rúbrica]
+* [Batería de
+    preguntas](https://paper.dropbox.com/doc/Serie-2-LFYA-2020-IBateria-de-preguntas--BVHiR8ZEtVTCfolLGsXPcKGyAQ-TgAOPF3sQ1xWHP6QfMPkU)
+* [Rúbrica](https://paper.dropbox.com/doc/Revision-2-Rubrica--BVGbVQbRaQXdyGnYu3IAbE68AQ-frgLKTgkpZmcKleP1gnEJ)
 
 ## Revisión 3
 
