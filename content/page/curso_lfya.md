@@ -1,6 +1,6 @@
 ---
 title: "Lenguajes Formales y Autómatas"
-date: 2020-01-19
+date: 2022-01-26
 page: True
 type: info
 author: Ivan Vladimir Meza Ruiz
@@ -12,8 +12,10 @@ Esta es la página para el curso de Lenguajes Formales y Autómatas, por el mome
 # Información general
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
-* [El calendario de la clases](https://docs.google.com/document/d/1YJT7ennf8wPFTkYrDC079ZT41Z6swMGdz01AP7gaCX4/edit?usp=sharing)
-* [Presentación del curso](https://docs.google.com/presentation/d/1Au8WPg1FykkYub_dnHoNcUJn0y6r9K94NPYcdnPE6vY/edit?usp=sharing)
+* [El calendario de la
+    clases](https://docs.google.com/document/d/e/2PACX-1vTqEsjc7G8JZZeIaqcGNlDQr2sVQZhFPyWx0FmFpWxmz3sg5HsxICmVpQc3VNsbF-FmPQjFYdZ2hf4p/pub)
+* [Presentación del
+    curso](https://docs.google.com/presentation/d/e/2PACX-1vRMhZu1p-snYs0HeXkWQSHMbOfpxaLfATMffB8Q9jj6c_vQX3ukZpQtf33fwG8UsuX9elx5zM-07oUq/pub?start=true&loop=true&delayms=10000)
 * [Bibliografía](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
 
 Adicionalmente recomiendo la lectura de estos documentos:
@@ -27,9 +29,6 @@ Adicionalmente recomiendo la lectura de estos documentos:
 
 Solicitudes
 ===========
-
-<a class="button is-outlined"
-href="https://docs.google.com/document/d/1H8pIcydEu3kEDQabMbziLByBl6fHUuQ1G2fHGMaElLA/edit?usp=sharing">Asistencia</a>
 
 <a class="button is-primary is-outlined" href="https://forms.gle/4fxD7CzdkZBymd8q9">Reposición de inasistencia</a>
 
@@ -92,20 +91,18 @@ Revisiones
 
 ## Revisión 1
 
-* [Batería de
-    preguntas](https://paper.dropbox.com/doc/Revision-1-Bateria-de-ejercicios--BS4uD3NcCBu4455G9fBuJ20RAQ-t1FWZGbOVR3urS5rf5azM )
-* [Rúbrica](https://paper.dropbox.com/doc/Revision-1-Rubrica--BS7JDtg62YTvaUOaXv4s2BFqAQ-YX0d39z2DlSOquWCpwc9a)
+* [Batería de preguntas]()
+* [Rúbrica]()
 
 ## Revisión 2
 
-* [Batería de
-    preguntas](https://paper.dropbox.com/doc/Serie-2-LFYA-2020-IBateria-de-preguntas--BVHiR8ZEtVTCfolLGsXPcKGyAQ-TgAOPF3sQ1xWHP6QfMPkU)
-* [Rúbrica](https://paper.dropbox.com/doc/Revision-2-Rubrica--BVGbVQbRaQXdyGnYu3IAbE68AQ-frgLKTgkpZmcKleP1gnEJ)
+* [Batería de preguntas]()
+* [Rúbrica]()
 
 ## Revisión 3
 
 * [Batería de preguntas]()
-* [Rúbrica]
+* [Rúbrica]()
 
 <a id="biblio"></a>
 
@@ -186,6 +183,7 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 Cursos anteriores
 =================
 
+* <a href='{{< ref "page/curso_lfya_2022I" >}}'>2022-I</a>
 * <a href='{{< ref "page/curso_lfya_2021II" >}}'>2021-II</a>
 * <a href='{{< ref "page/curso_lfya_2021I" >}}'>2021-I</a>
 * <a href='{{< ref "page/curso_lfya_2020II" >}}'>2020-II</a>
