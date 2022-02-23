@@ -17,6 +17,9 @@ Esta es la página para el curso de Lenguajes Formales y Autómatas, por el mome
 * [Presentación del
     curso](https://docs.google.com/presentation/d/e/2PACX-1vRMhZu1p-snYs0HeXkWQSHMbOfpxaLfATMffB8Q9jj6c_vQX3ukZpQtf33fwG8UsuX9elx5zM-07oUq/pub?start=true&loop=true&delayms=10000)
 * [Bibliografía](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
+* [Notas/libro del curso](https://ivanvladimir.gitlab.io/lfya_book/)
+
+
 
 Adicionalmente recomiendo la lectura de estos documentos:
 
@@ -71,7 +74,7 @@ ER](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/04_2_nfae_examples.htm
 contexto](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/05_2_glc_examples.html)
 6. [Autómata de
 pila](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/06_2_ap_examples.html)
-7.  [Automatas de pila y sus
+7.  [Autómatas de pila y sus
 límites](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/07_2_ldc_examples.html)
 8. [Autómatas lineales con
 frontera](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/08_2_alf_examples.html)
@@ -91,8 +94,8 @@ Revisiones
 
 ## Revisión 1
 
-* [Batería de preguntas]()
-* [Rúbrica]()
+* [Batería de preguntas](https://paper.dropbox.com/doc/Revision-1-Bateria-de-ejercicios--BcdxlsgjpI_26BLt0Dt59IoAAQ-jJDbOPK3kvsiRDpzlXVUO)
+* [Rúbrica](https://paper.dropbox.com/doc/Revision-1-Rubrica--Bce5vq5l~5BXxVVxAnJHWoD_AQ-ZgUez2H2k07P8MtZPZh2X)
 
 ## Revisión 2
 
@@ -109,43 +112,19 @@ Revisiones
 Bibliografía
 =============
 
-* CASES MUÑOZ, Rafael y Márquez Villodre, Lluís [Lenguajes, gramáticas y
-autómatas](https://books.google.com.mx/books?id=tN79PIzTEHYC). México
-Alfaomega, 2002
-[DGB/UNAM](http://librunam.dgbiblio.unam.mx:8991/F/NGF9FA2C7I9SM4YH3YTABD27IER8G2V173NGXVQK6DEKASHX4J-20456?func=full-set-set&set_number=000509&set_entry=000010&format=999)
-* GARCÍA, Pedro, PÉREZ, Tomás y otros [Teoría de autómatas y lenguajes
-formales](https://books.google.com.mx/books?id=BeWjLqYRBLoC) México Alfaomega,
-2001
-[DGB/UNAM](http://librunam.dgbiblio.unam.mx:8991/F/NGF9FA2C7I9SM4YH3YTABD27IER8G2V173NGXVQK6DEKASHX4J-20895?func=full-set-set&set_number=000523&set_entry=000006&format=999)
-* HOPCROFT, J. E., MOTWANI, R., ULLMAN, J. D. [Introducción a la teoría de
-autómatas, lenguajes y computación 2a
-edición](https://books.google.com.mx/books?id=TWVzOwAACAAJ) Madrid Pearson
-Education, 2002
-[DGB/UNAM](http://librunam.dgbiblio.unam.mx:8991/F/NGF9FA2C7I9SM4YH3YTABD27IER8G2V173NGXVQK6DEKASHX4J-19643?func=full-set-set&set_number=000476&set_entry=000004&format=999)
-[Texto completo
-UNAM](https://servicioar.pbidi.unam.mx/cgi-bin/ezpmysqlssl.cgi?url=http://unam.libri.mx/libro.php?libroId=59)
-* KELLEY, Dean [Teoría de autómatas y lenguajes
-formales](https://books.google.com.mx/books?id=fJb4OQAACAAJ) Madrid
-Prentice-Hall, 1995
-[DGB/UNAM](http://librunam.dgbiblio.unam.mx:8991/F/NGF9FA2C7I9SM4YH3YTABD27IER8G2V173NGXVQK6DEKASHX4J-20901?func=full-set-set&set_number=000523&set_entry=000009&format=999)
-* MARTÍN, John [Lenguajes formales y teoría de la computación 3a.
-edición](https://books.google.com.mx/books?id=mV_UOgAACAAJ) México McGraw-Hill,
-2004
-[DGB/UNAM](http://librunam.dgbiblio.unam.mx:8991/F/NGF9FA2C7I9SM4YH3YTABD27IER8G2V173NGXVQK6DEKASHX4J-21277?func=full-set-set&set_number=000533&set_entry=000002&format=999)
-* SUDKAMP, T. A. [Languages and Machines: An Introduction to the Theory of
-Computer Science 2a
-edición](https://books.google.com.mx/books?id=qxbsgtXV0dUC) Massachusetts
-Addison-Wesley, 1998
-[DGB/UNAM](http://librunam.dgbiblio.unam.mx:8991/F/NGF9FA2C7I9SM4YH3YTABD27IER8G2V173NGXVQK6DEKASHX4J-21499?func=full-set-set&set_number=000544&set_entry=000002&format=999)
-
-Más extensa:
-
-* [Bibliografía](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
+* [Bibliografía extensa](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
 
 
 * * *
 
 <a id="revision"></a>
+
+Hilos de twitter
+================
+
+1. [Motivación](https://twitter.com/ivanvladimir/status/1488036310514237443?s=20&t=6nK1kR8QVqZt-hVx8LUdfQ)
+2. [Qué hacen las máquinas computacionales](https://twitter.com/ivanvladimir/status/1493528264345804802?s=20&t=kzItbE5Dl7H_74YwVB62gA)
+
 
 Recursos externos
 =================
