@@ -374,6 +374,205 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Ernesto Gutierrez
+      school:
+        name: FC-UNAM
+        link: "www.fciencias.unam.mx"
+      topic:
+        en: "Social Service: Speech recognition"
+        es: "Servicio Social: Reconocimiento de voz"
+      year: 2021
+
+    - name: Sandra Rico
+      school:
+        name: FFyL
+        link: "http://www.filos.unam.mx/"
+      topic:
+        en: "Social Service: Speech recognition"
+        es: "Servicio Social: Reconocimiento de voz"
+      year: 2021
+
+    - name: Eduardo Álvarez
+      school:
+        name: FES-Aragón
+        link: "https://www.aragon.unam.mx/"
+      topic:
+        en: "Social Service: Learning to surf SE resutls"
+        es: "Servicio Social: Aprendiendo a navegar resultados de buscadores"
+      year: 2021
+
+    - name: Jonathan Olivo
+      school:
+        name: FC-UNAM
+        link: "www.fciencias.unam.mx"
+      topic:
+        en: "Social Service: Speech recognition"
+        es: "Servicio Social: Reconocimiento de voz"
+      year: 2021
+
+    - name: Axel Arellano
+      school:
+        name: FC-UNAM
+        link: "www.fciencias.unam.mx"
+      topic:
+        en: "Social Service: Conversational Agentes"
+        es: "Servicio Social: Agentes conversacionales"
+      year: 2021
+
+    - name: Erick Bárcenas
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Conversational Agentes"
+        es: "Servicio Social: Agentes conversacionales"
+      year: 2021
+
+    - name: Axel Castillo
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Mining galaxies"
+        es: "Servicio Social: Minado de galaxias"
+      year: 2021
+
+    - name: Abraham Lazro
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+          en: "Social Service: MT for Indigenous Languages"
+          es: "Servicio Social: Traducción Autómatica Lenguas originarias"
+      year: 2021
+
+    - name: Alfredo Sánchez
+      school:
+        name: FES Acatlan
+        link: "https://www.acatlan.unam.mx/"
+      topic:
+          en: "Social Service: MT for Indigenous Languages"
+          es: "Servicio Social: Traducción Autómatica Lenguas originarias"
+      year: 2021
+
+    - name: Luis Gutierrez
+      school:
+        name: FES Acatlan
+        link: "https://www.acatlan.unam.mx/"
+      year: 2021
+      topic:
+        en: "Social Service: Conversational Agentes"
+        es: "Servicio Social: Agentes conversacionales"
+
+    - name: David Jaramillo
+      school:
+        name: FES Acatlan
+        link: "https://www.acatlan.unam.mx/"
+      year: 2021
+      topic:
+        en: "Social Service: Conversational Agentes"
+        es: "Servicio Social: Agentes conversacionales"
+
+    - name: Kevin Rivera
+      school:
+        name: FES Acatlan
+        link: "https://www.acatlan.unam.mx/"
+      year: 2021
+      topic:
+        en: "Social Service: Conversational Agentes"
+        es: "Servicio Social: Agentes conversacionales"
+
+    - name: Denisse Estrada
+      school:
+        name: FES Acatlan
+        link: "https://www.acatlan.unam.mx/"
+      year: 2021
+      topic:
+        en: "Social service: Corpus of Mexico from youtube"
+        es: "Servicio social: Corpus de youtube México"
+
+    - name: Ana Cruces
+      school:
+        name: FCA-UNAM
+        link: "https://fca.unam.mx/"
+      topic:
+        topic:
+        en: "Social Service: Mining galaxies"
+        es: "Servicio Social: Minado de galaxias"
+      year: 2021
+
+    - name: Victor Hernández
+      school:
+        name: FCA-UNAM
+        link: "https://fca.unam.mx/"
+      topic:
+        en: "Social Service: Mining galaxies"
+        es: "Servicio Social: Minado de galaxias"
+      year: 2021
+
+    - name: Carlos Pak
+      school:
+        name: FC-UNAM
+        link: "www.fciencias.unam.mx"
+      topic:
+        en: "Social Service: Conversational Agentes"
+        es: "Servicio Social: Agentes conversacionales"
+      year: 2021
+
+    - name: Diego Sánchez
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      topic:
+        en: "Social Service: Learning to surf SE resutls"
+        es: "Servicio Social: Aprendiendo a navegar resultados de buscadores"
+      year: 2021
+
+    - name: Lesly Sandoval
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Conversational Agents"
+        es: "Servicio Social: Agentes conversacionales"
+      year: 2021
+
+    - name: Ximena Contreras
+      school:
+        name: FC-UNAM
+        link: "www.fciencias.unam.mx"
+      topic:
+          en: "Social Service: Conversational Agents; Intership: Indigenous Languages"
+          es: "Servicio Social: Agentes conversacionales; Estancia: Lenguas originarias"
+      year: 2021
+
+    - name: Julieta Chávez
+      school:
+        name: FC-UNAM
+        link: "www.fciencias.unam.mx"
+      topic:
+        en: "Social Service: Bird singing identification"
+        es: "Servicio Social: Identificación de cantos de aves"
+      year: 2021
+
+    - name: Juan Rufino
+      school:
+        name: FC-UNAM
+        link: "www.fciencias.unam.mx"
+      topic:
+        en: "Social Service: Mining galaxies"
+        es: "Servicio Social: Minado de galaxias"
+      year: 2021
+
+    - name: Milton Jair
+      school:
+        name: FC-UNAM
+        link: "www.fciencias.unam.mx"
+      topic:
+        en: "Social Service: Conversational Agentes"
+        es: "Servicio Social: Agentes conversacionales"
+      year: 2021
+
     - name: Emiliano Galeama
       school:
         name: FC-UNAM
@@ -478,8 +677,8 @@ formal:
         name: FC-UNAM
         link: "http://www.fciencias.unam.mx/"
       topic:
-        en: "Social Service: Learning to surf"
-        es: "Servicio Social: Aprendiendo a navegar"
+        en: "Social Service: Learning to surf SE resutls"
+        es: "Servicio Social: Aprendiendo a navegar resultados de buscadores"
       year: 2021
 
     - name: Juan Carlos Aviles
