@@ -1,28 +1,28 @@
 ---
 !!omap
     - journal_jcr:
-        -   bibtex_label: fuentes21neurodegenerative
-            title: Neurodegenerative diseases categorization by applying the automatic model selection and hyperparameter optimization method 
-            book:
-                title: Journal of Intelligent & Fuzzy Systems
-                link: "https://content.iospress.com/journals/journal-of-intelligent-and-fuzzy-systems/Pre-press/Pre-press"
-            authors:
-                - Mirta Fuentes-Ramos
-                - Eddy Sánchez-DelaCruz
-                - Ivan Meza
-                - Cecilia-Irene Loeza-Mejía
-            pages: "1-9"
-            links: !!omap
-              - link: "https://content.iospress.com/articles/journal-of-intelligent-and-fuzzy-systems/ifs219263"
-              - doi: "https://doi.org/10.3233/JIFS-219263"
-            file: ""
-            year: 2021
-            Published: 23 December 2021
-            info:
-                ISSN: 
-                    printed: 1064-1246
-                    e-printed: 1875-8967
-                DOI: "https://doi.org/10.3233/JIFS-219263"
+        # -   bibtex_label: fuentes21neurodegenerative
+            # title: Neurodegenerative diseases categorization by applying the automatic model selection and hyperparameter optimization method 
+            # book:
+            #     title: Journal of Intelligent & Fuzzy Systems
+            #     link: "https://content.iospress.com/journals/journal-of-intelligent-and-fuzzy-systems/Pre-press/Pre-press"
+            # authors:
+            #     - Mirta Fuentes-Ramos
+            #     - Eddy Sánchez-DelaCruz
+            #     - Ivan Meza
+            #     - Cecilia-Irene Loeza-Mejía
+            # pages: "1-9"
+            # links: !!omap
+            #   - link: "https://content.iospress.com/articles/journal-of-intelligent-and-fuzzy-systems/ifs219263"
+            #   - doi: "https://doi.org/10.3233/JIFS-219263"
+            # file: ""
+            # year: 2021
+            # Published: 23 December 2021
+            # info:
+            #     ISSN: 
+            #         printed: 1064-1246
+            #         e-printed: 1875-8967
+            #     DOI: "https://doi.org/10.3233/JIFS-219263"
 
         -   bibtex_label: maqueda21tripletloss
             title: Triplet loss-based embeddings for forensic speaker identification in Spanish
