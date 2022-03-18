@@ -44,23 +44,28 @@ unsafe= true
   [[languages.en.menu.main]]
     url = "/en/teaching/"
     name = "Teaching"
+    weight = 4
+
+  [[languages.en.menu.main]]
+    url = "/en/students/"
+    name = "Students"
     weight = 3
 
   [[languages.en.menu.main]]
     url = "/en/projects/"
     name = "Projects"
-    weight = 4
+    weight = 5
 
   [[languages.en.menu.main]]
     url = "/en/software/"
     name = "Resources"
-    weight = 5
+    weight = 6
 
 
   [[languages.en.menu.main]]
     url = "/en/contact/"
     name = "Contact"
-    weight = 6
+    weight = 7
 
 [languages.es]
   languageName = "Español"
@@ -76,9 +81,14 @@ unsafe= true
     weight = 2
 
   [[languages.es.menu.main]]
+    url = "/students/"
+    name = "Estudiantes"
+    weight = 3
+
+  [[languages.es.menu.main]]
     url = "/teaching/"
     name = "Cursos"
-    weight = 3
+    weight = 4
 
   [[languages.es.menu.main]]
     url = "/projects/"
