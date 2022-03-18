@@ -1,4 +1,20 @@
 theses:
+    - name: Luis Vicente Ruiz Hernández
+      school:
+        name: Facultad de Ciencias -- UNAM
+        link: "https://www.fciencias.unam.mx/"
+      degree:
+        en: BsC Actuary
+        es: Actuary
+      topic:
+        es: "Predicción de precios de acciones e índices usando redes neuronales LSTM"
+        en: "Stock and index prices prediction using LSTM Neuronal Networks "
+      year: 2022
+      date: "17 de marzo de 2022"
+      file: pubs/students/hernandez21prebird.pdf
+      link: "http://132.248.9.195/ptd2021/diciembre/0820791/Index.html"
+
+
     - name: Liber Adrian Hernández Abad
       school:
         name: Facultad de Ingeniería -- UNAM
