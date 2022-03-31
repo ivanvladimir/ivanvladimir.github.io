@@ -1,11 +1,26 @@
 theses:
+    - name: Diego Alberto Salinas Navarro
+      school:
+        name: Facultad de Ingeniería -- UNAM
+        link: "https://www.ingenieria.unam.mx/"
+      degree:
+        en: BsC Computer Engineer
+        es: Ingiero en Computación
+      topic:
+        es: 'Predicción de "Likes" en Twitter para memes aleatorios'
+        en: '"Likes" prediction for random memes in Twitter'
+      year: 2022
+      date: "30 de marzo de 2022"
+      file: pubs/students.pdf
+      link: "http://132.248.9.195/ptd2022/febrero/0822846/Index.html"
+
     - name: Luis Vicente Ruiz Hernández
       school:
         name: Facultad de Ciencias -- UNAM
         link: "https://www.fciencias.unam.mx/"
       degree:
         en: BsC Actuary
-        es: Actuary
+        es: Licenciado en Actuaría
       topic:
         es: "Predicción de precios de acciones e índices usando redes neuronales LSTM"
         en: "Stock and index prices prediction using LSTM Neuronal Networks "
