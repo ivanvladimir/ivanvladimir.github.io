@@ -99,8 +99,8 @@ Revisiones
 
 ## Revisión 2
 
-* [Batería de preguntas]()
-* [Rúbrica]()
+* [Batería de preguntas](https://paper.dropbox.com/doc/Serie-2-LFYA-2022-IIBateria-de-preguntas--BfFlWNmNgtdg3JCDNtviGpVIAQ-ScYJUIgE6nnqYHRH0BW20)
+* [Rúbrica](https://paper.dropbox.com/doc/Revision-2-Rubrica--BfEvoalsb8t~l4jfyxseGn7_AQ-8pv4IyLQ7YWczO3K1vAIM)
 
 ## Revisión 3
 
