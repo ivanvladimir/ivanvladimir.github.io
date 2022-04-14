@@ -405,6 +405,150 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Jesús Flores
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Learning to surf SE resutls"
+        es: "Servicio Social: Aprendiendo a navegar resultados de buscadores"
+      year: 2022
+
+    - name: Yocelyne Manzo
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Learning to surf SE resutls"
+        es: "Servicio Social: Aprendiendo a navegar resultados de buscadores"
+      year: 2022
+
+    - name: Mónica Ruiz
+      school:
+        name: FFyL
+        link: "http://www.filos.unam.mx/"
+      topic:
+        en: "Social Service: Speech recognition"
+        es: "Servicio Social: Reconocimiento de voz"
+      year: 2022
+
+    - name: Jessica Villalva
+      school:
+        name: FFyL
+        link: "http://www.filos.unam.mx/"
+      topic:
+        en: "Social Service: Conversational agentes"
+        es: "Servicio Social: Agentes conversacionales"
+      year: 2022
+
+    - name: Patricio Barrera
+      school:
+        name: CD-IIMAS-UNAM
+        link: "https://cienciadatos.iimas.unam.mx/"
+      topic:
+        en: "Social Service: Speech recognition"
+        es: "Servicio Social: Reconocimiento de voz"
+      year: 2022
+
+    - name: Pamela Ruiz
+      school:
+        name: CD-IIMAS-UNAM
+        link: "https://cienciadatos.iimas.unam.mx/"
+      topic:
+        en: "Social Service: Speech recognition"
+        es: "Servicio Social: Reconocimiento de voz"
+      year: 2022
+
+    - name: Helena Gonzalez
+      school:
+        name: FES Acatlán
+        link: "https://www.acatlan.unam.mx/"
+      topic:
+          en: "Social Service: MT for Indigenous Languages"
+          es: "Servicio Social: Traducción Autómatica Lenguas originarias"
+      year: 2022
+
+    - name: Alexander Ordoñez
+      school:
+        name: FES Acatlán
+        link: "https://www.acatlan.unam.mx/"
+      topic:
+          en: "Social Service: MT for Indigenous Languages"
+          es: "Servicio Social: Traducción Autómatica Lenguas originarias"
+      year: 2022
+
+    - name: Rodrigo Rodriguez
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Learning to surf SE resutls"
+        es: "Servicio Social: Aprendiendo a navegar resultados de buscadores"
+      year: 2022
+
+    - name: Héctor Becerril
+      school:
+        name: FES-Zaragoza
+        link: "https://www.zaragoza.unam.mx/"
+      topic:
+        en: "Social Service: Conversational agentes"
+        es: "Servicio Social: Agentes conversacionales"
+      year: 2022
+
+    - name: Luis Aguilar
+      school:
+        name: FES Acatlán
+        link: "https://www.acatlan.unam.mx/"
+      topic:
+        en: "Social Service: Violence detection"
+        es: "Servicio Social: Detección de violencia"
+      year: 2022
+
+    - name: Ángelica Garcia
+      school:
+        name: FES Acatlán
+        link: "https://www.acatlan.unam.mx/"
+      topic:
+        en: "Social Service: Learning to surf SE resutls"
+        es: "Servicio Social: Aprendiendo a navegar resultados de buscadores"
+      year: 2022
+
+    - name: Natalia Godinez
+      school:
+        name: FC-UNAM
+        link: "www.fciencias.unam.mx"
+      topic:
+        en: "Social Service: Ethics for AI projects"
+        es: "Servicio Social: Ética para proyectos de IA"
+      year: 2022
+
+    - name: Cecilia Ortega
+      school:
+        name: FC-UNAM
+        link: "www.fciencias.unam.mx"
+      topic:
+        en: "Social Service: Bird singing identification"
+        es: "Servicio Social: Identificación de cantos de aves"
+      year: 2021
+
+    - name: Rodrigo López
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Learning to surf SE resutls"
+        es: "Servicio Social: Aprendiendo a navegar resultados de buscadores"
+      year: 2021
+
+    - name: Carlos Martínez
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Mining galaxies"
+        es: "Servicio Social: Minado de galaxias"
+      year: 2021
+
     - name: Ernesto Gutierrez
       school:
         name: FC-UNAM
@@ -412,6 +556,15 @@ formal:
       topic:
         en: "Social Service: Speech recognition"
         es: "Servicio Social: Reconocimiento de voz"
+      year: 2021
+
+    - name: Tania Soto
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      topic:
+        en: "Social Service: DNA Analysis"
+        es: "Servicio Social: Analisis DNA"
       year: 2021
 
     - name: Sandra Rico
@@ -479,7 +632,7 @@ formal:
 
     - name: Alfredo Sánchez
       school:
-        name: FES Acatlan
+        name: FES Acatlán
         link: "https://www.acatlan.unam.mx/"
       topic:
           en: "Social Service: MT for Indigenous Languages"
@@ -488,7 +641,7 @@ formal:
 
     - name: Luis Gutierrez
       school:
-        name: FES Acatlan
+        name: FES Acatlán
         link: "https://www.acatlan.unam.mx/"
       year: 2021
       topic:
@@ -497,7 +650,7 @@ formal:
 
     - name: David Jaramillo
       school:
-        name: FES Acatlan
+        name: FES Acatlán
         link: "https://www.acatlan.unam.mx/"
       year: 2021
       topic:
@@ -506,7 +659,7 @@ formal:
 
     - name: Kevin Rivera
       school:
-        name: FES Acatlan
+        name: FES Acatlán
         link: "https://www.acatlan.unam.mx/"
       year: 2021
       topic:
@@ -515,7 +668,7 @@ formal:
 
     - name: Denisse Estrada
       school:
-        name: FES Acatlan
+        name: FES Acatlán
         link: "https://www.acatlan.unam.mx/"
       year: 2021
       topic:
@@ -984,7 +1137,7 @@ formal:
 
     - name: Janine González
       school:
-        name: FES Acatlan
+        name: FES Acatlán
         link: "https://www.acatlan.unam.mx/"
       year: 2019
       topic:
@@ -993,7 +1146,7 @@ formal:
 
     - name: Carmen Olivares
       school:
-        name: FES Acatlan
+        name: FES Acatlán
         link: "https://www.acatlan.unam.mx/"
       year: 2019
       topic:
