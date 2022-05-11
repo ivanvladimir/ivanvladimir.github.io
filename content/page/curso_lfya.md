@@ -104,15 +104,10 @@ Revisiones
 
 ## Revisión 3
 
-* [Batería de preguntas]()
-* [Rúbrica]()
-
-<a id="biblio"></a>
-
-Bibliografía
-=============
-
-* [Bibliografía extensa](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
+* [Batería de
+    preguntas](https://paper.dropbox.com/doc/Serie-3-LFYA-2022-IBateria-de-preguntas--BhXB6tgHAjVLk~pEMgv9DiWmAQ-eZ6Ut1NNI9DsSKl9XXXDW)
+* [Bibliografía
+    extensa](https://paper.dropbox.com/doc/Revision-3-Rubrica--BhQOm~DCCEnrhtHiAItVwR6sAQ-Rr1oLSvGIX8SKJD6q3My4)
 
 
 * * *
