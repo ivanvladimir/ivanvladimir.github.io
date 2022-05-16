@@ -623,7 +623,39 @@
             info:
                 ISSN:
                     printed: "0185-2647"
+
     - congress:
+        -   bibtex_label: ebrahimi22americasnli
+            title: "AmericasNLI: Evaluating Zero-shot Natural Language Understanding of Pretrained Multilingual Models in Truly Low-resource Languages"
+            book:
+                title: "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+                link: "https://aclanthology.org/volumes/2022.acl-long/"
+            authors:
+                - Abteen Ebrahimi
+                - Manuel Mager
+                - Arturo Oncevay
+                - Vishrav Chaudhary
+                - Luis Chiruzzo
+                - Angela Fan
+                - John Ortega
+                - Ricardo Ramos
+                - Annette Rios
+                - Ivan Meza
+                - Gustavo Giménez-Lugo
+                - Elisabeth Mager
+                - Graham Neubig
+                - Alexis Palmer
+                - Rolando Coto-Solano
+                - Thang Vu
+                - Katharina Kann
+            year: 2022
+            links: !!omap
+                - pdf: "https://aclanthology.org/2022.acl-long.435.pdf"
+                - abstract: "https://aclanthology.org/2022.acl-long.435/"
+            pages: "6279–6299"
+            info:
+                ISBN: 978-1-955917-21-6
+
         -   bibtex_label: alizadeh20apprentissage
             title: "GeSERA: General-domain Summary Evaluation by Relevance Analysis"
             book:
