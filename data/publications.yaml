@@ -1,5 +1,312 @@
 ---
 !!omap
+    - congress:
+        -   bibtex_label: ebrahimi22americasnli
+            title: "AmericasNLI: Evaluating Zero-shot Natural Language Understanding of Pretrained Multilingual Models in Truly Low-resource Languages"
+            book:
+                title: "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+                link: "https://aclanthology.org/volumes/2022.acl-long/"
+            authors:
+                - Abteen Ebrahimi
+                - Manuel Mager
+                - Arturo Oncevay
+                - Vishrav Chaudhary
+                - Luis Chiruzzo
+                - Angela Fan
+                - John Ortega
+                - Ricardo Ramos
+                - Annette Rios
+                - Ivan Meza
+                - Gustavo Giménez-Lugo
+                - Elisabeth Mager
+                - Graham Neubig
+                - Alexis Palmer
+                - Rolando Coto-Solano
+                - Thang Vu
+                - Katharina Kann
+            year: 2022
+            links: !!omap
+                - pdf: "https://aclanthology.org/2022.acl-long.435.pdf"
+                - abstract: "https://aclanthology.org/2022.acl-long.435/"
+            pages: "6279–6299"
+            info:
+                ISBN: 978-1-955917-21-6
+
+        -   bibtex_label: alizadeh20apprentissage
+            title: "GeSERA: General-domain Summary Evaluation by Relevance Analysis"
+            book:
+                title: "Recent Advances in Natural Language Processing"
+                link: "http://ranlp.org/ranlp2021/"
+            authors:
+                - Jessica López
+                - Gaël de Chalendar
+                - Jorge Garcia
+                - Thierry Charnois
+                - Ivan Meza
+            year: 2021
+            links: !!omap
+                - proceedings: "http://ranlp.org/ranlp2021/proceedings.php"
+            pages: "261-268"
+            info:
+                ISBN:
+                    online: "978-954-452-072-4"
+                    ISSN: "1313-8502"
+                    ISSN-onile: "2603-2813"
+
+
+        -   bibtex_label: alizadeh20apprentissage
+            title: "Apprentissage par renforcement pour la recherche dexperts sur le web"
+            book: 
+                title: "Extraction et Gestion des Connaissances 2020"
+                link: "https://editions-rnti.fr/?procid=100179"
+            authors:
+                - Pegah Alizadeh
+                - Jorge Garcia
+                - Ivan Meza
+            year: 2020
+            links: !!omap
+                - summary: "https://editions-rnti.fr/?inprocid=1002580"
+            vol: "RNTI-E-36"
+            pages: "261-268"
+            info:
+                ISBN:
+                    printed: "979-10-96289-12-7"
+
+
+        -   bibtex_label: kann18fortification
+            title: "Challenges of language technologies for the indigenous languages of the Americas"
+            book: 
+                title: "Proceedings of the 27th International Conference on Computational Linguistics"
+                link: "https://aclanthology.org/volumes/C18-1/"
+            authors:
+                - Jesus Mager
+                - Ximena Gutierrez
+                - Gerardo Sierra
+                - Ivan Meza
+            year: 2018
+            links: !!omap
+                - summary: "https://aclanthology.org/C18-1006/"
+                - pdf: "https://aclanthology.org/C18-1006.pdf"
+            vol: 1
+            pages: "55-69"
+            info:
+                ISBN:
+                    printed: "978-1-948087-27-8"
+
+        -   bibtex_label: kann18fortification
+            title: "Fortification of Neural Morphological Segmentation Models for Polysynthetic Minimal-Resource Languages"
+            book: 
+                title: "Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long Papers)"
+                link: "https://aclanthology.org/volumes/N18-1/"
+            authors:
+                - Katharina Kann
+                - Jesus Mager
+                - Ivan Meza
+                - Hinrich Schütze
+            year: 2018
+            links: !!omap
+              - summary: "https://aclanthology.org/N18-1005/" 
+              - pdf: "https://aclanthology.org/N18-1005.pdf"
+            vol: 1
+            pages: "47-57"
+            info:
+                ISBN:
+                    printed: "978-1-948087-27-8"
+
+        -   bibtex_label: mager16wixarika
+            title: Wixarika to Spanish Statistical Translation Based on Morphology using Scarce Resources
+            book: 
+                title: Proceedings of COMTEL 2016
+                link: "http://www.comtel.pe/"
+            authors:
+                - Jesus Mager
+                - Carlos Barrón
+                - Ivan Meza
+            year: 2016
+            links: !!omap
+                - site: "http://www.comtel.pe/memoria_comtel.html"
+                - pdf: "http://www.comtel.pe/memoriacomtel/COMTEL2016.pdf"
+            vol: 2276
+            pages: "63-68"
+            info:
+                ISSN: "2519-0679"
+                ISBN: "978-612-4340-07-9"
+
+        -   bibtex_label: robocup13golem
+            title: The Golem Team, RoboCup@Home 2013
+            book: 
+                title: Proceedings of RoboCup 2013
+            authors:
+                - Luis Pineda
+                - Grupo Golem
+            year: 2013
+            links: !!omap
+                - site: "http://robocup.rwth-aachen.de/athomewiki/index.php/Teams#G-L"
+            draft: "pubs/2013/golem-TDP13.pdf"
+            file: "pubs/2013/golem-TDP13.pdf"
+
+        -   bibtex_label: robocup12golem
+            title: The Golem Team, RoboCup@Home 2012
+            book: 
+                title: Proceedings of RoboCup 2012
+            authors:
+                - Luis Pineda
+                - Grupo Golem
+            year: 2012
+            links: !!omap
+                - site: "http://robocup.rwth-aachen.de/athomewiki/index.php/Teams#G-L"
+            draft: "pubs/2012/golem-TDP12.pdf"
+            file: "pubs/2012/golem-TDP12.pdf"
+
+        -   bibtex_label: moya11speech
+            title: Speech Recognition with Limited Resources for Children and Adult Speakers
+            book:
+                title: "Tenth Mexican International Conference on Artificial Intelligence - Special Session - Revised Papers"
+                link: "http://www.computer.org/csdl/proceedings/micai/2011/4605/00/index.html"
+            authors:
+                - Edith Moya
+                - Manuel Hernández
+                - Luis Pineda
+                - Ivan Meza
+            links: !!omap
+                - site: "http://doi.ieeecomputersociety.org/10.1109/MICAI.2011.30"
+            draft: "pubs/2011/moya_hernandez_pineda_meza-micai-2011.pdf"
+            file: "pubs/2011/moya_hernadez_pineda_meza-micai11.pdf"
+            year: 2011
+            vol: 2276
+            pages: "57-65"
+            info:
+                ISBN: "978-0-7695-4605-6/11"
+                DOI: "10.1109/MICAI.2011.30"
+
+        -   bibtex_label: robocup11golem
+            title: The Golem Team, RoboCup@Home 2011
+            book: 
+                title: Proceedings of Robocup 2001
+            authors:
+                - Luis Pineda
+                - Grupo Golem
+            year: 2011
+            links: !!omap
+                - site: "http://robocup.rwth-aachen.de/athomewiki/index.php/Teams#G-L"
+            draft: "pubs/2011/golem-TDP11.pdf"
+            file: "pubs/2011/golem-TDP11.pdf"
+
+        -   bibtex_label: aviles10integrating
+            title: Integrating pointing gestures into a spanish–spoken dialog system for conversational service robots
+            book: 
+                title: Proceedings of ICAART-2010
+                link: "http://www.icaart.org/Abstracts/2010/ICAART_2010_Abstracts.htm"
+            authors:
+                - Héctor Avilés
+                - Ivan Meza
+                - Wendy Aguilar
+                - Luis Pineda
+            vol: 2276
+            pages: "585-589"
+            year: 2010
+            draft: pubs/2010/iccart2010.pdf
+            file: pubs/2010/iccart2010.pdf
+
+        -   bibtex_label: riedel09multilingual
+            title: Multilingual Semantic Role Labelling with Markov Logic
+            book: 
+                title: "Proceedings of the Thirteenth Conference on Computational Natural Language Learning (CoNLL 2009): Shared Task"
+                link: "https://aclanthology.org/volumes/W09-12/"
+            authors:
+                - Ivan Meza
+                - Sebastian Riedel
+            pages: "85-90"
+            year: 2009
+            links: !!omap
+                - summary: "https://aclanthology.org/W09-1213/" 
+                - pdf: "https://aclanthology.org/W09-1213.pdf"
+            file: "pubs/2009/W09-1213-conll09.pdf"
+            info:
+                ISBN:"978-1-932432-29-9"
+
+        -   bibtex_label: meza09jointly
+            title: Jointly identifying predicates, arguments and senses using Markov Logic
+            book: 
+                title: "Proceedings of Human Language Technologies: The 2009 Annual Conference of the North American Chapter of the Association for Computational Linguistics"
+                link: "https://aclanthology.org/volumes/N09-1/"
+            authors:
+                - Ivan Meza
+                - Sebastian Riedel
+            links: !!omap
+                - summary: "https://aclanthology.org/N09-1018/"
+                - pdf: "https://aclanthology.org/N09-1018.pdf"
+            pages: "155-163"
+            year: 2009
+            file: "pubs/2009/N09-1018-naacl_hlt09.pdf"
+            info:
+                ISBN:"978-1-932432-41-1"
+
+        -   bibtex_label: riedel08collective
+            title: Collective Semantic Role Labelling with Markov Logic
+            book: 
+                title: "CoNLL 2008: Proceedings of the Twelfth Conference on Computational Natural Language Learning"
+                link: "https://aclanthology.org/volumes/W08-21/"
+            authors:
+                - Sebastian Riedel
+                - Ivan Meza
+            links: !!omap
+                - summary: "https://aclanthology.org/W08-2125/"
+                - pdf: "https://aclanthology.org/W08-2125.pdf"
+            pages: "193-197"
+            year: 2008
+            file: "pubs/2008/9379-conll08.pdf"
+            info:
+                ISBN:"978-1-905593-48-4"
+
+        -   bibtex_label: meza08accurate
+            title: Accurate Statistical Spoken Language Understanding from Limited Development Resources
+            book: 
+                title: Proceedings of ICASSP-08
+                link: "http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=4505270"
+            authors:
+                - Ivan Meza
+                - Sebastian Riedel
+                - Oliver Lemon
+            links: !!omap
+                - pdf: "http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4518786"
+            pages: "5021-5024"
+            year: 2008
+            file: "pubs/2008/0005021-ICASSP.pdf"
+            info:
+                ISBN:"978-1-4244-1483-3"
+                ISSN:"1520-6149"
+                DOI:"10.1109/ICASSP.2008.4518786"
+
+        -   bibtex_label: riedel06multi
+            title: Multilingual Dependency Parsing with Incremental Integer Linear Programming
+            book: 
+                title: Proceedings of the Tenth Conference on Computational Natural Language Learning (CoNLL-X)
+                link: "https://aclanthology.org/volumes/W06-29/"
+            authors:
+                - Sebastian Riedel
+                - Ruken Caciki
+                - Ivan Meza
+            links: !!omap
+              - summary: "https://aclanthology.org/W06-2934/"
+              - pdf: "https://aclanthology.org/W06-2934.pdf"
+            pages: "226-230"
+            year: 2006
+            file: "pubs/2006/CoNLL-2006-Riedel.pdf"
+            info:
+                ISBN:"978-1-905593-48-4"
+
+        -   bibtex_label: pineda05computational
+            title: A Computational Model of the Spanish Clitic System
+            book: 
+                title: Actas del IX Simposio Internacional de Comunicación Social
+            authors:
+                - Luis Pineda
+                - Ivan Meza
+            pages: "605-608"
+            year: 2005
+
+
     - journal_jcr:
         # -   bibtex_label: fuentes21neurodegenerative
             # title: Neurodegenerative diseases categorization by applying the automatic model selection and hyperparameter optimization method 
@@ -623,312 +930,6 @@
             info:
                 ISSN:
                     printed: "0185-2647"
-
-    - congress:
-        -   bibtex_label: ebrahimi22americasnli
-            title: "AmericasNLI: Evaluating Zero-shot Natural Language Understanding of Pretrained Multilingual Models in Truly Low-resource Languages"
-            book:
-                title: "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
-                link: "https://aclanthology.org/volumes/2022.acl-long/"
-            authors:
-                - Abteen Ebrahimi
-                - Manuel Mager
-                - Arturo Oncevay
-                - Vishrav Chaudhary
-                - Luis Chiruzzo
-                - Angela Fan
-                - John Ortega
-                - Ricardo Ramos
-                - Annette Rios
-                - Ivan Meza
-                - Gustavo Giménez-Lugo
-                - Elisabeth Mager
-                - Graham Neubig
-                - Alexis Palmer
-                - Rolando Coto-Solano
-                - Thang Vu
-                - Katharina Kann
-            year: 2022
-            links: !!omap
-                - pdf: "https://aclanthology.org/2022.acl-long.435.pdf"
-                - abstract: "https://aclanthology.org/2022.acl-long.435/"
-            pages: "6279–6299"
-            info:
-                ISBN: 978-1-955917-21-6
-
-        -   bibtex_label: alizadeh20apprentissage
-            title: "GeSERA: General-domain Summary Evaluation by Relevance Analysis"
-            book:
-                title: "Recent Advances in Natural Language Processing"
-                link: "http://ranlp.org/ranlp2021/"
-            authors:
-                - Jessica López
-                - Gaël de Chalendar
-                - Jorge Garcia
-                - Thierry Charnois
-                - Ivan Meza
-            year: 2021
-            links: !!omap
-                - proceedings: "http://ranlp.org/ranlp2021/proceedings.php"
-            pages: "261-268"
-            info:
-                ISBN:
-                    online: "978-954-452-072-4"
-                    ISSN: "1313-8502"
-                    ISSN-onile: "2603-2813"
-
-
-        -   bibtex_label: alizadeh20apprentissage
-            title: "Apprentissage par renforcement pour la recherche dexperts sur le web"
-            book: 
-                title: "Extraction et Gestion des Connaissances 2020"
-                link: "https://editions-rnti.fr/?procid=100179"
-            authors:
-                - Pegah Alizadeh
-                - Jorge Garcia
-                - Ivan Meza
-            year: 2020
-            links: !!omap
-                - summary: "https://editions-rnti.fr/?inprocid=1002580"
-            vol: "RNTI-E-36"
-            pages: "261-268"
-            info:
-                ISBN:
-                    printed: "979-10-96289-12-7"
-
-
-        -   bibtex_label: kann18fortification
-            title: "Challenges of language technologies for the indigenous languages of the Americas"
-            book: 
-                title: "Proceedings of the 27th International Conference on Computational Linguistics"
-                link: "https://aclanthology.org/volumes/C18-1/"
-            authors:
-                - Jesus Mager
-                - Ximena Gutierrez
-                - Gerardo Sierra
-                - Ivan Meza
-            year: 2018
-            links: !!omap
-                - summary: "https://aclanthology.org/C18-1006/"
-                - pdf: "https://aclanthology.org/C18-1006.pdf"
-            vol: 1
-            pages: "55-69"
-            info:
-                ISBN:
-                    printed: "978-1-948087-27-8"
-
-        -   bibtex_label: kann18fortification
-            title: "Fortification of Neural Morphological Segmentation Models for Polysynthetic Minimal-Resource Languages"
-            book: 
-                title: "Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long Papers)"
-                link: "https://aclanthology.org/volumes/N18-1/"
-            authors:
-                - Katharina Kann
-                - Jesus Mager
-                - Ivan Meza
-                - Hinrich Schütze
-            year: 2018
-            links: !!omap
-              - summary: "https://aclanthology.org/N18-1005/" 
-              - pdf: "https://aclanthology.org/N18-1005.pdf"
-            vol: 1
-            pages: "47-57"
-            info:
-                ISBN:
-                    printed: "978-1-948087-27-8"
-
-        -   bibtex_label: mager16wixarika
-            title: Wixarika to Spanish Statistical Translation Based on Morphology using Scarce Resources
-            book: 
-                title: Proceedings of COMTEL 2016
-                link: "http://www.comtel.pe/"
-            authors:
-                - Jesus Mager
-                - Carlos Barrón
-                - Ivan Meza
-            year: 2016
-            links: !!omap
-                - site: "http://www.comtel.pe/memoria_comtel.html"
-                - pdf: "http://www.comtel.pe/memoriacomtel/COMTEL2016.pdf"
-            vol: 2276
-            pages: "63-68"
-            info:
-                ISSN: "2519-0679"
-                ISBN: "978-612-4340-07-9"
-
-        -   bibtex_label: robocup13golem
-            title: The Golem Team, RoboCup@Home 2013
-            book: 
-                title: Proceedings of RoboCup 2013
-            authors:
-                - Luis Pineda
-                - Grupo Golem
-            year: 2013
-            links: !!omap
-                - site: "http://robocup.rwth-aachen.de/athomewiki/index.php/Teams#G-L"
-            draft: "pubs/2013/golem-TDP13.pdf"
-            file: "pubs/2013/golem-TDP13.pdf"
-
-        -   bibtex_label: robocup12golem
-            title: The Golem Team, RoboCup@Home 2012
-            book: 
-                title: Proceedings of RoboCup 2012
-            authors:
-                - Luis Pineda
-                - Grupo Golem
-            year: 2012
-            links: !!omap
-                - site: "http://robocup.rwth-aachen.de/athomewiki/index.php/Teams#G-L"
-            draft: "pubs/2012/golem-TDP12.pdf"
-            file: "pubs/2012/golem-TDP12.pdf"
-
-        -   bibtex_label: moya11speech
-            title: Speech Recognition with Limited Resources for Children and Adult Speakers
-            book:
-                title: "Tenth Mexican International Conference on Artificial Intelligence - Special Session - Revised Papers"
-                link: "http://www.computer.org/csdl/proceedings/micai/2011/4605/00/index.html"
-            authors:
-                - Edith Moya
-                - Manuel Hernández
-                - Luis Pineda
-                - Ivan Meza
-            links: !!omap
-                - site: "http://doi.ieeecomputersociety.org/10.1109/MICAI.2011.30"
-            draft: "pubs/2011/moya_hernandez_pineda_meza-micai-2011.pdf"
-            file: "pubs/2011/moya_hernadez_pineda_meza-micai11.pdf"
-            year: 2011
-            vol: 2276
-            pages: "57-65"
-            info:
-                ISBN: "978-0-7695-4605-6/11"
-                DOI: "10.1109/MICAI.2011.30"
-
-        -   bibtex_label: robocup11golem
-            title: The Golem Team, RoboCup@Home 2011
-            book: 
-                title: Proceedings of Robocup 2001
-            authors:
-                - Luis Pineda
-                - Grupo Golem
-            year: 2011
-            links: !!omap
-                - site: "http://robocup.rwth-aachen.de/athomewiki/index.php/Teams#G-L"
-            draft: "pubs/2011/golem-TDP11.pdf"
-            file: "pubs/2011/golem-TDP11.pdf"
-
-        -   bibtex_label: aviles10integrating
-            title: Integrating pointing gestures into a spanish–spoken dialog system for conversational service robots
-            book: 
-                title: Proceedings of ICAART-2010
-                link: "http://www.icaart.org/Abstracts/2010/ICAART_2010_Abstracts.htm"
-            authors:
-                - Héctor Avilés
-                - Ivan Meza
-                - Wendy Aguilar
-                - Luis Pineda
-            vol: 2276
-            pages: "585-589"
-            year: 2010
-            draft: pubs/2010/iccart2010.pdf
-            file: pubs/2010/iccart2010.pdf
-
-        -   bibtex_label: riedel09multilingual
-            title: Multilingual Semantic Role Labelling with Markov Logic
-            book: 
-                title: "Proceedings of the Thirteenth Conference on Computational Natural Language Learning (CoNLL 2009): Shared Task"
-                link: "https://aclanthology.org/volumes/W09-12/"
-            authors:
-                - Ivan Meza
-                - Sebastian Riedel
-            pages: "85-90"
-            year: 2009
-            links: !!omap
-                - summary: "https://aclanthology.org/W09-1213/" 
-                - pdf: "https://aclanthology.org/W09-1213.pdf"
-            file: "pubs/2009/W09-1213-conll09.pdf"
-            info:
-                ISBN:"978-1-932432-29-9"
-
-        -   bibtex_label: meza09jointly
-            title: Jointly identifying predicates, arguments and senses using Markov Logic
-            book: 
-                title: "Proceedings of Human Language Technologies: The 2009 Annual Conference of the North American Chapter of the Association for Computational Linguistics"
-                link: "https://aclanthology.org/volumes/N09-1/"
-            authors:
-                - Ivan Meza
-                - Sebastian Riedel
-            links: !!omap
-                - summary: "https://aclanthology.org/N09-1018/"
-                - pdf: "https://aclanthology.org/N09-1018.pdf"
-            pages: "155-163"
-            year: 2009
-            file: "pubs/2009/N09-1018-naacl_hlt09.pdf"
-            info:
-                ISBN:"978-1-932432-41-1"
-
-        -   bibtex_label: riedel08collective
-            title: Collective Semantic Role Labelling with Markov Logic
-            book: 
-                title: "CoNLL 2008: Proceedings of the Twelfth Conference on Computational Natural Language Learning"
-                link: "https://aclanthology.org/volumes/W08-21/"
-            authors:
-                - Sebastian Riedel
-                - Ivan Meza
-            links: !!omap
-                - summary: "https://aclanthology.org/W08-2125/"
-                - pdf: "https://aclanthology.org/W08-2125.pdf"
-            pages: "193-197"
-            year: 2008
-            file: "pubs/2008/9379-conll08.pdf"
-            info:
-                ISBN:"978-1-905593-48-4"
-
-        -   bibtex_label: meza08accurate
-            title: Accurate Statistical Spoken Language Understanding from Limited Development Resources
-            book: 
-                title: Proceedings of ICASSP-08
-                link: "http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=4505270"
-            authors:
-                - Ivan Meza
-                - Sebastian Riedel
-                - Oliver Lemon
-            links: !!omap
-                - pdf: "http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4518786"
-            pages: "5021-5024"
-            year: 2008
-            file: "pubs/2008/0005021-ICASSP.pdf"
-            info:
-                ISBN:"978-1-4244-1483-3"
-                ISSN:"1520-6149"
-                DOI:"10.1109/ICASSP.2008.4518786"
-
-        -   bibtex_label: riedel06multi
-            title: Multilingual Dependency Parsing with Incremental Integer Linear Programming
-            book: 
-                title: Proceedings of the Tenth Conference on Computational Natural Language Learning (CoNLL-X)
-                link: "https://aclanthology.org/volumes/W06-29/"
-            authors:
-                - Sebastian Riedel
-                - Ruken Caciki
-                - Ivan Meza
-            links: !!omap
-              - summary: "https://aclanthology.org/W06-2934/"
-              - pdf: "https://aclanthology.org/W06-2934.pdf"
-            pages: "226-230"
-            year: 2006
-            file: "pubs/2006/CoNLL-2006-Riedel.pdf"
-            info:
-                ISBN:"978-1-905593-48-4"
-
-        -   bibtex_label: pineda05computational
-            title: A Computational Model of the Spanish Clitic System
-            book: 
-                title: Actas del IX Simposio Internacional de Comunicación Social
-            authors:
-                - Luis Pineda
-                - Ivan Meza
-            pages: "605-608"
-            year: 2005
 
 
     - ln:
