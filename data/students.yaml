@@ -1,11 +1,26 @@
 theses:
+    - name: David Emmanuel Maqueda Bojorquez
+      school:
+        name: Facultad de Estudios Superiores Cuatitlan -- UNAM
+        link: "https://www.cuautitlan.unam.mx/"
+      degree:
+        en: BsC Technology
+        es: Licenciado en tecnología
+      topic:
+        es: 'Articulo: Triplet loss based embeddings for forensic speaker identification in Spanish'
+        en: 'Paper: Triplet loss based embeddings for forensic speaker identification in Spanish'
+      year: 2022
+      date: "31 de mayo de 2022"
+      file: pubs/students.pdf
+      link: "https://avalon.cuautitlan.unam.mx/biblioteca/Trabajos_titulacion.php?Texto_busqueda=Maqueda&Lugar_busqueda=Autor&button=Buscar"
+
     - name: Diego Alberto Salinas Navarro
       school:
         name: Facultad de Ingeniería -- UNAM
         link: "https://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
-        es: Ingiero en Computación
+        es: Ingeniero en Computación
       topic:
         es: 'Predicción de "Likes" en Twitter para memes aleatorios'
         en: '"Likes" prediction for random memes in Twitter'
