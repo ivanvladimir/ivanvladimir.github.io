@@ -703,6 +703,28 @@
                 DOI: 10.5772/56906
 
     - journal:
+        -   bibtex_label: delacruz22sistema
+            title: "Sistema intérpreteautomático neuronal mazahuadel  norte  del  Estado  de  México  a Español"
+            book:
+                title: "Número Especial de la Revista Aristas: Investigación Básica y Aplicada"
+                link: "http://revistaaristas.tij.uabc.mx/"
+            authors:
+                - Lizeth  De  La  Cruz
+                - Juan  Antonio
+                - Ivan Meza
+                - Erika López
+                - Leopoldo Gil
+            vol: "8, Núm. 17, "
+            year: 2022
+            pages: "241-246"
+            links: !!omap
+                - link: "http://revistaaristas.tij.uabc.mx/index.php/revista_aristas/article/view/178/174"
+                - pdf: "http://revistaaristas.tij.uabc.mx/index.php/revista_aristas/article/download/178/174/417"
+            info:
+                ISSN: 
+                    printed: 2007-9478 
+            note: Best paper award in 5th Conference on Computer Science and Computer Engineering
+
         -   bibtex_label: zacarias21traductor
             title: "Traductor Automático Neuronal Ayuuk-Español"
             book:
