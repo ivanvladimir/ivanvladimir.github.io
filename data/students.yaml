@@ -1,4 +1,18 @@
 theses:
+    - name: Jorge Alejandro Nava Rodríguez
+      school:
+        name: Facultad de Ciencias -- UNAM
+        link: "https://www.fciencias.unam.mx"
+      degree:
+        en: BsC Mathematics
+        es: Licenciado en Matemáticas
+      topic:
+        es: 'Modelo de Machine Learning para sistema de recomendación en programa de lealtad bancario'
+        en: 'Machine learning model for system recomenation in a loyalty bank programa'
+      year: 2022
+      date: "20 de june de 2022"
+      file: pubs/students.pdf
+
     - name: David Emmanuel Maqueda Bojorquez
       school:
         name: Facultad de Estudios Superiores Cuatitlan -- UNAM
