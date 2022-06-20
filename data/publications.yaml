@@ -339,7 +339,7 @@
             authors:
                 - Emmanuel Maqueda
                 - Javier Alvarez-Jimenez
-                - Carlos Mena
+                - Carlos Hernández-Mena
                 - Ivan Meza
             pages: "1-10"
             links: !!omap
@@ -382,7 +382,7 @@
                 title: "Revista Española de Lingüística Aplicada/Spanish Journal of Applied Linguistics"
                 link: "https://www.jbe-platform.com/content/journals/22546774"
             authors:
-                - Carlos Hernández
+                - Carlos Hernández-Mena
                 - Ivan Meza
                 - Juan Ramírez
                 - José Herrera
@@ -743,7 +743,7 @@
                 title: Journal of Applied Research and Technology
                 link: "https://www.sciencedirect.com/science/journal/aip/16656423"
             authors:
-                - Carlos Mena
+                - Carlos Hernández-Mena
                 - Ivan Meza
                 - Abel Herrera
             vol: "15:3"
@@ -1359,6 +1359,19 @@
                 ISBN: "978-190-430-386-2"
 
     - workshop:
+        -   bibtex_label: hernandez22
+            title: "Creating Mexican Spanish Language Resources through the Social Service Program"
+            book: 
+                title: "Proceedings of the 2nd Workshop on Novel Incentives in Data Collection from People: models, implementations, challenges and results within LREC 2022"
+                link: "http://lrec-conf.org/proceedings/lrec2022/workshops/NIDCP/index.html"
+            authors:
+                - Carlos Hernández-Mena
+                - Ivan Meza
+            year: 2022
+            links: !!omap
+                - pdf: "http://lrec-conf.org/proceedings/lrec2022/workshops/NIDCP/pdf/2022.nidcp-1.4.pdf"
+            pages: "20-24"
+
         -   bibtex_label: zacarias21ayuuk
             title: "Ayuuk-Spanish Neural Machine Translator"
             book: 
