@@ -13,10 +13,10 @@ Esta es la página para el curso de Lenguajes Formales y Autómatas, por el mome
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
 * [El calendario de la
-    clases](https://docs.google.com/document/d/e/2PACX-1vTqEsjc7G8JZZeIaqcGNlDQr2sVQZhFPyWx0FmFpWxmz3sg5HsxICmVpQc3VNsbF-FmPQjFYdZ2hf4p/pub)
+    clases](https://docs.google.com/document/d/e/2PACX-1vSrgPbMhWbyA70wpTd2Cs_ufwlxseobQjCzIOzQojewy3x2zz6QYPZRPVC9veAyuD7gAgLwXbDWgZn8/pub)
 * [Presentación del
-    curso](https://docs.google.com/presentation/d/e/2PACX-1vRMhZu1p-snYs0HeXkWQSHMbOfpxaLfATMffB8Q9jj6c_vQX3ukZpQtf33fwG8UsuX9elx5zM-07oUq/pub?start=true&loop=true&delayms=10000)
-* [Bibliografía](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
+    curso](https://docs.google.com/presentation/d/e/2PACX-1vQ0-ms0PA7POL1sHuN7KTcbOgEfV_PceJ38kpiK1m6HJzThWHw4wsvgNKJHZd4jdfmdVxE1WekNDSMO/pub?start=false&loop=false&delayms=60000)
+* [Bibliografía](https://docs.google.com/document/d/e/2PACX-1vT4VCQhN2XyPNx3GhwFt1CZ9Do-mv5DVV0E_uf8Joaq0B-6-Vy4how-c3gnrMkDMrxAox0tDNlKYu7-/pub)
 * [Notas/libro del curso](https://ivanvladimir.gitlab.io/lfya_book/)
 
 
@@ -94,20 +94,21 @@ Revisiones
 
 ## Revisión 1
 
-* [Batería de preguntas](https://paper.dropbox.com/doc/Revision-1-Bateria-de-ejercicios--BcdxlsgjpI_26BLt0Dt59IoAAQ-jJDbOPK3kvsiRDpzlXVUO)
-* [Rúbrica](https://paper.dropbox.com/doc/Revision-1-Rubrica--Bce5vq5l~5BXxVVxAnJHWoD_AQ-ZgUez2H2k07P8MtZPZh2X)
+* [Batería de
+    preguntas]()
+* [Rúbrica]()
 
 ## Revisión 2
 
-* [Batería de preguntas](https://paper.dropbox.com/doc/Serie-2-LFYA-2022-IIBateria-de-preguntas--BfFlWNmNgtdg3JCDNtviGpVIAQ-ScYJUIgE6nnqYHRH0BW20)
-* [Rúbrica](https://paper.dropbox.com/doc/Revision-2-Rubrica--BfEvoalsb8t~l4jfyxseGn7_AQ-8pv4IyLQ7YWczO3K1vAIM)
+* [Batería de preguntas]()
+* [Rúbrica]()
 
 ## Revisión 3
 
 * [Batería de
-    preguntas](https://paper.dropbox.com/doc/Serie-3-LFYA-2022-IBateria-de-preguntas--BhXB6tgHAjVLk~pEMgv9DiWmAQ-eZ6Ut1NNI9DsSKl9XXXDW)
+    preguntas]()
 * [Bibliografía
-    extensa](https://paper.dropbox.com/doc/Revision-3-Rubrica--BhQOm~DCCEnrhtHiAItVwR6sAQ-Rr1oLSvGIX8SKJD6q3My4)
+    extensa]()
 
 
 * * *
@@ -157,13 +158,14 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 Cursos anteriores
 =================
 
-* <a href='{{< ref "page/curso_lfya_2022I" >}}'>2022-I</a>
-* <a href='{{< ref "page/curso_lfya_2021II" >}}'>2021-II</a>
-* <a href='{{< ref "page/curso_lfya_2021I" >}}'>2021-I</a>
-* <a href='{{< ref "page/curso_lfya_2020II" >}}'>2020-II</a>
-* <a href='{{< ref "page/curso_lfya_2020I" >}}'>2020-I</a>
-* <a href='{{< ref "page/curso_lfya_2019II" >}}'>2019-II</a>
-* <a href='{{< ref "page/curso_lfya_2019I" >}}'>2019-I</a>
+* <a href='{{< ref "curso_lfya_2022II" >}}'>2022-II</a>
+* <a href='{{< ref "curso_lfya_2022I" >}}'>2022-I</a>
+* <a href='{{< ref "curso_lfya_2021II" >}}'>2021-II</a>
+* <a href='{{< ref "curso_lfya_2021I" >}}'>2021-I</a>
+* <a href='{{< ref "curso_lfya_2020II" >}}'>2020-II</a>
+* <a href='{{< ref "curso_lfya_2020I" >}}'>2020-I</a>
+* <a href='{{< ref "curso_lfya_2019II" >}}'>2019-II</a>
+* <a href='{{< ref "curso_lfya_2019I" >}}'>2019-I</a>
 * <a href='{{< ref "curso_lfya_2018II" >}}'>2018-II</a>
 * <a href='{{< ref "curso_lfya_2018I" >}}'>2018-I</a>
 * <a href='{{< ref "curso_lfya_2017II" >}}'>2017-II</a>
