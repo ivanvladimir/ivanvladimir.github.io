@@ -452,6 +452,20 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Diego Rodríguez
+      school:
+          name: FC-UNAM
+          link: https://www.fciencias.unam.mx/
+      topic:
+          en: "Social Service: MT for Indigenous Languages"
+          es: "Servicio Social: Traducción Autómatica Lenguas originarias"
+      Carrera: Matemáticas
+      Clave del Programa: 2021-12/53-19
+      Tipo de trámite: Término
+      Fecha de inicio: 2021-09-17
+      Fecha de término: 2022-04-22
+      year: 2022
+
     - name: Jesús Flores
       school:
         name: FI-UNAM
