@@ -32,7 +32,7 @@
             info:
                 ISBN: 978-1-955917-21-6
 
-        -   bibtex_label: alizadeh20apprentissage
+        -   bibtex_label: lopez2021gesera
             title: "GeSERA: General-domain Summary Evaluation by Relevance Analysis"
             book:
                 title: "Recent Advances in Natural Language Processing"
@@ -46,13 +46,12 @@
             year: 2021
             links: !!omap
                 - proceedings: "http://ranlp.org/ranlp2021/proceedings.php"
-            pages: "261-268"
+            pages: "856-867"
             info:
                 ISBN:
                     online: "978-954-452-072-4"
                     ISSN: "1313-8502"
                     ISSN-onile: "2603-2813"
-
 
         -   bibtex_label: alizadeh20apprentissage
             title: "Apprentissage par renforcement pour la recherche dexperts sur le web"
@@ -73,7 +72,7 @@
                     printed: "979-10-96289-12-7"
 
 
-        -   bibtex_label: kann18fortification
+        -   bibtex_label: mager18challenges
             title: "Challenges of language technologies for the indigenous languages of the Americas"
             book: 
                 title: "Proceedings of the 27th International Conference on Computational Linguistics"
@@ -318,13 +317,15 @@
                  - Eddy Sánchez-DelaCruz
                  - Ivan Meza
                  - Cecilia-Irene Loeza-Mejía
-            pages: "1-9"
+            pages: "4759-4767"
+            volumen: 42
+            number: 5
             links: !!omap
                - link: "https://content.iospress.com/articles/journal-of-intelligent-and-fuzzy-systems/ifs219263"
                - doi: "https://doi.org/10.3233/JIFS-219263"
             file: ""
-            year: 2021
-            Published: 23 December 2021
+            year: 2022
+            Published: 31 March 2022
             info:
                  ISSN: 
                      printed: 1064-1246
@@ -364,7 +365,7 @@
             authors:
                 - Manuel Mager
                 - Ivan Meza
-            pages: "1-6"
+            pages: "i43–i48"
             links: !!omap
               - abstract: "https://academic.oup.com/dsh/article-abstract/36/Supplement_1/i43/6262069"
               - link: "https://academic.oup.com/dsh/advance-article-abstract/doi/10.1093/llc/fqz093/6262069"
@@ -374,6 +375,7 @@
             info:
                 ISSN: 
                     printed: 2055-7671
+                    electronic: 2055-768X
                 DOI: "https://doi.org/10.1093/llc/fqz093"
 
         -   bibtex_label: hernandez20
@@ -704,7 +706,7 @@
 
     - journal:
         -   bibtex_label: delacruz22sistema
-            title: "Sistema intérpreteautomático neuronal mazahuadel  norte  del  Estado  de  México  a Español"
+            title: "Sistema intérprete automático neuronal mazahuadel  norte  del  Estado  de  México  a Español"
             book:
                 title: "Número Especial de la Revista Aristas: Investigación Básica y Aplicada"
                 link: "http://revistaaristas.tij.uabc.mx/"
@@ -721,7 +723,7 @@
                 - link: "http://revistaaristas.tij.uabc.mx/index.php/revista_aristas/article/view/178/174"
                 - pdf: "http://revistaaristas.tij.uabc.mx/index.php/revista_aristas/article/download/178/174/417"
             info:
-                ISSN: 
+                ISSN:
                     printed: 2007-9478 
             note: Best paper award in 5th Conference on Computer Science and Computer Engineering
 
@@ -1317,7 +1319,7 @@
             authors:
                 - Ivan Meza
                 - Manuel Mager
-                - Jorge Flores
+                - Jorge Garcia
             pages: "173-184"
             year: 2021
             info:
@@ -1371,6 +1373,9 @@
             links: !!omap
                 - pdf: "http://lrec-conf.org/proceedings/lrec2022/workshops/NIDCP/pdf/2022.nidcp-1.4.pdf"
             pages: "20-24"
+            info:
+                ISBN: "978-2-493814-05-0"
+                EAN: 9782493814050 
 
         -   bibtex_label: zacarias21ayuuk
             title: "Ayuuk-Spanish Neural Machine Translator"
@@ -1400,17 +1405,16 @@
                 - Angela Fan
                 - Ximena Gutierrez-Vasques
                 - Luis Chiruzzo
-                - Gustavo Giménez
+                - Gustavo Giménez-Lugo
                 - Ricardo Ramos
                 - Ivan Meza
-                - Rolando Coto
+                - Rolando Coto-Solano
                 - Alexis Palmer
-                - Elisabeth Mager-Hois
+                - Elisabeth Mager
                 - Vishrav Chaudhary
                 - Graham Neubig
-                - Ngoc Thang
+                - Thang Vu
                 - Katharina Kann
-                - Ivan Meza
             year: 2021
             links: !!omap
                 - pdf: "https://www.aclweb.org/anthology/2021.americasnlp-1.23.pdf"
