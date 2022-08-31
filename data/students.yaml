@@ -1,4 +1,21 @@
 theses:
+    - name: Héctor Becerril Pizarro
+      school:
+        name: Facultad de Estudios Superiores Zaragoza -- UNAM
+        link: "https://www.zaragoza.unam.mx/"
+      degree:
+        en: BsC Psicology
+        es: Licenciado en Psicología
+      topic:
+        es: 'Percepción de autoeficacia en la interacción con un chatbot basado en entrevista motivacional'
+        en: "Autoeficiense perception during a Chatbot interaction "
+      year: 2022
+      date: "25 de agosto de 2022"
+      file: pubs/students.pdf
+      link: "http://132.248.9.195/ptd2022/agosto/0828002/0828002.pdf"
+      supervisor: Correa Reyes, Alfonso Sergio; Sánchez Ruiz, José Gabriel.
+
+
     - name: Jorge Alejandro Nava Rodríguez
       school:
         name: Facultad de Ciencias -- UNAM
@@ -10,7 +27,7 @@ theses:
         es: 'Modelo de Machine Learning para sistema de recomendación en programa de lealtad bancario'
         en: 'Machine learning model for system recomenation in a loyalty bank programa'
       year: 2022
-      date: "20 de june de 2022"
+      date: "20 de junio de 2022"
       file: pubs/students.pdf
 
     - name: David Emmanuel Maqueda Bojorquez
@@ -435,6 +452,20 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Diego Rodríguez
+      school:
+          name: FC-UNAM
+          link: https://www.fciencias.unam.mx/
+      topic:
+          en: "Social Service: MT for Indigenous Languages"
+          es: "Servicio Social: Traducción Autómatica Lenguas originarias"
+      Carrera: Matemáticas
+      Clave del Programa: 2021-12/53-19
+      Tipo de trámite: Término
+      Fecha de inicio: 2021-09-17
+      Fecha de término: 2022-04-22
+      year: 2022
+
     - name: Jesús Flores
       school:
         name: FI-UNAM

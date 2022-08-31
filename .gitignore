@@ -118,3 +118,4 @@ pip-selfcheck.json
 
 # hugo
 public/
+.hugo_build.lock
