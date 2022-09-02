@@ -23,7 +23,9 @@ Recientemente he estado trabajando los siguientes temas:
 * Generación narrativa
 * Lingüística forense
 
-Además doy el curso de <a href='{{< relref "curso_lfya" >}}'>Lenguajes Formales y Autómatas</a> en la Facultad de Ingeniería.
+Soy coordinador del [Laboratorio L52+](https://l52mas.gitlab.io/).
+
+Además doy el curso de <a href='{{< relref "curso_lfya" >}}'>Lenguajes Formales y Autómatas</a> en la [Facultad de Ingeniería](https://www.ingenieria.unam.mx/) en la UNAM.
 
 Esta es mi información de contacto
 

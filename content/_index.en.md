@@ -20,6 +20,13 @@ Recently I have been working on the following topics:
 * Narrative generation
 * Computational linguistic forensics
 
+I coordinate the <a href="https://l52mas.gitlab.io/">Laboratorio L52+</a>.
+
+I teach <a href='{{< relref "curso_lfya" >}}'>Formal Languages and Automata</a>
+course at <a href="https://www.ingenieria.unam.mx/">School of Engineering</a>
+
+
+
 This is my contact information:
 
 * Telephone: +52 55 5622-3573
