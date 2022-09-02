@@ -20,9 +20,9 @@ Recently I have been working on the following topics:
 * Narrative generation
 * Computational linguistic forensics
 
-I coordinate the <a href="https://l52mas.gitlab.io/">Laboratorio L52+</a>.
+I coordinate the [Laboratorio L52+](https://l52mas.gitlab.io/).
 
-I teach <a href='{{< relref "curso_lfya" >}}'>Formal Languages and Automata</a>
+I teach Formal Languages and Automata[https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya/].
 course at <a href="https://www.ingenieria.unam.mx/">School of Engineering</a>
 
 
