@@ -1,4 +1,19 @@
 theses:
+    - name: Vicente García Martínez
+      school:
+        name: Facultad de Ingeniería -- UNAM
+        link: "https://www.ingenieria.unam.mx/"
+      degree:
+        en: BsC Computer Engineer
+        es: Ingeniero en Computación
+      topic:
+        es: 'Análisis de datos para la automatización de procesos y obtención de informes que ayuden a la toma de decisiones'
+        en: "Data analysis for the automatization of proceses and the report generation that will help in taking decisions"
+      year: 2022
+      date: "7 de septiembre de 2022"
+      file: pubs/students.pdf
+      link: "http://www.ptolomeo.unam.mx:8080/jspui/handle/RepoFi/17959"
+
     - name: Héctor Becerril Pizarro
       school:
         name: Facultad de Estudios Superiores Zaragoza -- UNAM
