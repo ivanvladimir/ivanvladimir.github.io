@@ -1,4 +1,19 @@
 theses:
+    - name: Miguel Angel López Soto 
+      school:
+        name: Facultad de Ingeniería -- UNAM
+        link: "https://www.ingenieria.unam.mx/"
+      degree:
+        en: BsC Computer Engineer
+        es: Ingeniero en Computación
+      topic:
+        es: 'Codificación de señales EEG usando aprendizaje self-supervised'
+        en: "Codification of EEG signals using self-supervised learning"
+      year: 2022
+      date: "22 de septiembre de 2022"
+      file: pubs/students.pdf
+      link: "http://132.248.9.195/ptd2022/agosto/0829240/0829240.pdf"
+
     - name: Vicente García Martínez
       school:
         name: Facultad de Ingeniería -- UNAM
