@@ -1,5 +1,21 @@
 theses:
-    - name: Miguel Angel López Soto 
+    - name: César David Cruz Pérez 
+      school:
+        name: Facultad de Ingeniería -- UNAM
+        link: "https://www.ingenieria.unam.mx/"
+      degree:
+        en: BsC Computer Engineer
+        es: Ingeniero en Computación
+      topic:
+        es: 'MazahuaApp: nuevo desarrollo tecnológico en el campo de la revitalización de la lengua Mazahua'
+        en: "MazahuaApp: new technological development in the field of revitalization of the Mazajua language"
+      year: 2022
+      date: "22 de septiembre de 2022"
+      file: pubs/students.pdf
+      link: "http://132.248.9.195/ptd2022/agosto/0829240/0829240.pdf"
+
+
+    - name: Miguel Ángel López Soto 
       school:
         name: Facultad de Ingeniería -- UNAM
         link: "https://www.ingenieria.unam.mx/"
