@@ -14,7 +14,6 @@ theses:
       file: pubs/students.pdf
       link: "http://132.248.9.195/ptd2022/agosto/0828950/0828950.pdf"
 
-
     - name: Miguel Ángel López Soto 
       school:
         name: Facultad de Ingeniería -- UNAM
@@ -61,6 +60,20 @@ theses:
       link: "http://132.248.9.195/ptd2022/agosto/0828002/0828002.pdf"
       supervisor: Correa Reyes, Alfonso Sergio; Sánchez Ruiz, José Gabriel.
 
+    - name: Delfino Zacarias Marquéz
+      school:
+        name: Facultad de Estudios Superior Acatlán -- UNAM
+        link: "FES Acatlánhttps://www.acatlan.unam.mx"
+      degree:
+        en: BsC Applied Math and Computing
+        es: Matemáticas Aplicadas y Computación
+      topic:
+        es: 'Traductor automático de textos de la lengua Ayuuk variante del municipio de San Juan Güichicovi Oaxaca, al español'
+        en: "Machine Translator of texts of the San Juan Güichicovi Oaxacan municipality variant of the Ayuuk language to Spanish"
+      year: 2022
+      date: "1 de agosto de 2022"
+      file: pubs/students.pdf
+      link: "http://132.248.9.195/ptd2022/junio/0825849/0825849.pdf"
 
     - name: Jorge Alejandro Nava Rodríguez
       school:
