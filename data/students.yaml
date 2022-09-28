@@ -1,4 +1,20 @@
 theses:
+    - name: Jorge Luis Ramos Barraza 
+      school:
+        name: Facultad de Ingeniería -- UNAM
+        link: "https://www.ingenieria.unam.mx/"
+      degree:
+        en: BsC Computer Engineer
+        es: Ingeniero en Computación
+      topic:
+        es: 'Chatbot Wattson entrenado para la detección de emociones'
+        en: "Chatbot Wattson troin for detection of emotions"
+      year: 2022
+      date: "27 de septiembre de 2022"
+      file: pubs/students.pdf
+      link: "http://132.248.9.195/ptd2022/septiembre/0830581/0830581.pdf"
+
+
     - name: César David Cruz Pérez 
       school:
         name: Facultad de Ingeniería -- UNAM
