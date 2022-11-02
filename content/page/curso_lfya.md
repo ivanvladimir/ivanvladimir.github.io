@@ -95,13 +95,13 @@ Revisiones
 ## Revisión 1
 
 * [Batería de
-    preguntas]()
-* [Rúbrica]()
+    preguntas](https://paper.dropbox.com/doc/Revision-1-Bateria-de-ejercicios--BsPjHzQ1zLleY9NE4kUoG_70AQ-d702Ss3DyCbhNyu7kpczd)
+* [Rúbrica](https://paper.dropbox.com/doc/Revision-2-Rubrica--BsP0zbl_7Rz0f6pIDdPbjLevAQ-C0df0vK3va8oOkkvZo05L)
 
 ## Revisión 2
 
-* [Batería de preguntas]()
-* [Rúbrica]()
+* [Batería de preguntas](https://paper.dropbox.com/doc/Revision-2-Bateria-de-ejercicios--BsMyYGFVDwlKWMrJTfxQn0fiAQ-5WoXsATxgpRvam45yUptx)
+* [Rúbrica](https://paper.dropbox.com/doc/Revision-2-Rubrica--BsP0zbl_7Rz0f6pIDdPbjLevAQ-C0df0vK3va8oOkkvZo05L)
 
 ## Revisión 3
 
