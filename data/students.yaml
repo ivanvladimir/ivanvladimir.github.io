@@ -1,4 +1,19 @@
 theses:
+    - name: Mayra Cid Oros
+      school:
+        name: Facultad de Ciencias -- UNAM
+        link: "https://www.fciencias.unam.mx"
+      degree:
+        en: BsC Physics
+        es: Licenciado en Física
+      topic:
+        es: 'Descubrimiento de Estructuras en imágenes de TC con diagnóstico de COVID-19 utilizando MinHashing, K-means y SIFT'
+        en: 'Structure discovery in TC COVID-19 diagnosed images using MinHashing, K-means and SIFT'
+      year: 2022
+      date: "18 de noviembre de 2022"
+      file: pubs/students.pdf
+
+
     - name: Jorge Luis Ramos Barraza 
       school:
         name: Facultad de Ingeniería -- UNAM
@@ -13,7 +28,6 @@ theses:
       date: "27 de septiembre de 2022"
       file: pubs/students.pdf
       link: "http://132.248.9.195/ptd2022/septiembre/0830581/0830581.pdf"
-
 
     - name: César David Cruz Pérez 
       school:
