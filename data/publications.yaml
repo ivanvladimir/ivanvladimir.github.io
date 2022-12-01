@@ -2121,7 +2121,7 @@ for Neural Text Summarization with Transformers"
         -   bibtex_label: meza22elarte
             title: "El arte de escribir… según las computadoras"
             book:
-                title: Letras libres
+                title: Letrillas, Letras libres
                 link: "https://letraslibres.com/"
             authors:
                 - Ivan Meza
