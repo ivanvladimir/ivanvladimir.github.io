@@ -2118,6 +2118,20 @@ for Neural Text Summarization with Transformers"
                 - draft: "pubs/2003/pineda03gramatica.pdf"
 
     - divulgation:
+        -   bibtex_label: meza22elarte
+            title: "El arte de escribir… según las computadoras"
+            book:
+                title: Letras libres
+                link: "https://letraslibres.com/"
+            authors:
+                - Ivan Meza
+            year: 2022
+            volume: "288"
+            pages: "74-75"
+            links: !!omap
+              - pdf: "https://letraslibres.com/wp-content/uploads/2022/11/letrillas-mex.pdf"
+              - link: "https://letraslibres.com/revista/el-arte-de-escribir-segun-las-computadoras/"
+
         -   bibtex_label: herrera21sastuit
             title: "SASTuit, software de análisis de sentimiento utilizando aprendizaje automático"
             book:
