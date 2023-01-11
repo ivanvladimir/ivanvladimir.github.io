@@ -705,6 +705,40 @@
                 DOI: 10.5772/56906
 
     - journal:
+        -   bibtex_label: kann22americas
+            title: "AmericasNLI: Machine translation and natural language inference systems for Indigenous languages of the Americas"
+            book:
+              title: "Research topic: Women in Natural Language Processing 2022, Frontiers in Artificial Intelligence"
+              link: "https://www.frontiersin.org/journals/artificial-intelligence"
+            authors:
+                - Katharina Kann
+                - Abteen Ebrahimi
+                - Manuel Mager
+                - Arturo Oncevay
+                - "John E. Ortega"
+                - Annette Rios
+                - Angela Fan
+                - "Ximena Gutierrez-Vasques"
+                - Luis Chiruzzo
+                - "Gustavo Giménez-Lugo"
+                - Ricardo Ramos
+                - Ivan Meza
+                - Elisabeth Mager
+                - Vishrav Chaudhary
+                - Graham Neubig
+                - Alexis Palmer
+                - "Rolando Coto-Solano"
+                - Ngoc Thang Vu
+            year: 2022
+            pages: "17"
+            links: !!omap
+                - link: "https://www.frontiersin.org/articles/10.3389/frai.2022.995667/full?&utm_source=Email_to_authors_&utm_medium=Email&utm_content=T1_11.5e1_author&utm_campaign=Email_publication&field=&journalName=Frontiers_in_Artificial_Intelligence&id=995667"
+                - pdf: "https://www.frontiersin.org/articles/10.3389/frai.2022.995667/pdf"
+            info:
+                ISSN:
+                    electronic: "2624-8212"
+                DOI: "https://doi.org/10.3389/frai.2022.995667"
+
         -   bibtex_label: delacruz22sistema
             title: "Sistema intérprete automático neuronal Mazahua del norte  del  Estado  de  México  a Español"
             book:
@@ -2118,6 +2152,20 @@ for Neural Text Summarization with Transformers"
                 - draft: "pubs/2003/pineda03gramatica.pdf"
 
     - divulgation:
+        -   bibtex_label: meza22elarte
+            title: "El arte de escribir… según las computadoras"
+            book:
+                title: Letrillas, Letras libres
+                link: "https://letraslibres.com/"
+            authors:
+                - Ivan Meza
+            year: 2022
+            volume: "288"
+            pages: "74-75"
+            links: !!omap
+              - pdf: "https://letraslibres.com/wp-content/uploads/2022/11/letrillas-mex.pdf"
+              - link: "https://letraslibres.com/revista/el-arte-de-escribir-segun-las-computadoras/"
+
         -   bibtex_label: herrera21sastuit
             title: "SASTuit, software de análisis de sentimiento utilizando aprendizaje automático"
             book:

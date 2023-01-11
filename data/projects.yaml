@@ -1,5 +1,38 @@
 -   type: oficial
     codename:
+        es: "Traducción voz a voz"
+        en: "Translation speech to speech"
+    name:
+        es: "Traducción voz a voz"
+        en: "Translation speech to speech"
+    role:
+        es: Responsable Técnico
+        en: Coordinator
+    agency:
+        link: "Plataforma de Aprendizaje Profundo para Tecnogías del Lenguaje, INAOE"
+        name: "Plataforma de Aprendizaje Profundo para Tecnogías del Lenguaje, INAOE"
+        id: "PAPTL 2022-05"
+    years : 2022-2023
+
+-   type: oficial
+    codename:
+        es: "Diseño agente conversacional interpretes "
+        en: "Design of conversation agent for interpreters"
+    name:
+        es: "Agente conversacional para el apoyo al ejercicio digno de la interpretación en lenguas indígenas en el ámbito legal"
+        en: "Conversation agent to support the dignification of indegenous languages interpreters in the legal field labor"
+    role:
+        es: Co-líder, junto con Dra. Sofía Trejo
+        en: Co-leader, with Dra. Sofía Trejo
+    agency:
+        link: "Plataforma de Aprendizaje Profundo para Tecnogías del Lenguaje, INAOE"
+        name: "Plataforma de Aprendizaje Profundo para Tecnogías del Lenguaje, INAOE"
+        id: "PAPTL 2022-05"
+    years : 2022-2023
+
+
+-   type: oficial
+    codename:
         es: "Voz, traducción y texto"
         en: "Speech, translation and text"
     name:
@@ -12,7 +45,7 @@
         link: "Plataforma de Aprendizaje Profundo para Tecnogías del Lenguaje, INAOE"
         name: "Plataforma de Aprendizaje Profundo para Tecnogías del Lenguaje, INAOE"
         id: "PAPTL 01-008"
-    years : 2020-2021
+    years : 2020-2022
 
 -   type: oficial
     codename:
