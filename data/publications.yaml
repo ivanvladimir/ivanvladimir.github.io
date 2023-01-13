@@ -307,6 +307,29 @@
 
 
     - journal_jcr:
+        -   bibtex_label: reyes23university
+            title: University membership through immersive virtual environments and a sense of belongingnes
+            book:
+                 title: Interactive Learning Environments
+                 link: "https://www.tandfonline.com/journals/nile20"
+            authors:
+                 - Mauricio Reyes
+                 - Ricardo Cruz
+                 - Ivan Meza
+            pages: "1-13"
+            volumen: 0
+            number: 0
+            links: !!omap
+              - link: "https://www.tandfonline.com/doi/full/10.1080/10494820.2023.2165509"
+              - doi: "https://doi.org/10.1080/10494820.2023.2165509"
+            file: ""
+            year: 2023
+            Published: 12 January 2023
+            info:
+                 ISSN: 
+                     printed: 1049-4820
+                     e-printed: 1744-5191
+
         -   bibtex_label: fuentes21neurodegenerative
             title: Neurodegenerative diseases categorization by applying the automatic model selection and hyperparameter optimization method 
             book:
