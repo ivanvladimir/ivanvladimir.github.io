@@ -94,10 +94,10 @@ theses:
     - name: Delfino Zacarias Marquéz
       school:
         name: Facultad de Estudios Superior Acatlán -- UNAM
-        link: "FES Acatlánhttps://www.acatlan.unam.mx"
+        link: "https://www.acatlan.unam.mx"
       degree:
         en: BsC Applied Math and Computing
-        es: Matemáticas Aplicadas y Computación
+        es: Lic. Matemáticas Aplicadas y Computación
       topic:
         es: 'Traductor automático de textos de la lengua Ayuuk variante del municipio de San Juan Güichicovi Oaxaca, al español'
         en: "Machine Translator of texts of the San Juan Güichicovi Oaxacan municipality variant of the Ayuuk language to Spanish"
