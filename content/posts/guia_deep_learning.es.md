@@ -14,7 +14,7 @@ En la última década el aprendizaje profundo (*deep learning*, DL) se ha posici
 - [reconocimiento de voz](https://medium.com/@ageitgey/machine-learning-is-fun-part-6-how-to-do-speech-recognition-with-deep-learning-28293c162f7a)
 - [vehículos autónomos](https://spectrum.ieee.org/cars-that-think/transportation/self-driving/how-driveai-is-mastering-autonomous-driving-with-deep-learning) 
 - [traducción automática](https://research.google.com/pubs/pub45610.html)
-- y [muchas más](https://deepmind.com/blog/alphago-zero-learning-scratch/)
+- y [muchas más](https://edubirdie.com/blog/alphago-zero-learning-scratch)
 - además de [haber permeado la cultura popular](https://www.youtube.com/watch?v=gA-NDZb29I4)
 
 Parte del avance y éxito del campo se debe a la apertura y accesibilidad de recursos que permiten entender, replicar, mejorar y aplicar los sistemas basados en *DL*. Aquí una pequeña guía de como comenzar a adentrarse en el *deep learning.*
