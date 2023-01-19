@@ -290,9 +290,11 @@ a veces no). Sin embargo podemos extraer un grafo relajando el numero de
 coincidencias a 300, con esto obtenemos la siguiente gráfica. El nodo 0 y 2
 corresponden a las tesis, en color rojo y con mayor tamaño.
 
+<center>
 <blockquote class="imgur-embed-pub" lang="en" data-id="KdA3ZCo"><a
 href="https://imgur.com/KdA3ZCo">View post on imgur.com</a></blockquote><script
 async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+</center>
 
 ## ¿Qué sigue?
 
