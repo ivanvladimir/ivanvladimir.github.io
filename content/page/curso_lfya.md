@@ -13,12 +13,11 @@ Esta es la página para el curso de Lenguajes Formales y Autómatas, por el mome
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
 * [El calendario de la
-    clases](https://docs.google.com/document/d/e/2PACX-1vSrgPbMhWbyA70wpTd2Cs_ufwlxseobQjCzIOzQojewy3x2zz6QYPZRPVC9veAyuD7gAgLwXbDWgZn8/pub)
+    clases](https://docs.google.com/document/d/e/2PACX-1vRvPXrsMgiq8OgvHv1sQDSXJYE84bEZfevW1qrTDIW6Csoh6Iv-MVXzupocI-cSR0nb9HnP3O7FRIw8/pub)
 * [Presentación del
-    curso](https://docs.google.com/presentation/d/e/2PACX-1vQ0-ms0PA7POL1sHuN7KTcbOgEfV_PceJ38kpiK1m6HJzThWHw4wsvgNKJHZd4jdfmdVxE1WekNDSMO/pub?start=false&loop=false&delayms=60000)
+    curso](https://docs.google.com/document/d/e/2PACX-1vRvPXrsMgiq8OgvHv1sQDSXJYE84bEZfevW1qrTDIW6Csoh6Iv-MVXzupocI-cSR0nb9HnP3O7FRIw8/pub)
 * [Bibliografía](https://docs.google.com/document/d/e/2PACX-1vT4VCQhN2XyPNx3GhwFt1CZ9Do-mv5DVV0E_uf8Joaq0B-6-Vy4how-c3gnrMkDMrxAox0tDNlKYu7-/pub)
 * [Notas/libro del curso](https://ivanvladimir.gitlab.io/lfya_book/)
-
 
 
 Adicionalmente recomiendo la lectura de estos documentos:
@@ -95,13 +94,13 @@ Revisiones
 ## Revisión 1
 
 * [Batería de
-    preguntas](https://paper.dropbox.com/doc/Revision-1-Bateria-de-ejercicios--BsPjHzQ1zLleY9NE4kUoG_70AQ-d702Ss3DyCbhNyu7kpczd)
-* [Rúbrica](https://paper.dropbox.com/doc/Revision-2-Rubrica--BsP0zbl_7Rz0f6pIDdPbjLevAQ-C0df0vK3va8oOkkvZo05L)
+    preguntas]()
+* [Rúbrica]()
 
 ## Revisión 2
 
-* [Batería de preguntas](https://paper.dropbox.com/doc/Revision-2-Bateria-de-ejercicios--BsMyYGFVDwlKWMrJTfxQn0fiAQ-5WoXsATxgpRvam45yUptx)
-* [Rúbrica](https://paper.dropbox.com/doc/Revision-2-Rubrica--BsP0zbl_7Rz0f6pIDdPbjLevAQ-C0df0vK3va8oOkkvZo05L)
+* [Batería de preguntas]()
+* [Rúbrica]()
 
 ## Revisión 3
 
@@ -158,6 +157,7 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 Cursos anteriores
 =================
 
+* <a href='{{< ref "curso_lfya_2023I" >}}'>2023-I</a>
 * <a href='{{< ref "curso_lfya_2022II" >}}'>2022-II</a>
 * <a href='{{< ref "curso_lfya_2022I" >}}'>2022-I</a>
 * <a href='{{< ref "curso_lfya_2021II" >}}'>2021-II</a>
