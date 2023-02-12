@@ -24,7 +24,8 @@ Adicionalmente recomiendo la lectura de estos documentos:
 
 * [Código de ética de la Universidad Nacional Autónoma de México](http://www.ifc.unam.mx/pdf/codigo-etica-unam.pdf)
 * [Guía de derechos y deberes de los estudiantes de la UNAM](https://archivos.juridicas.unam.mx/www/bjv/libros/10/4603/2.pdf)
-
+* [Protocolo para la atención integral de los casos de violencia por razón de género en la UNAM](https://www.gaceta.unam.mx/wp-content/uploads/2022/11/221117-suplemento-protocolo-para-atencion-integral-de-violencia-por-razones-de-genero.pdf)
+* [Paquete informativo de Igualdad de Género 25N](https://www.ingenieria.unam.mx/paginas/paquete_igualdad_genero/)
 
 * * * 
 <a id="forms"></a>
