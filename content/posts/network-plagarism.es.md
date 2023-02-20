@@ -17,7 +17,7 @@ curiosidad, por varios aspectos:
     y [aquí
     otras](https://tesiunam.dgb.unam.mx/F/?func=find-b&local_base=TES01&request=I.+Meza&find_code=WASE&=)
     (No me pregunten por qué son dos listas 🙃)
-* En el rol de supervisor, he sido testigo del esfuerzo que les alumnes y su
+* En el rol de supervisor, he sido testigo del esfuerzo que les alumnes y sus
   familias invierten para realizar la tesis
 * Como supervisor y sinodal también he visto  el esfuerzo que ponen colegas para
     hacer una revisión a conciencia de los textos
@@ -66,7 +66,7 @@ Ortiz_ quien dirigió las tesis involucradas en el [caso que originó todo
 esto](https://es.wikipedia.org/wiki/Yasm%C3%ADn_Esquivel#Acusaci%C3%B3n_de_plagio).
 Ella dirigió varias tesis y podemos implementar algunos algoritmos con estas. Con
 esta decisión esperamos que al menos para las dos tesis que originaron todo este
-revuelo encontremos evidencia de coincidencia entre las tesis.
+revuelo encontremos evidencia de coincidencia entre ellas.
 
 
 ### 1. Conseguir las tesis
@@ -89,7 +89,7 @@ el código; para manipular los elementos
 relevantes de cada página de resultados y la ficha usa
 [_parsel_](https://pypi.org/project/parsel/). La información se extrae y se pone
 en una base de datos local [_tinyDB_](https://pypi.org/project/tinydb/). Como
-vamos a tener varios de estos _scripts_ los integro con
+vamos a tener varios de estos _scripts_ se integraron con
 [_click_](https://pypi.org/project/click/).  El comando `download-query` hace
 esta tarea por si quieren explorar su funcionamiento, ojo 👀   por ahora solo puede
 buscar por supervisores.
@@ -101,9 +101,9 @@ comando `download-pdf-populate-text`.
 
 <div class="notification is-danger is-light">
 Si ustedes bajan <em>pdfs</em> no tienen la licencia para distribuirlas por su cuenta, es decir no
-pueden ponerlas en otro lado de forma libre de acceso. Si las quieren compartir
+pueden ponerlas en otro lado para su acceso de forma libre. Si las quieren compartir
 con alguien tienen dos opciones: o establecen una colaboración, o le pasan los parámetros de la
-búsqueda que permite identificar las URL únicas y que esa persona las baje de
+búsqueda que permite identificar las URL únicas y que esa persona baje de
 nuevo los archivos.
 </div>
 
@@ -129,7 +129,7 @@ consideraciones con estos datos:
    no corresponden con ningún documento _pdf_ (hasta dónde me alcanzó la
    paciencia para averiguar).
 2. Aquí solo vemos las tesis supervisadas con un nombre especifico, si existe
-   otra tesis con una variante del nombre, no la recuperamos.
+   otra tesis con una variante de ese nombre, no las estamos recuperando.
 
 ### 2. Preparar la tesis y limpiarlas
 
@@ -144,24 +144,25 @@ Ante esta situación, lo que se puede hacer es pasar los _pdfs_ por un
 [OCR](https://es.wikipedia.org/wiki/Reconocimiento_%C3%B3ptico_de_caracteres)
 moderno, en particular [__teseract__](https://github.com/tesseract-ocr/) que es un sistema de software libre con
 modelos competitivos. Además existe la librería
-[_pytesseract_](https://pypi.org/project/pytesseract/) que da acceso al OCR y
+[_pytesseract_](https://pypi.org/project/pytesseract/) que da acceso al OCR
+desde python y
 que junto con la librería [_pdf2image_](https://pypi.org/project/pdf2image/)
 hacen el proceso muy fácil. Una consideración aquí es que el proceso es lento
 ⏳ (cuatro días en una laptop 💻). El código que hace esta función se encuentra
 asociado al comando `download_pdf_populate_text`.
 
 El resultado del proceso de OCR es un archivo en formato de texto con el texto
-recuperado del OCR, a diferencia de extraer texto, este método genera un texto
+recuperado del proceso de OCR, a diferencia de extraer texto, este método genera un texto
 por archivo que corresponde a toda la tesis. Sin embargo hay varios problemas a
 tener en cuenta:
 
 * Tesis cuya fuente fue la digitalización, escaneo, y que originalmente fueron
     escritas en máquina de escribir contienen muchos errores, pero con
-    _tesseract_ se produce una mejor transcripción que la introducida durante la
+    _tesseract_ al menos se produce una mejor transcripción que la introducida durante la
     digitalización 😉
 * Este problema es temporal, tesis más recientes tienen menos errores. 
 * Otra fuente de diferencias es que tesis viejitas tienen a usar la separación
-    de palabras cuando se alcanza el final del margen (-). Tesis más recientes
+    de palabras cuando se alcanza el final del margen usando el guión (-). Tesis más recientes
     tienden a usar un justificado por espaciado entre palabras.
 * La mayoría de las tesis en sus primeras páginas contiene la misma información
     proveniente de un aviso legal de las Tesis UNAM.
@@ -185,14 +186,14 @@ ejemplifica en la siguiente tabla:
 
 | Texto original | Texto "limpio" |
 |:--------------:|:------------------:
-| El gato, Minino, camina sobre la barda, su sombra se refleja en el piso. | gato minino camina sobre barda su sombra refleja piso |
+| El gato, Minino, camina sobre la barda, su sombra se refleja en el piso. | gato minino camina sobre barda sombra refleja piso |
 
 ###  Comparar dos tesis
 
-Ahora que se tiene texto "limpio" se puede comparar dos tesis directamente, como
+Ahora que se tiene el texto "limpio" se puede comparar dos tesis directamente, como
 queremos ver como se influyeron las tesis tenemos que comparar todas contra
-todas. Aunque podemos aprovechar el hecho que la tesis A comparte segmentos con
-la B, la comparación de B con A nos da el mismo resultado. Es decir solo tenemos
+todas. Aunque podemos aprovechar el hecho que la tesis A comparada con B,  nos
+da el mismo resultado que B con A. Es decir solo tenemos
 que hacer la mitad de comparaciones. 
 
 Para comparar dos textos existen [varias técnicas](https://pypi.org/project/stop-words/); sin embargo en este caso
@@ -203,7 +204,7 @@ dos tesis. Para lograr identificar los _n-gramas_ del texto se extraen _n_
 palabras consecutivas, y en lugar de extraer las siguientes 10, lo que se hace
 es que nos movemos una palabra y comenzamos una nueva secuencia a partir de
 estas. Es decir las secuencias son continuas, en lugar de ser secuenciales;
-esto nos da más chance de encontrar secuencias comunes. En el caso del script
+esto nos da más chance de encontrar secuencias comunes. En el caso del _script_
 esta función se consolida en el comando `similar_content` que crea un archivo
 con la información de todas las comparaciones.
 
