@@ -297,7 +297,7 @@ class="has-background-warning-light">color amarillo</span>.
 - Se detectó un problema con la memoria de la computadora
 - A G le quedó la tare de buscar un código ejemplo
 
-- El resumen de la junta es:</div><div class="has-background-warning-light">Se revisaron todas las tareas pasadas, concluyendo
+El resumen de la junta es:</div><div class="has-background-warning-light">Se revisaron todas las tareas pasadas, concluyendo
     la mayoría de ellas, identificando el nuevo código y detectando un problema
     con la memoria de la computadora. G se encargará de buscar un código ejemplo
     para instalar el Notebook.</div>
@@ -423,6 +423,11 @@ def obtener_canales_galaxia(imagen):
   # Devolver los canales
   return r, g, b</pre>
 </div>
+
+### Ojo
+
+Algunas de las respuestas dadas están totalmente erroneas.
+
 
 ## ¿Por qué el éxito de _GPT-3_: autosupervisión?
 
