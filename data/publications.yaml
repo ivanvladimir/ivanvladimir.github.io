@@ -2053,6 +2053,55 @@ for Neural Text Summarization with Transformers"
             draft: "pubs/2013/ledesma13distanceA.pdf"
 
     - tech:
+        -   bibtex_label: trejo23when
+            title: "When AI is not the solution: Towards integral co-design processes"
+            book:
+                title: "Project: Co-designing technology with indigenous interpreters"
+                link: "https://turing.iimas.unam.mx/fair/"
+            authors:
+                - Sofía Trejo
+                - Hamlet García
+                - Ivan Meza
+                - Gaby León
+            year: 2023
+            pages: "26"
+            links: !!omap
+                - pdf: "https://turing.iimas.unam.mx/fair/docs/paper_en.pdf"
+                - site: "https://turing.iimas.unam.mx/fair/documents.html"
+
+        -   bibtex_label: trejo23cuando
+            title: "Cuando la IA no es la solución: hacia procesos integrales de co-diseño"
+            book:
+                title: "Project: Co-designing technology with indigenous interpreters"
+                link: "https://turing.iimas.unam.mx/fair/"
+            authors:
+                - Sofía Trejo
+                - Hamlet García
+                - Ivan Meza
+                - Gaby León
+            year: 2023
+            pages: "27"
+            links: !!omap
+                - pdf: "https://turing.iimas.unam.mx/fair/docs/paper_es.pdf"
+                - site: "https://turing.iimas.unam.mx/fair/documents.html"
+
+        -   bibtex_label: trejo23cuandoes
+            title: "Cuando la IA no es la solución: hacia procesos integrales de co-diseño (versión extendida)"
+            book:
+                title: "Project: Co-designing technology with indigenous interpreters"
+                link: "https://turing.iimas.unam.mx/fair/"
+            authors:
+                - Sofía Trejo
+                - Hamlet García
+                - Ivan Meza
+                - Gaby León
+            year: 2023
+            pages: "47"
+            links: !!omap
+                - pdf: "https://turing.iimas.unam.mx/fair/docs/paper_es.pdf"
+                - site: "https://turing.iimas.unam.mx/fair/documents.html"
+
+
         -   bibtex_label: delpozo20etica
             title: "Ética"
             book:
