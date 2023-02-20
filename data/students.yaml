@@ -1,4 +1,19 @@
 theses:
+    - name: Ricardo García García
+      school:
+        name: Facultad de Ingeniería -- UNAM
+        link: "https://www.ingenieria.unam.mx/"
+      degree:
+        en: BsC Computer Engineer
+        es: Ingeniero en Computación
+      topic:
+        es: 'Reconocimiento de estructuras visuales utilizando aprendizaje no supervizado en corpus de galaxias '
+        en: 'Visual structure recognition using unsupervised learning in a corpus of Galaxies'
+      year: 2023
+      date: "20 de febrero de 2023"
+      file: pubs/students.pdf
+      link: "http://132.248.9.195/ptd2023/enero/0835056/0835056.pdf"
+
     - name: Mayra Cid Oros
       school:
         name: Facultad de Ciencias -- UNAM
