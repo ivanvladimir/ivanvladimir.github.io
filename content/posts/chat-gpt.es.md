@@ -67,7 +67,7 @@ de sus limitaciones, pero en definitiva es una nueva era en que miembros de
 diferentes sociedades comenzarán a interactuar con este tipo de sistemas de
 forma masiva y estos irán "mejorando" poco a poco.
 
-### ¿A todo esto qué son GPT-3 y Chat-GPT?
+### ¿A todo esto qué son GPT-3 y ChatGPT?
 
 Son dos productos, sistemas inteligentes, desarrollados por la empresa
 [OpenAI](https://openai.com/). ChatGPT está basado en GPT-3, bueno técnicamente
