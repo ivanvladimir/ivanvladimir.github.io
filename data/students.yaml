@@ -1,4 +1,20 @@
 theses:
+    - name: Arturo Ruiz Sánchez
+      school:
+        name: Facultad de Ingeniería -- UNAM
+        link: "https://www.ingenieria.unam.mx/"
+      degree:
+        en: BsC Geophysical Engineer
+        es: Ingeniero Geofísico
+      topic:
+        es: 'Redes neuronales artificiales aplicadas a la clasificación de litofacies en registros geofísicos de pozo'
+        en: 'Artificial neural networks applied to the classification of lithofacies in geophysical well logs'
+      year: 2023
+      date: "28 de febrero de 2023"
+      file: pubs/students.pdf
+      link: "http://132.248.9.195/ptd2023/febrero/0835281/0835281.pdf"
+
+
     - name: Ricardo García García
       school:
         name: Facultad de Ingeniería -- UNAM
