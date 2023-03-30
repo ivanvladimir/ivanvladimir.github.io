@@ -728,6 +728,25 @@
                 DOI: 10.5772/56906
 
     - journal:
+        -   bibtex_label: hernandez23state
+            title: "The state of end-to-end systems for Mexican Spanish speech recognition"
+            book:
+                title: "Procesamiento del Lenguaje Natural"
+                link: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/index"
+            authors:
+                - Hernández-Mena Carlos
+                - Ivan Meza
+            year: 2023
+            pages: "135-144"
+            vol: 70
+            links: !!omap
+                - link: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6485"
+                - pdf: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/download/6485/3892pdf"
+            info:
+                ISSN:
+                    printed: 1135-5948
+                    online: 1989-7553
+
         -   bibtex_label: kann22americas
             title: "AmericasNLI: Machine translation and natural language inference systems for Indigenous languages of the Americas"
             book:
