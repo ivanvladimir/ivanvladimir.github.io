@@ -52,7 +52,7 @@ documentar dónde estamos ahora:
 
 Es interesante que la idea de crear reconocedores de voz para el Español de
 México surgió de la mano de la creación de corpus (colecciones de datos
-lingüísticamente motivados) en USA durante la segunda mitad de los noventa, en dónde la creación de reconocedores de voz para el Inglés
+lingüísticamente motivados) en E.U. durante la segunda mitad de los noventa, en dónde la creación de reconocedores de voz para el Inglés
 se estaba estabilizando y se vislumbraba que los corpus serían una pieza importante
 para avanzar el campo. Ejemplo de estos corpus son:
 
@@ -124,7 +124,7 @@ propuso diseñar su corpus siguiente los siguientes enfoques:
 1. Habla espontánea, aunque los primeros recursos fueron de habla espontanea
    después el campo se concentró en habla leía que resulta mucho más fácil de
    reconocer.
-1. Uso para sus recursos una licencia abierta para poder compartirlos.
+1. Usó para sus recursos una licencia abierta para poder compartirlos.
 1. Se fijó en tener un balance de género, corpus como DIMEx100 fueron diseñanos con esto
    en mente, pero más adelante cuando se obtienen datos de internet el balance
    de género no necesariamente se cumple.
@@ -170,7 +170,8 @@ durante este periodo. Comenzamos con
 [Sphinx](https://sphinxsearch.com/downloads/current/), en algún momento tuvimos
 que aprender sobre [HTK](https://htk.eng.cam.ac.uk/); para 2015 el sistema
 [Kaldi](https://www.kaldi-asr.org/) se había popularizado para el desarrollo de
-sistemas de reconocimiento de voz (todavía es muy usado); finalmente en 2016 se comenzaría a consolidad
+sistemas de reconocimiento de voz (todavía es muy usado); finalmente en 2016 se
+comenzaría a consolidar
 una nueva era enfocada en técnicas de redes neuronales:
 [NeMo](https://arxiv.org/abs/1909.09577),
 [Wav2vec](https://proceedings.neurips.cc/paper/2020/hash/92d1e1eb1cd6f9fba3227870bb6d7f07-Abstract.html),
@@ -196,8 +197,9 @@ Si quieren leer más sobre esta experiencia pueden consultar este artículo:
 
 * Hernández-Mena, C. y Meza, I : [El estado de los sistemas end-to-end para el
     reconocimiento de voz del Español de
-    México](http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6485). Procesamiento del Lenguaje
-    Natural.Vol. 70. pp. 135-144. 2023.
+    México](http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6485).
+    _Procesamiento del Lenguaje
+    Natural_. Vol. 70. pp. 135-144. 2023.
 
 ## Nuevos modelos
 
