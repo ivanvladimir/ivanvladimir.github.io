@@ -573,6 +573,237 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+
+    - name: Didier Gomez
+      school:
+        name: FP-UNAM
+        link: "https://www.psicologia.unam.mx/"
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+      year: 2023
+
+    - name: Erik Mora
+      school:
+        name: FP-UNAM
+        link: "https://www.psicologia.unam.mx/"
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+      year: 2023
+
+
+    - name: Marlene Reyes
+      school:
+        name: FP-UNAM
+        link: "https://www.psicologia.unam.mx/"
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+      year: 2023
+
+    - name: Gustavo López
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+      year: 2023
+
+    - name: Oscar Casasola
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+      year: 2023
+
+    - name: Shuai Shen
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+      year: 2023
+
+    - name: Pablo Benitez
+      school: 
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2022
+      topic:
+        en: "Social Service: Forensic speech"
+        es: "Servicio Social: Voz forénse"
+
+    - name: Marco Orduña
+      school: 
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2022
+      topic:
+        en: "Social Service: Forensic speech"
+        es: "Servicio Social: Voz forénse"
+
+
+    - name: Karla Quiroz
+      school: 
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2022
+      topic:
+        en: "Social Service: Forensic speech"
+        es: "Servicio Social: Voz forénse"
+
+    - name: Ángel Gonzalez
+      school: 
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2022
+      topic:
+        en: "Social Service: MT for indigenous languages"
+        es: "Servicio Social: TA para lenguas originarias"
+
+    - name: Sofía Pascual
+      school:
+        name: FES Acatlán
+        link: "https://www.acatlan.unam.mx/"
+      topic:
+          en: "Social Service: Bird identification"
+          es: "Servicio Social: Identificación de Aves"
+      year: 2022
+
+    - name: Alexis Aguilera
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+      year: 2022
+
+    - name: Arturo Ruiz
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+      year: 2022
+
+    - name: Kaleb Pascoe
+      school: 
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2022
+      topic:
+        en: "Social Service: Information extraction"
+        es: "Servicio Social: Extracción de información"
+
+    - name: Marco Loreto
+      school: 
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2022
+      topic:
+        en: "Social Service: Information extraction"
+        es: "Servicio Social: Extracción de información"
+
+    - name: Pamela Ponce
+      school:
+        name: FES Acatlán
+        link: "https://www.acatlan.unam.mx/"
+      topic:
+          en: "Social Service: Bird identification"
+          es: "Servicio Social: Identificación de Aves"
+      year: 2022
+
+    - name: Xareny Avila
+      school: 
+        name: FFyL
+        link: "http://www.filos.unam.mx/"
+      year: 2022
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+
+    - name: Enki Barra
+      school: 
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2022
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+      year: 2022
+
+    - name: Ulrich Villavicencio
+      school: 
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2022
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+
+    - name: Xareny Avila
+      school: 
+        name: FFyL
+        link: "http://www.filos.unam.mx/"
+      year: 2022
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+
+    - name: Juan Jasso
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+      year: 2022
+
+    - name: Noél Carrasco
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+      year: 2022
+
+    - name: Torres Rocha
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx/"
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+      year: 2022
+
+    - name: Cristian Martínez
+      school: 
+        name: FFyL
+        link: "http://www.filos.unam.mx/"
+      year: 2022
+      topic:
+        en: "Social Service: Violent events detection"
+        es: "Servicio Social: Detección de eventos violentos"
+
+    - name: Alejandra Aguirre
+      school: 
+        name: FFyL
+        link: "http://www.filos.unam.mx/"
+      year: 2022
+      topic:
+        en: "Social Service: Violent events detection"
+        es: "Servicio Social: Detección de eventos violentos"
+
+
+
     - name: Diego Rodríguez
       school:
           name: FC-UNAM
@@ -2038,16 +2269,6 @@ formal:
         en: "Intership at IIMAS, Corpora website"
         es: "Estancia en el IIMAS, sitio web corpora"
       year: 2014
-
-    - name: Violeta Ávila
-      school: 
-        name: UVA
-        link: "http://www.uva.edu.mx/tepic/"
-      year: 2013
-      topic:
-        en: "Summer intership: Delfin"
-        es: "Verano científico: Programa Delfín"
-      year: 2013
 
     - name: Kevin Basto
       school: 
