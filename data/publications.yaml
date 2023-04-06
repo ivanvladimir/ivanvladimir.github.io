@@ -2072,6 +2072,61 @@ for Neural Text Summarization with Transformers"
             file: "pubs/2013/ledesma13distanceA.pdf"
             draft: "pubs/2013/ledesma13distanceA.pdf"
 
+    - divulgation:
+        -   bibtex_label: meza22elarte
+            title: "El arte de escribir… según las computadoras"
+            book:
+                title: Letrillas, Letras libres
+                link: "https://letraslibres.com/"
+            authors:
+                - Ivan Meza
+            year: 2022
+            volume: "288"
+            pages: "74-75"
+            links: !!omap
+              - pdf: "https://letraslibres.com/wp-content/uploads/2022/11/letrillas-mex.pdf"
+              - link: "https://letraslibres.com/revista/el-arte-de-escribir-segun-las-computadoras/"
+
+        -   bibtex_label: herrera21sastuit
+            title: "SASTuit, software de análisis de sentimiento utilizando aprendizaje automático"
+            book:
+                title: Komputer Sapiens
+                link: "http://smia.mx/komputersapiens"
+            authors:
+                - Anibal Herrera-Contreras
+                - Eddy Sánchez
+                - Ivan Meza
+                - Mirta Fuentes-Ramos
+            year: 2021
+            volume: "13:3"
+            pages: "42-47"
+            info:
+                ISSN: "2007-0691"
+            links: !!omap
+                - pdf: "http://smia.mx/komputersapiens/descargar.php?file=ks133_2.87MB_compacta.pdf"
+            draft: "pubs/2021/trejo21quien.pdf"
+
+
+        -   bibtex_label: trejo21quien
+            title: "¿Quién controla los sistemas de Inteligencia Artificial?"
+            book:
+                title: Anfibia
+                link: "http://revistaanfibia.com/"
+            authors:
+                - Sofía Trejo
+                - Fernanda López
+                - Ivan Meza
+                - Gastón González-(Ilustrador)
+            year: 2021
+            pages: "20"
+            info:
+                ISSN: "2344-9365"
+            links: !!omap
+                - online: "http://revistaanfibia.com/ensayo/quien-controla-los-sistemas-inteligencia-artificial/"
+            draft: "pubs/2021/trejo21quien.pdf"
+
+
+
     - tech:
         -   bibtex_label: trejo23when
             title: "When AI is not the solution: Towards integral co-design processes"
@@ -2242,58 +2297,5 @@ for Neural Text Summarization with Transformers"
             year: 2003
             links: !!omap
                 - draft: "pubs/2003/pineda03gramatica.pdf"
-
-    - divulgation:
-        -   bibtex_label: meza22elarte
-            title: "El arte de escribir… según las computadoras"
-            book:
-                title: Letrillas, Letras libres
-                link: "https://letraslibres.com/"
-            authors:
-                - Ivan Meza
-            year: 2022
-            volume: "288"
-            pages: "74-75"
-            links: !!omap
-              - pdf: "https://letraslibres.com/wp-content/uploads/2022/11/letrillas-mex.pdf"
-              - link: "https://letraslibres.com/revista/el-arte-de-escribir-segun-las-computadoras/"
-
-        -   bibtex_label: herrera21sastuit
-            title: "SASTuit, software de análisis de sentimiento utilizando aprendizaje automático"
-            book:
-                title: Komputer Sapiens
-                link: "http://smia.mx/komputersapiens"
-            authors:
-                - Anibal Herrera-Contreras
-                - Eddy Sánchez
-                - Ivan Meza
-                - Mirta Fuentes-Ramos
-            year: 2021
-            volume: "13:3"
-            pages: "42-47"
-            info:
-                ISSN: "2007-0691"
-            links: !!omap
-                - pdf: "http://smia.mx/komputersapiens/descargar.php?file=ks133_2.87MB_compacta.pdf"
-            draft: "pubs/2021/trejo21quien.pdf"
-
-
-        -   bibtex_label: trejo21quien
-            title: "¿Quién controla los sistemas de Inteligencia Artificial?"
-            book:
-                title: Anfibia
-                link: "http://revistaanfibia.com/"
-            authors:
-                - Sofía Trejo
-                - Fernanda López
-                - Ivan Meza
-                - Gastón González-(Ilustrador)
-            year: 2021
-            pages: "20"
-            info:
-                ISSN: "2344-9365"
-            links: !!omap
-                - online: "http://revistaanfibia.com/ensayo/quien-controla-los-sistemas-inteligencia-artificial/"
-            draft: "pubs/2021/trejo21quien.pdf"
 
 
