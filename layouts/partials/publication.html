@@ -1,4 +1,4 @@
-	{{partial "authors.html" (dict "authors" .authors "size" (sub (len .authors) 2))}}: {{.title}}. <em><a href="{{.book.link}}">{{.book.title}}</a>.</em>{{if .vol}}Vol. {{.vol}}{{end}}. pp. {{.pages}}. {{.year}}.
+	{{partial "authors.html" (dict "authors" .authors "size" (sub (len .authors) 2))}}: {{.title}}. <em><a href="{{.book.link}}">{{.book.title}}</a>.</em>{{if .vol}} Vol. {{.vol}}.{{end}} pp. {{.pages}}. {{.year}}.
 
 	<nav class="level">
 	    <div class="level-left">
