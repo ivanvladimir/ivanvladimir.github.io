@@ -813,8 +813,8 @@
                 - Delfino Zacarías
                 - Ivan Meza
             year: 2021
+            vol: "150, No. 5"
             pages: "10"
-            note: Por aparecer
 
         -   bibtex_label: mena17automatic
             title: Automatic speech recognizers for Mexican Spanish and its open resources
