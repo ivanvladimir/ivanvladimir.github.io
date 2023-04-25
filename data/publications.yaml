@@ -815,6 +815,9 @@
             year: 2021
             vol: "150, No. 5"
             pages: "10"
+            links: !!omap
+                - draft: "https://www.dropbox.com/s/31kqjgk6ewg77iq/zacarias21traductor.pdf?dl=0"
+
 
         -   bibtex_label: mena17automatic
             title: Automatic speech recognizers for Mexican Spanish and its open resources
