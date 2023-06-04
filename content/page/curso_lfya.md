@@ -106,8 +106,7 @@ Revisiones
 
 * [Batería de
     preguntas](https://paper.dropbox.com/doc/Revision-3-Bateria-de-ejercicios--B5mreQb~UoPdfXtpOoyVx8D1AQ-h0AndzmDwz8snzC9lOIIF)
-* [Bibliografía
-    extensa](https://paper.dropbox.com/doc/Revision-3-Rubrica--B5mIYvmIY__6HQniH_IE4GyEAQ-RA3OSh1fNf2xQJGPFtKbo)
+* [Rúbrica](https://paper.dropbox.com/doc/Revision-3-Rubrica--B5mIYvmIY__6HQniH_IE4GyEAQ-RA3OSh1fNf2xQJGPFtKbo)
 
 
 * * *
