@@ -99,15 +99,15 @@ Revisiones
 
 ## Revisión 2
 
-* [Batería de preguntas]()
-* [Rúbrica]()
+* [Batería de preguntas](https://paper.dropbox.com/doc/Revision-2-Bateria-de-ejercicios--B4aTubZ0X1r63upgw_hdaCePAQ-PacLIUZALTkv9o0oX9J1A)
+* [Rúbrica](https://paper.dropbox.com/doc/Revision-2-Rubrica--B4YxQePO947WiUojTL41_jRDAQ-vYX5GNGhhXomGXLx0xpxN)
 
 ## Revisión 3
 
 * [Batería de
-    preguntas]()
+    preguntas](https://paper.dropbox.com/doc/Revision-3-Bateria-de-ejercicios--B5mreQb~UoPdfXtpOoyVx8D1AQ-h0AndzmDwz8snzC9lOIIF)
 * [Bibliografía
-    extensa]()
+    extensa](https://paper.dropbox.com/doc/Revision-3-Rubrica--B5mIYvmIY__6HQniH_IE4GyEAQ-RA3OSh1fNf2xQJGPFtKbo)
 
 
 * * *

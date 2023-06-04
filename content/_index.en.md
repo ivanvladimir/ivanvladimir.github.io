@@ -22,7 +22,8 @@ Recently I have been working on the following topics:
 
 I coordinate the [Laboratorio L52+](https://l52mas.gitlab.io/).
 
-I teach Formal Languages and Automata[https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya/].
+I teach Formal [Languages and
+Automat](https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya/).
 course at <a href="https://www.ingenieria.unam.mx/">School of Engineering</a>
 
 
