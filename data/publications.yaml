@@ -816,8 +816,9 @@
             vol: "150, No. 5"
             pages: "10"
             links: !!omap
-                - draft: "https://www.dropbox.com/s/31kqjgk6ewg77iq/zacarias21traductor.pdf?dl=0"
-
+                - pdf: "https://www.rcs.cic.ipn.mx/rcs/2021_150_5/Traductor%20automatico%20neuronal%20Ayuuk-Espanol.pdf"
+                - abstract: "https://www.rcs.cic.ipn.mx/rcs/2021_150_5/Traductor%20automatico%20neuronal%20Ayuuk-Espanol.html"
+                - link: "https://www.rcs.cic.ipn.mx/rcs/2021_150_5/"
 
         -   bibtex_label: mena17automatic
             title: Automatic speech recognizers for Mexican Spanish and its open resources
