@@ -588,6 +588,79 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Diana Sánchez
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2023
+      topic:
+        en: "Social Service: Voice"
+        es: "Servicio Social: Voz"
+
+    - name: André Acosta
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2023
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+
+    - name: Sebastían Alamina
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2023
+      topic:
+        en: "Social Service: Aprendiendo a navegar"
+        es: "Servicio Social: Leraning to navigate"
+
+    - name: José Morales
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2023
+      topic:
+        en: "Social Service: Aprendiendo a navegar"
+        es: "Servicio Social: Leraning to navigate"
+
+    - name: Pablo Uriel
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2023
+      topic:
+        en: "Social Service: Voice"
+        es: "Servicio Social: Voz"
+
+
+
+    - name: Josue Rivera
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2023
+      topic:
+        en: "Social Service: Birds"
+        es: "Servicio Social: Aves"
+
+    - name: Jorge Gonzalez
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2022
+      topic:
+        en: "Social Service: Learning to navigate"
+        es: "Servicio Social: Aprendiendo a navegar"
+
+    - name: Eric Baez
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2023
+      topic:
+        en: "Social Service: Irony"
+        es: "Servicio Social: Ironia"
 
     - name: Didier Gomez
       school:
@@ -661,7 +734,6 @@ formal:
       topic:
         en: "Social Service: Forensic speech"
         es: "Servicio Social: Voz forénse"
-
 
     - name: Karla Quiroz
       school: 
