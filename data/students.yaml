@@ -1,4 +1,19 @@
 theses:
+    - name: Victor Alejandro Reza López
+      school:
+        name: Facultad de Ciencias -- UNAM
+        link: "https://www.fciencias.unam.mx"
+      degree:
+        en: BsC Biology
+        es: Licenciado en Biología
+      topic:
+        es: 'Estimación de dinámicas y control de un proceso de digestión anaerobia mediante redes neuronales'
+        en: 'Estimation of dynamics and control of a process of digestion anaerobic using Neural Networks'
+      year: 2023
+      date: "28 de julio de 2023"
+      file: pubs/students.pdf
+      link: "http://132.248.9.195/ptd2023/junio/0840658/0840658.pdf"
+
     - name: Arturo Ruiz Sánchez
       school:
         name: Facultad de Ingeniería -- UNAM
