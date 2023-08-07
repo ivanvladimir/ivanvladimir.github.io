@@ -155,7 +155,7 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 Cursos anteriores
 =================
 
-* <a href='{{< ref "curso_lfya_2023II" >}}'>2023-I</a>
+* <a href='{{< ref "curso_lfya_2023II" >}}'>2023-II</a>
 * <a href='{{< ref "curso_lfya_2023I" >}}'>2023-I</a>
 * <a href='{{< ref "curso_lfya_2022II" >}}'>2022-II</a>
 * <a href='{{< ref "curso_lfya_2022I" >}}'>2022-I</a>
