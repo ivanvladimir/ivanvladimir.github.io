@@ -13,9 +13,9 @@ Esta es la página para el curso de Lenguajes Formales y Autómatas, por el mome
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
 * [El calendario de la
-    clases](https://docs.google.com/document/d/e/2PACX-1vRvPXrsMgiq8OgvHv1sQDSXJYE84bEZfevW1qrTDIW6Csoh6Iv-MVXzupocI-cSR0nb9HnP3O7FRIw8/pub)
+    clases](https://docs.google.com/document/d/e/2PACX-1vTu9wyATFFQju4nvepulv0_aYPBDP38eycMTzMxecwCpTQjRBi1K4zW2El9btQMWVZSS-rkpgI4ZCCX/pub)
 * [Presentación del
-    curso](https://docs.google.com/document/d/e/2PACX-1vRvPXrsMgiq8OgvHv1sQDSXJYE84bEZfevW1qrTDIW6Csoh6Iv-MVXzupocI-cSR0nb9HnP3O7FRIw8/pub)
+    curso]()
 * [Bibliografía](https://docs.google.com/document/d/e/2PACX-1vT4VCQhN2XyPNx3GhwFt1CZ9Do-mv5DVV0E_uf8Joaq0B-6-Vy4how-c3gnrMkDMrxAox0tDNlKYu7-/pub)
 * [Notas/libro del curso](https://ivanvladimir.gitlab.io/lfya_book/)
 
@@ -94,19 +94,18 @@ Revisiones
 
 ## Revisión 1
 
-* [Batería de preguntas](https://paper.dropbox.com/doc/Revision-1-Bateria-de-ejercicios--B09POSSMh1RD2UzCjNGR1fVOAQ-lPj81xIa57bSiD2z6m71t)
-* [Rúbrica](https://paper.dropbox.com/doc/Revision-1-Rubrica--B0~cjCMUgfOcocMmoiVlEOAkAQ-Tm8QwWROEjYuKE3mVipcX)
+* [Batería de preguntas]()
+* [Rúbrica]()
 
 ## Revisión 2
 
-* [Batería de preguntas](https://paper.dropbox.com/doc/Revision-2-Bateria-de-ejercicios--B4aTubZ0X1r63upgw_hdaCePAQ-PacLIUZALTkv9o0oX9J1A)
-* [Rúbrica](https://paper.dropbox.com/doc/Revision-2-Rubrica--B4YxQePO947WiUojTL41_jRDAQ-vYX5GNGhhXomGXLx0xpxN)
+* [Batería de preguntas]()
+* [Rúbrica]()
 
 ## Revisión 3
 
-* [Batería de
-    preguntas](https://paper.dropbox.com/doc/Revision-3-Bateria-de-ejercicios--B5mreQb~UoPdfXtpOoyVx8D1AQ-h0AndzmDwz8snzC9lOIIF)
-* [Rúbrica](https://paper.dropbox.com/doc/Revision-3-Rubrica--B5mIYvmIY__6HQniH_IE4GyEAQ-RA3OSh1fNf2xQJGPFtKbo)
+* [Batería de preguntas]()
+* [Rúbrica]()
 
 
 * * *
@@ -156,6 +155,7 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 Cursos anteriores
 =================
 
+* <a href='{{< ref "curso_lfya_2023II" >}}'>2023-I</a>
 * <a href='{{< ref "curso_lfya_2023I" >}}'>2023-I</a>
 * <a href='{{< ref "curso_lfya_2022II" >}}'>2022-II</a>
 * <a href='{{< ref "curso_lfya_2022I" >}}'>2022-I</a>
