@@ -1442,6 +1442,22 @@
                 ISBN: "978-190-430-386-2"
 
     - workshop:
+        -   bibtex_label: baez23iimas
+            title: "IIMAS-UNAM Team entry: Transformer Adapters for Sentiment Analysis of REST-MEX 2023"
+            book:
+                title: "REST-MEX"
+                link: "https://sites.google.com/cimat.mx/rest-mex2023"
+            authors:
+                - Eric Baez
+                - Isaac Barrón
+                - Héctor Becerril
+                - Ximena Contreras
+                - Ivan Meza
+            year: 2023
+            pages: "7"
+            vol: ""
+            note: "A aparecer"
+
         -   bibtex_label: hernandez22
             title: "Creating Mexican Spanish Language Resources through the Social Service Program"
             book: 
