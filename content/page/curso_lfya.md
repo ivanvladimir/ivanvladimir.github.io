@@ -44,55 +44,55 @@ Sesiones
 | Semana | Tema     | Presentaciones | Notas   | Vídeos  | Notebook |
 |--------|:---------|:--------------:|:-------:|:-------:|:--------:|
 | 1  | Introducción | 
-[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vT-kGUqg4MtKdMTXLCyEwBH4hqCXQIgIQMtr_MTl8vLR5Jw90uZJVcm4paIZOsF8dJBOh81b10t-HwH/pub?start=true&loop=false&delayms=60000) | 
-[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/00intro/) | 
-[📺](https://www.youtube.com/watch?v=vxQGicbsdFQ) | |
+[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vT-kGUqg4MtKdMTXLCyEwBH4hqCXQIgIQMtr_MTl8vLR5Jw90uZJVcm4paIZOsF8dJBOh81b10t-HwH/pub?start=true&loop=false&delayms=60000){:target="_blank"} | 
+[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/00intro/){:target="_blank"} | 
+[📺](https://www.youtube.com/watch?v=vxQGicbsdFQ){:target="_blank"} | |
 | 2  | De lenguajes y palabras | 
-[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vQJZ0r7zytCgip4fg_WsPB-ZEDaQSs0ZPeFJ0iNzYmIrgwlZER__Anc34c7EZhZO0LpvatOPeFzgLNP/pub?start=false&loop=false&delayms=60000) | 
-[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/01delenguajesypalabras/) | 
-[📺](https://youtu.be/tMnkkgth5Ao) | 
-[📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/01%20De%20lenguajes%20y%20palabras.ipynb) |
+[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vQJZ0r7zytCgip4fg_WsPB-ZEDaQSs0ZPeFJ0iNzYmIrgwlZER__Anc34c7EZhZO0LpvatOPeFzgLNP/pub?start=false&loop=false&delayms=60000){:target="_blank"} | 
+[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/01delenguajesypalabras/){:target="_blank"} | 
+[📺](https://youtu.be/tMnkkgth5Ao){:target="_blank"} | 
+[📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/01%20De%20lenguajes%20y%20palabras.ipynb){:target="_blank"} |
 | 3  | La máquina sin memoria | 
-[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vTXt-AWzIMY4nhG1GrHXLHumRzdDciU-Fe1-m4iAxtkj359fIxHvNR2Xi9p4A06HCt_hGhmxkv6RQ4W/pub?start=false&loop=false&delayms=60000) | 
-[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/02lam%C3%A1quinasinmemoria/) | 
-[📺](https://youtu.be/1zxzk5p-_eY) | 
-[📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/02%20La%20m%C3%A1quina%20sin%20memoria.ipynb) |
+[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vTXt-AWzIMY4nhG1GrHXLHumRzdDciU-Fe1-m4iAxtkj359fIxHvNR2Xi9p4A06HCt_hGhmxkv6RQ4W/pub?start=false&loop=false&delayms=60000){:target="_blank"} | 
+[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/02lam%C3%A1quinasinmemoria/){:target="_blank"} | 
+[📺](https://youtu.be/1zxzk5p-_eY){:target="_blank"} | 
+[📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/02%20La%20m%C3%A1quina%20sin%20memoria.ipynb){:target="_blank"} |
 | 4  | Las máquinas que están en varios lugares | 
-[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vQYswVlMgBJ0EhTdIeSfrHT69mA9zbVGlSgc_JgDotUiy2PjwXS8Jt4ySz9rsRGHtjzDDGLAKEKaePo/pub?start=false&loop=false&delayms=60000) | 
-[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/03maquinasqueest%C3%A1nenvarioslugares/) | 
-[📺](https://www.youtube.com/watch?v=dCW4DKmAq8s) | 
-[📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/03%20Las%20m%C3%A1quina%20que%20est%C3%A1n%20en%20varios%20lugares.ipynb) |
+[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vQYswVlMgBJ0EhTdIeSfrHT69mA9zbVGlSgc_JgDotUiy2PjwXS8Jt4ySz9rsRGHtjzDDGLAKEKaePo/pub?start=false&loop=false&delayms=60000){:target="_blank"} | 
+[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/03maquinasqueest%C3%A1nenvarioslugares/){:target="_blank"} | 
+[📺](https://www.youtube.com/watch?v=dCW4DKmAq8s){:target="_blank"} | 
+[📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/03%20Las%20m%C3%A1quina%20que%20est%C3%A1n%20en%20varios%20lugares.ipynb){:target="_blank"} |
 | 5  | Abro paréntesis, abro paréntesis, cierro paréntesis, ... | 
-[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vR84_PQDru4XLqw28KWUyxCgMWwQOUWN73fLf5XOrwdb2v_AJP6tRNOWdrEU9vFsLUrAD9IRAQE5MeD/pub?start=false&loop=false&delayms=60000) |
-[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/04abropar%C3%A9ntesisabropar%C3%A9ntesiscierropar%C3%A9ntesis/) | 
-[📺](https://www.youtube.com/watch?v=hBkctmGZTzQ) | 
-[📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/04%20Abro%20par%C3%A9ntesis%2C%20abro%20par%C3%A9ntesis%2C%20cierro%20par%C3%A9ntesis.ipynb) |
+[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vR84_PQDru4XLqw28KWUyxCgMWwQOUWN73fLf5XOrwdb2v_AJP6tRNOWdrEU9vFsLUrAD9IRAQE5MeD/pub?start=false&loop=false&delayms=60000){:target="_blank"} |
+[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/04abropar%C3%A9ntesisabropar%C3%A9ntesiscierropar%C3%A9ntesis/){:target="_blank"} | 
+[📺](https://www.youtube.com/watch?v=hBkctmGZTzQ){:target="_blank"} | 
+[📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/04%20Abro%20par%C3%A9ntesis%2C%20abro%20par%C3%A9ntesis%2C%20cierro%20par%C3%A9ntesis.ipynb){:target="_blank"} |
 | 6  | Gramáticas libres de contexto en su habitat... y AP | 
-[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vR84_PQDru4XLqw28KWUyxCgMWwQOUWN73fLf5XOrwdb2v_AJP6tRNOWdrEU9vFsLUrAD9IRAQE5MeD/pub?start=false&loop=false&delayms=60000) | 
-[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/05gram%C3%A1ticaslibresdecontextoensuh%C3%A1bitatyap/) | 
-[📺](https://www.youtube.com/watch?v=dX_t2s266OM&feature=youtu.be) | 
-[📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/05%20Gram%C3%A1ticas%20libres%20de%20contexto%20en%20su%20habitat...%20y%20AP.ipynb) |
+[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vR84_PQDru4XLqw28KWUyxCgMWwQOUWN73fLf5XOrwdb2v_AJP6tRNOWdrEU9vFsLUrAD9IRAQE5MeD/pub?start=false&loop=false&delayms=60000){:target="_blank"} | 
+[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/05gram%C3%A1ticaslibresdecontextoensuh%C3%A1bitatyap/){:target="_blank"} | 
+[📺](https://www.youtube.com/watch?v=dX_t2s266OM&feature=youtu.be){:target="_blank"} | 
+[📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/05%20Gram%C3%A1ticas%20libres%20de%20contexto%20en%20su%20habitat...%20y%20AP.ipynb){:target="_blank"} |
 | 7  | Depende del contexto | 
-[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vQ36GhvlfuTtYNYBGUn04M6S6up5DS_ESr0yAGN0p_ybQzd18PtQalZWkqNyieuZzY-gqqrUjojrcED/pub?start=false&loop=false&delayms=60000) | 
-[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/06dependedelcontexto/) | 
-[📺](https://www.youtube.com/watch?v=dRt4us4Asl0) | 
-[📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/06%20Depende%20del%20contexto.ipynb) |
+[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vQ36GhvlfuTtYNYBGUn04M6S6up5DS_ESr0yAGN0p_ybQzd18PtQalZWkqNyieuZzY-gqqrUjojrcED/pub?start=false&loop=false&delayms=60000){:target="_blank"} | 
+[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/06dependedelcontexto/){:target="_blank"} | 
+[📺](https://www.youtube.com/watch?v=dRt4us4Asl0){:target="_blank"} | 
+[📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/06%20Depende%20del%20contexto.ipynb){:target="_blank"} |
 | 8  | Revisando la jerarquía de Chomsky |
-[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vTTd88UF65EeG9lbvDjI7raFs2yVqbOYaADySMxORYF1LiwiJInlp0ixaobPt60VkP77leLTqdNeS0d/pub?start=false&loop=false&delayms=60000) | 
-[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/07revisandolajerarqu%C3%ADadechomsky/) | 
-[📺](https://www.youtube.com/watch?v=fPjTMbV8Z4A&t=1s) | 
-[📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/07%20Revisando%20la%20jerarqu%C3%ADa%20de%20Chomsky.ipynb) |
+[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vTTd88UF65EeG9lbvDjI7raFs2yVqbOYaADySMxORYF1LiwiJInlp0ixaobPt60VkP77leLTqdNeS0d/pub?start=false&loop=false&delayms=60000){:target="_blank"} | 
+[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/07revisandolajerarqu%C3%ADadechomsky/){:target="_blank"} | 
+[📺](https://www.youtube.com/watch?v=fPjTMbV8Z4A&t=1s){:target="_blank"} | 
+[📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/07%20Revisando%20la%20jerarqu%C3%ADa%20de%20Chomsky.ipynb){:target="_blank"} |
 | 9  | La máquina con cinta | 
-[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vRZk39eT626zJkSSLUvxvfMWA6dHojVMzjwWfd-KtIZ0sY_mkyk4DQ0yQJm-sIWK4V6-LLvAj-V0LBi/pub?start=false&loop=false&delayms=60000) | 
-[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/08lam%C3%A1quinaconcinta/) | 
-[📺](https://www.youtube.com/watch?v=E2j91b4MoQw) | 
-[📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/08%20Maquinas%20con%20cinta.ipynb) |
+[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vRZk39eT626zJkSSLUvxvfMWA6dHojVMzjwWfd-KtIZ0sY_mkyk4DQ0yQJm-sIWK4V6-LLvAj-V0LBi/pub?start=false&loop=false&delayms=60000){:target="_blank"} | 
+[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/08lam%C3%A1quinaconcinta/){:target="_blank"} | 
+[📺](https://www.youtube.com/watch?v=E2j91b4MoQw){:target="_blank"} | 
+[📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/08%20Maquinas%20con%20cinta.ipynb){:target="_blank"} |
 | 10 | Máquinas que comen máquinas | 
-[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vTYlRbNWyngeP9N7_sYlKquR6FE_LkWL7W6lbrjCTSlgXbKuRGaUl6h5ugan_CWCc1ur_YhK8DqAN1W/pub?start=false&loop=false&delayms=60000) | 
-[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/09m%C3%A1quinasquecomenotrasm%C3%A1quinas/) | 
-[📺](https://www.youtube.com/watch?v=vIsyjCCcrZA) [📺](https://www.youtube.com/watch?v=_RXz6Sqa9Sc)  |  |
+[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vTYlRbNWyngeP9N7_sYlKquR6FE_LkWL7W6lbrjCTSlgXbKuRGaUl6h5ugan_CWCc1ur_YhK8DqAN1W/pub?start=false&loop=false&delayms=60000){:target="_blank"} | 
+[🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/09m%C3%A1quinasquecomenotrasm%C3%A1quinas/){:target="_blank"} | 
+[📺](https://www.youtube.com/watch?v=vIsyjCCcrZA){:target="_blank"} [📺](https://www.youtube.com/watch?v=_RXz6Sqa9Sc){:target="_blank"}  |  |
 | 11 | Extra: Recapitulación | 
-[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vS7Q-1YnvAf2SOE932uScwUMQeR258MHl7NBEzgwYN5UHYOsM4Z1Y9zHSDuj7ovLzcxclJyE9RoO1Az/pub?start=false&loop=false&delayms=60000) | | | |
+[🖥️](https://docs.google.com/presentation/d/e/2PACX-1vS7Q-1YnvAf2SOE932uScwUMQeR258MHl7NBEzgwYN5UHYOsM4Z1Y9zHSDuj7ovLzcxclJyE9RoO1Az/pub?start=false&loop=false&delayms=60000){:target="_blank"} | | | |
 
 
 * * *
