@@ -15,7 +15,7 @@ Esta es la página para el curso de Lenguajes Formales y Autómatas, por el mome
 * [El calendario de la
     clases](https://docs.google.com/document/d/e/2PACX-1vTu9wyATFFQju4nvepulv0_aYPBDP38eycMTzMxecwCpTQjRBi1K4zW2El9btQMWVZSS-rkpgI4ZCCX/pub)
 * [Presentación del
-    curso]()
+    curso](https://docs.google.com/presentation/d/e/2PACX-1vR7T6Q-HCFPIxv0hhwTxcXLWtVcIp0USuDIok-TKgaOg0KrbkG3g7oVryOJ5KRENqcVOoV2CBTju4wy/pub?start=false&loop=false&delayms=10000)
 * [Bibliografía](https://docs.google.com/document/d/e/2PACX-1vT4VCQhN2XyPNx3GhwFt1CZ9Do-mv5DVV0E_uf8Joaq0B-6-Vy4how-c3gnrMkDMrxAox0tDNlKYu7-/pub)
 * [Notas/libro del curso](https://ivanvladimir.gitlab.io/lfya_book/)
 
