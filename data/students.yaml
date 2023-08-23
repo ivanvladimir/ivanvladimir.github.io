@@ -588,6 +588,14 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Fernanda Martínez
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2023
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
     - name: Diana Sánchez
       school:
         name: FC-UNAM
