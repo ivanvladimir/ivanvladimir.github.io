@@ -66,8 +66,7 @@ Sesiones prácticas
 1. [Problemas con conjuntos](https://drive.google.com/file/d/1HrMgcp4jqow1thPTIPgXC8IidnnPggcB/view)
 2. [Problemas con
 lenguajes](https://ivanvladimir.github.io/lfya_ejercicios/01_problemas_lenguajes.html)
-3. [Problemas con autómatas
-finitos](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/03_2_fsm_examples.html)
+3. [Problemas máquinas sin memoria](https://ivanvladimir.github.io/lfya_ejercicios/02_problemas_maquinas_sin_memoria.html)
 4. [AFND, AFND-$\epsilon$ y
 ER](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/04_2_nfae_examples.html)
 5. [Gramáticas libres de
