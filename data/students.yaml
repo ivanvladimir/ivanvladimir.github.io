@@ -588,6 +588,26 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Julieta Flores 
+     school:
+        name: ENP 6
+        link: "https://www.prepa6.unam.mx/ENP6/_P6/"
+      topic:
+        en: "Youth towards research: Analysis of the approval of candidates in the 2023 elections in Coahuila and the State of Mexico through a language model"
+        es: "Jovenes hacia la investigación: Análisis de la aprobación a los candidatos en las elecciones 2023 en Coahuila y el Estado de México a través de un modelo de lenguaje"
+      now: FC-UNAM
+      year: 2023
+
+    - name: Santiago González
+      school:
+        name: ENP 6
+        link: "https://www.prepa6.unam.mx/ENP6/_P6/"
+      topic:
+        en: "Youth towards research: Analysis of the approval of candidates in the 2023 elections in Coahuila and the State of Mexico through a language model"
+        es: "Jovenes hacia la investigación: Análisis de la aprobación a los candidatos en las elecciones 2023 en Coahuila y el Estado de México a través de un modelo de lenguaje"
+      now: FC-UNAM
+      year: 2023
+
     - name: Fernanda Martínez
       school:
         name: FC-UNAM
