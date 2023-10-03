@@ -1445,8 +1445,8 @@
         -   bibtex_label: baez23iimas
             title: "IIMAS-UNAM Team entry: Transformer Adapters for Sentiment Analysis of REST-MEX 2023"
             book:
-                title: "REST-MEX"
-                link: "https://sites.google.com/cimat.mx/rest-mex2023"
+                title: "Proceedings of the Iberian Languages Evaluation Forum (IberLEF 2023) co-located with the Conference of the Spanish Society for Natural Language Processing (SEPLN 2023)"
+                link: "https://ceur-ws.org/Vol-3496/"
             authors:
                 - Eric Baez
                 - Isaac Barrón
@@ -1454,9 +1454,12 @@
                 - Ximena Contreras
                 - Ivan Meza
             year: 2023
-            pages: "7"
-            vol: ""
-            note: "A aparecer"
+            pages: "8"
+            vol: "3496"
+            links: !!omap
+                - pdf: "https://ceur-ws.org/Vol-3496/restmex-paper9.pdf"
+            info:
+                ISSN: "1613-0073"
 
         -   bibtex_label: hernandez22
             title: "Creating Mexican Spanish Language Resources through the Social Service Program"
