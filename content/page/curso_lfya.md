@@ -97,8 +97,8 @@ Revisiones
 
 ## Revisión 2
 
-* [Batería de preguntas]()
-* [Rúbrica]()
+* [Batería de preguntas](https://paper.dropbox.com/doc/Revision-2-Bateria-de-ejercicios--CBlSJLEoxbbMtiYvdVTIJb9NAg-JBycYugGsclQnh6gr61er)
+* [Rúbrica](https://paper.dropbox.com/doc/Revision-2-Rubrica--CBkd8HnXK1_OEptkLRE9Jz8tAQ-p4fFqijaUdhxeumXvQV73)
 
 ## Revisión 3
 
