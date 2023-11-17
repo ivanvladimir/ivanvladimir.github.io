@@ -1,6 +1,54 @@
 ---
 !!omap
     - congress:
+        -   bibtex_label: ebrahimi22findings
+            title: "Findings of the Second AmericasNLP Competition on Speech-to-Text Translation"
+            book:
+                title: "Proceedings of the NeurIPS 2022 Competitions Track"
+                link: "https://proceedings.mlr.press/v220/"
+            authors:
+                - Abteen Ebrahimi
+                - Manuel Mager
+                - Adam Wiemerslage
+                - Pavel Denisov
+                - Arturo Oncevay
+                - Danni Liu
+                - Sai Koneru
+                - Enes Yavuz 
+                - Zhaolin Li
+                - Jan Niehues
+                - Monica Romero
+                - Ivan Torre
+                - Tanel Alumäe
+                - Jiaming Kong
+                - Sergey Polezhaev
+                - Yury Belousov
+                - Wei-Rui Chen
+                - Peter Sullivan
+                - Ife Adebara
+                - Bashar Talafha
+                - Alcides Alcoba
+                - Muhammad Abdul-Mageed
+                - Luis Chiruzzo
+                - Rolando Coto-Solano
+                - Hilaria Cruz
+                - Sofía Flores-Solórzano
+                - Aldo Alvarez
+                - Ivan Meza 
+                - John Ortega
+                - Alexis Palmer
+                - Rodolfo Zevallos
+                - Kristine Stenzel
+                - Thang Vu
+                - Katharina Kann
+            year: 2022
+            links: !!omap
+                - pdf: "https://proceedings.mlr.press/v220/ebrahimi22a/ebrahimi22a.pdf"
+                - abstract: "https://proceedings.mlr.press/v220/ebrahimi22a.html"
+            pages: "217--232"
+            info:
+                ISSN: 1938-7228
+
         -   bibtex_label: ebrahimi22americasnli
             title: "AmericasNLI: Evaluating Zero-shot Natural Language Understanding of Pretrained Multilingual Models in Truly Low-resource Languages"
             book:
