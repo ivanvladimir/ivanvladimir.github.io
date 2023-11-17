@@ -1919,6 +1919,25 @@ for Neural Text Summarization with Transformers"
             pages: "41-45"
 
     - abstract:
+        -   bibtex_label: lopezreduccion
+            title: "Reducción del estigma en salud mental mediante un agente conversacional basado en la API de ChatGPT"
+            book:
+                title: "Primer congreso de Ciencia, Tecnología y Vinculación"
+                link: "http://www.academicos.icat.unam.mx/congreso.hgm/index.html"
+            authors:
+                - Alejandra López
+                - Lorena Alvarez
+                - Ivan Meza
+                - Victor Mijangos
+                - Alicia Muñiz
+                - Gabriela Martínez
+                - Cecilia Reyes
+            year: 2023
+            pages: "1"
+            links: !!omap
+                - pdf: "https://drive.google.com/file/d/1SZE0EItyoE_7Y0jqUSZpd-DxMOQcYZQ0/view?usp=sharing"
+            file: "pubs/2023/lopez23reduciendo.pdf"
+
         -   bibtex_label: meza20identificacion
             title: "Identificación forense de hablantes en español usando triplet loss"
             book:
