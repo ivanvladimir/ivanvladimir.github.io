@@ -588,6 +588,30 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Jorge Ramírez
+      school:
+        name: FP-UNAM
+        link: "https://www.psicologia.unam.mx/"
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+      year: 2023
+    - name: Omar Márquez
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2023
+      topic:
+        en: "Social Service: Violence events"
+        es: "Servicio Social: Eventos de violencia"
+    - name: Aarón Rodriguez
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2023
+      topic:
+        en: "Social Service: Extraction of results"
+        es: "Servicio Social: Extracción de resultados"
     - name: Julieta Flores 
       school:
         name: ENP 6
@@ -597,7 +621,6 @@ formal:
         es: "Jovenes hacia la investigación: Análisis de la aprobación a los candidatos en las elecciones 2023 en Coahuila y el Estado de México a través de un modelo de lenguaje"
       now: "FC-UNAM"
       year: 2023
-
     - name: Santiago González
       school:
         name: ENP 6
@@ -607,7 +630,6 @@ formal:
         es: "Jovenes hacia la investigación: Análisis de la aprobación a los candidatos en las elecciones 2023 en Coahuila y el Estado de México a través de un modelo de lenguaje"
       now: "FC-UNAM"
       year: 2023
-
     - name: Fernanda Martínez
       school:
         name: FC-UNAM
@@ -624,7 +646,6 @@ formal:
       topic:
         en: "Social Service: Voice"
         es: "Servicio Social: Voz"
-
     - name: André Acosta
       school:
         name: FC-UNAM
@@ -660,9 +681,6 @@ formal:
       topic:
         en: "Social Service: Voice"
         es: "Servicio Social: Voz"
-
-
-
     - name: Josue Rivera
       school:
         name: FI-UNAM
@@ -671,7 +689,6 @@ formal:
       topic:
         en: "Social Service: Birds"
         es: "Servicio Social: Aves"
-
     - name: Jorge Gonzalez
       school:
         name: FC-UNAM
