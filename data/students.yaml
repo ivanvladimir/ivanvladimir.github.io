@@ -588,6 +588,15 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Heili Espinosa
+      school:
+        name: FES Aragón-UNAM
+        link: "https://www.aragon.unam.mx/"
+      topic:
+        en: "Social Service: Data Labelling"
+        es: "Servicio Social: Etiquetación datos"
+      year: 2023
+ 
     - name: Jorge Ramírez
       school:
         name: FP-UNAM
