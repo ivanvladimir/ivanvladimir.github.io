@@ -2288,6 +2288,17 @@ for Neural Text Summarization with Transformers"
                 - pdf: "https://turing.iimas.unam.mx/fair/docs/paper_es.pdf"
                 - site: "https://turing.iimas.unam.mx/fair/documents.html"
 
+        -   bibtex_label: meza21nlp
+            title: "NLP Models for the Political Misogynistic Discourse Monitor Project"
+            book:
+                title: "Projecto: Political Misogynistic Discourse Monitor (PMDM)"
+                link: "https://github.com/fer-aguirre/pmdm"
+            authors:
+                - Ivan Meza
+            year: 2021
+            pages: "27"
+            links: !!omap
+                - pdf: "https://www.dropbox.com/scl/fi/1dwg8nkzfw8slc2nowd52/meza21nlp_tech_report.pdf?rlkey=2kfmnpaqzlu8u7m9evx9r5gdh&dl=0"
 
         -   bibtex_label: delpozo20etica
             title: "Ética"
