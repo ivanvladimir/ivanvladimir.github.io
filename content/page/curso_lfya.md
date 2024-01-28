@@ -13,9 +13,9 @@ Esta es la página para el curso de Lenguajes Formales y Autómatas, por el mome
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
 * [El calendario de la
-    clases](https://docs.google.com/document/d/e/2PACX-1vTu9wyATFFQju4nvepulv0_aYPBDP38eycMTzMxecwCpTQjRBi1K4zW2El9btQMWVZSS-rkpgI4ZCCX/pub)
+    clases](https://docs.google.com/document/d/e/2PACX-1vQYcwFYwcCtRkjZ1JsjthKDsCt-N-650DUbqvtMdkOUgArx6eZXdbZ0ilTCULpn-nqpMqorC7-qsPxz/pub)
 * [Presentación del
-    curso](https://docs.google.com/presentation/d/e/2PACX-1vR7T6Q-HCFPIxv0hhwTxcXLWtVcIp0USuDIok-TKgaOg0KrbkG3g7oVryOJ5KRENqcVOoV2CBTju4wy/pub?start=false&loop=false&delayms=10000)
+    curso](https://docs.google.com/presentation/d/e/2PACX-1vRhManjb7NkgJU67FC9jOQpns1WyIHP3uqryvUXwuneHXb9MmyHXAt7gnc2aTC18CMsGxaML1Rw13cH/pub?start=false&loop=false&delayms=10000)
 * [Bibliografía](https://docs.google.com/document/d/e/2PACX-1vT4VCQhN2XyPNx3GhwFt1CZ9Do-mv5DVV0E_uf8Joaq0B-6-Vy4how-c3gnrMkDMrxAox0tDNlKYu7-/pub)
 * [Notas/libro del curso](https://ivanvladimir.gitlab.io/lfya_book/)
 
@@ -92,18 +92,18 @@ Revisiones
 
 ## Revisión 1
 
-* [Batería de preguntas](https://paper.dropbox.com/doc/Revision-1-Bateria-de-ejercicios--B_WcKt_A9Gs9obpMPjQ01BX8AQ-0EQz0ScKv2tDXr57Gje7I)
-* [Rúbrica](https://paper.dropbox.com/doc/Revision-1-Rubrica--B_VYDtlSipZEh4re3p4dSY6vAQ-tfrjr5CwPYNxom29sxkeF)
+* [Batería de preguntas]()
+* [Rúbrica]()
 
 ## Revisión 2
 
-* [Batería de preguntas](https://paper.dropbox.com/doc/Revision-2-Bateria-de-ejercicios--CBlSJLEoxbbMtiYvdVTIJb9NAg-JBycYugGsclQnh6gr61er)
-* [Rúbrica](https://paper.dropbox.com/doc/Revision-2-Rubrica--CBkd8HnXK1_OEptkLRE9Jz8tAQ-p4fFqijaUdhxeumXvQV73)
+* [Batería de preguntas]()
+* [Rúbrica]()
 
 ## Revisión 3
 
-* [Batería de preguntas](https://paper.dropbox.com/doc/Revision-3-Bateria-de-ejercicios--CDl8~oc3eL9fNIOvmyk64Pw2AQ-1RufeOJrvinw84iH4P4ui)
-* [Rúbrica](https://paper.dropbox.com/doc/Revision-3-Rubrica--CDkViUsBlu_Pk9RrOudRYChsAQ-Rx6udruQnyW4vBSmeZWht)
+* [Batería de preguntas]()
+* [Rúbrica]()
 
 
 * * *
