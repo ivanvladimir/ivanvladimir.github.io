@@ -65,7 +65,16 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Centro de Investigaciones en Matemáticas, AC, Guanajuato</td>
         <td>Guanajuato</td>
         <td><a href="https://www.cimat.mx/wp-content/uploads/2022/07/Admision_2024_MaestriasGto_2.pdf" target="_blank">📑</a></td>
-        <td>4/21/2024</td>
+        <td>21/4/2024</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Ciencias de la computación</td>
+        <td><a href="https://unidad.gdl.cinvestav.mx/investigacion.html" target="_blank">🔗</a></td>
+        <td>Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional, Guadalajara</td>
+        <td>Jalisco</td>
+        <td><a href="https://unidad.gdl.cinvestav.mx/admision.html" target="_blank">📑</a></td>
+        <td>30/6/2024</td>
         <td></td>
     </tr>
     <tr>
@@ -85,6 +94,15 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td></td>
         <td></td>
         <td>Convocatoria 2024 no publicada</td>
+    </tr>
+    <tr>
+        <td>Ciencias en Inteligencia Artificial</td>
+        <td><a href="https://ingenieria.uaq.mx/index.php/oferta-educativa/maestrias/maestria-en-ciencias-en-inteligencia-artificial" target="_blank">🔗</a></td>
+        <td>Universidad Autónoma de Querétaro, Santiago de Querétaro</td>
+        <td>Querétaro</td>
+        <td><a href="https://ingenieria.uaq.mx/docs/2023/09/CONVOCATORIA-2024-1POSGRADO-FIN.pdf" target="_blank">📑</a></td>
+        <td></td>
+        <td>Entrada en Enero 2024</td>
     </tr>
     <tr>
         <td>Sistemas Computacionales</td>
@@ -126,7 +144,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Ciencias de la Computación</td>
         <td><a href="https://www.matematicas.uady.mx/planes-de-estudio/maestrias/maestria-en-ciencias-de-la-computacion" target="_blank">🔗</a></td>
         <td>Universidad Autónoma de Yucatán, Mérida</td>
-        <td>Yucatan</td>
+        <td>Yucatán</td>
         <td></td>
         <td></td>
         <td>Convocatoria 2024 no publicada</td>
@@ -147,7 +165,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Ciudad de México</td>
         <td><a href="https://www.posgrado.unam.mx/wp-content/uploads/2023/11/Convocatoria_2025-1_Noviembre_2023_Suplemento.pdf" target="_blank">📑</a></td>
         <td>12/2/2024</td>
-        <td> <span class="tag is-danger" target="_blank">Próxima</span>  </td>
+        <td> <span class="tag is-danger" target="_blank">Próxima a vencer</span>  </td>
     </tr>
     <tr>
         <td>Inteligencia Artificial</td>
@@ -168,7 +186,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td></td>
     </tr>
     <tr>
-        <td>Ingeniería Electrónica y Computación de Xalapa</td>
+        <td>Ingeniería Electrónica y Computación</td>
         <td><a href="https://www.uv.mx/miec/" target="_blank">🔗</a></td>
         <td>Universidad Veracruzana, Xalapa</td>
         <td>Veracruz</td>
