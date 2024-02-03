@@ -78,7 +78,16 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Convocatoria 2024 no publicada</td>
     </tr>
     <tr>
-        <td>Sistemas computacionales</td>
+        <td>Ciencias e Ingeniería de Datos</td>
+        <td><a href="https://fic.uat.edu.mx/FIC/maestriasMCID" target="_blank">🔗</a></td>
+        <td>Universidad Autónoma de Tamaulipas, Ciudad Victoria</td>
+        <td>Tamaulipas</td>
+        <td></td>
+        <td></td>
+        <td>Convocatoria 2024 no publicada</td>
+    </tr>
+    <tr>
+        <td>Sistemas Computacionales</td>
         <td><a href="https://msc.itsm.edu.mx/" target="_blank">🔗</a></td>
         <td>Instituto Superior de Misantla, Misantla</td>
         <td>Veracruz</td>
