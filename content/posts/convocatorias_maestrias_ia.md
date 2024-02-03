@@ -1,0 +1,171 @@
+---
+title: "Maestrías en instituciones públicas para estudiar Inteligencia Artificial"
+date: 2024-02-01
+publish: True
+tags: [maestria, posgrduate, artificial intelligence, inteligencia artificial]
+author: Ivan Vladimir Meza Ruiz
+language: es
+license: ccbysa
+---
+
+En México existen varios posgrados públicos donde se puede estudiar una maestría
+con especialización en Inteligencia Artificial o en temáticas similares, aquí
+algunos de ellos sin ningún orden en particular pero que conozco porque colegas talentosos trabajan ahí.
+
+<small>
+<div class="notification is-warning" target="_blank">
+Estaré actualizando la información periódicamente; si ves un error o quieres
+agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+maestria@gmail.com" target="_blank">aquí.</a>
+</div>
+</small>
+
+
+<table class="table is-size-6" target="_blank">
+	<thead>
+    <tr>
+        <th>Nombre</td>
+        <th>Sitio</td>
+        <th>Lugar</td>
+        <th>Estado</td>
+        <th>Convocatoria</td>
+        <th>Fecha final para aplicar</td>
+        <th>Observaciones</td>
+    </tr>
+	</thead>
+    <tr>
+        <td>Ciencias de la Computación</td>
+        <td><a href="https://maestriafcc.cs.buap.mx/" target="_blank">🔗</a></td>
+        <td>Benemérita Universidad Autónoma de Puebla, Puebla</td>
+        <td>Puebla</td>
+        <td><a href="https://viep.buap.mx/posgrados/sites/default/files/OfertaAcademica/Convocatorias/Maestria/Convocatoria2024_M.CsComputacion.pdf" target="_blank">📑</a></td>
+        <td>30/4/2024</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Ciencias de la Computación</td>
+        <td><a href="https://posgrados.cicese.mx/cienciasdelacomputacion" target="_blank">🔗</a></td>
+        <td>Centro de Investigación Científica y de Educación Superior de Ensenada, Ensenada</td>
+        <td>Baja California</td>
+        <td><a href="https://posgrados.cicese.mx/aspirantes/convocatorias" target="_blank">📑</a></td>
+        <td>30/5/2024</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Ciencias de la Computación</td>
+        <td><a href="https://www.cic.ipn.mx/index.php/posgradomcc/planmcc" target="_blank">🔗</a></td>
+        <td>Centro de Investigación en Computación, Instituto Politécnico Nacional</td>
+        <td>Ciudad de México</td>
+        <td><a href="https://www.cic.ipn.mx/docs/Academica/convocatoria/MCC_A24_VF.pdf" target="_blank">📑</a></td>
+        <td></td>
+        <td>Entrar enero 2024</td>
+    </tr>
+    <tr>
+        <td>Ciencias de la computación</td>
+        <td><a href="https://pcc.cimat.mx/" target="_blank">🔗</a></td>
+        <td>Centro de Investigaciones en Matemáticas, AC, Guanajuato</td>
+        <td>Guanajuato</td>
+        <td><a href="https://www.cimat.mx/wp-content/uploads/2022/07/Admision_2024_MaestriasGto_2.pdf" target="_blank">📑</a></td>
+        <td>4/21/2024</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Ciencias Computacionales</td>
+        <td><a href="https://posgrados.inaoep.mx/oferta-academica/posgrado-en-ciencias-computacionales/maestria" target="_blank">🔗</a></td>
+        <td>Instituto Nacional de Astrofísica, Óptica y Electrónica, Tonanzitla</td>
+        <td>Puebla</td>
+        <td></td>
+        <td></td>
+        <td>Convocatoria 2024 no publicada</td>
+    </tr>
+    <tr>
+        <td>Sistemas computacionales</td>
+        <td><a href="https://msc.itsm.edu.mx/" target="_blank">🔗</a></td>
+        <td>Instituto Superior de Misantla, Misantla</td>
+        <td>Veracruz</td>
+        <td></td>
+        <td></td>
+        <td>Convocatoria 2024 no publicada</td>
+    </tr>
+    <tr>
+        <td>Computación Aplicada</td>
+        <td><a href="https://www.lania.mx/?page_id=7972" target="_blank">🔗</a></td>
+        <td>Laboratorio Nacional de Informática Avanzada AC, Xalapa</td>
+        <td>Veracruz</td>
+        <td></td>
+        <td></td>
+        <td>Convocatoria 2024 no publicada</td>
+    </tr>
+    <tr>
+        <td>Sistemas Computacionales</td>
+        <td><a href="http://www.itnogales.edu.mx/posgrados/mcc/index.html" target="_blank">🔗</a></td>
+        <td>Tecnológico Nacional de México, Nogales</td>
+        <td>Sonora</td>
+        <td></td>
+        <td></td>
+        <td>Convocatoria 2024 no publicada</td>
+    </tr>
+    <tr>
+        <td>Diseño, Información y Comunicación MADIC</td>
+        <td><a href="http://madic.cua.uam.mx/inicio" target="_blank">🔗</a></td>
+        <td>UAM Cuajimalpa, Cuajimalpa</td>
+        <td>Ciudad de México</td>
+        <td></td>
+        <td></td>
+        <td>Convocatoria 2024 no publicada</td>
+    </tr>
+    <tr>
+        <td>Ciencias de la Computación</td>
+        <td><a href="https://www.matematicas.uady.mx/planes-de-estudio/maestrias/maestria-en-ciencias-de-la-computacion" target="_blank">🔗</a></td>
+        <td>Universidad Autónoma de Yucatán, Mérida</td>
+        <td>Yucatan</td>
+        <td></td>
+        <td></td>
+        <td>Convocatoria 2024 no publicada</td>
+    </tr>
+    <tr>
+        <td>Ciencia de Datos</td>
+        <td><a href="https://mcd.unison.mx/" target="_blank">🔗</a></td>
+        <td>Universidad de Sonora, Hermosillo</td>
+        <td>Sonora</td>
+        <td><a href="https://mcd.unison.mx/convocatoria/" target="_blank">📑</a></td>
+        <td>24/5/2024</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Ciencia e Ingeniería de la Computación</td>
+        <td><a href="http://www.mcc.unam.mx/" target="_blank">🔗</a></td>
+        <td>Universidad Nacional Autónoma de México, Ciudad Universitaria</td>
+        <td>Ciudad de México</td>
+        <td><a href="https://www.posgrado.unam.mx/wp-content/uploads/2023/11/Convocatoria_2025-1_Noviembre_2023_Suplemento.pdf" target="_blank">📑</a></td>
+        <td>12/2/2024</td>
+        <td> <span class="tag is-danger" target="_blank">Próxima</span>  </td>
+    </tr>
+    <tr>
+        <td>Inteligencia Artificial</td>
+        <td><a href="https://www.upmh.edu.mx/oferta-educativa?carrera=MIART" target="_blank">🔗</a></td>
+        <td>Universidad Politécnica Metropolitana de Hidalgo, San Javier, Tolcayuca</td>
+        <td>Hidalgo</td>
+        <td></td>
+        <td></td>
+        <td>Convocatoria 2024 no publicada</td>
+    </tr>
+    <tr>
+        <td>Inteligencia Artificial</td>
+        <td><a href="https://www.utm.mx/m_inteligencia_artificial.html" target="_blank">🔗</a></td>
+        <td>Universidad Tecnológica de la Mixteca, Huajapan de León</td>
+        <td>Oaxaca</td>
+        <td><a href="https://www.utm.mx/m_inteligencia_artificial.html" target="_blank">📑</a></td>
+        <td>26/6/2024</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Ingeniería Electrónica y Computación de Xalapa</td>
+        <td><a href="https://www.uv.mx/miec/" target="_blank">🔗</a></td>
+        <td>Universidad Veracruzana, Xalapa</td>
+        <td>Veracruz</td>
+        <td><a href="https://www.uv.mx/escolar/posgrado2023-1/" target="_blank">📑</a></td>
+        <td></td>
+        <td>Convocatoria 2024 no publicada</td>
+    </tr>
+</table>
+
