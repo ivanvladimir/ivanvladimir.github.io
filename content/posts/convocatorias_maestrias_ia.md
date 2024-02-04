@@ -150,6 +150,16 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Convocatoria 2024 no publicada</td>
     </tr>
     <tr>
+        <td>Ciencias de la Computación</td>
+        <td><a href="https://cenidet.tecnm.mx/maestria_cc_plan-estudios.php" target="_blank">🔗</a></td>
+        <td>Centro Nacional de Investigación y Desarrollo Tecnológico,
+        Tecnológico Nacional de México, Cuernavaca</td>
+        <td>Morelos</td>
+        <td><a href="https://cenidet.tecnm.mx/docs/convocatorias/2024/convocatoria.pdf" target="_blank">📑</a></td>
+        <td>4/6/2024</td>
+        <td></td>
+    </tr>
+    <tr>
         <td>Ciencia de Datos</td>
         <td><a href="https://mcd.unison.mx/" target="_blank">🔗</a></td>
         <td>Universidad de Sonora, Hermosillo</td>
