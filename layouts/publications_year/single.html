@@ -1,9 +1,14 @@
 {{ define "main" }}
-	<section class="section">
-    	<div class="container">
+	    <div class="content">
+        <div class="content is-medium" 
+            x-data="{
+                search: '',
+                    show_item(el) {
+                        return this.search === '' || el.textContent.includes(this.search)
+                    }
+        }">
 
-	<div class="content">
-	<div class="content is-medium">
+    <input class="input" type="text" placeholder='{{ i18n "placeholder"  }}' x-model="search">
 
 	{{ .Scratch.Add "pub_year" (slice)}}
 	{{ range $k, $v := $.Site.Data.publications }}
@@ -21,12 +26,10 @@
 				<h4 class="subtitle is-3 has-text-centered"> {{ .year }} </h4>
 				{{ $.Scratch.Set "year" .year }}
 			{{ end}}
-		<li class="has-text-black">{{partial "publication.html" . }}</li> 
+		<li x-show="show_item($el)" class="has-text-black">{{partial "publication.html" . }}</li> 
 	{{ end }}
 	</ol>
 
 
 	</div>
-	</div>
-  	</section>
 {{ end }}

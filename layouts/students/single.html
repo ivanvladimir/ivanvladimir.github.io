@@ -1,6 +1,16 @@
 {{ define "main" }}
 	<div class="content">
-	<div class="content is-medium">
+    <div class="content">
+        <div class="content is-medium" 
+            x-data="{
+                search: '',
+                    show_item(el) {
+                        return this.search === '' || el.textContent.includes(this.search)
+                    }
+        }">
+
+    <input class="input" type="text" placeholder='{{ i18n "placeholder"  }}' x-model="search">
+
 
 	<p></p>
 	<h4 class="subtitle is-3 has-text-centered"> {{ i18n "students" }} </h4>

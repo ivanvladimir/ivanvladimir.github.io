@@ -1,6 +1,15 @@
 {{ define "main" }}
-	<div class="content">
-	<div class="content is-medium">
+    <div class="content">
+        <div class="content is-medium" 
+            x-data="{
+                search: '',
+                    show_item(el) {
+                        return this.search === '' || el.textContent.includes(this.search)
+                    }
+        }">
+
+    <input class="input" type="text" placeholder='{{ i18n "placeholder"  }}' x-model="search">
+
 	<ol>
 	{{ range $k, $v := $.Site.Data.publications }}
 		{{ range $type, $info := $v }}

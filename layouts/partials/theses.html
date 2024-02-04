@@ -1,4 +1,4 @@
-<li>
+<li x-show="show_item($el)">
 	<strong>{{.context.name}}</strong> {{i18n "from"}} <a href="{{.context.school.link}}">{{.context.school.name}}</a>. {{i18n "obtain" }} {{index .context.degree .lang}} {{i18n "with_thesis"}} <a href="{{.context.link}}" target="_blank">{{index .context.topic .lang}}</a>, {{.context.year}}.
  {{if .context.supervisor}} {{i18n "cosupervised"}} <strong>{{.context.supervisor}}</strong>. {{end}}
  {{if .context.now}}<br/><strong>{{i18n "now"}}</strong> {{.context.now | markdownify}}.{{end}} {{if .context.previous}}<br/>{{i18n "previous"}}: {{.context.previous | markdownify}}.{{end}}  

@@ -1,5 +1,5 @@
 {{ range . }}
-	<li class="has-text-black">{{partial "publication.html" . }}</li>
+	<li x-show="show_item($el)" class="has-text-black">{{partial "publication.html" . }}</li>
 {{ end }}
 
 
