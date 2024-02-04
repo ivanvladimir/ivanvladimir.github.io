@@ -8,6 +8,9 @@ language: es
 license: ccbysa
 ---
 
+<script
+src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.2/Sortable.min.js"></script>
+
 En México existen varios posgrados públicos donde se puede estudiar una maestría
 con especialización en Inteligencia Artificial o en temáticas similares, aquí
 algunos de ellos sin ningún orden en particular pero que conozco porque colegas talentosos trabajan ahí.
@@ -20,7 +23,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
 </small>
 
 
-<table class="table is-size-6" target="_blank">
+<table class="table is-size-6 sortable" target="_blank">
 	<thead>
     <tr>
         <th>Nombre</td>
