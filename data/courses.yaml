@@ -14,6 +14,16 @@
   link: "curso_lfya_2024I"
   year: "2024II"
 
+- type: material
+  role:
+    es: Curso en línea
+    en: Online Course
+  class:
+    es: "Módulo de Inducción a la Inteligencia Artificial - MeIA"
+    en: "Induction to AI module - MeIA (spanish)"
+  link: "macroentrenamiento_induccion"
+  year: 2023
+
 - type: normal
   role:
     es: Maestro
