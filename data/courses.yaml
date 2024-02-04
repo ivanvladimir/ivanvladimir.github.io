@@ -11,6 +11,22 @@
         es: "Facultad de ingeniría, UNAM"
     link:
         "http://www.ingenieria.unam.mx/"
+  link: "curso_lfya_2024I"
+  year: "2024II"
+
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer
+  class:
+    en: Formal Languages and Automata
+    es: Lenguajes formales y autómatas
+  school:
+    name:
+        en: "Engineering School, UNAM"
+        es: "Facultad de ingeniría, UNAM"
+    link:
+        "http://www.ingenieria.unam.mx/"
   link: "curso_lfya_2023II"
   year: "2023II"
 
@@ -309,7 +325,6 @@
         "http://www.enah.edu.mx/"
   link: "curso_fonologia_forense"
   year: 2015
-
 
 - type: material
   role:
