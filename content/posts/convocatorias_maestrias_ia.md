@@ -60,7 +60,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Entrar enero 2024</td>
     </tr>
     <tr>
-        <td>Ciencias de la computación</td>
+        <td>Ciencias de la Computación</td>
         <td><a href="https://pcc.cimat.mx/" target="_blank">🔗</a></td>
         <td>Centro de Investigaciones en Matemáticas, AC, Guanajuato</td>
         <td>Guanajuato</td>
@@ -69,12 +69,31 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td></td>
     </tr>
     <tr>
-        <td>Ciencias de la computación</td>
+        <td>Ciencias de la Computación</td>
         <td><a href="https://unidad.gdl.cinvestav.mx/investigacion.html" target="_blank">🔗</a></td>
         <td>Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional, Guadalajara</td>
         <td>Jalisco</td>
         <td><a href="https://unidad.gdl.cinvestav.mx/admision.html" target="_blank">📑</a></td>
         <td>30/6/2024</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Ciencias de la Computación</td>
+        <td><a href="https://www.matematicas.uady.mx/planes-de-estudio/maestrias/maestria-en-ciencias-de-la-computacion" target="_blank">🔗</a></td>
+        <td>Universidad Autónoma de Yucatán, Mérida</td>
+        <td>Yucatán</td>
+        <td></td>
+        <td></td>
+        <td>Convocatoria 2024 no publicada</td>
+    </tr>
+    <tr>
+        <td>Ciencias de la Computación</td>
+        <td><a href="https://cenidet.tecnm.mx/maestria_cc_plan-estudios.php" target="_blank">🔗</a></td>
+        <td>Centro Nacional de Investigación y Desarrollo Tecnológico,
+        Tecnológico Nacional de México, Cuernavaca</td>
+        <td>Morelos</td>
+        <td><a href="https://cenidet.tecnm.mx/docs/convocatorias/2024/convocatoria.pdf" target="_blank">📑</a></td>
+        <td>4/6/2024</td>
         <td></td>
     </tr>
     <tr>
@@ -134,30 +153,11 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
     <tr>
         <td>Diseño, Información y Comunicación MADIC</td>
         <td><a href="http://madic.cua.uam.mx/inicio" target="_blank">🔗</a></td>
-        <td>UAM Cuajimalpa, Cuajimalpa</td>
+        <td>Universidad Autónoma Metropolitanta Cuajimalpa, Cuajimalpa</td>
         <td>Ciudad de México</td>
         <td></td>
         <td></td>
         <td>Convocatoria 2024 no publicada</td>
-    </tr>
-    <tr>
-        <td>Ciencias de la Computación</td>
-        <td><a href="https://www.matematicas.uady.mx/planes-de-estudio/maestrias/maestria-en-ciencias-de-la-computacion" target="_blank">🔗</a></td>
-        <td>Universidad Autónoma de Yucatán, Mérida</td>
-        <td>Yucatán</td>
-        <td></td>
-        <td></td>
-        <td>Convocatoria 2024 no publicada</td>
-    </tr>
-    <tr>
-        <td>Ciencias de la Computación</td>
-        <td><a href="https://cenidet.tecnm.mx/maestria_cc_plan-estudios.php" target="_blank">🔗</a></td>
-        <td>Centro Nacional de Investigación y Desarrollo Tecnológico,
-        Tecnológico Nacional de México, Cuernavaca</td>
-        <td>Morelos</td>
-        <td><a href="https://cenidet.tecnm.mx/docs/convocatorias/2024/convocatoria.pdf" target="_blank">📑</a></td>
-        <td>4/6/2024</td>
-        <td></td>
     </tr>
     <tr>
         <td>Ciencia de Datos</td>
