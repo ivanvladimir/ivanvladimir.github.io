@@ -9,29 +9,37 @@ license: ccbysa
 ---
 
 <script
-src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.2/Sortable.min.js"></script>
+src="https://cdnjs.cloudflare.com/ajax/libs/tablesort/5.2.1/tablesort.min.js"
+integrity="sha512-F/gIMdDfda6OD2rnzt/Iyp2V9JLHlFQ+EUyixDg9+rkwjqgW1snpkpx7FD5FV1+gG2fmFj7I3r6ReQDUidHelA=="
+crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script
+src="https://cdnjs.cloudflare.com/ajax/libs/tablesort/5.2.1/sorts/tablesort.date.min.js"
+integrity="sha512-UK6zo9SpqelwjFJnlPkp/BY3Ce/6kJuJRHhjgNHKnNLfPImnyRCSmXhnbAqxswjZwYIuJmQasZIvT+tFI5SxBQ=="
+crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script
+src="https://cdnjs.cloudflare.com/ajax/libs/tablesort/5.2.1/sorts/tablesort.number.min.js"
+integrity="sha512-dRD755QRxlybm0h3LXXIGrFcjNakuxW3reZqnPtUkMv6YsSWoJf+slPjY5v4lZvx2ss+wBZQFegepmA7a2W9eA=="
+crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
 En México existen varios posgrados públicos donde se puede estudiar una maestría
 con especialización en Inteligencia Artificial o en temáticas similares, aquí
 algunos de ellos sin ningún orden en particular pero que conozco porque colegas talentosos trabajan ahí.
 
-<small>
-<div class="notification is-warning" target="_blank">
+<div class="notification is-warning is-size-7" target="_blank">
 Estaré actualizando la información periódicamente; si ves un error o quieres
 agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+maestria@gmail.com" target="_blank">aquí.</a>
 </div>
-</small>
 
 
-<table class="table is-size-6 sortable" target="_blank">
+<table id="table-maestrias" class="table is-size-6" target="_blank">
 	<thead>
     <tr>
         <th>Nombre</td>
-        <th>Sitio</td>
+        <th>Sitio web</td>
         <th>Lugar</td>
         <th>Estado</td>
         <th>Convocatoria</td>
-        <th>Fecha final para aplicar</td>
+        <th data-sort-method='date'>Fecha final para aplicar</td>
         <th>Observaciones</td>
     </tr>
 	</thead>
@@ -208,4 +216,8 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Convocatoria 2024 no publicada</td>
     </tr>
 </table>
+
+<script>
+  new Tablesort(document.getElementById('table-maestrias'));
+</script>
 
