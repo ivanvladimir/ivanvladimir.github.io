@@ -215,6 +215,17 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td></td>
         <td>Convocatoria 2024 no publicada</td>
     </tr>
+    <tr>
+        <td>Tecnología de Cómputo</td>
+        <td><a href="https://www.cidetec.ipn.mx/oferta-educativa/maestria-en-tecnologia-de-computo/inicio.html" target="_blank">🔗</a></td>
+        <td>Centro de Innovación y Desarrollo Tecnológico en Computo, Instituto
+        Politécnico Nacional</td>
+        <td>Ciudad de México</td>
+        <td><a href="https://www.cidetec.ipn.mx/assets/files/cidetec/docs/convocatorias-vigentes/Convocatoria-A24.pdf" target="_blank">📑</a></td>
+        <td></td>
+        <td>Entrar Febrero de 2024</td>
+    </tr>
+
 </table>
 
 <script>
