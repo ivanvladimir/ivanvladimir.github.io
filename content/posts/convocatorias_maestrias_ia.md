@@ -25,10 +25,17 @@ En México existen varios posgrados públicos donde se puede estudiar una maestr
 con especialización en Inteligencia Artificial o en temáticas similares, aquí
 algunos de ellos sin ningún orden en particular pero que conozco porque colegas talentosos trabajan ahí.
 
+<div class="notification is-success is-size-7" target="_blank">
+Haz <em>click</em> en los encabezados de la tabla para ordenarlas.
+</div>
+
+
 <div class="notification is-warning is-size-7" target="_blank">
 Estaré actualizando la información periódicamente; si ves un error o quieres
 agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+maestria@gmail.com" target="_blank">aquí.</a>
 </div>
+
+
 
 
 <table id="table-maestrias" class="table is-size-6" target="_blank">
