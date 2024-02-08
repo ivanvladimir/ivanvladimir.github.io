@@ -160,6 +160,15 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Convocatoria 2024 no publicada</td>
     </tr>
     <tr>
+        <td>Cómputo estadístico</td>
+        <td><a href="https://mce.cimat.mx/es/Inicio_MCE" target="_blank">🔗</a></td>
+        <td>Centro de Investigaciones en Matemáticas, AC, Monterrey</td>
+        <td>Monterrey</td>
+        <td><a href="https://mce.cimat.mx/sites/default/files/mce/Admision_2024_MCE.pdf" target="_blank">📑</a></td>
+        <td>31/05/2024</td>
+        <td></td>
+    </tr>
+    <tr>
         <td>Sistemas Computacionales</td>
         <td><a href="http://www.itnogales.edu.mx/posgrados/mcc/index.html" target="_blank">🔗</a></td>
         <td>Tecnológico Nacional de México, Nogales</td>
