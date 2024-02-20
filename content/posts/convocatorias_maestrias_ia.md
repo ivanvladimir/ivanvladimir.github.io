@@ -165,7 +165,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Centro de Investigaciones en Matemáticas, AC, Monterrey</td>
         <td>Monterrey</td>
         <td><a href="https://mce.cimat.mx/sites/default/files/mce/Admision_2024_MCE.pdf" target="_blank">📑</a></td>
-        <td>31/05/2024</td>
+        <td>31/5/2024</td>
         <td></td>
     </tr>
     <tr>
@@ -228,7 +228,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Universidad Veracruzana, Xalapa</td>
         <td>Veracruz</td>
         <td><a href="https://www.uv.mx/escolar/posgrado2024-I/convocatorias/" target="_blank">📑</a></td>
-        <td>15/04/2024</td>
+        <td>15/4/2024</td>
         <td></td>
     </tr>
     <tr>
