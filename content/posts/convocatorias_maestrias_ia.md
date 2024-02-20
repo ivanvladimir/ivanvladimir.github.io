@@ -202,7 +202,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Ciudad de México</td>
         <td><a href="https://www.posgrado.unam.mx/wp-content/uploads/2023/11/Convocatoria_2025-1_Noviembre_2023_Suplemento.pdf" target="_blank">📑</a></td>
         <td>12/2/2024</td>
-        <td> <span class="tag is-danger" target="_blank">Próxima a vencer</span>  </td>
+        <td><span class="tag is-danger" target="_blank">Vencida 2024</span>  </td>
     </tr>
     <tr>
         <td>Inteligencia Artificial</td>
@@ -227,9 +227,9 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td><a href="https://www.uv.mx/miec/" target="_blank">🔗</a></td>
         <td>Universidad Veracruzana, Xalapa</td>
         <td>Veracruz</td>
-        <td><a href="https://www.uv.mx/escolar/posgrado2023-1/" target="_blank">📑</a></td>
+        <td><a href="https://www.uv.mx/escolar/posgrado2024-I/convocatorias/" target="_blank">📑</a></td>
+        <td>15/04/2024</td>
         <td></td>
-        <td>Convocatoria 2024 no publicada</td>
     </tr>
     <tr>
         <td>Tecnología de Cómputo</td>
