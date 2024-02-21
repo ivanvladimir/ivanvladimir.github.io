@@ -92,8 +92,9 @@ Revisiones
 
 ## Revisión 1
 
-* [Batería de preguntas]()
-* [Rúbrica]()
+* [Batería de
+    preguntas](https://docs.google.com/document/d/1CYBaqwX3iOVx2QcdMc6MCBDHc8-EWFC4BKrTZy7wmjc/edit?usp=sharing)
+* [Rúbrica](https://docs.google.com/document/d/1UiEFTVulBUfp-BhSrL1Tt5r8kmlvtua4sIcTdq9DFew/edit?usp=sharing)
 
 ## Revisión 2
 
