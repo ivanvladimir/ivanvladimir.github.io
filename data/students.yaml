@@ -1,4 +1,19 @@
 theses:
+    - name: Axel Castillo Sáncez
+      school:
+        name: Facultad de Ingeniería -- UNAM
+        link: "https://www.ingenieria.unam.mx/"
+      degree:
+        en: BsC Mecatronics Engineering
+        es: Ingeniero Mecatrónico
+      topic:
+        es: 'Rediseño de plataforma de pruebas de productos IoT e instalación de servidor'
+        en: 'Redisign of platform for IoT product testing and server instalation'
+      year: 2024
+      date: "22 de febrero de 2024"
+      file: pubs/students.pdf
+      link: "http://www.ptolomeo.unam.mx:8080/xmlui/handle/RepoFi/18945"
+
     - name: Victor Alejandro Reza López
       school:
         name: Facultad de Ciencias -- UNAM
@@ -29,7 +44,6 @@ theses:
       file: pubs/students.pdf
       link: "http://132.248.9.195/ptd2023/febrero/0835281/0835281.pdf"
 
-
     - name: Ricardo García García
       school:
         name: Facultad de Ingeniería -- UNAM
@@ -59,7 +73,6 @@ theses:
       date: "18 de noviembre de 2022"
       file: pubs/students.pdf
       link: "http://132.248.9.195/ptd2022/octubre/0831628/0831628.pdf"
-
 
     - name: Jorge Luis Ramos Barraza 
       school:
