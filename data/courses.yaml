@@ -12,7 +12,7 @@
     link:
         "http://www.ingenieria.unam.mx/"
   link: "curso_lfya_2024I"
-  year: "2024"
+  year: "2024I"
 
 - type: material
   role:
@@ -21,7 +21,7 @@
   class:
     es: "Módulo de Inducción a la Inteligencia Artificial - MeIA"
     en: "Induction to AI module - MeIA (spanish)"
-  link: "macroentrenamiento_induccion"
+  link: "https://l52mas.gitlab.io/events/macroentrenamiento-inducci%C3%B3n-a-la-inteligencia-artificial/"
   year: 2023
 
 - type: normal
