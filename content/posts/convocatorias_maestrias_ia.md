@@ -119,9 +119,8 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td><a href="https://posgrados.inaoep.mx/oferta-academica/posgrado-en-ciencias-computacionales/maestria" target="_blank">🔗</a></td>
         <td>Instituto Nacional de Astrofísica, Óptica y Electrónica, Tonanzitla</td>
         <td>Puebla</td>
-        <td></td>
-        <td></td>
-        <td>Convocatoria 2024 no publicada</td>
+        <td><a href="https://posgrados.inaoep.mx/archivos2020s/CONVOCATORIAS/primavera_2024/20240228/Investigacion.pdf" target="_blank">📑</a></td>
+        <td>12/04/2024</td>
     </tr>
     <tr>
         <td>Ciencias e Ingeniería de Datos</td>
@@ -146,8 +145,8 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td><a href="https://msc.itsm.edu.mx/" target="_blank">🔗</a></td>
         <td>Instituto Superior de Misantla, Misantla</td>
         <td>Veracruz</td>
-        <td></td>
-        <td></td>
+        <td><a href="https://msc.itsm.edu.mx/docs/CONVOCATORIA%20MSC%202024-2.pdf" target="_blank">📑</a></td>
+        <td>19/06/2024</td>
         <td>Convocatoria 2024 no publicada</td>
     </tr>
     <tr>
