@@ -147,7 +147,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Veracruz</td>
         <td><a href="https://msc.itsm.edu.mx/docs/CONVOCATORIA%20MSC%202024-2.pdf" target="_blank">📑</a></td>
         <td>19/06/2024</td>
-        <td>Convocatoria 2024 no publicada</td>
+        <td></td>
     </tr>
     <tr>
         <td>Computación Aplicada</td>
