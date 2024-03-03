@@ -120,7 +120,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Instituto Nacional de Astrofísica, Óptica y Electrónica, Tonanzitla</td>
         <td>Puebla</td>
         <td><a href="https://posgrados.inaoep.mx/archivos2020s/CONVOCATORIAS/primavera_2024/20240228/Investigacion.pdf" target="_blank">📑</a></td>
-        <td>12/04/2024</td>
+        <td>12/4/2024</td>
     </tr>
     <tr>
         <td>Ciencias e Ingeniería de Datos</td>
@@ -146,7 +146,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Instituto Tecnológico Superior de Misantla, Misantla</td>
         <td>Veracruz</td>
         <td><a href="https://msc.itsm.edu.mx/docs/CONVOCATORIA%20MSC%202024-2.pdf" target="_blank">📑</a></td>
-        <td>19/06/2024</td>
+        <td>19/6/2024</td>
         <td></td>
     </tr>
     <tr>
