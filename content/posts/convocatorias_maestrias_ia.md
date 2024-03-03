@@ -143,7 +143,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
     <tr>
         <td>Sistemas Computacionales</td>
         <td><a href="https://msc.itsm.edu.mx/" target="_blank">🔗</a></td>
-        <td>Instituto Superior de Misantla, Misantla</td>
+        <td>Instituto Tecnológico Superior de Misantla, Misantla</td>
         <td>Veracruz</td>
         <td><a href="https://msc.itsm.edu.mx/docs/CONVOCATORIA%20MSC%202024-2.pdf" target="_blank">📑</a></td>
         <td>19/06/2024</td>
