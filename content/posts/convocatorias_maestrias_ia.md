@@ -100,8 +100,10 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td><a href="https://www.matematicas.uady.mx/planes-de-estudio/maestrias/maestria-en-ciencias-de-la-computacion" target="_blank">🔗</a></td>
         <td>Universidad Autónoma de Yucatán, Mérida</td>
         <td>Yucatán</td>
-        <a href="https://www.matematicas.uady.mx/planes-de-estudio/maestrias/maestria-en-ciencias-de-la-computacion/46-planes-de-estudio/posgrados/maestrias/maestria-en-ciencias-de-la-computacion/99-proceso-de-ingreso-maestria-en-ciencias-de-la-computacion" target="_blank">📑</a>
-        <td>29/04/2024</td>
+        <td><a
+        href="https://www.matematicas.uady.mx/planes-de-estudio/maestrias/maestria-en-ciencias-de-la-computacion/46-planes-de-estudio/posgrados/maestrias/maestria-en-ciencias-de-la-computacion/99-proceso-de-ingreso-maestria-en-ciencias-de-la-computacion"
+        target="_blank">📑</a></td>
+        <td>29/4/2024</td>
         <td></td>
     </tr>
     <tr>
@@ -137,7 +139,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Universidad Autónoma de Querétaro, Santiago de Querétaro</td>
         <td>Querétaro</td>
         <td><a href="https://ingenieria.uaq.mx/docs/2024/03/CONVOCATORIA-2024-2-POSGRADO-FIN-PUBI05MARZO2024.pdf" target="_blank">📑</a></td>
-        <td>15/05/2024</td>
+        <td>15/5/2024</td>
         <td></td>
     </tr>
     <tr>
@@ -182,7 +184,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Universidad Autónoma Metropolitanta Cuajimalpa, Cuajimalpa</td>
         <td>Ciudad de México</td>
         <td><a href="http://escritura.cua.uam.mx/archivos_Madic/CONVOCATORIA%20DE%20INGRESO%202024.pdf" target="_blank">📑</a></td>
-        <td>25/07/2024</td>
+        <td>25/7/2024</td>
         <td></td>
     </tr>
     <tr>
@@ -209,7 +211,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Universidad Politécnica Metropolitana de Hidalgo, San Javier, Tolcayuca</td>
         <td>Hidalgo</td>
         <td><a href="https://www.upmetropolitana.edu.mx/assets/uploads/banners/1264/btxjw2Jz2XwcQd6Z3Jz4U806hKXs0JP5.pdf" target="_blank">📑</a></td>
-        <td>16/07/2024</td>
+        <td>16/7/2024</td>
         <td></td>
     </tr>
     <tr>
