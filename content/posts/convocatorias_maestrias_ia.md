@@ -35,6 +35,12 @@ Estaré actualizando la información periódicamente; si ves un error o quieres
 agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+maestria@gmail.com" target="_blank">aquí.</a>
 </div>
 
+<div class="notification is-danger is-size-7" target="_blank">
+La información aquí no necesariamente corresponde con los procesos, checa las
+convocatorias y las páginas oficiales para entender bien los procesos, que
+contienen varias fechas límites para aplicar.
+</div>
+
 
 
 
@@ -52,12 +58,21 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
 	</thead>
     <tr>
         <td>Ciencias de la Computación</td>
+        <td><a href="https://posgradoscbi.azc.uam.mx/maestria-en-ciencias-de-la-computacion/" target="_blank">🔗</a></td>
+        <td>Unidad Azcapotzalco de la Universidad Autónoma Metropolitana</td>
+        <td>Ciudad de México</td>
+        <td><a href="https://posgradoscbi.azc.uam.mx/maestria-en-ciencias-de-la-computacion/" target="_blank">📑</a></td>
+        <td>9/8/2024</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Ciencias de la Computación</td>
         <td><a href="https://maestriafcc.cs.buap.mx/" target="_blank">🔗</a></td>
         <td>Benemérita Universidad Autónoma de Puebla, Puebla</td>
         <td>Puebla</td>
         <td><a href="https://viep.buap.mx/posgrados/sites/default/files/OfertaAcademica/Convocatorias/Maestria/Convocatoria2024_M.CsComputacion.pdf" target="_blank">📑</a></td>
         <td>30/4/2024</td>
-        <td></td>
+        <td> <span class="tag is-danger" target="_blank">Vencida 2024</span> </td>
     </tr>
     <tr>
         <td>Ciencias de la Computación</td>
@@ -66,16 +81,16 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Baja California</td>
         <td><a href="https://posgrados.cicese.mx/aspirantes/convocatorias" target="_blank">📑</a></td>
         <td>30/5/2024</td>
-        <td></td>
+        <td><span class="tag is-success" target="_blank">Próxima</span></td>
     </tr>
     <tr>
         <td>Ciencias de la Computación</td>
         <td><a href="https://www.cic.ipn.mx/index.php/posgradomcc/planmcc" target="_blank">🔗</a></td>
         <td>Centro de Investigación en Computación, Instituto Politécnico Nacional</td>
         <td>Ciudad de México</td>
-        <td><a href="https://www.cic.ipn.mx/docs/Academica/convocatoria/MCC_A24_VF.pdf" target="_blank">📑</a></td>
-        <td></td>
-        <td>Entrar enero 2024</td>
+        <td><a href="https://www.cic.ipn.mx/index.php/posgradomcc/mcc-admision/mcc-presentacion" target="_blank">📑</a></td>
+        <td>17/5/2024</td>
+        <td><span class="tag is-success" target="_blank">Próxima</span></td>
     </tr>
     <tr>
         <td>Ciencias de la Computación</td>
@@ -84,7 +99,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Guanajuato</td>
         <td><a href="https://www.cimat.mx/wp-content/uploads/2022/07/Admision_2024_MaestriasGto_2.pdf" target="_blank">📑</a></td>
         <td>21/4/2024</td>
-        <td></td>
+        <td> <span class="tag is-danger" target="_blank">Vencida 2024</span> </td>
     </tr>
     <tr>
         <td>Ciencias de la Computación</td>
@@ -104,7 +119,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         href="https://www.matematicas.uady.mx/planes-de-estudio/maestrias/maestria-en-ciencias-de-la-computacion/46-planes-de-estudio/posgrados/maestrias/maestria-en-ciencias-de-la-computacion/99-proceso-de-ingreso-maestria-en-ciencias-de-la-computacion"
         target="_blank">📑</a></td>
         <td>29/4/2024</td>
-        <td></td>
+        <td><span class="tag is-danger" target="_blank">Vencida 2024</span> </td>
     </tr>
     <tr>
         <td>Ciencias de la Computación</td>
@@ -123,15 +138,16 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Puebla</td>
         <td><a href="https://posgrados.inaoep.mx/archivos2020s/CONVOCATORIAS/primavera_2024/20240228/Investigacion.pdf" target="_blank">📑</a></td>
         <td>12/4/2024</td>
+        <td> <span class="tag is-danger" target="_blank">Vencida 2024</span> </td>
     </tr>
     <tr>
         <td>Ciencias e Ingeniería de Datos</td>
         <td><a href="https://fic.uat.edu.mx/FIC/maestriasMCID" target="_blank">🔗</a></td>
         <td>Universidad Autónoma de Tamaulipas, Ciudad Victoria</td>
         <td>Tamaulipas</td>
-        <td></td>
-        <td></td>
-        <td>Convocatoria 2024 no publicada</td>
+        <td><a href="https://fic.uat.edu.mx/resources/pdfs/ConvocatoriasPosgrado/2024/MCID.pdf" target="_blank">📑</a></td>
+        <td>7/5/2024</td>
+        <td> <span class="tag is-danger" target="_blank">Vencida 2024</span> </td>
     </tr>
     <tr>
         <td>Ciencias en Inteligencia Artificial</td>
@@ -140,7 +156,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Querétaro</td>
         <td><a href="https://ingenieria.uaq.mx/docs/2024/03/CONVOCATORIA-2024-2-POSGRADO-FIN-PUBI05MARZO2024.pdf" target="_blank">📑</a></td>
         <td>15/5/2024</td>
-        <td></td>
+        <td><span class="tag is-success" target="_blank">Próxima</span></td>
     </tr>
     <tr>
         <td>Sistemas Computacionales</td>
@@ -167,7 +183,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Monterrey</td>
         <td><a href="https://mce.cimat.mx/sites/default/files/mce/Admision_2024_MCE.pdf" target="_blank">📑</a></td>
         <td>31/5/2024</td>
-        <td></td>
+        <td><span class="tag is-success" target="_blank">Próxima</span></td>
     </tr>
     <tr>
         <td>Sistemas Computacionales</td>
@@ -194,7 +210,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Sonora</td>
         <td><a href="https://mcd.unison.mx/convocatoria/" target="_blank">📑</a></td>
         <td>24/5/2024</td>
-        <td></td>
+        <td><span class="tag is-success" target="_blank">Próxima</span> </td>
     </tr>
     <tr>
         <td>Ciencia e Ingeniería de la Computación</td>
@@ -230,7 +246,7 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Veracruz</td>
         <td><a href="https://www.uv.mx/escolar/posgrado2024-I/convocatorias/" target="_blank">📑</a></td>
         <td>15/4/2024</td>
-        <td></td>
+        <td><span class="tag is-danger" target="_blank">Vencida 2024</span></td>
     </tr>
     <tr>
         <td>Tecnología de Cómputo</td>
@@ -238,9 +254,9 @@ agregar otra maestría pública puedes escribirme <a href="mailto:ivanvladimir+m
         <td>Centro de Innovación y Desarrollo Tecnológico en Computo, Instituto
         Politécnico Nacional</td>
         <td>Ciudad de México</td>
-        <td><a href="https://www.cidetec.ipn.mx/assets/files/cidetec/docs/convocatorias-vigentes/Convocatoria-A24.pdf" target="_blank">📑</a></td>
+        <td><a href="https://forms.office.com/pages/responsepage.aspx?id=2fRL-ZeAlEet9qVGbKKFYzu2cg8rJ4ZMonNKgJQ5sYdUMVlBR0s4MUJYWDJPOENLWUo3SkUxV1dERi4u&origin=lprLink" target="_blank">📑</a></td>
         <td></td>
-        <td>Entrar Febrero de 2024</td>
+        <td>Registro a entrevista colegiada</td>
     </tr>
 
 </table>

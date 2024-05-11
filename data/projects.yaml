@@ -1,5 +1,22 @@
 -   type: oficial
     codename:
+        es: "Alianza - Escritura "
+        en: "Alianza - Escritura"
+    name:
+        es: "Inteligencia artificial para la detección de los errores más comunes en la escritura de estudiantes de iniciación
+universitaria"
+        en: "Artificial Inteligence for detection for common errors during writing in iniciation university students"
+    role:
+        es: Colaborador (coordinado por Dr. Tamara Alcántara)
+        en: Colaborator (coordinated bhr PhD. Tamara Alcántara)
+    agency:
+        link: "https://alianza.unam.mx/"
+        name: "Alianza UNAM"
+        id: "Alianza 15"
+    years : 2023
+
+-   type: oficial
+    codename:
         es: "Traducción voz a voz"
         en: "Translation speech to speech"
     name:
@@ -9,7 +26,6 @@
         es: Responsable Técnico
         en: Coordinator
     agency:
-        link: "Plataforma de Aprendizaje Profundo para Tecnogías del Lenguaje, INAOE"
         name: "Plataforma de Aprendizaje Profundo para Tecnogías del Lenguaje, INAOE"
         id: "PAPTL 2022-05"
     years : 2022-2023
