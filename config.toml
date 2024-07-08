@@ -19,9 +19,14 @@ disqusShortname = "ivanvladimir"
 # Languages
 defaultContentLanguage = "es"
 
+[markup]
+  defaultMarkdownHandler = "goldmark"
+
 [markup.goldmark.renderer]
 unsafe= true
 
+[markup.goldmark.extension]
+footnote= true
 
 [taxonomies]
   tag = "tags"
