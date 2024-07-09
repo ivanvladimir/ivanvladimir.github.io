@@ -14,6 +14,8 @@ license: ccbysa
 <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/echarts.min.js"></script>
 <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/themes/westeros.js"></script>
 
+<details>
+  <summary><strong>Índice</strong></summary>
 
 - [Caminando sin avanzar](#caminando-sin-avanzar)
 - [Partidos e IA](#partidos-e-ia)
@@ -23,6 +25,8 @@ license: ccbysa
 - [Leyes y conceptualizaciones de IA](#leyes-y-conceptualizaciones-de-ia)
 - [Opiniones personales](#opiniones-personales)
 - [Lista de iniciativas analizadas](#lista-de-iniciativas-analizadas)
+
+</details>
 
 ### Caminando sin avanzar
 
