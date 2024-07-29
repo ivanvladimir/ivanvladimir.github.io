@@ -1,0 +1,155 @@
+{
+  "main": {
+    "id": "dc6974e7a6be37ef",
+    "type": "split",
+    "children": [
+      {
+        "id": "9edc4ca9da503461",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e1efe3bfc3d06a7b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "posts/camino_regulacion_ia_mexico.es.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e25f143b053a5469",
+    "type": "split",
+    "children": [
+      {
+        "id": "5de9b014fb6ca8ea",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "546fdcd2879594b3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "7e9f3af7bf3257b6",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "d05b9e3267fe3ce1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "fde708cf27a2134d",
+    "type": "split",
+    "children": [
+      {
+        "id": "c507597e27aa1ed2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b799aa0e14ca56fb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "posts/camino_regulacion_ia_mexico.es.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "f1b5856dab6b442b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "posts/camino_regulacion_ia_mexico.es.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "de265b8dd66bf50b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "7b25d2ce0c4eb2b9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "posts/camino_regulacion_ia_mexico.es.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "e1efe3bfc3d06a7b",
+  "lastOpenFiles": [
+    "posts/convocatorias_maestrias_ia.md",
+    "posts/camino_regulacion_ia_mexico.es.md",
+    "supervised_theses.md",
+    "Untitled.md"
+  ]
+}
