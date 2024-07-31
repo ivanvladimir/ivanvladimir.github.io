@@ -601,6 +601,63 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Daniel Bautista
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2024
+      topic:
+        en: "Social Service: PLN"
+        es: "Servicio Social: PLN"
+
+    - name: Mónica García
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2024
+      topic:
+        en: "Social Service: Translation web"
+        es: "Servicio Social: Traducción web"
+    - name: Carlos Rivera
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2023
+      topic:
+        en: "Social Service: Irony"
+        es: "Servicio Social: Ironía"
+    - name: Jose Olmedo
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2024
+      topic:
+        en: "Social Service: Forensic speech"
+        es: "Servicio Social: Voz forense"
+    - name: Gilberto Barranco
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2023
+      topic:
+        en: "Social Service: Irony"
+        es: "Servicio Social: Ironía"
+    - name: Ruy Cabello
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2024
+      topic:
+        en: "Social Service: Forensic speech"
+        es: "Servicio Social: Voz forense"
+    - name: Aroon Santiago
+      school:
+        name: ENACIF
+        link: "https://www.enacif.unam.mx/"
+      topic:
+        en: "Social Service: Data Labelling, forensic speech"
+        es: "Servicio Social: Etiquetación datos, voz forense"
+      year: 2024
     - name: Heili Espinosa
       school:
         name: FES Aragón-UNAM
@@ -609,7 +666,6 @@ formal:
         en: "Social Service: Data Labelling"
         es: "Servicio Social: Etiquetación datos"
       year: 2023
- 
     - name: Jorge Ramírez
       school:
         name: FP-UNAM
