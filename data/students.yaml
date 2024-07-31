@@ -601,6 +601,24 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Cárol Trujillo
+      school:
+        name: ENP 6
+        link: "https://www.prepa6.unam.mx/ENP6/_P6/"
+      topic:
+        en: "Youth towards research: Analysis of the approval of candidates in the 2023 elections in Coahuila and the State of Mexico through a language model"
+        es: "Jóvenes hacia la investigación: Análisis de la aprobación a los candidatos en las elecciones 2023 en Coahuila y el Estado de México a través de un modelo de lenguaje"
+      now: "FC-UNAM"
+      year: 2024
+    - name: Rodrígo Granados
+      school:
+        name: ENP 5
+        link: "https://www.enp5.unam.mx/"
+      topic:
+        en: "Youth towards research: Analysis of the approval of candidates in the 2023 elections in Coahuila and the State of Mexico through a language model"
+        es: "Jóvenes hacia la investigación: Análisis de la aprobación a los candidatos en las elecciones 2023 en Coahuila y el Estado de México a través de un modelo de lenguaje"
+      now: "FC-UNAM"
+      year: 2023
     - name: Daniel Bautista
       school:
         name: FC-UNAM
@@ -696,7 +714,7 @@ formal:
         link: "https://www.prepa6.unam.mx/ENP6/_P6/"
       topic:
         en: "Youth towards research: Analysis of the approval of candidates in the 2023 elections in Coahuila and the State of Mexico through a language model"
-        es: "Jovenes hacia la investigación: Análisis de la aprobación a los candidatos en las elecciones 2023 en Coahuila y el Estado de México a través de un modelo de lenguaje"
+        es: "Jóvenes hacia la investigación: Análisis de la aprobación a los candidatos en las elecciones 2023 en Coahuila y el Estado de México a través de un modelo de lenguaje"
       now: "FC-UNAM"
       year: 2023
     - name: Santiago González
@@ -705,7 +723,7 @@ formal:
         link: "https://www.prepa6.unam.mx/ENP6/_P6/"
       topic:
         en: "Youth towards research: Analysis of the approval of candidates in the 2023 elections in Coahuila and the State of Mexico through a language model"
-        es: "Jovenes hacia la investigación: Análisis de la aprobación a los candidatos en las elecciones 2023 en Coahuila y el Estado de México a través de un modelo de lenguaje"
+        es: "Jóvenes hacia la investigación: Análisis de la aprobación a los candidatos en las elecciones 2023 en Coahuila y el Estado de México a través de un modelo de lenguaje"
       now: "FC-UNAM"
       year: 2023
     - name: Fernanda Martínez
@@ -2860,7 +2878,7 @@ informal:
         link: "http://www.cch-sur.unam.mx/"
       topic:
         en: "Youth towards research: Design of Dialogue Dynamic for the Golem-Universum Proyect"
-        es: "Jovenes hacia la investigación: Diseño de la Dinámica de Conversación para el Proyecto Golem-Universum"
+        es: "Jóvenes hacia la investigación: Diseño de la Dinámica de Conversación para el Proyecto Golem-Universum"
       now:
       year: 2009
       supervisor: Luis Pineda, Elia Patricia
