@@ -601,6 +601,14 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Jesus Reyes
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2024
+      topic:
+        en: "Social Service: Fake news"
+        es: "Servicio Social: Noticias falsas"
     - name: Cárol Trujillo
       school:
         name: ENP 6
