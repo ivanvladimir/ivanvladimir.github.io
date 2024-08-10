@@ -8,7 +8,7 @@ Soy investigador en el
 [IIMAS](http://www.iimas.unam.mx)/[UNAM](http://www.unam.mx) trabajando en el 
 [Departamento de Ciencias de la Computación](http://turing.iimas.unam.mx).
 
-Mis principal inteŕes de investigación es la intersección entre el lenguaje 
+Mi principal inteŕes de investigación es la intersección entre el lenguaje 
 (humano) y el cómputo. Me concentro en [aprendizaje 
 automático](https://en.wikipedia.org/wiki/Machine_learning), [inteligencia 
 artificial](https://en.wikipedia.org/wiki/Artificial_intelligence) y 
@@ -31,5 +31,3 @@ Esta es mi información de contacto
 
 * Teléfono: +52 55 5622-3573
 * Correo: ivanvladimir@turing.iimas.unam.mx
-
-
