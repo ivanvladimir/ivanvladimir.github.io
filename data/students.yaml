@@ -224,7 +224,6 @@ theses:
       file: pubs/students/hernandez21prebird.pdf
       link: "http://132.248.9.195/ptd2021/diciembre/0820791/0820791.pdf"
 
-
     - name: Liber Adrian Hernández Abad
       school:
         name: Facultad de Ingeniería -- UNAM
@@ -253,7 +252,7 @@ theses:
       year: 2021
       date: "16 de junio de 2021"
       file: pubs/students/lopez21cacho.pdf
-      link: ""
+      link: "http://132.248.9.195/ptd2021/abril/0811126/0811126.pdf"
       backup: "https://www.dropbox.com/s/q9r37cmtixu4mvj/lopez21minado.pdf?dl=0"
 
     - name: Yunuen Saraduadi Acosta Meza
