@@ -11336,7 +11336,7 @@ draft: false
 
 
 
-    <script>
+<script>
         var chart_3fbafbc4c76f418c9ec24078f2b8bce4 = echarts.init(
             document.getElementById('3fbafbc4c76f418c9ec24078f2b8bce4'), 'light', {renderer: 'canvas'});
         var option_3fbafbc4c76f418c9ec24078f2b8bce4 = {
@@ -13855,10 +13855,6 @@ draft: false
 };
         chart_3fbafbc4c76f418c9ec24078f2b8bce4.setOption(option_3fbafbc4c76f418c9ec24078f2b8bce4);
     </script>
-</center>
-</html>
-
-
 
 <script>
         var chart_9fd16479abc443b6b459c383993d24b2 = echarts.init(
