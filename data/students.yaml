@@ -1,4 +1,19 @@
 theses:
+    - name: Ariadna Meliza Martínez Anaya
+      school:
+        name: Facultad de Ciencias -- UNAM
+        link: "https://www.fciencias.unam.mx"
+      degree:
+        en: BsC in Actuarial Science
+        es: Licenciada en Actuaría
+      topic:
+        es: 'Identificación de eventos en historias de vida para el desarrollo de un Chatbot'
+        en: 'Event identification in life stories for the development of a Chatbot'
+      year: 2024
+      date: "27 de sepiemmbre de 2024"
+      file: pubs/students.pdf
+      link: ""
+
     - name: Axel Castillo Sánchez
       school:
         name: Facultad de Ingeniería -- UNAM
@@ -214,7 +229,7 @@ theses:
         name: Facultad de Ciencias -- UNAM
         link: "https://www.fciencias.unam.mx/"
       degree:
-        en: BsC Actuary
+        en: BsC in Actuarial Science
         es: Licenciado en Actuaría
       topic:
         es: "Predicción de precios de acciones e índices usando redes neuronales LSTM"

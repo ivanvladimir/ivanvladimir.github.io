@@ -7,26 +7,26 @@ draft: false
 <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/echarts.min.js"></script>
 
 
-# Histogramas de edades por ronda
+### Histogramas de edades por ronda
 
 <center>
 <div id="1b9a76dc2f564cd587b19d77a30edea8" class="chart-container" style="width:900px; height:500px; "></div>
 </center>
 
-# Porcentaje de géneros por ronda
+### Porcentaje de géneros por ronda
 
 <center>
     <div id="7603b59a7ef84b83b14893ac0f827c5e" class="chart-container" style="width:900px; height:500px; "></div>
 </center>    
 
-# Frecuencias de palabras por ronda
+### Frecuencias de palabras por ronda
 
 
 <center>
     <div id="9a4e357a6d9a4f84a0a2ed6eb8cabb25" class="chart-container" style="width:900px; height:500px; "></div>
 </center>  
 
-# Longitued de textos por ronda
+### Longitued de textos por ronda
 
 <center>
     <div id="47b6088092b145edab3287be89011590" class="chart-container" style="width:900px; height:500px; "></div>
@@ -35,9 +35,9 @@ draft: false
 
 <center>
     <div id="be8e4af1258243389be9c8adc7f13a26" class="chart-container" style="width:900px; height:500px; "></div>
-<center>
+</center>
 
-# Frecuencia de puntuación por ronda
+### Frecuencia de puntuación por ronda
 
 <certer>
     <div id="7e48ccd9184041c5b7fb2af9b1130db6" class="chart-container" style="width:900px; height:500px; "></div>
@@ -48,7 +48,7 @@ draft: false
 </center>
 
 
-# Frecuencia de puntuaciones por documento y ronda
+### Frecuencia de puntuaciones por documento y ronda
 
 <center>
     <div id="1bc29c36953840acb4d1c7685a0fa024" class="chart-container" style="width:900px; height:500px; "></div>
@@ -58,7 +58,7 @@ draft: false
     <div id="9c00d692adea4cb790a223dab56fea98" class="chart-container" style="width:900px; height:500px; "></div>
 </center> 
 
-# Porcentaje de puntuaciones por grupo y ronda
+### Porcentaje de puntuaciones por grupo y ronda
 
 
 <center>
@@ -70,7 +70,7 @@ draft: false
 </center>    
 
 
-  # Porcentaje de puntuaciones por grupo y nivel
+  ### Porcentaje de puntuaciones por grupo y nivel
 
 <center >
     <div id="c92b67de4cce4251b3a14b90915e4a0b" class="chart-container" style="width:900px; height:500px; "></div>
@@ -81,7 +81,7 @@ draft: false
 </center>    
 
 
-  # Promedio conectores por nivel y ronda
+  ### Promedio conectores por nivel y ronda
 
 <center>
     <div id="9fd16479abc443b6b459c383993d24b2" class="chart-container" style="width:900px; height:500px; "></div>
@@ -91,7 +91,7 @@ draft: false
     <div id="3fbafbc4c76f418c9ec24078f2b8bce4" class="chart-container" style="width:900px; height:500px; "></div>
 </center>
 
-  # Promedio uso de elementos de argumentaciós y ronda
+  ### Promedio uso de elementos de argumentaciós y ronda
 
 <center >
     <div id="8c9e252e6f86427fb97a2673c3a1d66b" class="chart-container" style="width:900px; height:500px; "></div>
@@ -102,7 +102,7 @@ draft: false
 </center>
 
 
-# Mapa de transcición entre elementos de argumentación
+### Mapa de transcición entre elementos de argumentación
 
 <center>
     <div id="de0ad10c095f45e39f7f8a17251807fb" class="chart-container" style="width:900px; height:500px; "></div>
@@ -112,7 +112,27 @@ draft: false
     <div id="d673bf86375d41e8b9e555f87d21c534" class="chart-container" style="width:900px; height:500px; "></div>
 </center>
 
-# Grafo de transición entre elementos de argumentación
+### Mapa de transcición entre elementos de argumentación por nivel
+
+<center>
+    <div id="2af680ce213d43a5ad39bb6ad762fdf9" class="chart-container" style="width:900px; height:500px; "></div>
+</center>
+
+<center>
+    <div id="ee3039d569834c90873fe65aa7d4bb8b" class="chart-container" style="width:900px; height:500px; "></div>
+</center>
+
+### Flujo entre elementos de argumentación por elemento
+
+<center>
+    <div id="3b0dba8c5bc84e27b801d1dadf06a4a3" class="chart-container" style="width:900px; height:500px; "></div>
+</center>
+
+<center>
+    <div id="4db6631bb5024fbb8ae59b6005ac987a" class="chart-container" style="width:900px; height:500px; "></div>
+</center>
+
+### Grafo de transición entre elementos de argumentación
 
 <center>
     <div id="beb7619aa1ea4443aed052c6f3b9dfe9" class="chart-container" style="width:900px; height:500px; "></div>
@@ -121,6 +141,18002 @@ draft: false
 <center >
     <div id="071f4806983247b39dd1135ccea81c73" class="chart-container" style="width:900px; height:500px; "></div>
 </center>
+
+
+### FLujo entre elementos ronda 1 
+
+
+#### Grado 1
+
+<center>
+    <div id="cd1bf653622c45fc847171073ee6be20" class="chart-container" style="width:900px; height:500px; "></div>
+<center>    
+
+
+<center>
+    <div id="61a7d44d012c40e4a8d5780dc89b4475" class="chart-container" style="width:900px; height:500px; "></div>
+</center>
+
+
+#### Grado 2
+
+<center>
+    <div id="ab17170c9dcf4b46a736c364c6f5447e" class="chart-container" style="width:900px; height:500px; "></div>
+</center>
+
+<center>
+    <div id="59a94f809f924f93a6975f7d2c6853ee" class="chart-container" style="width:900px; height:500px; "></div>
+</center>
+
+
+#### Grado 3
+
+<center>
+    <div id="4b0b361d19a54618ba6fc7ac91d75c6b" class="chart-container" style="width:900px; height:500px; "></div>
+</center>
+
+<center>
+    <div id="92ac12c15af044888694d85f50cf5823" class="chart-container" style="width:900px; height:500px; "></div>
+</center>
+
+
+### FLujo entre elementos ronda 2
+
+
+#### Grado 1
+
+<center>
+    <div id="5bb21b043ae94b5c8c8f2df9dd19b8cd" class="chart-container" style="width:900px; height:500px; "></div>
+</center>
+
+<center>
+    <div id="b8707692d7be408bb717e475ae710675" class="chart-container" style="width:900px; height:500px; "></div>
+</center>
+
+
+#### Grado 2
+
+<center>
+    <div id="16e37df26f2d48cdb5ff69d3d30cd5dd" class="chart-container" style="width:900px; height:500px; "></div>
+</center>
+
+<center>
+    <div id="65ea982547c3495da44c5e9d8d6b2953" class="chart-container" style="width:900px; height:500px; "></div>
+</center>
+
+
+#### Grado 3
+
+<center>
+    <div id="e97dd8933a0f4a7785299271313f5d7a" class="chart-container" style="width:900px; height:500px; "></div>
+</center>
+
+<center>
+    <div id="f4b38f31f24944f3b628529ba973c869" class="chart-container" style="width:900px; height:500px; "></div>
+</center>
+
+
+#### Grado 6
+
+<center>
+    <div id="77f16744cb8646aa8709540181fbe547" class="chart-container" style="width:900px; height:500px; "></div>
+</center>
+
+<center>
+    <div id="1ce5e7888fdf48d5928ef877c5feb36e" class="chart-container" style="width:900px; height:500px; "></div>
+</center>
+
+<script>
+        var chart_1ce5e7888fdf48d5928ef877c5feb36e = echarts.init(
+            document.getElementById('1ce5e7888fdf48d5928ef877c5feb36e'), 'white', {renderer: 'canvas'});
+        var option_1ce5e7888fdf48d5928ef877c5feb36e = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "sankey",
+            "data": [
+                {
+                    "name": "INICIO",
+                    "itemStyle": {
+                        "color": "#7FFFD4"
+                    }
+                },
+                {
+                    "name": "1a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "1a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "1a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "1a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "1a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "1a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "2a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "2a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "2a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "2a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "2a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "3a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "3a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "3a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "3a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "4a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "4a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "4a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "4a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "4a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "5a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "5a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "5a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "5a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "5a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "6a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "6a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "6a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "6a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "7a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "7a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "8a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "8a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "9a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "10a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "11a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "FIN",
+                    "itemStyle": {
+                        "color": "#00FFFF"
+                    }
+                }
+            ],
+            "links": [
+                {
+                    "source": "INICIO",
+                    "target": "1a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a Sospecha uso IAG",
+                    "value": 9
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a aseveraci\u00f3n",
+                    "value": 5
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a postura",
+                    "value": 4
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "1a Sospecha uso IAG",
+                    "target": "2a Sospecha uso IAG",
+                    "value": 2
+                },
+                {
+                    "source": "1a Sospecha uso IAG",
+                    "target": "2a argumento",
+                    "value": 5
+                },
+                {
+                    "source": "1a Sospecha uso IAG",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "1a Sospecha uso IAG",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "1a Sospecha-copia",
+                    "target": "2a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a postura",
+                    "value": 2
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a postura",
+                    "value": 2
+                },
+                {
+                    "source": "2a Copiado",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "2a Sospecha uso IAG",
+                    "target": "3a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "2a Sospecha uso IAG",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a Sospecha uso IAG",
+                    "value": 2
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a postura",
+                    "value": 2
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a postura",
+                    "value": 2
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a Sospecha uso IAG",
+                    "value": 3
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha uso IAG",
+                    "target": "4a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha uso IAG",
+                    "target": "4a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha uso IAG",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha uso IAG",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha uso IAG",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a postura",
+                    "value": 2
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a Sospecha uso IAG",
+                    "value": 2
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a Sospecha uso IAG",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "4a Sospecha uso IAG",
+                    "target": "5a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a Sospecha uso IAG",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "4a Sospecha-copia",
+                    "target": "5a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a postura",
+                    "value": 2
+                },
+                {
+                    "source": "5a Copiado",
+                    "target": "6a postura",
+                    "value": 1
+                },
+                {
+                    "source": "5a Sospecha-copia",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a postura",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a Sospecha uso IAG",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a Sospecha-copia",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a postura",
+                    "value": 1
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a postura",
+                    "value": 1
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a postura",
+                    "value": 1
+                },
+                {
+                    "source": "8a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "8a postura",
+                    "target": "9a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "9a aseveraci\u00f3n",
+                    "target": "10a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "10a Copiado",
+                    "target": "11a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "11a Copiado",
+                    "target": "FIN",
+                    "value": 1
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 8,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "formatter": function (params) {        const parts = params.name.split(' ');        return parts.length > 1 ? parts.slice(1).join(' ') : params.name;    }
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.2,
+                "curveness": 0.5,
+                "type": "solid",
+                "color": "source"
+            },
+            "emphasis": {
+                "disabled": false,
+                "scale": true,
+                "focus": "adjacency",
+                "blurScope": "coordinateSystem",
+                "labelLine": {
+                    "show": false
+                }
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "sankey"
+            ],
+            "selected": {},
+            "show": false,
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Flujo entre elementos de argumentaci\u00f3n Ronda 2",
+            "target": "blank",
+            "subtext": "Por elemento (Grado 6) [COPIA]",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    }
+};
+        chart_1ce5e7888fdf48d5928ef877c5feb36e.setOption(option_1ce5e7888fdf48d5928ef877c5feb36e);
+    </script>
+
+
+
+<script>
+        var chart_77f16744cb8646aa8709540181fbe547 = echarts.init(
+            document.getElementById('77f16744cb8646aa8709540181fbe547'), 'white', {renderer: 'canvas'});
+        var option_77f16744cb8646aa8709540181fbe547 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "sankey",
+            "data": [
+                {
+                    "name": "INICIO",
+                    "itemStyle": {
+                        "color": "#7FFFD4"
+                    }
+                },
+                {
+                    "name": "1a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "1a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "1a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "2a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "2a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "2a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "3a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "3a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "3a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "4a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "4a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "4a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "5a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "5a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "5a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "6a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "6a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "6a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "7a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "7a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "7a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "8a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "8a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "8a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "9a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "9a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "10a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "10a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "11a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "FIN",
+                    "itemStyle": {
+                        "color": "#00FFFF"
+                    }
+                }
+            ],
+            "links": [
+                {
+                    "source": "INICIO",
+                    "target": "1a argumento",
+                    "value": 12
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a aseveraci\u00f3n",
+                    "value": 20
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a postura",
+                    "value": 20
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a postura",
+                    "value": 5
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a argumento",
+                    "value": 5
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 10
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a postura",
+                    "value": 5
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a argumento",
+                    "value": 8
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 4
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a postura",
+                    "value": 7
+                },
+                {
+                    "source": "1a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a argumento",
+                    "value": 5
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 4
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a postura",
+                    "value": 7
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a argumento",
+                    "value": 8
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 5
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a postura",
+                    "value": 4
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a argumento",
+                    "value": 6
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a postura",
+                    "value": 8
+                },
+                {
+                    "source": "2a postura",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a argumento",
+                    "value": 7
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 4
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a postura",
+                    "value": 6
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 6
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a postura",
+                    "value": 3
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a argumento",
+                    "value": 6
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a postura",
+                    "value": 9
+                },
+                {
+                    "source": "3a postura",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a postura",
+                    "value": 6
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "FIN",
+                    "value": 5
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 5
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 4
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 9
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a postura",
+                    "value": 7
+                },
+                {
+                    "source": "4a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a postura",
+                    "value": 3
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 6
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a postura",
+                    "value": 4
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a postura",
+                    "value": 6
+                },
+                {
+                    "source": "5a postura",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a postura",
+                    "value": 1
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 4
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a postura",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a postura",
+                    "value": 2
+                },
+                {
+                    "source": "6a postura",
+                    "target": "FIN",
+                    "value": 7
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "8a postura",
+                    "value": 1
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a postura",
+                    "value": 3
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a postura",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "8a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "9a postura",
+                    "value": 1
+                },
+                {
+                    "source": "8a postura",
+                    "target": "9a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "8a postura",
+                    "target": "9a postura",
+                    "value": 1
+                },
+                {
+                    "source": "8a postura",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "9a aseveraci\u00f3n",
+                    "target": "10a postura",
+                    "value": 1
+                },
+                {
+                    "source": "9a postura",
+                    "target": "10a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "9a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "10a aseveraci\u00f3n",
+                    "target": "11a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "10a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "11a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 8,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "formatter": function (params) {        const parts = params.name.split(' ');        return parts.length > 1 ? parts.slice(1).join(' ') : params.name;    }
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.2,
+                "curveness": 0.5,
+                "type": "solid",
+                "color": "source"
+            },
+            "emphasis": {
+                "disabled": false,
+                "scale": true,
+                "focus": "adjacency",
+                "blurScope": "coordinateSystem",
+                "labelLine": {
+                    "show": false
+                }
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "sankey"
+            ],
+            "selected": {},
+            "show": false,
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Flujo entre elementos de argumentaci\u00f3n Ronda 2",
+            "target": "blank",
+            "subtext": "Por elemento (Grado 6) ",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    }
+};
+        chart_77f16744cb8646aa8709540181fbe547.setOption(option_77f16744cb8646aa8709540181fbe547);
+    </script>
+
+
+
+
+
+
+
+
+<script>
+        var chart_f4b38f31f24944f3b628529ba973c869 = echarts.init(
+            document.getElementById('f4b38f31f24944f3b628529ba973c869'), 'white', {renderer: 'canvas'});
+        var option_f4b38f31f24944f3b628529ba973c869 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "sankey",
+            "data": [
+                {
+                    "name": "INICIO",
+                    "itemStyle": {
+                        "color": "#7FFFD4"
+                    }
+                },
+                {
+                    "name": "1a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "1a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "1a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "1a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "1a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "1a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "2a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "2a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "2a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "2a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "2a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "2a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "3a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "3a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "3a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "3a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "3a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "3a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "4a Copia-compa\u00f1ere",
+                    "itemStyle": {
+                        "color": "#009120"
+                    }
+                },
+                {
+                    "name": "4a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "4a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "4a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "4a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "4a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "5a Copia-compa\u00f1ere",
+                    "itemStyle": {
+                        "color": "#009120"
+                    }
+                },
+                {
+                    "name": "5a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "5a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "5a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "5a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "6a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "6a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "6a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "6a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "6a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "7a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "7a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "7a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "8a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "8a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "9a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "9a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "10a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "11a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "12a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "13a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "FIN",
+                    "itemStyle": {
+                        "color": "#00FFFF"
+                    }
+                }
+            ],
+            "links": [
+                {
+                    "source": "INICIO",
+                    "target": "1a Copiado",
+                    "value": 2
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a Sospecha uso IAG",
+                    "value": 8
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a Sospecha-copia",
+                    "value": 2
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a aseveraci\u00f3n",
+                    "value": 4
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a postura",
+                    "value": 8
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "2a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "2a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "1a Sospecha uso IAG",
+                    "target": "2a Sospecha uso IAG",
+                    "value": 4
+                },
+                {
+                    "source": "1a Sospecha uso IAG",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "1a Sospecha uso IAG",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "1a Sospecha-copia",
+                    "target": "2a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "1a Sospecha-copia",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a Sospecha-copia",
+                    "value": 2
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "2a Copiado",
+                    "target": "3a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "2a Sospecha uso IAG",
+                    "target": "3a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "2a Sospecha uso IAG",
+                    "target": "3a Sospecha uso IAG",
+                    "value": 3
+                },
+                {
+                    "source": "2a Sospecha-copia",
+                    "target": "3a Sospecha-copia",
+                    "value": 3
+                },
+                {
+                    "source": "2a Sospecha-copia",
+                    "target": "3a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "2a Sospecha-copia",
+                    "target": "3a postura",
+                    "value": 1
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a postura",
+                    "value": 2
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a Sospecha-copia",
+                    "value": 2
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a Copiado",
+                    "target": "4a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "3a Copiado",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha uso IAG",
+                    "target": "4a Copia-compa\u00f1ere",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha uso IAG",
+                    "target": "4a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha uso IAG",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "3a Sospecha uso IAG",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha-copia",
+                    "target": "4a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha-copia",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha-copia",
+                    "target": "4a postura",
+                    "value": 2
+                },
+                {
+                    "source": "3a Sospecha-copia",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a postura",
+                    "value": 2
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a Copia-compa\u00f1ere",
+                    "target": "5a Copia-compa\u00f1ere",
+                    "value": 1
+                },
+                {
+                    "source": "4a Sospecha uso IAG",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "4a Sospecha-copia",
+                    "target": "5a Sospecha-copia",
+                    "value": 2
+                },
+                {
+                    "source": "4a Sospecha-copia",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 4
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a postura",
+                    "value": 2
+                },
+                {
+                    "source": "4a postura",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "5a Copia-compa\u00f1ere",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a Sospecha-copia",
+                    "target": "6a Sospecha-copia",
+                    "value": 2
+                },
+                {
+                    "source": "5a Sospecha-copia",
+                    "target": "6a postura",
+                    "value": 2
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a postura",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "5a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a Sospecha uso IAG",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a Sospecha-copia",
+                    "target": "7a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "6a Sospecha-copia",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a postura",
+                    "value": 2
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "8a postura",
+                    "value": 1
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a postura",
+                    "value": 1
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "9a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "8a postura",
+                    "target": "9a postura",
+                    "value": 1
+                },
+                {
+                    "source": "8a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "9a Sospecha uso IAG",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "9a postura",
+                    "target": "10a postura",
+                    "value": 1
+                },
+                {
+                    "source": "10a postura",
+                    "target": "11a postura",
+                    "value": 1
+                },
+                {
+                    "source": "11a postura",
+                    "target": "12a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "12a aseveraci\u00f3n",
+                    "target": "13a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "13a Copiado",
+                    "target": "FIN",
+                    "value": 1
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 8,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "formatter": function (params) {        const parts = params.name.split(' ');        return parts.length > 1 ? parts.slice(1).join(' ') : params.name;    }
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.2,
+                "curveness": 0.5,
+                "type": "solid",
+                "color": "source"
+            },
+            "emphasis": {
+                "disabled": false,
+                "scale": true,
+                "focus": "adjacency",
+                "blurScope": "coordinateSystem",
+                "labelLine": {
+                    "show": false
+                }
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "sankey"
+            ],
+            "selected": {},
+            "show": false,
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Flujo entre elementos de argumentaci\u00f3n Ronda 2",
+            "target": "blank",
+            "subtext": "Por elemento (Grado 3) [COPIA]",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    }
+};
+        chart_f4b38f31f24944f3b628529ba973c869.setOption(option_f4b38f31f24944f3b628529ba973c869);
+    </script>
+
+
+
+
+<script>
+        var chart_e97dd8933a0f4a7785299271313f5d7a = echarts.init(
+            document.getElementById('e97dd8933a0f4a7785299271313f5d7a'), 'white', {renderer: 'canvas'});
+        var option_e97dd8933a0f4a7785299271313f5d7a = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "sankey",
+            "data": [
+                {
+                    "name": "INICIO",
+                    "itemStyle": {
+                        "color": "#7FFFD4"
+                    }
+                },
+                {
+                    "name": "1a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "1a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "1a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "2a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "2a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "2a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "3a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "3a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "3a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "4a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "4a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "4a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "5a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "5a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "5a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "6a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "6a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "6a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "7a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "7a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "7a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "8a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "8a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "8a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "9a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "9a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "10a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "11a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "FIN",
+                    "itemStyle": {
+                        "color": "#00FFFF"
+                    }
+                }
+            ],
+            "links": [
+                {
+                    "source": "INICIO",
+                    "target": "1a argumento",
+                    "value": 7
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a aseveraci\u00f3n",
+                    "value": 9
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a postura",
+                    "value": 23
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a postura",
+                    "value": 5
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a postura",
+                    "value": 4
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 5
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a postura",
+                    "value": 15
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a postura",
+                    "value": 1
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a postura",
+                    "value": 5
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a argumento",
+                    "value": 6
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 9
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a postura",
+                    "value": 9
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a argumento",
+                    "value": 6
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a postura",
+                    "value": 3
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a postura",
+                    "value": 5
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a argumento",
+                    "value": 5
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a postura",
+                    "value": 6
+                },
+                {
+                    "source": "3a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 4
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a postura",
+                    "value": 3
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "FIN",
+                    "value": 4
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a postura",
+                    "value": 8
+                },
+                {
+                    "source": "4a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a postura",
+                    "value": 3
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a postura",
+                    "value": 6
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a postura",
+                    "value": 3
+                },
+                {
+                    "source": "5a postura",
+                    "target": "FIN",
+                    "value": 6
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a postura",
+                    "value": 2
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a postura",
+                    "value": 7
+                },
+                {
+                    "source": "6a postura",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a postura",
+                    "value": 2
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a postura",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "FIN",
+                    "value": 5
+                },
+                {
+                    "source": "8a argumento",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "9a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "9a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "8a postura",
+                    "target": "9a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "8a postura",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "9a argumento",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "9a aseveraci\u00f3n",
+                    "target": "10a postura",
+                    "value": 1
+                },
+                {
+                    "source": "10a postura",
+                    "target": "11a postura",
+                    "value": 1
+                },
+                {
+                    "source": "11a postura",
+                    "target": "FIN",
+                    "value": 1
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 8,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "formatter": function (params) {        const parts = params.name.split(' ');        return parts.length > 1 ? parts.slice(1).join(' ') : params.name;    }
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.2,
+                "curveness": 0.5,
+                "type": "solid",
+                "color": "source"
+            },
+            "emphasis": {
+                "disabled": false,
+                "scale": true,
+                "focus": "adjacency",
+                "blurScope": "coordinateSystem",
+                "labelLine": {
+                    "show": false
+                }
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "sankey"
+            ],
+            "selected": {},
+            "show": false,
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Flujo entre elementos de argumentaci\u00f3n Ronda 2",
+            "target": "blank",
+            "subtext": "Por elemento (Grado 3) ",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    }
+};
+        chart_e97dd8933a0f4a7785299271313f5d7a.setOption(option_e97dd8933a0f4a7785299271313f5d7a);
+    </script>
+
+
+
+
+
+<script>
+        var chart_65ea982547c3495da44c5e9d8d6b2953 = echarts.init(
+            document.getElementById('65ea982547c3495da44c5e9d8d6b2953'), 'white', {renderer: 'canvas'});
+        var option_65ea982547c3495da44c5e9d8d6b2953 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "sankey",
+            "data": [
+                {
+                    "name": "INICIO",
+                    "itemStyle": {
+                        "color": "#7FFFD4"
+                    }
+                },
+                {
+                    "name": "1a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "1a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "1a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "1a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "1a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "2a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "2a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "2a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "2a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "3a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "3a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "3a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "3a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "3a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "3a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "4a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "4a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "4a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "4a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "5a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "5a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "5a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "5a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "5a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "6a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "6a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "6a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "6a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "6a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "6a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "7a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "7a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "7a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "FIN",
+                    "itemStyle": {
+                        "color": "#00FFFF"
+                    }
+                }
+            ],
+            "links": [
+                {
+                    "source": "INICIO",
+                    "target": "1a Copiado",
+                    "value": 5
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a Sospecha uso IAG",
+                    "value": 6
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a postura",
+                    "value": 6
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "2a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "2a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "1a Sospecha uso IAG",
+                    "target": "2a Sospecha uso IAG",
+                    "value": 2
+                },
+                {
+                    "source": "1a Sospecha uso IAG",
+                    "target": "2a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "1a Sospecha uso IAG",
+                    "target": "2a postura",
+                    "value": 3
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a Sospecha uso IAG",
+                    "value": 2
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a postura",
+                    "value": 3
+                },
+                {
+                    "source": "2a Sospecha uso IAG",
+                    "target": "3a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "2a Sospecha uso IAG",
+                    "target": "3a Sospecha uso IAG",
+                    "value": 2
+                },
+                {
+                    "source": "2a Sospecha uso IAG",
+                    "target": "3a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "2a Sospecha uso IAG",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "2a Sospecha uso IAG",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "2a Sospecha-copia",
+                    "target": "3a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "2a Sospecha-copia",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a postura",
+                    "value": 2
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a Copiado",
+                    "value": 2
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a postura",
+                    "value": 3
+                },
+                {
+                    "source": "2a postura",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "3a Copiado",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a Copiado",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "3a Sospecha uso IAG",
+                    "target": "4a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha uso IAG",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "3a Sospecha-copia",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a postura",
+                    "value": 3
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a postura",
+                    "value": 4
+                },
+                {
+                    "source": "4a Sospecha-copia",
+                    "target": "5a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a Copiado",
+                    "value": 2
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a Sospecha uso IAG",
+                    "value": 2
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a postura",
+                    "value": 2
+                },
+                {
+                    "source": "5a Copiado",
+                    "target": "6a postura",
+                    "value": 1
+                },
+                {
+                    "source": "5a Copiado",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a Sospecha uso IAG",
+                    "target": "6a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "5a Sospecha uso IAG",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a postura",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a Copiado",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a Sospecha uso IAG",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "6a Sospecha uso IAG",
+                    "target": "7a postura",
+                    "value": 1
+                },
+                {
+                    "source": "6a Sospecha-copia",
+                    "target": "7a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a Copiado",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "FIN",
+                    "value": 1
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 8,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "formatter": function (params) {        const parts = params.name.split(' ');        return parts.length > 1 ? parts.slice(1).join(' ') : params.name;    }
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.2,
+                "curveness": 0.5,
+                "type": "solid",
+                "color": "source"
+            },
+            "emphasis": {
+                "disabled": false,
+                "scale": true,
+                "focus": "adjacency",
+                "blurScope": "coordinateSystem",
+                "labelLine": {
+                    "show": false
+                }
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "sankey"
+            ],
+            "selected": {},
+            "show": false,
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Flujo entre elementos de argumentaci\u00f3n Ronda 2",
+            "target": "blank",
+            "subtext": "Por elemento (Grado 2) [COPIA]",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    }
+};
+        chart_65ea982547c3495da44c5e9d8d6b2953.setOption(option_65ea982547c3495da44c5e9d8d6b2953);
+    </script>
+
+
+
+
+<script>
+        var chart_16e37df26f2d48cdb5ff69d3d30cd5dd = echarts.init(
+            document.getElementById('16e37df26f2d48cdb5ff69d3d30cd5dd'), 'white', {renderer: 'canvas'});
+        var option_16e37df26f2d48cdb5ff69d3d30cd5dd = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "sankey",
+            "data": [
+                {
+                    "name": "INICIO",
+                    "itemStyle": {
+                        "color": "#7FFFD4"
+                    }
+                },
+                {
+                    "name": "1a Copia-compa\u00f1ere",
+                    "itemStyle": {
+                        "color": "#009120"
+                    }
+                },
+                {
+                    "name": "1a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "1a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "2a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "2a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "2a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "3a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "3a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "3a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "4a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "4a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "4a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "5a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "5a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "6a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "6a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "6a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "7a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "7a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "8a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "8a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "9a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "10a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "10a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "11a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "11a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "12a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "FIN",
+                    "itemStyle": {
+                        "color": "#00FFFF"
+                    }
+                }
+            ],
+            "links": [
+                {
+                    "source": "INICIO",
+                    "target": "1a Copia-compa\u00f1ere",
+                    "value": 1
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a postura",
+                    "value": 16
+                },
+                {
+                    "source": "INICIO",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "1a Copia-compa\u00f1ere",
+                    "target": "2a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 5
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a postura",
+                    "value": 8
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a postura",
+                    "value": 2
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a postura",
+                    "value": 5
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a postura",
+                    "value": 6
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a postura",
+                    "value": 3
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a postura",
+                    "value": 7
+                },
+                {
+                    "source": "3a postura",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a postura",
+                    "value": 3
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a postura",
+                    "value": 3
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a postura",
+                    "value": 7
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a postura",
+                    "value": 3
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a postura",
+                    "value": 8
+                },
+                {
+                    "source": "5a postura",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a postura",
+                    "value": 2
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a postura",
+                    "value": 5
+                },
+                {
+                    "source": "6a postura",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a postura",
+                    "value": 2
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a postura",
+                    "value": 4
+                },
+                {
+                    "source": "7a postura",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "9a postura",
+                    "value": 3
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "8a postura",
+                    "target": "9a postura",
+                    "value": 3
+                },
+                {
+                    "source": "8a postura",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "9a postura",
+                    "target": "10a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "9a postura",
+                    "target": "10a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "9a postura",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "10a argumento",
+                    "target": "11a postura",
+                    "value": 1
+                },
+                {
+                    "source": "10a aseveraci\u00f3n",
+                    "target": "11a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "10a aseveraci\u00f3n",
+                    "target": "11a postura",
+                    "value": 1
+                },
+                {
+                    "source": "11a aseveraci\u00f3n",
+                    "target": "12a postura",
+                    "value": 1
+                },
+                {
+                    "source": "11a postura",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "12a postura",
+                    "target": "FIN",
+                    "value": 1
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 8,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "formatter": function (params) {        const parts = params.name.split(' ');        return parts.length > 1 ? parts.slice(1).join(' ') : params.name;    }
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.2,
+                "curveness": 0.5,
+                "type": "solid",
+                "color": "source"
+            },
+            "emphasis": {
+                "disabled": false,
+                "scale": true,
+                "focus": "adjacency",
+                "blurScope": "coordinateSystem",
+                "labelLine": {
+                    "show": false
+                }
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "sankey"
+            ],
+            "selected": {},
+            "show": false,
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Flujo entre elementos de argumentaci\u00f3n Ronda 2",
+            "target": "blank",
+            "subtext": "Por elemento (Grado 2) ",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    }
+};
+        chart_16e37df26f2d48cdb5ff69d3d30cd5dd.setOption(option_16e37df26f2d48cdb5ff69d3d30cd5dd);
+    </script>
+
+
+
+
+
+
+<script>
+        var chart_b8707692d7be408bb717e475ae710675 = echarts.init(
+            document.getElementById('b8707692d7be408bb717e475ae710675'), 'white', {renderer: 'canvas'});
+        var option_b8707692d7be408bb717e475ae710675 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "sankey",
+            "data": [
+                {
+                    "name": "INICIO",
+                    "itemStyle": {
+                        "color": "#7FFFD4"
+                    }
+                },
+                {
+                    "name": "1a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "1a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "1a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "1a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "2a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "2a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "2a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "2a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "3a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "3a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "3a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "4a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "4a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "4a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "4a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "5a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "5a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "5a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "5a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "6a Sospecha uso IAG",
+                    "itemStyle": {
+                        "color": "#F5F5DC"
+                    }
+                },
+                {
+                    "name": "6a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "7a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "FIN",
+                    "itemStyle": {
+                        "color": "#00FFFF"
+                    }
+                }
+            ],
+            "links": [
+                {
+                    "source": "INICIO",
+                    "target": "1a Copiado",
+                    "value": 3
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a postura",
+                    "value": 1
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "2a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "2a Sospecha uso IAG",
+                    "target": "3a postura",
+                    "value": 1
+                },
+                {
+                    "source": "2a Sospecha-copia",
+                    "target": "3a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "2a Sospecha-copia",
+                    "target": "3a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a Copiado",
+                    "target": "4a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "3a Copiado",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a Copiado",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha-copia",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a Copiado",
+                    "target": "5a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "4a Sospecha-copia",
+                    "target": "5a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "5a Copiado",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a Sospecha uso IAG",
+                    "value": 1
+                },
+                {
+                    "source": "6a Sospecha uso IAG",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "7a Sospecha-copia",
+                    "target": "FIN",
+                    "value": 1
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 8,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "formatter": function (params) {        const parts = params.name.split(' ');        return parts.length > 1 ? parts.slice(1).join(' ') : params.name;    }
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.2,
+                "curveness": 0.5,
+                "type": "solid",
+                "color": "source"
+            },
+            "emphasis": {
+                "disabled": false,
+                "scale": true,
+                "focus": "adjacency",
+                "blurScope": "coordinateSystem",
+                "labelLine": {
+                    "show": false
+                }
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "sankey"
+            ],
+            "selected": {},
+            "show": false,
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Flujo entre elementos de argumentaci\u00f3n Ronda 2",
+            "target": "blank",
+            "subtext": "Por elemento (Grado 1) [COPIA]",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    }
+};
+        chart_b8707692d7be408bb717e475ae710675.setOption(option_b8707692d7be408bb717e475ae710675);
+    </script>
+</center>
+
+
+<script>
+        var chart_5bb21b043ae94b5c8c8f2df9dd19b8cd = echarts.init(
+            document.getElementById('5bb21b043ae94b5c8c8f2df9dd19b8cd'), 'white', {renderer: 'canvas'});
+        var option_5bb21b043ae94b5c8c8f2df9dd19b8cd = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "sankey",
+            "data": [
+                {
+                    "name": "INICIO",
+                    "itemStyle": {
+                        "color": "#7FFFD4"
+                    }
+                },
+                {
+                    "name": "1a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "1a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "1a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "2a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "2a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "2a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "3a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "3a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "3a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "4a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "4a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "4a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "5a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "5a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "5a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "6a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "6a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "6a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "7a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "7a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "7a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "8a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "8a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "9a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "10a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "11a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "FIN",
+                    "itemStyle": {
+                        "color": "#00FFFF"
+                    }
+                }
+            ],
+            "links": [
+                {
+                    "source": "INICIO",
+                    "target": "1a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a aseveraci\u00f3n",
+                    "value": 5
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a postura",
+                    "value": 10
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a postura",
+                    "value": 2
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a postura",
+                    "value": 5
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a postura",
+                    "value": 1
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a postura",
+                    "value": 2
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a postura",
+                    "value": 4
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a postura",
+                    "value": 5
+                },
+                {
+                    "source": "3a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a postura",
+                    "value": 2
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a postura",
+                    "value": 2
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a postura",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a postura",
+                    "value": 2
+                },
+                {
+                    "source": "6a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a postura",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a postura",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "9a postura",
+                    "value": 1
+                },
+                {
+                    "source": "8a postura",
+                    "target": "9a postura",
+                    "value": 2
+                },
+                {
+                    "source": "9a postura",
+                    "target": "10a postura",
+                    "value": 1
+                },
+                {
+                    "source": "9a postura",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "10a postura",
+                    "target": "11a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "11a argumento",
+                    "target": "FIN",
+                    "value": 1
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 8,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "formatter": function (params) {        const parts = params.name.split(' ');        return parts.length > 1 ? parts.slice(1).join(' ') : params.name;    }
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.2,
+                "curveness": 0.5,
+                "type": "solid",
+                "color": "source"
+            },
+            "emphasis": {
+                "disabled": false,
+                "scale": true,
+                "focus": "adjacency",
+                "blurScope": "coordinateSystem",
+                "labelLine": {
+                    "show": false
+                }
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "sankey"
+            ],
+            "selected": {},
+            "show": false,
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Flujo entre elementos de argumentaci\u00f3n Ronda 2",
+            "target": "blank",
+            "subtext": "Por elemento (Grado 1) ",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    }
+};
+        chart_5bb21b043ae94b5c8c8f2df9dd19b8cd.setOption(option_5bb21b043ae94b5c8c8f2df9dd19b8cd);
+    </script>
+
+
+
+
+
+
+
+<script>
+        var chart_92ac12c15af044888694d85f50cf5823 = echarts.init(
+            document.getElementById('92ac12c15af044888694d85f50cf5823'), 'white', {renderer: 'canvas'});
+        var option_92ac12c15af044888694d85f50cf5823 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "sankey",
+            "data": [
+                {
+                    "name": "INICIO",
+                    "itemStyle": {
+                        "color": "#7FFFD4"
+                    }
+                },
+                {
+                    "name": "1a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "1a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "1a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "2a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "2a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "3a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "3a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "3a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "4a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "4a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "4a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "5a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "5a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "5a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "5a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "6a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "6a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "7a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "7a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "8a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "8a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "9a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "10a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "11a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "FIN",
+                    "itemStyle": {
+                        "color": "#00FFFF"
+                    }
+                }
+            ],
+            "links": [
+                {
+                    "source": "INICIO",
+                    "target": "1a Copiado",
+                    "value": 2
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a postura",
+                    "value": 1
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "2a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a postura",
+                    "value": 2
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "2a Copiado",
+                    "target": "3a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a postura",
+                    "value": 2
+                },
+                {
+                    "source": "2a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "3a Copiado",
+                    "target": "4a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a postura",
+                    "value": 2
+                },
+                {
+                    "source": "4a Copiado",
+                    "target": "5a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a Sospecha-copia",
+                    "target": "5a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "5a Copiado",
+                    "target": "6a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "5a Sospecha-copia",
+                    "target": "6a postura",
+                    "value": 1
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a postura",
+                    "value": 1
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a Sospecha-copia",
+                    "target": "8a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "7a Sospecha-copia",
+                    "target": "8a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "8a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "8a Sospecha-copia",
+                    "target": "9a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "9a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "9a Sospecha-copia",
+                    "target": "10a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "9a Sospecha-copia",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "10a Sospecha-copia",
+                    "target": "11a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "11a Sospecha-copia",
+                    "target": "FIN",
+                    "value": 1
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 8,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "formatter": function (params) {        const parts = params.name.split(' ');        return parts.length > 1 ? parts.slice(1).join(' ') : params.name;    }
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.2,
+                "curveness": 0.5,
+                "type": "solid",
+                "color": "source"
+            },
+            "emphasis": {
+                "disabled": false,
+                "scale": true,
+                "focus": "adjacency",
+                "blurScope": "coordinateSystem",
+                "labelLine": {
+                    "show": false
+                }
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "sankey"
+            ],
+            "selected": {},
+            "show": false,
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Flujo entre elementos de argumentaci\u00f3n Ronda 1",
+            "target": "blank",
+            "subtext": "Por elemento (Grado 3) [COPIA]",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    }
+};
+        chart_92ac12c15af044888694d85f50cf5823.setOption(option_92ac12c15af044888694d85f50cf5823);
+    </script>
+
+
+
+
+
+
+
+<script>
+        var chart_4b0b361d19a54618ba6fc7ac91d75c6b = echarts.init(
+            document.getElementById('4b0b361d19a54618ba6fc7ac91d75c6b'), 'white', {renderer: 'canvas'});
+        var option_4b0b361d19a54618ba6fc7ac91d75c6b = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "sankey",
+            "data": [
+                {
+                    "name": "INICIO",
+                    "itemStyle": {
+                        "color": "#7FFFD4"
+                    }
+                },
+                {
+                    "name": "1a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "1a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "1a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "2a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "2a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "2a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "3a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "3a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "3a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "4a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "4a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "4a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "5a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "5a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "5a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "6a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "6a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "6a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "7a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "7a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "7a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "8a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "8a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "8a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "9a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "9a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "10a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "11a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "12a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "13a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "FIN",
+                    "itemStyle": {
+                        "color": "#00FFFF"
+                    }
+                }
+            ],
+            "links": [
+                {
+                    "source": "INICIO",
+                    "target": "1a argumento",
+                    "value": 8
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a aseveraci\u00f3n",
+                    "value": 7
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a postura",
+                    "value": 10
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a postura",
+                    "value": 5
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 4
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a postura",
+                    "value": 6
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a postura",
+                    "value": 4
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a postura",
+                    "value": 4
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a argumento",
+                    "value": 8
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a postura",
+                    "value": 3
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a argumento",
+                    "value": 4
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a postura",
+                    "value": 5
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a postura",
+                    "value": 2
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a argumento",
+                    "value": 5
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a postura",
+                    "value": 6
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a postura",
+                    "value": 4
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a postura",
+                    "value": 4
+                },
+                {
+                    "source": "4a postura",
+                    "target": "FIN",
+                    "value": 4
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a postura",
+                    "value": 2
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a postura",
+                    "value": 3
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a argumento",
+                    "value": 4
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 4
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a postura",
+                    "value": 1
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a postura",
+                    "value": 1
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a postura",
+                    "value": 4
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "8a postura",
+                    "value": 1
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a postura",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a postura",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "8a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "9a postura",
+                    "value": 1
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "8a postura",
+                    "target": "9a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "8a postura",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "9a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "9a postura",
+                    "target": "10a postura",
+                    "value": 1
+                },
+                {
+                    "source": "10a postura",
+                    "target": "11a postura",
+                    "value": 1
+                },
+                {
+                    "source": "11a postura",
+                    "target": "12a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "12a argumento",
+                    "target": "13a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "13a argumento",
+                    "target": "FIN",
+                    "value": 1
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 8,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "formatter": function (params) {        const parts = params.name.split(' ');        return parts.length > 1 ? parts.slice(1).join(' ') : params.name;    }
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.2,
+                "curveness": 0.5,
+                "type": "solid",
+                "color": "source"
+            },
+            "emphasis": {
+                "disabled": false,
+                "scale": true,
+                "focus": "adjacency",
+                "blurScope": "coordinateSystem",
+                "labelLine": {
+                    "show": false
+                }
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "sankey"
+            ],
+            "selected": {},
+            "show": false,
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Flujo entre elementos de argumentaci\u00f3n Ronda 1",
+            "target": "blank",
+            "subtext": "Por elemento (Grado 3) ",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    }
+};
+        chart_4b0b361d19a54618ba6fc7ac91d75c6b.setOption(option_4b0b361d19a54618ba6fc7ac91d75c6b);
+    </script>
+
+
+
+
+<script>
+        var chart_59a94f809f924f93a6975f7d2c6853ee = echarts.init(
+            document.getElementById('59a94f809f924f93a6975f7d2c6853ee'), 'white', {renderer: 'canvas'});
+        var option_59a94f809f924f93a6975f7d2c6853ee = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "sankey",
+            "data": [
+                {
+                    "name": "INICIO",
+                    "itemStyle": {
+                        "color": "#7FFFD4"
+                    }
+                },
+                {
+                    "name": "1a Copia-compa\u00f1ere",
+                    "itemStyle": {
+                        "color": "#009120"
+                    }
+                },
+                {
+                    "name": "1a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "1a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "1a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "1a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "1a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "2a Copia-compa\u00f1ere",
+                    "itemStyle": {
+                        "color": "#009120"
+                    }
+                },
+                {
+                    "name": "2a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "2a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "2a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "2a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "2a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "3a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "3a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "3a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "3a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "4a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "4a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "4a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "4a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "5a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "5a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "5a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "5a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "5a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "6a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "6a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "6a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "6a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "6a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "7a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "7a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "7a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "7a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "8a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "8a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "9a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "9a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "FIN",
+                    "itemStyle": {
+                        "color": "#00FFFF"
+                    }
+                }
+            ],
+            "links": [
+                {
+                    "source": "INICIO",
+                    "target": "1a Copia-compa\u00f1ere",
+                    "value": 1
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a Copiado",
+                    "value": 3
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a Sospecha-copia",
+                    "value": 3
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a postura",
+                    "value": 7
+                },
+                {
+                    "source": "1a Copia-compa\u00f1ere",
+                    "target": "2a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "2a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "1a Sospecha-copia",
+                    "target": "2a Sospecha-copia",
+                    "value": 2
+                },
+                {
+                    "source": "1a Sospecha-copia",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a Copia-compa\u00f1ere",
+                    "value": 1
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a Copiado",
+                    "value": 4
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "2a Copia-compa\u00f1ere",
+                    "target": "3a postura",
+                    "value": 1
+                },
+                {
+                    "source": "2a Copiado",
+                    "target": "3a Copiado",
+                    "value": 3
+                },
+                {
+                    "source": "2a Copiado",
+                    "target": "3a postura",
+                    "value": 1
+                },
+                {
+                    "source": "2a Copiado",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "2a Sospecha-copia",
+                    "target": "3a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "2a Sospecha-copia",
+                    "target": "3a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "2a Sospecha-copia",
+                    "target": "3a postura",
+                    "value": 1
+                },
+                {
+                    "source": "2a Sospecha-copia",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a postura",
+                    "value": 2
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a Sospecha-copia",
+                    "value": 2
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a Copiado",
+                    "target": "4a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "3a Copiado",
+                    "target": "4a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "3a Copiado",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a Copiado",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha-copia",
+                    "target": "4a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha-copia",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha-copia",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha-copia",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a postura",
+                    "value": 2
+                },
+                {
+                    "source": "4a Copiado",
+                    "target": "5a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "4a Copiado",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "4a Sospecha-copia",
+                    "target": "5a Sospecha-copia",
+                    "value": 2
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a postura",
+                    "value": 3
+                },
+                {
+                    "source": "4a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a Copiado",
+                    "target": "6a postura",
+                    "value": 1
+                },
+                {
+                    "source": "5a Sospecha-copia",
+                    "target": "6a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "5a Sospecha-copia",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a postura",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a postura",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "6a Copiado",
+                    "target": "7a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "6a Sospecha-copia",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a postura",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a postura",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a Copiado",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a postura",
+                    "value": 2
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "8a postura",
+                    "target": "9a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "8a postura",
+                    "target": "9a postura",
+                    "value": 1
+                },
+                {
+                    "source": "9a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "9a postura",
+                    "target": "FIN",
+                    "value": 1
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 8,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "formatter": function (params) {        const parts = params.name.split(' ');        return parts.length > 1 ? parts.slice(1).join(' ') : params.name;    }
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.2,
+                "curveness": 0.5,
+                "type": "solid",
+                "color": "source"
+            },
+            "emphasis": {
+                "disabled": false,
+                "scale": true,
+                "focus": "adjacency",
+                "blurScope": "coordinateSystem",
+                "labelLine": {
+                    "show": false
+                }
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "sankey"
+            ],
+            "selected": {},
+            "show": false,
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Flujo entre elementos de argumentaci\u00f3n Ronda 1",
+            "target": "blank",
+            "subtext": "Por elemento (Grado 2) [COPIA]",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    }
+};
+        chart_59a94f809f924f93a6975f7d2c6853ee.setOption(option_59a94f809f924f93a6975f7d2c6853ee);
+    </script>
+
+
+
+
+
+
+
+
+<script>
+        var chart_ab17170c9dcf4b46a736c364c6f5447e = echarts.init(
+            document.getElementById('ab17170c9dcf4b46a736c364c6f5447e'), 'white', {renderer: 'canvas'});
+        var option_ab17170c9dcf4b46a736c364c6f5447e = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "sankey",
+            "data": [
+                {
+                    "name": "INICIO",
+                    "itemStyle": {
+                        "color": "#7FFFD4"
+                    }
+                },
+                {
+                    "name": "1a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "1a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "2a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "2a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "2a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "3a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "3a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "3a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "4a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "4a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "4a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "5a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "5a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "5a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "6a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "6a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "6a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "7a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "7a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "7a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "8a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "8a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "9a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "FIN",
+                    "itemStyle": {
+                        "color": "#00FFFF"
+                    }
+                }
+            ],
+            "links": [
+                {
+                    "source": "INICIO",
+                    "target": "1a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a postura",
+                    "value": 15
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a postura",
+                    "value": 12
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a postura",
+                    "value": 2
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 4
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a postura",
+                    "value": 7
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 4
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a postura",
+                    "value": 2
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a postura",
+                    "value": 6
+                },
+                {
+                    "source": "3a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a postura",
+                    "value": 2
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a postura",
+                    "value": 5
+                },
+                {
+                    "source": "4a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a postura",
+                    "value": 2
+                },
+                {
+                    "source": "5a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a postura",
+                    "value": 1
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 4
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a postura",
+                    "value": 1
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "8a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "9a postura",
+                    "value": 1
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "9a postura",
+                    "target": "FIN",
+                    "value": 1
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 8,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "formatter": function (params) {        const parts = params.name.split(' ');        return parts.length > 1 ? parts.slice(1).join(' ') : params.name;    }
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.2,
+                "curveness": 0.5,
+                "type": "solid",
+                "color": "source"
+            },
+            "emphasis": {
+                "disabled": false,
+                "scale": true,
+                "focus": "adjacency",
+                "blurScope": "coordinateSystem",
+                "labelLine": {
+                    "show": false
+                }
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "sankey"
+            ],
+            "selected": {},
+            "show": false,
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Flujo entre elementos de argumentaci\u00f3n Ronda 1",
+            "target": "blank",
+            "subtext": "Por elemento (Grado 2) ",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    }
+};
+        chart_ab17170c9dcf4b46a736c364c6f5447e.setOption(option_ab17170c9dcf4b46a736c364c6f5447e);
+    </script>
+
+
+
+
+<script>
+        var chart_61a7d44d012c40e4a8d5780dc89b4475 = echarts.init(
+            document.getElementById('61a7d44d012c40e4a8d5780dc89b4475'), 'white', {renderer: 'canvas'});
+        var option_61a7d44d012c40e4a8d5780dc89b4475 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "sankey",
+            "data": [
+                {
+                    "name": "INICIO",
+                    "itemStyle": {
+                        "color": "#7FFFD4"
+                    }
+                },
+                {
+                    "name": "1a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "1a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "1a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "2a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "2a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "2a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "3a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "3a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "3a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "3a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "3a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "4a Copiado",
+                    "itemStyle": {
+                        "color": "#e600ff"
+                    }
+                },
+                {
+                    "name": "4a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "4a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "4a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "4a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "5a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "5a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "5a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "6a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "6a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "7a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "8a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "9a Sospecha-copia",
+                    "itemStyle": {
+                        "color": "#ff3f00"
+                    }
+                },
+                {
+                    "name": "FIN",
+                    "itemStyle": {
+                        "color": "#00FFFF"
+                    }
+                }
+            ],
+            "links": [
+                {
+                    "source": "INICIO",
+                    "target": "1a Copiado",
+                    "value": 10
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a Sospecha-copia",
+                    "value": 3
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a postura",
+                    "value": 1
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "2a Copiado",
+                    "value": 3
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "2a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "2a postura",
+                    "value": 1
+                },
+                {
+                    "source": "1a Copiado",
+                    "target": "FIN",
+                    "value": 5
+                },
+                {
+                    "source": "1a Sospecha-copia",
+                    "target": "2a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "1a Sospecha-copia",
+                    "target": "2a postura",
+                    "value": 2
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "2a Copiado",
+                    "target": "3a Copiado",
+                    "value": 2
+                },
+                {
+                    "source": "2a Copiado",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "2a Copiado",
+                    "target": "3a postura",
+                    "value": 1
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a Copiado",
+                    "target": "4a Copiado",
+                    "value": 1
+                },
+                {
+                    "source": "3a Copiado",
+                    "target": "4a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "3a Sospecha-copia",
+                    "target": "4a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a Copiado",
+                    "target": "5a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a Sospecha-copia",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a postura",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a postura",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a Sospecha-copia",
+                    "target": "7a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "6a Sospecha-copia",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "8a postura",
+                    "value": 1
+                },
+                {
+                    "source": "8a postura",
+                    "target": "9a Sospecha-copia",
+                    "value": 1
+                },
+                {
+                    "source": "9a Sospecha-copia",
+                    "target": "FIN",
+                    "value": 1
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 8,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "formatter": function (params) {        const parts = params.name.split(' ');        return parts.length > 1 ? parts.slice(1).join(' ') : params.name;    }
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.2,
+                "curveness": 0.5,
+                "type": "solid",
+                "color": "source"
+            },
+            "emphasis": {
+                "disabled": false,
+                "scale": true,
+                "focus": "adjacency",
+                "blurScope": "coordinateSystem",
+                "labelLine": {
+                    "show": false
+                }
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "sankey"
+            ],
+            "selected": {},
+            "show": false,
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Flujo entre elementos de argumentaci\u00f3n Ronda 1",
+            "target": "blank",
+            "subtext": "Por elemento (Grado 1) [COPIA]",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    }
+};
+        chart_61a7d44d012c40e4a8d5780dc89b4475.setOption(option_61a7d44d012c40e4a8d5780dc89b4475);
+</script>
+
+<script>
+        var chart_cd1bf653622c45fc847171073ee6be20 = echarts.init(
+            document.getElementById('cd1bf653622c45fc847171073ee6be20'), 'white', {renderer: 'canvas'});
+        var option_cd1bf653622c45fc847171073ee6be20 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "sankey",
+            "data": [
+                {
+                    "name": "INICIO",
+                    "itemStyle": {
+                        "color": "#7FFFD4"
+                    }
+                },
+                {
+                    "name": "1a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "1a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "2a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "2a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "2a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "3a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "3a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "3a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "4a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "4a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "4a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "5a Copia-compa\u00f1ere",
+                    "itemStyle": {
+                        "color": "#009120"
+                    }
+                },
+                {
+                    "name": "5a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "5a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "5a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "6a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "6a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "6a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "7a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "7a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "7a postura",
+                    "itemStyle": {
+                        "color": "#6495ED"
+                    }
+                },
+                {
+                    "name": "8a argumento",
+                    "itemStyle": {
+                        "color": "#FFEBCD"
+                    }
+                },
+                {
+                    "name": "9a aseveraci\u00f3n",
+                    "itemStyle": {
+                        "color": "#0000FF"
+                    }
+                },
+                {
+                    "name": "FIN",
+                    "itemStyle": {
+                        "color": "#00FFFF"
+                    }
+                }
+            ],
+            "links": [
+                {
+                    "source": "INICIO",
+                    "target": "1a argumento",
+                    "value": 5
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a postura",
+                    "value": 12
+                },
+                {
+                    "source": "INICIO",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a postura",
+                    "value": 3
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a argumento",
+                    "value": 5
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a postura",
+                    "value": 4
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a postura",
+                    "value": 1
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a postura",
+                    "value": 5
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a postura",
+                    "value": 1
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a postura",
+                    "value": 3
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a postura",
+                    "value": 2
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a Copia-compa\u00f1ere",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a postura",
+                    "value": 2
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a postura",
+                    "value": 4
+                },
+                {
+                    "source": "5a Copia-compa\u00f1ere",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a postura",
+                    "value": 1
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a postura",
+                    "value": 3
+                },
+                {
+                    "source": "5a postura",
+                    "target": "FIN",
+                    "value": 4
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a postura",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a postura",
+                    "value": 1
+                },
+                {
+                    "source": "6a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "8a argumento",
+                    "target": "9a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "9a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 8,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "formatter": function (params) {        const parts = params.name.split(' ');        return parts.length > 1 ? parts.slice(1).join(' ') : params.name;    }
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.2,
+                "curveness": 0.5,
+                "type": "solid",
+                "color": "source"
+            },
+            "emphasis": {
+                "disabled": false,
+                "scale": true,
+                "focus": "adjacency",
+                "blurScope": "coordinateSystem",
+                "labelLine": {
+                    "show": false
+                }
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "sankey"
+            ],
+            "selected": {},
+            "show": false,
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Flujo entre elementos de argumentaci\u00f3n Ronda 1",
+            "target": "blank",
+            "subtext": "Por elemento (Grado 1) ",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    }
+};
+        chart_cd1bf653622c45fc847171073ee6be20.setOption(option_cd1bf653622c45fc847171073ee6be20);
+</script>
+
+
+<script>
+        var chart_4db6631bb5024fbb8ae59b6005ac987a = echarts.init(
+            document.getElementById('4db6631bb5024fbb8ae59b6005ac987a'), 'white', {renderer: 'canvas'});
+        var option_4db6631bb5024fbb8ae59b6005ac987a = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "sankey",
+            "data": [
+                {
+                    "name": "INICIO"
+                },
+                {
+                    "name": "1a argumento"
+                },
+                {
+                    "name": "1a aseveraci\u00f3n"
+                },
+                {
+                    "name": "1a postura"
+                },
+                {
+                    "name": "2a argumento"
+                },
+                {
+                    "name": "2a aseveraci\u00f3n"
+                },
+                {
+                    "name": "2a postura"
+                },
+                {
+                    "name": "3a argumento"
+                },
+                {
+                    "name": "3a aseveraci\u00f3n"
+                },
+                {
+                    "name": "3a postura"
+                },
+                {
+                    "name": "4a argumento"
+                },
+                {
+                    "name": "4a aseveraci\u00f3n"
+                },
+                {
+                    "name": "4a postura"
+                },
+                {
+                    "name": "5a argumento"
+                },
+                {
+                    "name": "5a aseveraci\u00f3n"
+                },
+                {
+                    "name": "5a postura"
+                },
+                {
+                    "name": "6a argumento"
+                },
+                {
+                    "name": "6a aseveraci\u00f3n"
+                },
+                {
+                    "name": "6a postura"
+                },
+                {
+                    "name": "7a argumento"
+                },
+                {
+                    "name": "7a aseveraci\u00f3n"
+                },
+                {
+                    "name": "7a postura"
+                },
+                {
+                    "name": "8a argumento"
+                },
+                {
+                    "name": "8a aseveraci\u00f3n"
+                },
+                {
+                    "name": "8a postura"
+                },
+                {
+                    "name": "9a argumento"
+                },
+                {
+                    "name": "9a aseveraci\u00f3n"
+                },
+                {
+                    "name": "9a postura"
+                },
+                {
+                    "name": "10a argumento"
+                },
+                {
+                    "name": "10a aseveraci\u00f3n"
+                },
+                {
+                    "name": "10a postura"
+                },
+                {
+                    "name": "11a argumento"
+                },
+                {
+                    "name": "11a aseveraci\u00f3n"
+                },
+                {
+                    "name": "11a postura"
+                },
+                {
+                    "name": "12a aseveraci\u00f3n"
+                },
+                {
+                    "name": "12a postura"
+                },
+                {
+                    "name": "FIN"
+                }
+            ],
+            "links": [
+                {
+                    "source": "INICIO",
+                    "target": "1a argumento",
+                    "value": 36
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a aseveraci\u00f3n",
+                    "value": 56
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a postura",
+                    "value": 96
+                },
+                {
+                    "source": "INICIO",
+                    "target": "FIN",
+                    "value": 29
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a argumento",
+                    "value": 8
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 7
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a postura",
+                    "value": 16
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "FIN",
+                    "value": 5
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a argumento",
+                    "value": 11
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 25
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a postura",
+                    "value": 17
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a argumento",
+                    "value": 20
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 23
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a postura",
+                    "value": 43
+                },
+                {
+                    "source": "1a postura",
+                    "target": "FIN",
+                    "value": 10
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a argumento",
+                    "value": 11
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 12
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a postura",
+                    "value": 15
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a argumento",
+                    "value": 11
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 16
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a postura",
+                    "value": 25
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a argumento",
+                    "value": 15
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 19
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a postura",
+                    "value": 38
+                },
+                {
+                    "source": "2a postura",
+                    "target": "FIN",
+                    "value": 4
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a argumento",
+                    "value": 17
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 4
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a postura",
+                    "value": 11
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "FIN",
+                    "value": 5
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a argumento",
+                    "value": 5
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 17
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a postura",
+                    "value": 16
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 9
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a argumento",
+                    "value": 19
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 10
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a postura",
+                    "value": 38
+                },
+                {
+                    "source": "3a postura",
+                    "target": "FIN",
+                    "value": 11
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a argumento",
+                    "value": 6
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 7
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a postura",
+                    "value": 15
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "FIN",
+                    "value": 13
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a argumento",
+                    "value": 4
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 12
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a postura",
+                    "value": 6
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 9
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a argumento",
+                    "value": 5
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 19
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a postura",
+                    "value": 29
+                },
+                {
+                    "source": "4a postura",
+                    "target": "FIN",
+                    "value": 12
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a postura",
+                    "value": 6
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "FIN",
+                    "value": 5
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a argumento",
+                    "value": 6
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 11
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a postura",
+                    "value": 16
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 5
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a argumento",
+                    "value": 6
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 10
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a postura",
+                    "value": 18
+                },
+                {
+                    "source": "5a postura",
+                    "target": "FIN",
+                    "value": 16
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 4
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a postura",
+                    "value": 2
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "FIN",
+                    "value": 8
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 7
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a postura",
+                    "value": 9
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 5
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 7
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a postura",
+                    "value": 16
+                },
+                {
+                    "source": "6a postura",
+                    "target": "FIN",
+                    "value": 15
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "8a postura",
+                    "value": 1
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a aseveraci\u00f3n",
+                    "value": 5
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a postura",
+                    "value": 7
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 4
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a aseveraci\u00f3n",
+                    "value": 4
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a postura",
+                    "value": 10
+                },
+                {
+                    "source": "7a postura",
+                    "target": "FIN",
+                    "value": 12
+                },
+                {
+                    "source": "8a argumento",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "9a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "9a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "9a postura",
+                    "value": 5
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "8a postura",
+                    "target": "9a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "8a postura",
+                    "target": "9a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "8a postura",
+                    "target": "9a postura",
+                    "value": 6
+                },
+                {
+                    "source": "8a postura",
+                    "target": "FIN",
+                    "value": 9
+                },
+                {
+                    "source": "9a argumento",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "9a aseveraci\u00f3n",
+                    "target": "10a postura",
+                    "value": 2
+                },
+                {
+                    "source": "9a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "9a postura",
+                    "target": "10a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "9a postura",
+                    "target": "10a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "9a postura",
+                    "target": "10a postura",
+                    "value": 2
+                },
+                {
+                    "source": "9a postura",
+                    "target": "FIN",
+                    "value": 5
+                },
+                {
+                    "source": "10a argumento",
+                    "target": "11a postura",
+                    "value": 1
+                },
+                {
+                    "source": "10a aseveraci\u00f3n",
+                    "target": "11a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "10a aseveraci\u00f3n",
+                    "target": "11a postura",
+                    "value": 1
+                },
+                {
+                    "source": "10a postura",
+                    "target": "11a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "10a postura",
+                    "target": "11a postura",
+                    "value": 2
+                },
+                {
+                    "source": "10a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "11a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "11a aseveraci\u00f3n",
+                    "target": "12a postura",
+                    "value": 1
+                },
+                {
+                    "source": "11a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "11a postura",
+                    "target": "12a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "11a postura",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "12a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "12a postura",
+                    "target": "FIN",
+                    "value": 1
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 8,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "formatter": function (params) {        const parts = params.name.split(' ');        return parts.length > 1 ? parts.slice(1).join(' ') : params.name;    }
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.2,
+                "curveness": 0.5,
+                "type": "solid",
+                "color": "source"
+            },
+            "emphasis": {
+                "disabled": false,
+                "scale": true,
+                "focus": "adjacency",
+                "blurScope": "coordinateSystem",
+                "labelLine": {
+                    "show": false
+                }
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "sankey"
+            ],
+            "selected": {},
+            "show": false,
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Flujo entre elementos de argumentaci\u00f3n nivel Ronda 2",
+            "target": "blank",
+            "subtext": "Por elemento",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    }
+};
+        chart_4db6631bb5024fbb8ae59b6005ac987a.setOption(option_4db6631bb5024fbb8ae59b6005ac987a);
+    </script>
+
+
+
+<script>
+        var chart_3b0dba8c5bc84e27b801d1dadf06a4a3 = echarts.init(
+            document.getElementById('3b0dba8c5bc84e27b801d1dadf06a4a3'), 'white', {renderer: 'canvas'});
+        var option_3b0dba8c5bc84e27b801d1dadf06a4a3 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "sankey",
+            "data": [
+                {
+                    "name": "INICIO"
+                },
+                {
+                    "name": "1a argumento"
+                },
+                {
+                    "name": "1a aseveraci\u00f3n"
+                },
+                {
+                    "name": "1a postura"
+                },
+                {
+                    "name": "2a argumento"
+                },
+                {
+                    "name": "2a aseveraci\u00f3n"
+                },
+                {
+                    "name": "2a postura"
+                },
+                {
+                    "name": "3a argumento"
+                },
+                {
+                    "name": "3a aseveraci\u00f3n"
+                },
+                {
+                    "name": "3a postura"
+                },
+                {
+                    "name": "4a argumento"
+                },
+                {
+                    "name": "4a aseveraci\u00f3n"
+                },
+                {
+                    "name": "4a postura"
+                },
+                {
+                    "name": "5a argumento"
+                },
+                {
+                    "name": "5a aseveraci\u00f3n"
+                },
+                {
+                    "name": "5a postura"
+                },
+                {
+                    "name": "6a argumento"
+                },
+                {
+                    "name": "6a aseveraci\u00f3n"
+                },
+                {
+                    "name": "6a postura"
+                },
+                {
+                    "name": "7a argumento"
+                },
+                {
+                    "name": "7a aseveraci\u00f3n"
+                },
+                {
+                    "name": "7a postura"
+                },
+                {
+                    "name": "8a argumento"
+                },
+                {
+                    "name": "8a aseveraci\u00f3n"
+                },
+                {
+                    "name": "8a postura"
+                },
+                {
+                    "name": "9a argumento"
+                },
+                {
+                    "name": "9a aseveraci\u00f3n"
+                },
+                {
+                    "name": "9a postura"
+                },
+                {
+                    "name": "10a postura"
+                },
+                {
+                    "name": "11a postura"
+                },
+                {
+                    "name": "12a argumento"
+                },
+                {
+                    "name": "13a argumento"
+                },
+                {
+                    "name": "FIN"
+                }
+            ],
+            "links": [
+                {
+                    "source": "INICIO",
+                    "target": "1a argumento",
+                    "value": 22
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a aseveraci\u00f3n",
+                    "value": 13
+                },
+                {
+                    "source": "INICIO",
+                    "target": "1a postura",
+                    "value": 55
+                },
+                {
+                    "source": "INICIO",
+                    "target": "FIN",
+                    "value": 13
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 6
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "2a postura",
+                    "value": 11
+                },
+                {
+                    "source": "1a argumento",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 5
+                },
+                {
+                    "source": "1a aseveraci\u00f3n",
+                    "target": "2a postura",
+                    "value": 5
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a argumento",
+                    "value": 12
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a aseveraci\u00f3n",
+                    "value": 7
+                },
+                {
+                    "source": "1a postura",
+                    "target": "2a postura",
+                    "value": 30
+                },
+                {
+                    "source": "1a postura",
+                    "target": "FIN",
+                    "value": 6
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a argumento",
+                    "value": 7
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 3
+                },
+                {
+                    "source": "2a argumento",
+                    "target": "3a postura",
+                    "value": 8
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a argumento",
+                    "value": 4
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 7
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "3a postura",
+                    "value": 5
+                },
+                {
+                    "source": "2a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a argumento",
+                    "value": 14
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a aseveraci\u00f3n",
+                    "value": 8
+                },
+                {
+                    "source": "2a postura",
+                    "target": "3a postura",
+                    "value": 21
+                },
+                {
+                    "source": "2a postura",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a argumento",
+                    "value": 8
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 6
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "4a postura",
+                    "value": 9
+                },
+                {
+                    "source": "3a argumento",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 8
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "4a postura",
+                    "value": 7
+                },
+                {
+                    "source": "3a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a argumento",
+                    "value": 10
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "3a postura",
+                    "target": "4a postura",
+                    "value": 20
+                },
+                {
+                    "source": "3a postura",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a argumento",
+                    "value": 4
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "5a postura",
+                    "value": 7
+                },
+                {
+                    "source": "4a argumento",
+                    "target": "FIN",
+                    "value": 7
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a argumento",
+                    "value": 4
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 5
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "5a postura",
+                    "value": 6
+                },
+                {
+                    "source": "4a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a argumento",
+                    "value": 6
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a aseveraci\u00f3n",
+                    "value": 4
+                },
+                {
+                    "source": "4a postura",
+                    "target": "5a postura",
+                    "value": 18
+                },
+                {
+                    "source": "4a postura",
+                    "target": "FIN",
+                    "value": 8
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a argumento",
+                    "value": 7
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "6a postura",
+                    "value": 4
+                },
+                {
+                    "source": "5a argumento",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 5
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "6a postura",
+                    "value": 4
+                },
+                {
+                    "source": "5a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a argumento",
+                    "value": 6
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a aseveraci\u00f3n",
+                    "value": 9
+                },
+                {
+                    "source": "5a postura",
+                    "target": "6a postura",
+                    "value": 7
+                },
+                {
+                    "source": "5a postura",
+                    "target": "FIN",
+                    "value": 9
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a argumento",
+                    "value": 5
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "7a postura",
+                    "value": 2
+                },
+                {
+                    "source": "6a argumento",
+                    "target": "FIN",
+                    "value": 6
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a argumento",
+                    "value": 3
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 4
+                },
+                {
+                    "source": "6a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 8
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a aseveraci\u00f3n",
+                    "value": 4
+                },
+                {
+                    "source": "6a postura",
+                    "target": "7a postura",
+                    "value": 7
+                },
+                {
+                    "source": "6a postura",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "8a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "8a postura",
+                    "value": 1
+                },
+                {
+                    "source": "7a argumento",
+                    "target": "FIN",
+                    "value": 8
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a argumento",
+                    "value": 2
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "8a postura",
+                    "value": 1
+                },
+                {
+                    "source": "7a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a aseveraci\u00f3n",
+                    "value": 2
+                },
+                {
+                    "source": "7a postura",
+                    "target": "8a postura",
+                    "value": 2
+                },
+                {
+                    "source": "7a postura",
+                    "target": "FIN",
+                    "value": 4
+                },
+                {
+                    "source": "8a argumento",
+                    "target": "9a aseveraci\u00f3n",
+                    "value": 1
+                },
+                {
+                    "source": "8a argumento",
+                    "target": "FIN",
+                    "value": 2
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "9a postura",
+                    "value": 2
+                },
+                {
+                    "source": "8a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "8a postura",
+                    "target": "9a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "8a postura",
+                    "target": "FIN",
+                    "value": 3
+                },
+                {
+                    "source": "9a argumento",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "9a aseveraci\u00f3n",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "9a postura",
+                    "target": "10a postura",
+                    "value": 1
+                },
+                {
+                    "source": "9a postura",
+                    "target": "FIN",
+                    "value": 1
+                },
+                {
+                    "source": "10a postura",
+                    "target": "11a postura",
+                    "value": 1
+                },
+                {
+                    "source": "11a postura",
+                    "target": "12a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "12a argumento",
+                    "target": "13a argumento",
+                    "value": 1
+                },
+                {
+                    "source": "13a argumento",
+                    "target": "FIN",
+                    "value": 1
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 8,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "formatter": function (params) {        const parts = params.name.split(' ');        return parts.length > 1 ? parts.slice(1).join(' ') : params.name;    }
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.2,
+                "curveness": 0.5,
+                "type": "solid",
+                "color": "source"
+            },
+            "emphasis": {
+                "disabled": false,
+                "scale": true,
+                "focus": "adjacency",
+                "blurScope": "coordinateSystem",
+                "labelLine": {
+                    "show": false
+                }
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "sankey"
+            ],
+            "selected": {},
+            "show": false,
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "Flujo entre elementos de argumentaci\u00f3n nivel Ronda 1",
+            "target": "blank",
+            "subtext": "Por elemento",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    }
+};
+        chart_3b0dba8c5bc84e27b801d1dadf06a4a3.setOption(option_3b0dba8c5bc84e27b801d1dadf06a4a3);
+    </script>
+
+
+
+<script>
+        var chart_ee3039d569834c90873fe65aa7d4bb8b = echarts.init(
+            document.getElementById('ee3039d569834c90873fe65aa7d4bb8b'), 'white', {renderer: 'canvas'});
+        var option_ee3039d569834c90873fe65aa7d4bb8b = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "heatmap",
+            "name": "Ronda 2",
+            "coordinateSystem": "cartesian2d",
+            "data": [
+                [
+                    0,
+                    0,
+                    36
+                ],
+                [
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    0,
+                    2,
+                    13
+                ],
+                [
+                    0,
+                    3,
+                    28
+                ],
+                [
+                    0,
+                    4,
+                    0
+                ],
+                [
+                    0,
+                    5,
+                    7
+                ],
+                [
+                    0,
+                    6,
+                    11
+                ],
+                [
+                    0,
+                    7,
+                    0
+                ],
+                [
+                    0,
+                    8,
+                    2
+                ],
+                [
+                    0,
+                    9,
+                    8
+                ],
+                [
+                    0,
+                    10,
+                    0
+                ],
+                [
+                    0,
+                    11,
+                    1
+                ],
+                [
+                    0,
+                    12,
+                    1
+                ],
+                [
+                    0,
+                    13,
+                    0
+                ],
+                [
+                    0,
+                    14,
+                    0
+                ],
+                [
+                    0,
+                    15,
+                    1
+                ],
+                [
+                    0,
+                    16,
+                    0
+                ],
+                [
+                    0,
+                    17,
+                    0
+                ],
+                [
+                    0,
+                    18,
+                    0
+                ],
+                [
+                    0,
+                    19,
+                    0
+                ],
+                [
+                    0,
+                    20,
+                    0
+                ],
+                [
+                    0,
+                    21,
+                    0
+                ],
+                [
+                    0,
+                    22,
+                    0
+                ],
+                [
+                    0,
+                    23,
+                    0
+                ],
+                [
+                    0,
+                    24,
+                    1
+                ],
+                [
+                    0,
+                    25,
+                    0
+                ],
+                [
+                    0,
+                    26,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    56
+                ],
+                [
+                    1,
+                    1,
+                    16
+                ],
+                [
+                    1,
+                    2,
+                    0
+                ],
+                [
+                    1,
+                    3,
+                    30
+                ],
+                [
+                    1,
+                    4,
+                    3
+                ],
+                [
+                    1,
+                    5,
+                    0
+                ],
+                [
+                    1,
+                    6,
+                    14
+                ],
+                [
+                    1,
+                    7,
+                    1
+                ],
+                [
+                    1,
+                    8,
+                    0
+                ],
+                [
+                    1,
+                    9,
+                    4
+                ],
+                [
+                    1,
+                    10,
+                    0
+                ],
+                [
+                    1,
+                    11,
+                    0
+                ],
+                [
+                    1,
+                    12,
+                    2
+                ],
+                [
+                    1,
+                    13,
+                    0
+                ],
+                [
+                    1,
+                    14,
+                    0
+                ],
+                [
+                    1,
+                    15,
+                    1
+                ],
+                [
+                    1,
+                    16,
+                    0
+                ],
+                [
+                    1,
+                    17,
+                    0
+                ],
+                [
+                    1,
+                    18,
+                    0
+                ],
+                [
+                    1,
+                    19,
+                    0
+                ],
+                [
+                    1,
+                    20,
+                    0
+                ],
+                [
+                    1,
+                    21,
+                    0
+                ],
+                [
+                    1,
+                    22,
+                    0
+                ],
+                [
+                    1,
+                    23,
+                    0
+                ],
+                [
+                    1,
+                    24,
+                    0
+                ],
+                [
+                    1,
+                    25,
+                    0
+                ],
+                [
+                    1,
+                    26,
+                    0
+                ],
+                [
+                    2,
+                    0,
+                    96
+                ],
+                [
+                    2,
+                    1,
+                    22
+                ],
+                [
+                    2,
+                    2,
+                    18
+                ],
+                [
+                    2,
+                    3,
+                    0
+                ],
+                [
+                    2,
+                    4,
+                    9
+                ],
+                [
+                    2,
+                    5,
+                    11
+                ],
+                [
+                    2,
+                    6,
+                    0
+                ],
+                [
+                    2,
+                    7,
+                    3
+                ],
+                [
+                    2,
+                    8,
+                    2
+                ],
+                [
+                    2,
+                    9,
+                    0
+                ],
+                [
+                    2,
+                    10,
+                    0
+                ],
+                [
+                    2,
+                    11,
+                    1
+                ],
+                [
+                    2,
+                    12,
+                    0
+                ],
+                [
+                    2,
+                    13,
+                    0
+                ],
+                [
+                    2,
+                    14,
+                    0
+                ],
+                [
+                    2,
+                    15,
+                    0
+                ],
+                [
+                    2,
+                    16,
+                    0
+                ],
+                [
+                    2,
+                    17,
+                    0
+                ],
+                [
+                    2,
+                    18,
+                    0
+                ],
+                [
+                    2,
+                    19,
+                    1
+                ],
+                [
+                    2,
+                    20,
+                    0
+                ],
+                [
+                    2,
+                    21,
+                    2
+                ],
+                [
+                    2,
+                    22,
+                    0
+                ],
+                [
+                    2,
+                    23,
+                    0
+                ],
+                [
+                    2,
+                    24,
+                    0
+                ],
+                [
+                    2,
+                    25,
+                    0
+                ],
+                [
+                    2,
+                    26,
+                    0
+                ],
+                [
+                    3,
+                    0,
+                    0
+                ],
+                [
+                    3,
+                    1,
+                    29
+                ],
+                [
+                    3,
+                    2,
+                    7
+                ],
+                [
+                    3,
+                    3,
+                    6
+                ],
+                [
+                    3,
+                    4,
+                    0
+                ],
+                [
+                    3,
+                    5,
+                    3
+                ],
+                [
+                    3,
+                    6,
+                    5
+                ],
+                [
+                    3,
+                    7,
+                    0
+                ],
+                [
+                    3,
+                    8,
+                    2
+                ],
+                [
+                    3,
+                    9,
+                    2
+                ],
+                [
+                    3,
+                    10,
+                    0
+                ],
+                [
+                    3,
+                    11,
+                    0
+                ],
+                [
+                    3,
+                    12,
+                    2
+                ],
+                [
+                    3,
+                    13,
+                    0
+                ],
+                [
+                    3,
+                    14,
+                    0
+                ],
+                [
+                    3,
+                    15,
+                    0
+                ],
+                [
+                    3,
+                    16,
+                    0
+                ],
+                [
+                    3,
+                    17,
+                    0
+                ],
+                [
+                    3,
+                    18,
+                    0
+                ],
+                [
+                    3,
+                    19,
+                    0
+                ],
+                [
+                    3,
+                    20,
+                    1
+                ],
+                [
+                    3,
+                    21,
+                    0
+                ],
+                [
+                    3,
+                    22,
+                    0
+                ],
+                [
+                    3,
+                    23,
+                    0
+                ],
+                [
+                    3,
+                    24,
+                    0
+                ],
+                [
+                    3,
+                    25,
+                    0
+                ],
+                [
+                    3,
+                    26,
+                    0
+                ],
+                [
+                    4,
+                    0,
+                    0
+                ],
+                [
+                    4,
+                    1,
+                    3
+                ],
+                [
+                    4,
+                    2,
+                    42
+                ],
+                [
+                    4,
+                    3,
+                    4
+                ],
+                [
+                    4,
+                    4,
+                    4
+                ],
+                [
+                    4,
+                    5,
+                    0
+                ],
+                [
+                    4,
+                    6,
+                    10
+                ],
+                [
+                    4,
+                    7,
+                    1
+                ],
+                [
+                    4,
+                    8,
+                    0
+                ],
+                [
+                    4,
+                    9,
+                    5
+                ],
+                [
+                    4,
+                    10,
+                    0
+                ],
+                [
+                    4,
+                    11,
+                    0
+                ],
+                [
+                    4,
+                    12,
+                    2
+                ],
+                [
+                    4,
+                    13,
+                    1
+                ],
+                [
+                    4,
+                    14,
+                    0
+                ],
+                [
+                    4,
+                    15,
+                    2
+                ],
+                [
+                    4,
+                    16,
+                    0
+                ],
+                [
+                    4,
+                    17,
+                    0
+                ],
+                [
+                    4,
+                    18,
+                    0
+                ],
+                [
+                    4,
+                    19,
+                    0
+                ],
+                [
+                    4,
+                    20,
+                    0
+                ],
+                [
+                    4,
+                    21,
+                    0
+                ],
+                [
+                    4,
+                    22,
+                    0
+                ],
+                [
+                    4,
+                    23,
+                    0
+                ],
+                [
+                    4,
+                    24,
+                    0
+                ],
+                [
+                    4,
+                    25,
+                    0
+                ],
+                [
+                    4,
+                    26,
+                    0
+                ],
+                [
+                    5,
+                    0,
+                    0
+                ],
+                [
+                    5,
+                    1,
+                    10
+                ],
+                [
+                    5,
+                    2,
+                    19
+                ],
+                [
+                    5,
+                    3,
+                    70
+                ],
+                [
+                    5,
+                    4,
+                    4
+                ],
+                [
+                    5,
+                    5,
+                    6
+                ],
+                [
+                    5,
+                    6,
+                    0
+                ],
+                [
+                    5,
+                    7,
+                    4
+                ],
+                [
+                    5,
+                    8,
+                    1
+                ],
+                [
+                    5,
+                    9,
+                    0
+                ],
+                [
+                    5,
+                    10,
+                    0
+                ],
+                [
+                    5,
+                    11,
+                    4
+                ],
+                [
+                    5,
+                    12,
+                    0
+                ],
+                [
+                    5,
+                    13,
+                    0
+                ],
+                [
+                    5,
+                    14,
+                    1
+                ],
+                [
+                    5,
+                    15,
+                    0
+                ],
+                [
+                    5,
+                    16,
+                    0
+                ],
+                [
+                    5,
+                    17,
+                    0
+                ],
+                [
+                    5,
+                    18,
+                    0
+                ],
+                [
+                    5,
+                    19,
+                    0
+                ],
+                [
+                    5,
+                    20,
+                    0
+                ],
+                [
+                    5,
+                    21,
+                    0
+                ],
+                [
+                    5,
+                    22,
+                    0
+                ],
+                [
+                    5,
+                    23,
+                    0
+                ],
+                [
+                    5,
+                    24,
+                    0
+                ],
+                [
+                    5,
+                    25,
+                    0
+                ],
+                [
+                    5,
+                    26,
+                    0
+                ],
+                [
+                    6,
+                    0,
+                    0
+                ],
+                [
+                    6,
+                    1,
+                    0
+                ],
+                [
+                    6,
+                    2,
+                    0
+                ],
+                [
+                    6,
+                    3,
+                    1
+                ],
+                [
+                    6,
+                    4,
+                    14
+                ],
+                [
+                    6,
+                    5,
+                    2
+                ],
+                [
+                    6,
+                    6,
+                    0
+                ],
+                [
+                    6,
+                    7,
+                    0
+                ],
+                [
+                    6,
+                    8,
+                    2
+                ],
+                [
+                    6,
+                    9,
+                    2
+                ],
+                [
+                    6,
+                    10,
+                    0
+                ],
+                [
+                    6,
+                    11,
+                    0
+                ],
+                [
+                    6,
+                    12,
+                    0
+                ],
+                [
+                    6,
+                    13,
+                    0
+                ],
+                [
+                    6,
+                    14,
+                    0
+                ],
+                [
+                    6,
+                    15,
+                    0
+                ],
+                [
+                    6,
+                    16,
+                    0
+                ],
+                [
+                    6,
+                    17,
+                    0
+                ],
+                [
+                    6,
+                    18,
+                    0
+                ],
+                [
+                    6,
+                    19,
+                    0
+                ],
+                [
+                    6,
+                    20,
+                    0
+                ],
+                [
+                    6,
+                    21,
+                    0
+                ],
+                [
+                    6,
+                    22,
+                    0
+                ],
+                [
+                    6,
+                    23,
+                    0
+                ],
+                [
+                    6,
+                    24,
+                    0
+                ],
+                [
+                    6,
+                    25,
+                    0
+                ],
+                [
+                    6,
+                    26,
+                    0
+                ],
+                [
+                    7,
+                    0,
+                    0
+                ],
+                [
+                    7,
+                    1,
+                    3
+                ],
+                [
+                    7,
+                    2,
+                    0
+                ],
+                [
+                    7,
+                    3,
+                    3
+                ],
+                [
+                    7,
+                    4,
+                    0
+                ],
+                [
+                    7,
+                    5,
+                    22
+                ],
+                [
+                    7,
+                    6,
+                    6
+                ],
+                [
+                    7,
+                    7,
+                    0
+                ],
+                [
+                    7,
+                    8,
+                    0
+                ],
+                [
+                    7,
+                    9,
+                    2
+                ],
+                [
+                    7,
+                    10,
+                    0
+                ],
+                [
+                    7,
+                    11,
+                    0
+                ],
+                [
+                    7,
+                    12,
+                    3
+                ],
+                [
+                    7,
+                    13,
+                    0
+                ],
+                [
+                    7,
+                    14,
+                    0
+                ],
+                [
+                    7,
+                    15,
+                    0
+                ],
+                [
+                    7,
+                    16,
+                    0
+                ],
+                [
+                    7,
+                    17,
+                    0
+                ],
+                [
+                    7,
+                    18,
+                    1
+                ],
+                [
+                    7,
+                    19,
+                    0
+                ],
+                [
+                    7,
+                    20,
+                    0
+                ],
+                [
+                    7,
+                    21,
+                    0
+                ],
+                [
+                    7,
+                    22,
+                    0
+                ],
+                [
+                    7,
+                    23,
+                    0
+                ],
+                [
+                    7,
+                    24,
+                    0
+                ],
+                [
+                    7,
+                    25,
+                    0
+                ],
+                [
+                    7,
+                    26,
+                    0
+                ],
+                [
+                    8,
+                    0,
+                    0
+                ],
+                [
+                    8,
+                    1,
+                    4
+                ],
+                [
+                    8,
+                    2,
+                    8
+                ],
+                [
+                    8,
+                    3,
+                    0
+                ],
+                [
+                    8,
+                    4,
+                    5
+                ],
+                [
+                    8,
+                    5,
+                    6
+                ],
+                [
+                    8,
+                    6,
+                    57
+                ],
+                [
+                    8,
+                    7,
+                    0
+                ],
+                [
+                    8,
+                    8,
+                    4
+                ],
+                [
+                    8,
+                    9,
+                    0
+                ],
+                [
+                    8,
+                    10,
+                    0
+                ],
+                [
+                    8,
+                    11,
+                    0
+                ],
+                [
+                    8,
+                    12,
+                    0
+                ],
+                [
+                    8,
+                    13,
+                    0
+                ],
+                [
+                    8,
+                    14,
+                    2
+                ],
+                [
+                    8,
+                    15,
+                    0
+                ],
+                [
+                    8,
+                    16,
+                    0
+                ],
+                [
+                    8,
+                    17,
+                    0
+                ],
+                [
+                    8,
+                    18,
+                    0
+                ],
+                [
+                    8,
+                    19,
+                    0
+                ],
+                [
+                    8,
+                    20,
+                    0
+                ],
+                [
+                    8,
+                    21,
+                    0
+                ],
+                [
+                    8,
+                    22,
+                    0
+                ],
+                [
+                    8,
+                    23,
+                    0
+                ],
+                [
+                    8,
+                    24,
+                    0
+                ],
+                [
+                    8,
+                    25,
+                    0
+                ],
+                [
+                    8,
+                    26,
+                    0
+                ],
+                [
+                    9,
+                    0,
+                    0
+                ],
+                [
+                    9,
+                    1,
+                    0
+                ],
+                [
+                    9,
+                    2,
+                    1
+                ],
+                [
+                    9,
+                    3,
+                    0
+                ],
+                [
+                    9,
+                    4,
+                    0
+                ],
+                [
+                    9,
+                    5,
+                    0
+                ],
+                [
+                    9,
+                    6,
+                    1
+                ],
+                [
+                    9,
+                    7,
+                    2
+                ],
+                [
+                    9,
+                    8,
+                    0
+                ],
+                [
+                    9,
+                    9,
+                    1
+                ],
+                [
+                    9,
+                    10,
+                    0
+                ],
+                [
+                    9,
+                    11,
+                    0
+                ],
+                [
+                    9,
+                    12,
+                    0
+                ],
+                [
+                    9,
+                    13,
+                    0
+                ],
+                [
+                    9,
+                    14,
+                    0
+                ],
+                [
+                    9,
+                    15,
+                    0
+                ],
+                [
+                    9,
+                    16,
+                    0
+                ],
+                [
+                    9,
+                    17,
+                    0
+                ],
+                [
+                    9,
+                    18,
+                    0
+                ],
+                [
+                    9,
+                    19,
+                    0
+                ],
+                [
+                    9,
+                    20,
+                    0
+                ],
+                [
+                    9,
+                    21,
+                    0
+                ],
+                [
+                    9,
+                    22,
+                    0
+                ],
+                [
+                    9,
+                    23,
+                    0
+                ],
+                [
+                    9,
+                    24,
+                    0
+                ],
+                [
+                    9,
+                    25,
+                    0
+                ],
+                [
+                    9,
+                    26,
+                    0
+                ],
+                [
+                    10,
+                    0,
+                    0
+                ],
+                [
+                    10,
+                    1,
+                    2
+                ],
+                [
+                    10,
+                    2,
+                    0
+                ],
+                [
+                    10,
+                    3,
+                    1
+                ],
+                [
+                    10,
+                    4,
+                    0
+                ],
+                [
+                    10,
+                    5,
+                    0
+                ],
+                [
+                    10,
+                    6,
+                    0
+                ],
+                [
+                    10,
+                    7,
+                    0
+                ],
+                [
+                    10,
+                    8,
+                    14
+                ],
+                [
+                    10,
+                    9,
+                    2
+                ],
+                [
+                    10,
+                    10,
+                    0
+                ],
+                [
+                    10,
+                    11,
+                    0
+                ],
+                [
+                    10,
+                    12,
+                    1
+                ],
+                [
+                    10,
+                    13,
+                    0
+                ],
+                [
+                    10,
+                    14,
+                    0
+                ],
+                [
+                    10,
+                    15,
+                    0
+                ],
+                [
+                    10,
+                    16,
+                    0
+                ],
+                [
+                    10,
+                    17,
+                    0
+                ],
+                [
+                    10,
+                    18,
+                    0
+                ],
+                [
+                    10,
+                    19,
+                    0
+                ],
+                [
+                    10,
+                    20,
+                    0
+                ],
+                [
+                    10,
+                    21,
+                    0
+                ],
+                [
+                    10,
+                    22,
+                    0
+                ],
+                [
+                    10,
+                    23,
+                    0
+                ],
+                [
+                    10,
+                    24,
+                    0
+                ],
+                [
+                    10,
+                    25,
+                    0
+                ],
+                [
+                    10,
+                    26,
+                    0
+                ],
+                [
+                    11,
+                    0,
+                    0
+                ],
+                [
+                    11,
+                    1,
+                    3
+                ],
+                [
+                    11,
+                    2,
+                    3
+                ],
+                [
+                    11,
+                    3,
+                    0
+                ],
+                [
+                    11,
+                    4,
+                    0
+                ],
+                [
+                    11,
+                    5,
+                    3
+                ],
+                [
+                    11,
+                    6,
+                    0
+                ],
+                [
+                    11,
+                    7,
+                    0
+                ],
+                [
+                    11,
+                    8,
+                    1
+                ],
+                [
+                    11,
+                    9,
+                    37
+                ],
+                [
+                    11,
+                    10,
+                    1
+                ],
+                [
+                    11,
+                    11,
+                    1
+                ],
+                [
+                    11,
+                    12,
+                    0
+                ],
+                [
+                    11,
+                    13,
+                    0
+                ],
+                [
+                    11,
+                    14,
+                    1
+                ],
+                [
+                    11,
+                    15,
+                    0
+                ],
+                [
+                    11,
+                    16,
+                    0
+                ],
+                [
+                    11,
+                    17,
+                    0
+                ],
+                [
+                    11,
+                    18,
+                    0
+                ],
+                [
+                    11,
+                    19,
+                    0
+                ],
+                [
+                    11,
+                    20,
+                    0
+                ],
+                [
+                    11,
+                    21,
+                    0
+                ],
+                [
+                    11,
+                    22,
+                    0
+                ],
+                [
+                    11,
+                    23,
+                    0
+                ],
+                [
+                    11,
+                    24,
+                    0
+                ],
+                [
+                    11,
+                    25,
+                    0
+                ],
+                [
+                    11,
+                    26,
+                    0
+                ],
+                [
+                    12,
+                    0,
+                    0
+                ],
+                [
+                    12,
+                    1,
+                    0
+                ],
+                [
+                    12,
+                    2,
+                    0
+                ],
+                [
+                    12,
+                    3,
+                    0
+                ],
+                [
+                    12,
+                    4,
+                    0
+                ],
+                [
+                    12,
+                    5,
+                    0
+                ],
+                [
+                    12,
+                    6,
+                    0
+                ],
+                [
+                    12,
+                    7,
+                    0
+                ],
+                [
+                    12,
+                    8,
+                    0
+                ],
+                [
+                    12,
+                    9,
+                    0
+                ],
+                [
+                    12,
+                    10,
+                    1
+                ],
+                [
+                    12,
+                    11,
+                    0
+                ],
+                [
+                    12,
+                    12,
+                    0
+                ],
+                [
+                    12,
+                    13,
+                    0
+                ],
+                [
+                    12,
+                    14,
+                    0
+                ],
+                [
+                    12,
+                    15,
+                    0
+                ],
+                [
+                    12,
+                    16,
+                    0
+                ],
+                [
+                    12,
+                    17,
+                    0
+                ],
+                [
+                    12,
+                    18,
+                    0
+                ],
+                [
+                    12,
+                    19,
+                    0
+                ],
+                [
+                    12,
+                    20,
+                    0
+                ],
+                [
+                    12,
+                    21,
+                    0
+                ],
+                [
+                    12,
+                    22,
+                    0
+                ],
+                [
+                    12,
+                    23,
+                    0
+                ],
+                [
+                    12,
+                    24,
+                    0
+                ],
+                [
+                    12,
+                    25,
+                    0
+                ],
+                [
+                    12,
+                    26,
+                    0
+                ],
+                [
+                    13,
+                    0,
+                    0
+                ],
+                [
+                    13,
+                    1,
+                    1
+                ],
+                [
+                    13,
+                    2,
+                    0
+                ],
+                [
+                    13,
+                    3,
+                    0
+                ],
+                [
+                    13,
+                    4,
+                    0
+                ],
+                [
+                    13,
+                    5,
+                    0
+                ],
+                [
+                    13,
+                    6,
+                    1
+                ],
+                [
+                    13,
+                    7,
+                    0
+                ],
+                [
+                    13,
+                    8,
+                    0
+                ],
+                [
+                    13,
+                    9,
+                    0
+                ],
+                [
+                    13,
+                    10,
+                    0
+                ],
+                [
+                    13,
+                    11,
+                    8
+                ],
+                [
+                    13,
+                    12,
+                    0
+                ],
+                [
+                    13,
+                    13,
+                    0
+                ],
+                [
+                    13,
+                    14,
+                    0
+                ],
+                [
+                    13,
+                    15,
+                    1
+                ],
+                [
+                    13,
+                    16,
+                    0
+                ],
+                [
+                    13,
+                    17,
+                    0
+                ],
+                [
+                    13,
+                    18,
+                    1
+                ],
+                [
+                    13,
+                    19,
+                    0
+                ],
+                [
+                    13,
+                    20,
+                    0
+                ],
+                [
+                    13,
+                    21,
+                    0
+                ],
+                [
+                    13,
+                    22,
+                    0
+                ],
+                [
+                    13,
+                    23,
+                    0
+                ],
+                [
+                    13,
+                    24,
+                    0
+                ],
+                [
+                    13,
+                    25,
+                    0
+                ],
+                [
+                    13,
+                    26,
+                    0
+                ],
+                [
+                    14,
+                    0,
+                    0
+                ],
+                [
+                    14,
+                    1,
+                    1
+                ],
+                [
+                    14,
+                    2,
+                    2
+                ],
+                [
+                    14,
+                    3,
+                    0
+                ],
+                [
+                    14,
+                    4,
+                    0
+                ],
+                [
+                    14,
+                    5,
+                    1
+                ],
+                [
+                    14,
+                    6,
+                    0
+                ],
+                [
+                    14,
+                    7,
+                    0
+                ],
+                [
+                    14,
+                    8,
+                    1
+                ],
+                [
+                    14,
+                    9,
+                    0
+                ],
+                [
+                    14,
+                    10,
+                    0
+                ],
+                [
+                    14,
+                    11,
+                    1
+                ],
+                [
+                    14,
+                    12,
+                    19
+                ],
+                [
+                    14,
+                    13,
+                    0
+                ],
+                [
+                    14,
+                    14,
+                    0
+                ],
+                [
+                    14,
+                    15,
+                    0
+                ],
+                [
+                    14,
+                    16,
+                    0
+                ],
+                [
+                    14,
+                    17,
+                    1
+                ],
+                [
+                    14,
+                    18,
+                    0
+                ],
+                [
+                    14,
+                    19,
+                    0
+                ],
+                [
+                    14,
+                    20,
+                    0
+                ],
+                [
+                    14,
+                    21,
+                    0
+                ],
+                [
+                    14,
+                    22,
+                    0
+                ],
+                [
+                    14,
+                    23,
+                    0
+                ],
+                [
+                    14,
+                    24,
+                    0
+                ],
+                [
+                    14,
+                    25,
+                    0
+                ],
+                [
+                    14,
+                    26,
+                    0
+                ],
+                [
+                    15,
+                    0,
+                    0
+                ],
+                [
+                    15,
+                    1,
+                    0
+                ],
+                [
+                    15,
+                    2,
+                    0
+                ],
+                [
+                    15,
+                    3,
+                    0
+                ],
+                [
+                    15,
+                    4,
+                    0
+                ],
+                [
+                    15,
+                    5,
+                    1
+                ],
+                [
+                    15,
+                    6,
+                    0
+                ],
+                [
+                    15,
+                    7,
+                    0
+                ],
+                [
+                    15,
+                    8,
+                    0
+                ],
+                [
+                    15,
+                    9,
+                    0
+                ],
+                [
+                    15,
+                    10,
+                    0
+                ],
+                [
+                    15,
+                    11,
+                    0
+                ],
+                [
+                    15,
+                    12,
+                    0
+                ],
+                [
+                    15,
+                    13,
+                    0
+                ],
+                [
+                    15,
+                    14,
+                    0
+                ],
+                [
+                    15,
+                    15,
+                    0
+                ],
+                [
+                    15,
+                    16,
+                    0
+                ],
+                [
+                    15,
+                    17,
+                    0
+                ],
+                [
+                    15,
+                    18,
+                    0
+                ],
+                [
+                    15,
+                    19,
+                    0
+                ],
+                [
+                    15,
+                    20,
+                    0
+                ],
+                [
+                    15,
+                    21,
+                    0
+                ],
+                [
+                    15,
+                    22,
+                    0
+                ],
+                [
+                    15,
+                    23,
+                    0
+                ],
+                [
+                    15,
+                    24,
+                    0
+                ],
+                [
+                    15,
+                    25,
+                    0
+                ],
+                [
+                    15,
+                    26,
+                    0
+                ],
+                [
+                    16,
+                    0,
+                    0
+                ],
+                [
+                    16,
+                    1,
+                    0
+                ],
+                [
+                    16,
+                    2,
+                    0
+                ],
+                [
+                    16,
+                    3,
+                    0
+                ],
+                [
+                    16,
+                    4,
+                    0
+                ],
+                [
+                    16,
+                    5,
+                    0
+                ],
+                [
+                    16,
+                    6,
+                    0
+                ],
+                [
+                    16,
+                    7,
+                    0
+                ],
+                [
+                    16,
+                    8,
+                    0
+                ],
+                [
+                    16,
+                    9,
+                    0
+                ],
+                [
+                    16,
+                    10,
+                    0
+                ],
+                [
+                    16,
+                    11,
+                    0
+                ],
+                [
+                    16,
+                    12,
+                    1
+                ],
+                [
+                    16,
+                    13,
+                    0
+                ],
+                [
+                    16,
+                    14,
+                    4
+                ],
+                [
+                    16,
+                    15,
+                    0
+                ],
+                [
+                    16,
+                    16,
+                    0
+                ],
+                [
+                    16,
+                    17,
+                    0
+                ],
+                [
+                    16,
+                    18,
+                    0
+                ],
+                [
+                    16,
+                    19,
+                    0
+                ],
+                [
+                    16,
+                    20,
+                    0
+                ],
+                [
+                    16,
+                    21,
+                    0
+                ],
+                [
+                    16,
+                    22,
+                    0
+                ],
+                [
+                    16,
+                    23,
+                    0
+                ],
+                [
+                    16,
+                    24,
+                    0
+                ],
+                [
+                    16,
+                    25,
+                    0
+                ],
+                [
+                    16,
+                    26,
+                    0
+                ],
+                [
+                    17,
+                    0,
+                    0
+                ],
+                [
+                    17,
+                    1,
+                    0
+                ],
+                [
+                    17,
+                    2,
+                    0
+                ],
+                [
+                    17,
+                    3,
+                    0
+                ],
+                [
+                    17,
+                    4,
+                    0
+                ],
+                [
+                    17,
+                    5,
+                    1
+                ],
+                [
+                    17,
+                    6,
+                    0
+                ],
+                [
+                    17,
+                    7,
+                    0
+                ],
+                [
+                    17,
+                    8,
+                    1
+                ],
+                [
+                    17,
+                    9,
+                    0
+                ],
+                [
+                    17,
+                    10,
+                    0
+                ],
+                [
+                    17,
+                    11,
+                    0
+                ],
+                [
+                    17,
+                    12,
+                    0
+                ],
+                [
+                    17,
+                    13,
+                    0
+                ],
+                [
+                    17,
+                    14,
+                    0
+                ],
+                [
+                    17,
+                    15,
+                    10
+                ],
+                [
+                    17,
+                    16,
+                    0
+                ],
+                [
+                    17,
+                    17,
+                    1
+                ],
+                [
+                    17,
+                    18,
+                    0
+                ],
+                [
+                    17,
+                    19,
+                    0
+                ],
+                [
+                    17,
+                    20,
+                    0
+                ],
+                [
+                    17,
+                    21,
+                    0
+                ],
+                [
+                    17,
+                    22,
+                    0
+                ],
+                [
+                    17,
+                    23,
+                    0
+                ],
+                [
+                    17,
+                    24,
+                    0
+                ],
+                [
+                    17,
+                    25,
+                    0
+                ],
+                [
+                    17,
+                    26,
+                    0
+                ],
+                [
+                    18,
+                    0,
+                    0
+                ],
+                [
+                    18,
+                    1,
+                    0
+                ],
+                [
+                    18,
+                    2,
+                    0
+                ],
+                [
+                    18,
+                    3,
+                    0
+                ],
+                [
+                    18,
+                    4,
+                    0
+                ],
+                [
+                    18,
+                    5,
+                    0
+                ],
+                [
+                    18,
+                    6,
+                    0
+                ],
+                [
+                    18,
+                    7,
+                    0
+                ],
+                [
+                    18,
+                    8,
+                    0
+                ],
+                [
+                    18,
+                    9,
+                    0
+                ],
+                [
+                    18,
+                    10,
+                    0
+                ],
+                [
+                    18,
+                    11,
+                    0
+                ],
+                [
+                    18,
+                    12,
+                    0
+                ],
+                [
+                    18,
+                    13,
+                    0
+                ],
+                [
+                    18,
+                    14,
+                    0
+                ],
+                [
+                    18,
+                    15,
+                    0
+                ],
+                [
+                    18,
+                    16,
+                    0
+                ],
+                [
+                    18,
+                    17,
+                    3
+                ],
+                [
+                    18,
+                    18,
+                    0
+                ],
+                [
+                    18,
+                    19,
+                    0
+                ],
+                [
+                    18,
+                    20,
+                    0
+                ],
+                [
+                    18,
+                    21,
+                    0
+                ],
+                [
+                    18,
+                    22,
+                    0
+                ],
+                [
+                    18,
+                    23,
+                    0
+                ],
+                [
+                    18,
+                    24,
+                    0
+                ],
+                [
+                    18,
+                    25,
+                    0
+                ],
+                [
+                    18,
+                    26,
+                    0
+                ],
+                [
+                    19,
+                    0,
+                    0
+                ],
+                [
+                    19,
+                    1,
+                    0
+                ],
+                [
+                    19,
+                    2,
+                    0
+                ],
+                [
+                    19,
+                    3,
+                    0
+                ],
+                [
+                    19,
+                    4,
+                    0
+                ],
+                [
+                    19,
+                    5,
+                    0
+                ],
+                [
+                    19,
+                    6,
+                    0
+                ],
+                [
+                    19,
+                    7,
+                    0
+                ],
+                [
+                    19,
+                    8,
+                    1
+                ],
+                [
+                    19,
+                    9,
+                    0
+                ],
+                [
+                    19,
+                    10,
+                    0
+                ],
+                [
+                    19,
+                    11,
+                    0
+                ],
+                [
+                    19,
+                    12,
+                    0
+                ],
+                [
+                    19,
+                    13,
+                    0
+                ],
+                [
+                    19,
+                    14,
+                    0
+                ],
+                [
+                    19,
+                    15,
+                    0
+                ],
+                [
+                    19,
+                    16,
+                    0
+                ],
+                [
+                    19,
+                    17,
+                    0
+                ],
+                [
+                    19,
+                    18,
+                    6
+                ],
+                [
+                    19,
+                    19,
+                    0
+                ],
+                [
+                    19,
+                    20,
+                    0
+                ],
+                [
+                    19,
+                    21,
+                    0
+                ],
+                [
+                    19,
+                    22,
+                    0
+                ],
+                [
+                    19,
+                    23,
+                    0
+                ],
+                [
+                    19,
+                    24,
+                    0
+                ],
+                [
+                    19,
+                    25,
+                    0
+                ],
+                [
+                    19,
+                    26,
+                    0
+                ],
+                [
+                    20,
+                    0,
+                    0
+                ],
+                [
+                    20,
+                    1,
+                    0
+                ],
+                [
+                    20,
+                    2,
+                    0
+                ],
+                [
+                    20,
+                    3,
+                    0
+                ],
+                [
+                    20,
+                    4,
+                    0
+                ],
+                [
+                    20,
+                    5,
+                    0
+                ],
+                [
+                    20,
+                    6,
+                    0
+                ],
+                [
+                    20,
+                    7,
+                    0
+                ],
+                [
+                    20,
+                    8,
+                    0
+                ],
+                [
+                    20,
+                    9,
+                    0
+                ],
+                [
+                    20,
+                    10,
+                    0
+                ],
+                [
+                    20,
+                    11,
+                    0
+                ],
+                [
+                    20,
+                    12,
+                    0
+                ],
+                [
+                    20,
+                    13,
+                    0
+                ],
+                [
+                    20,
+                    14,
+                    0
+                ],
+                [
+                    20,
+                    15,
+                    0
+                ],
+                [
+                    20,
+                    16,
+                    0
+                ],
+                [
+                    20,
+                    17,
+                    0
+                ],
+                [
+                    20,
+                    18,
+                    0
+                ],
+                [
+                    20,
+                    19,
+                    2
+                ],
+                [
+                    20,
+                    20,
+                    0
+                ],
+                [
+                    20,
+                    21,
+                    0
+                ],
+                [
+                    20,
+                    22,
+                    0
+                ],
+                [
+                    20,
+                    23,
+                    0
+                ],
+                [
+                    20,
+                    24,
+                    0
+                ],
+                [
+                    20,
+                    25,
+                    0
+                ],
+                [
+                    20,
+                    26,
+                    0
+                ],
+                [
+                    21,
+                    0,
+                    0
+                ],
+                [
+                    21,
+                    1,
+                    0
+                ],
+                [
+                    21,
+                    2,
+                    0
+                ],
+                [
+                    21,
+                    3,
+                    0
+                ],
+                [
+                    21,
+                    4,
+                    0
+                ],
+                [
+                    21,
+                    5,
+                    0
+                ],
+                [
+                    21,
+                    6,
+                    0
+                ],
+                [
+                    21,
+                    7,
+                    0
+                ],
+                [
+                    21,
+                    8,
+                    0
+                ],
+                [
+                    21,
+                    9,
+                    0
+                ],
+                [
+                    21,
+                    10,
+                    0
+                ],
+                [
+                    21,
+                    11,
+                    0
+                ],
+                [
+                    21,
+                    12,
+                    0
+                ],
+                [
+                    21,
+                    13,
+                    0
+                ],
+                [
+                    21,
+                    14,
+                    0
+                ],
+                [
+                    21,
+                    15,
+                    0
+                ],
+                [
+                    21,
+                    16,
+                    0
+                ],
+                [
+                    21,
+                    17,
+                    0
+                ],
+                [
+                    21,
+                    18,
+                    0
+                ],
+                [
+                    21,
+                    19,
+                    0
+                ],
+                [
+                    21,
+                    20,
+                    2
+                ],
+                [
+                    21,
+                    21,
+                    0
+                ],
+                [
+                    21,
+                    22,
+                    0
+                ],
+                [
+                    21,
+                    23,
+                    0
+                ],
+                [
+                    21,
+                    24,
+                    0
+                ],
+                [
+                    21,
+                    25,
+                    0
+                ],
+                [
+                    21,
+                    26,
+                    0
+                ],
+                [
+                    22,
+                    0,
+                    0
+                ],
+                [
+                    22,
+                    1,
+                    0
+                ],
+                [
+                    22,
+                    2,
+                    0
+                ],
+                [
+                    22,
+                    3,
+                    1
+                ],
+                [
+                    22,
+                    4,
+                    0
+                ],
+                [
+                    22,
+                    5,
+                    0
+                ],
+                [
+                    22,
+                    6,
+                    0
+                ],
+                [
+                    22,
+                    7,
+                    0
+                ],
+                [
+                    22,
+                    8,
+                    0
+                ],
+                [
+                    22,
+                    9,
+                    0
+                ],
+                [
+                    22,
+                    10,
+                    0
+                ],
+                [
+                    22,
+                    11,
+                    0
+                ],
+                [
+                    22,
+                    12,
+                    0
+                ],
+                [
+                    22,
+                    13,
+                    0
+                ],
+                [
+                    22,
+                    14,
+                    0
+                ],
+                [
+                    22,
+                    15,
+                    0
+                ],
+                [
+                    22,
+                    16,
+                    0
+                ],
+                [
+                    22,
+                    17,
+                    0
+                ],
+                [
+                    22,
+                    18,
+                    0
+                ],
+                [
+                    22,
+                    19,
+                    0
+                ],
+                [
+                    22,
+                    20,
+                    0
+                ],
+                [
+                    22,
+                    21,
+                    0
+                ],
+                [
+                    22,
+                    22,
+                    0
+                ],
+                [
+                    22,
+                    23,
+                    0
+                ],
+                [
+                    22,
+                    24,
+                    0
+                ],
+                [
+                    22,
+                    25,
+                    0
+                ],
+                [
+                    22,
+                    26,
+                    0
+                ],
+                [
+                    23,
+                    0,
+                    0
+                ],
+                [
+                    23,
+                    1,
+                    0
+                ],
+                [
+                    23,
+                    2,
+                    0
+                ],
+                [
+                    23,
+                    3,
+                    0
+                ],
+                [
+                    23,
+                    4,
+                    0
+                ],
+                [
+                    23,
+                    5,
+                    0
+                ],
+                [
+                    23,
+                    6,
+                    0
+                ],
+                [
+                    23,
+                    7,
+                    0
+                ],
+                [
+                    23,
+                    8,
+                    0
+                ],
+                [
+                    23,
+                    9,
+                    0
+                ],
+                [
+                    23,
+                    10,
+                    0
+                ],
+                [
+                    23,
+                    11,
+                    0
+                ],
+                [
+                    23,
+                    12,
+                    0
+                ],
+                [
+                    23,
+                    13,
+                    0
+                ],
+                [
+                    23,
+                    14,
+                    0
+                ],
+                [
+                    23,
+                    15,
+                    0
+                ],
+                [
+                    23,
+                    16,
+                    0
+                ],
+                [
+                    23,
+                    17,
+                    0
+                ],
+                [
+                    23,
+                    18,
+                    0
+                ],
+                [
+                    23,
+                    19,
+                    0
+                ],
+                [
+                    23,
+                    20,
+                    0
+                ],
+                [
+                    23,
+                    21,
+                    0
+                ],
+                [
+                    23,
+                    22,
+                    1
+                ],
+                [
+                    23,
+                    23,
+                    0
+                ],
+                [
+                    23,
+                    24,
+                    0
+                ],
+                [
+                    23,
+                    25,
+                    0
+                ],
+                [
+                    23,
+                    26,
+                    0
+                ],
+                [
+                    24,
+                    0,
+                    0
+                ],
+                [
+                    24,
+                    1,
+                    0
+                ],
+                [
+                    24,
+                    2,
+                    0
+                ],
+                [
+                    24,
+                    3,
+                    0
+                ],
+                [
+                    24,
+                    4,
+                    0
+                ],
+                [
+                    24,
+                    5,
+                    0
+                ],
+                [
+                    24,
+                    6,
+                    0
+                ],
+                [
+                    24,
+                    7,
+                    0
+                ],
+                [
+                    24,
+                    8,
+                    0
+                ],
+                [
+                    24,
+                    9,
+                    0
+                ],
+                [
+                    24,
+                    10,
+                    0
+                ],
+                [
+                    24,
+                    11,
+                    0
+                ],
+                [
+                    24,
+                    12,
+                    0
+                ],
+                [
+                    24,
+                    13,
+                    0
+                ],
+                [
+                    24,
+                    14,
+                    0
+                ],
+                [
+                    24,
+                    15,
+                    0
+                ],
+                [
+                    24,
+                    16,
+                    0
+                ],
+                [
+                    24,
+                    17,
+                    0
+                ],
+                [
+                    24,
+                    18,
+                    0
+                ],
+                [
+                    24,
+                    19,
+                    0
+                ],
+                [
+                    24,
+                    20,
+                    0
+                ],
+                [
+                    24,
+                    21,
+                    0
+                ],
+                [
+                    24,
+                    22,
+                    0
+                ],
+                [
+                    24,
+                    23,
+                    1
+                ],
+                [
+                    24,
+                    24,
+                    0
+                ],
+                [
+                    24,
+                    25,
+                    0
+                ],
+                [
+                    24,
+                    26,
+                    0
+                ],
+                [
+                    25,
+                    0,
+                    0
+                ],
+                [
+                    25,
+                    1,
+                    1
+                ],
+                [
+                    25,
+                    2,
+                    0
+                ],
+                [
+                    25,
+                    3,
+                    0
+                ],
+                [
+                    25,
+                    4,
+                    0
+                ],
+                [
+                    25,
+                    5,
+                    0
+                ],
+                [
+                    25,
+                    6,
+                    0
+                ],
+                [
+                    25,
+                    7,
+                    0
+                ],
+                [
+                    25,
+                    8,
+                    0
+                ],
+                [
+                    25,
+                    9,
+                    0
+                ],
+                [
+                    25,
+                    10,
+                    0
+                ],
+                [
+                    25,
+                    11,
+                    0
+                ],
+                [
+                    25,
+                    12,
+                    0
+                ],
+                [
+                    25,
+                    13,
+                    0
+                ],
+                [
+                    25,
+                    14,
+                    0
+                ],
+                [
+                    25,
+                    15,
+                    0
+                ],
+                [
+                    25,
+                    16,
+                    0
+                ],
+                [
+                    25,
+                    17,
+                    0
+                ],
+                [
+                    25,
+                    18,
+                    0
+                ],
+                [
+                    25,
+                    19,
+                    0
+                ],
+                [
+                    25,
+                    20,
+                    0
+                ],
+                [
+                    25,
+                    21,
+                    0
+                ],
+                [
+                    25,
+                    22,
+                    0
+                ],
+                [
+                    25,
+                    23,
+                    0
+                ],
+                [
+                    25,
+                    24,
+                    0
+                ],
+                [
+                    25,
+                    25,
+                    0
+                ],
+                [
+                    25,
+                    26,
+                    0
+                ],
+                [
+                    26,
+                    0,
+                    29
+                ],
+                [
+                    26,
+                    1,
+                    14
+                ],
+                [
+                    26,
+                    2,
+                    14
+                ],
+                [
+                    26,
+                    3,
+                    21
+                ],
+                [
+                    26,
+                    4,
+                    18
+                ],
+                [
+                    26,
+                    5,
+                    11
+                ],
+                [
+                    26,
+                    6,
+                    14
+                ],
+                [
+                    26,
+                    7,
+                    10
+                ],
+                [
+                    26,
+                    8,
+                    9
+                ],
+                [
+                    26,
+                    9,
+                    23
+                ],
+                [
+                    26,
+                    10,
+                    3
+                ],
+                [
+                    26,
+                    11,
+                    4
+                ],
+                [
+                    26,
+                    12,
+                    19
+                ],
+                [
+                    26,
+                    13,
+                    0
+                ],
+                [
+                    26,
+                    14,
+                    4
+                ],
+                [
+                    26,
+                    15,
+                    11
+                ],
+                [
+                    26,
+                    16,
+                    1
+                ],
+                [
+                    26,
+                    17,
+                    0
+                ],
+                [
+                    26,
+                    18,
+                    5
+                ],
+                [
+                    26,
+                    19,
+                    0
+                ],
+                [
+                    26,
+                    20,
+                    4
+                ],
+                [
+                    26,
+                    21,
+                    0
+                ],
+                [
+                    26,
+                    22,
+                    1
+                ],
+                [
+                    26,
+                    23,
+                    0
+                ],
+                [
+                    26,
+                    24,
+                    0
+                ],
+                [
+                    26,
+                    25,
+                    1
+                ],
+                [
+                    26,
+                    26,
+                    1
+                ]
+            ],
+            "label": {
+                "show": true,
+                "position": "inside",
+                "margin": 8
+            },
+            "selectedMode": false,
+            "zlevel": 0,
+            "z": 2
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "Ronda 2"
+            ],
+            "selected": {},
+            "show": false,
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10,
+            "top": "0%"
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "xAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "axisTick": {
+                "show": true,
+                "alignWithLabel": true,
+                "inside": false
+            },
+            "axisLabel": {
+                "show": true,
+                "rotate": -45,
+                "margin": 8,
+                "interval": 0
+            },
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "data": [
+                "1a argumento",
+                "1a aseveraci\u00f3n",
+                "1a postura",
+                "2a argumento",
+                "2a aseveraci\u00f3n",
+                "2a postura",
+                "3a argumento",
+                "3a aseveraci\u00f3n",
+                "3a postura",
+                "4a argumento",
+                "4a aseveraci\u00f3n",
+                "4a postura",
+                "5a argumento",
+                "5a aseveraci\u00f3n",
+                "5a postura",
+                "6a argumento",
+                "6a aseveraci\u00f3n",
+                "6a postura",
+                "7a aseveraci\u00f3n",
+                "7a postura",
+                "8a aseveraci\u00f3n",
+                "8a postura",
+                "9a aseveraci\u00f3n",
+                "9a postura",
+                "10a aseveraci\u00f3n",
+                "10a postura",
+                "FIN"
+            ]
+        }
+    ],
+    "yAxis": [
+        {
+            "type": "category",
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "axisTick": {
+                "show": true,
+                "alignWithLabel": true,
+                "inside": false
+            },
+            "axisLabel": {
+                "show": true,
+                "rotate": 0,
+                "margin": 8,
+                "interval": 0
+            },
+            "inverse": true,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "data": [
+                "INICIO",
+                "1a argumento",
+                "1a aseveraci\u00f3n",
+                "1a postura",
+                "2a argumento",
+                "2a aseveraci\u00f3n",
+                "2a postura",
+                "3a argumento",
+                "3a aseveraci\u00f3n",
+                "3a postura",
+                "4a argumento",
+                "4a aseveraci\u00f3n",
+                "4a postura",
+                "5a argumento",
+                "5a aseveraci\u00f3n",
+                "5a postura",
+                "6a argumento",
+                "6a aseveraci\u00f3n",
+                "6a postura",
+                "7a aseveraci\u00f3n",
+                "7a postura",
+                "8a aseveraci\u00f3n",
+                "8a postura",
+                "9a aseveraci\u00f3n",
+                "9a postura",
+                "10a aseveraci\u00f3n",
+                "10a postura"
+            ]
+        }
+    ],
+    "title": [
+        {
+            "show": true,
+            "text": "Transici\u00f3n entre elementos de argumentaci\u00f3n nivel Ronda 2",
+            "target": "blank",
+            "subtext": "Por elemento",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    },
+    "visualMap": {
+        "show": false,
+        "type": "continuous",
+        "min": 0,
+        "max": 100,
+        "inRange": {
+            "color": [
+                "#50a3ba",
+                "#eac763",
+                "#d94e5d"
+            ]
+        },
+        "calculable": true,
+        "inverse": false,
+        "splitNumber": 5,
+        "hoverLink": true,
+        "orient": "vertical",
+        "padding": 5,
+        "showLabel": true,
+        "itemWidth": 20,
+        "itemHeight": 140,
+        "borderWidth": 0
+    }
+};
+        chart_ee3039d569834c90873fe65aa7d4bb8b.setOption(option_ee3039d569834c90873fe65aa7d4bb8b);
+    </script>
+
+
+
+
+
+  <script>
+        var chart_2af680ce213d43a5ad39bb6ad762fdf9 = echarts.init(
+            document.getElementById('2af680ce213d43a5ad39bb6ad762fdf9'), 'white', {renderer: 'canvas'});
+        var option_2af680ce213d43a5ad39bb6ad762fdf9 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "heatmap",
+            "name": "Ronda 1",
+            "coordinateSystem": "cartesian2d",
+            "data": [
+                [
+                    0,
+                    0,
+                    22
+                ],
+                [
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    0,
+                    2,
+                    5
+                ],
+                [
+                    0,
+                    3,
+                    15
+                ],
+                [
+                    0,
+                    4,
+                    0
+                ],
+                [
+                    0,
+                    5,
+                    2
+                ],
+                [
+                    0,
+                    6,
+                    7
+                ],
+                [
+                    0,
+                    7,
+                    0
+                ],
+                [
+                    0,
+                    8,
+                    0
+                ],
+                [
+                    0,
+                    9,
+                    8
+                ],
+                [
+                    0,
+                    10,
+                    0
+                ],
+                [
+                    0,
+                    11,
+                    0
+                ],
+                [
+                    0,
+                    12,
+                    1
+                ],
+                [
+                    0,
+                    13,
+                    0
+                ],
+                [
+                    0,
+                    14,
+                    0
+                ],
+                [
+                    0,
+                    15,
+                    1
+                ],
+                [
+                    0,
+                    16,
+                    0
+                ],
+                [
+                    0,
+                    17,
+                    1
+                ],
+                [
+                    0,
+                    18,
+                    0
+                ],
+                [
+                    0,
+                    19,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    13
+                ],
+                [
+                    1,
+                    1,
+                    10
+                ],
+                [
+                    1,
+                    2,
+                    0
+                ],
+                [
+                    1,
+                    3,
+                    8
+                ],
+                [
+                    1,
+                    4,
+                    6
+                ],
+                [
+                    1,
+                    5,
+                    0
+                ],
+                [
+                    1,
+                    6,
+                    7
+                ],
+                [
+                    1,
+                    7,
+                    0
+                ],
+                [
+                    1,
+                    8,
+                    0
+                ],
+                [
+                    1,
+                    9,
+                    5
+                ],
+                [
+                    1,
+                    10,
+                    0
+                ],
+                [
+                    1,
+                    11,
+                    0
+                ],
+                [
+                    1,
+                    12,
+                    2
+                ],
+                [
+                    1,
+                    13,
+                    0
+                ],
+                [
+                    1,
+                    14,
+                    0
+                ],
+                [
+                    1,
+                    15,
+                    5
+                ],
+                [
+                    1,
+                    16,
+                    0
+                ],
+                [
+                    1,
+                    17,
+                    0
+                ],
+                [
+                    1,
+                    18,
+                    0
+                ],
+                [
+                    1,
+                    19,
+                    0
+                ],
+                [
+                    2,
+                    0,
+                    55
+                ],
+                [
+                    2,
+                    1,
+                    14
+                ],
+                [
+                    2,
+                    2,
+                    7
+                ],
+                [
+                    2,
+                    3,
+                    0
+                ],
+                [
+                    2,
+                    4,
+                    3
+                ],
+                [
+                    2,
+                    5,
+                    2
+                ],
+                [
+                    2,
+                    6,
+                    0
+                ],
+                [
+                    2,
+                    7,
+                    1
+                ],
+                [
+                    2,
+                    8,
+                    1
+                ],
+                [
+                    2,
+                    9,
+                    0
+                ],
+                [
+                    2,
+                    10,
+                    0
+                ],
+                [
+                    2,
+                    11,
+                    0
+                ],
+                [
+                    2,
+                    12,
+                    0
+                ],
+                [
+                    2,
+                    13,
+                    0
+                ],
+                [
+                    2,
+                    14,
+                    0
+                ],
+                [
+                    2,
+                    15,
+                    0
+                ],
+                [
+                    2,
+                    16,
+                    0
+                ],
+                [
+                    2,
+                    17,
+                    0
+                ],
+                [
+                    2,
+                    18,
+                    0
+                ],
+                [
+                    2,
+                    19,
+                    0
+                ],
+                [
+                    3,
+                    0,
+                    0
+                ],
+                [
+                    3,
+                    1,
+                    17
+                ],
+                [
+                    3,
+                    2,
+                    4
+                ],
+                [
+                    3,
+                    3,
+                    8
+                ],
+                [
+                    3,
+                    4,
+                    0
+                ],
+                [
+                    3,
+                    5,
+                    0
+                ],
+                [
+                    3,
+                    6,
+                    1
+                ],
+                [
+                    3,
+                    7,
+                    0
+                ],
+                [
+                    3,
+                    8,
+                    0
+                ],
+                [
+                    3,
+                    9,
+                    3
+                ],
+                [
+                    3,
+                    10,
+                    0
+                ],
+                [
+                    3,
+                    11,
+                    1
+                ],
+                [
+                    3,
+                    12,
+                    1
+                ],
+                [
+                    3,
+                    13,
+                    0
+                ],
+                [
+                    3,
+                    14,
+                    0
+                ],
+                [
+                    3,
+                    15,
+                    1
+                ],
+                [
+                    3,
+                    16,
+                    1
+                ],
+                [
+                    3,
+                    17,
+                    1
+                ],
+                [
+                    3,
+                    18,
+                    0
+                ],
+                [
+                    3,
+                    19,
+                    0
+                ],
+                [
+                    4,
+                    0,
+                    0
+                ],
+                [
+                    4,
+                    1,
+                    1
+                ],
+                [
+                    4,
+                    2,
+                    17
+                ],
+                [
+                    4,
+                    3,
+                    2
+                ],
+                [
+                    4,
+                    4,
+                    0
+                ],
+                [
+                    4,
+                    5,
+                    0
+                ],
+                [
+                    4,
+                    6,
+                    0
+                ],
+                [
+                    4,
+                    7,
+                    1
+                ],
+                [
+                    4,
+                    8,
+                    0
+                ],
+                [
+                    4,
+                    9,
+                    0
+                ],
+                [
+                    4,
+                    10,
+                    0
+                ],
+                [
+                    4,
+                    11,
+                    0
+                ],
+                [
+                    4,
+                    12,
+                    1
+                ],
+                [
+                    4,
+                    13,
+                    0
+                ],
+                [
+                    4,
+                    14,
+                    0
+                ],
+                [
+                    4,
+                    15,
+                    0
+                ],
+                [
+                    4,
+                    16,
+                    0
+                ],
+                [
+                    4,
+                    17,
+                    0
+                ],
+                [
+                    4,
+                    18,
+                    0
+                ],
+                [
+                    4,
+                    19,
+                    0
+                ],
+                [
+                    5,
+                    0,
+                    0
+                ],
+                [
+                    5,
+                    1,
+                    6
+                ],
+                [
+                    5,
+                    2,
+                    4
+                ],
+                [
+                    5,
+                    3,
+                    38
+                ],
+                [
+                    5,
+                    4,
+                    3
+                ],
+                [
+                    5,
+                    5,
+                    3
+                ],
+                [
+                    5,
+                    6,
+                    0
+                ],
+                [
+                    5,
+                    7,
+                    3
+                ],
+                [
+                    5,
+                    8,
+                    2
+                ],
+                [
+                    5,
+                    9,
+                    0
+                ],
+                [
+                    5,
+                    10,
+                    1
+                ],
+                [
+                    5,
+                    11,
+                    1
+                ],
+                [
+                    5,
+                    12,
+                    0
+                ],
+                [
+                    5,
+                    13,
+                    0
+                ],
+                [
+                    5,
+                    14,
+                    0
+                ],
+                [
+                    5,
+                    15,
+                    0
+                ],
+                [
+                    5,
+                    16,
+                    0
+                ],
+                [
+                    5,
+                    17,
+                    0
+                ],
+                [
+                    5,
+                    18,
+                    0
+                ],
+                [
+                    5,
+                    19,
+                    0
+                ],
+                [
+                    6,
+                    0,
+                    0
+                ],
+                [
+                    6,
+                    1,
+                    0
+                ],
+                [
+                    6,
+                    2,
+                    3
+                ],
+                [
+                    6,
+                    3,
+                    1
+                ],
+                [
+                    6,
+                    4,
+                    12
+                ],
+                [
+                    6,
+                    5,
+                    0
+                ],
+                [
+                    6,
+                    6,
+                    2
+                ],
+                [
+                    6,
+                    7,
+                    0
+                ],
+                [
+                    6,
+                    8,
+                    0
+                ],
+                [
+                    6,
+                    9,
+                    0
+                ],
+                [
+                    6,
+                    10,
+                    0
+                ],
+                [
+                    6,
+                    11,
+                    0
+                ],
+                [
+                    6,
+                    12,
+                    0
+                ],
+                [
+                    6,
+                    13,
+                    0
+                ],
+                [
+                    6,
+                    14,
+                    0
+                ],
+                [
+                    6,
+                    15,
+                    0
+                ],
+                [
+                    6,
+                    16,
+                    0
+                ],
+                [
+                    6,
+                    17,
+                    0
+                ],
+                [
+                    6,
+                    18,
+                    0
+                ],
+                [
+                    6,
+                    19,
+                    0
+                ],
+                [
+                    7,
+                    0,
+                    0
+                ],
+                [
+                    7,
+                    1,
+                    0
+                ],
+                [
+                    7,
+                    2,
+                    0
+                ],
+                [
+                    7,
+                    3,
+                    0
+                ],
+                [
+                    7,
+                    4,
+                    0
+                ],
+                [
+                    7,
+                    5,
+                    8
+                ],
+                [
+                    7,
+                    6,
+                    2
+                ],
+                [
+                    7,
+                    7,
+                    0
+                ],
+                [
+                    7,
+                    8,
+                    0
+                ],
+                [
+                    7,
+                    9,
+                    2
+                ],
+                [
+                    7,
+                    10,
+                    0
+                ],
+                [
+                    7,
+                    11,
+                    0
+                ],
+                [
+                    7,
+                    12,
+                    0
+                ],
+                [
+                    7,
+                    13,
+                    0
+                ],
+                [
+                    7,
+                    14,
+                    0
+                ],
+                [
+                    7,
+                    15,
+                    0
+                ],
+                [
+                    7,
+                    16,
+                    0
+                ],
+                [
+                    7,
+                    17,
+                    0
+                ],
+                [
+                    7,
+                    18,
+                    0
+                ],
+                [
+                    7,
+                    19,
+                    0
+                ],
+                [
+                    8,
+                    0,
+                    0
+                ],
+                [
+                    8,
+                    1,
+                    5
+                ],
+                [
+                    8,
+                    2,
+                    3
+                ],
+                [
+                    8,
+                    3,
+                    0
+                ],
+                [
+                    8,
+                    4,
+                    1
+                ],
+                [
+                    8,
+                    5,
+                    2
+                ],
+                [
+                    8,
+                    6,
+                    33
+                ],
+                [
+                    8,
+                    7,
+                    0
+                ],
+                [
+                    8,
+                    8,
+                    0
+                ],
+                [
+                    8,
+                    9,
+                    0
+                ],
+                [
+                    8,
+                    10,
+                    0
+                ],
+                [
+                    8,
+                    11,
+                    0
+                ],
+                [
+                    8,
+                    12,
+                    0
+                ],
+                [
+                    8,
+                    13,
+                    0
+                ],
+                [
+                    8,
+                    14,
+                    0
+                ],
+                [
+                    8,
+                    15,
+                    0
+                ],
+                [
+                    8,
+                    16,
+                    0
+                ],
+                [
+                    8,
+                    17,
+                    0
+                ],
+                [
+                    8,
+                    18,
+                    0
+                ],
+                [
+                    8,
+                    19,
+                    0
+                ],
+                [
+                    9,
+                    0,
+                    0
+                ],
+                [
+                    9,
+                    1,
+                    0
+                ],
+                [
+                    9,
+                    2,
+                    1
+                ],
+                [
+                    9,
+                    3,
+                    0
+                ],
+                [
+                    9,
+                    4,
+                    0
+                ],
+                [
+                    9,
+                    5,
+                    0
+                ],
+                [
+                    9,
+                    6,
+                    1
+                ],
+                [
+                    9,
+                    7,
+                    5
+                ],
+                [
+                    9,
+                    8,
+                    0
+                ],
+                [
+                    9,
+                    9,
+                    0
+                ],
+                [
+                    9,
+                    10,
+                    0
+                ],
+                [
+                    9,
+                    11,
+                    0
+                ],
+                [
+                    9,
+                    12,
+                    1
+                ],
+                [
+                    9,
+                    13,
+                    0
+                ],
+                [
+                    9,
+                    14,
+                    0
+                ],
+                [
+                    9,
+                    15,
+                    0
+                ],
+                [
+                    9,
+                    16,
+                    0
+                ],
+                [
+                    9,
+                    17,
+                    0
+                ],
+                [
+                    9,
+                    18,
+                    0
+                ],
+                [
+                    9,
+                    19,
+                    0
+                ],
+                [
+                    10,
+                    0,
+                    0
+                ],
+                [
+                    10,
+                    1,
+                    0
+                ],
+                [
+                    10,
+                    2,
+                    0
+                ],
+                [
+                    10,
+                    3,
+                    1
+                ],
+                [
+                    10,
+                    4,
+                    0
+                ],
+                [
+                    10,
+                    5,
+                    0
+                ],
+                [
+                    10,
+                    6,
+                    0
+                ],
+                [
+                    10,
+                    7,
+                    0
+                ],
+                [
+                    10,
+                    8,
+                    5
+                ],
+                [
+                    10,
+                    9,
+                    0
+                ],
+                [
+                    10,
+                    10,
+                    0
+                ],
+                [
+                    10,
+                    11,
+                    0
+                ],
+                [
+                    10,
+                    12,
+                    0
+                ],
+                [
+                    10,
+                    13,
+                    0
+                ],
+                [
+                    10,
+                    14,
+                    0
+                ],
+                [
+                    10,
+                    15,
+                    0
+                ],
+                [
+                    10,
+                    16,
+                    0
+                ],
+                [
+                    10,
+                    17,
+                    0
+                ],
+                [
+                    10,
+                    18,
+                    0
+                ],
+                [
+                    10,
+                    19,
+                    0
+                ],
+                [
+                    11,
+                    0,
+                    0
+                ],
+                [
+                    11,
+                    1,
+                    2
+                ],
+                [
+                    11,
+                    2,
+                    3
+                ],
+                [
+                    11,
+                    3,
+                    0
+                ],
+                [
+                    11,
+                    4,
+                    2
+                ],
+                [
+                    11,
+                    5,
+                    0
+                ],
+                [
+                    11,
+                    6,
+                    0
+                ],
+                [
+                    11,
+                    7,
+                    0
+                ],
+                [
+                    11,
+                    8,
+                    0
+                ],
+                [
+                    11,
+                    9,
+                    19
+                ],
+                [
+                    11,
+                    10,
+                    0
+                ],
+                [
+                    11,
+                    11,
+                    0
+                ],
+                [
+                    11,
+                    12,
+                    0
+                ],
+                [
+                    11,
+                    13,
+                    0
+                ],
+                [
+                    11,
+                    14,
+                    1
+                ],
+                [
+                    11,
+                    15,
+                    0
+                ],
+                [
+                    11,
+                    16,
+                    0
+                ],
+                [
+                    11,
+                    17,
+                    0
+                ],
+                [
+                    11,
+                    18,
+                    0
+                ],
+                [
+                    11,
+                    19,
+                    0
+                ],
+                [
+                    12,
+                    0,
+                    0
+                ],
+                [
+                    12,
+                    1,
+                    0
+                ],
+                [
+                    12,
+                    2,
+                    0
+                ],
+                [
+                    12,
+                    3,
+                    0
+                ],
+                [
+                    12,
+                    4,
+                    0
+                ],
+                [
+                    12,
+                    5,
+                    0
+                ],
+                [
+                    12,
+                    6,
+                    0
+                ],
+                [
+                    12,
+                    7,
+                    0
+                ],
+                [
+                    12,
+                    8,
+                    0
+                ],
+                [
+                    12,
+                    9,
+                    0
+                ],
+                [
+                    12,
+                    10,
+                    1
+                ],
+                [
+                    12,
+                    11,
+                    0
+                ],
+                [
+                    12,
+                    12,
+                    0
+                ],
+                [
+                    12,
+                    13,
+                    0
+                ],
+                [
+                    12,
+                    14,
+                    0
+                ],
+                [
+                    12,
+                    15,
+                    0
+                ],
+                [
+                    12,
+                    16,
+                    0
+                ],
+                [
+                    12,
+                    17,
+                    0
+                ],
+                [
+                    12,
+                    18,
+                    0
+                ],
+                [
+                    12,
+                    19,
+                    0
+                ],
+                [
+                    13,
+                    0,
+                    0
+                ],
+                [
+                    13,
+                    1,
+                    0
+                ],
+                [
+                    13,
+                    2,
+                    0
+                ],
+                [
+                    13,
+                    3,
+                    0
+                ],
+                [
+                    13,
+                    4,
+                    0
+                ],
+                [
+                    13,
+                    5,
+                    0
+                ],
+                [
+                    13,
+                    6,
+                    0
+                ],
+                [
+                    13,
+                    7,
+                    0
+                ],
+                [
+                    13,
+                    8,
+                    0
+                ],
+                [
+                    13,
+                    9,
+                    1
+                ],
+                [
+                    13,
+                    10,
+                    0
+                ],
+                [
+                    13,
+                    11,
+                    3
+                ],
+                [
+                    13,
+                    12,
+                    0
+                ],
+                [
+                    13,
+                    13,
+                    0
+                ],
+                [
+                    13,
+                    14,
+                    0
+                ],
+                [
+                    13,
+                    15,
+                    0
+                ],
+                [
+                    13,
+                    16,
+                    0
+                ],
+                [
+                    13,
+                    17,
+                    0
+                ],
+                [
+                    13,
+                    18,
+                    0
+                ],
+                [
+                    13,
+                    19,
+                    0
+                ],
+                [
+                    14,
+                    0,
+                    0
+                ],
+                [
+                    14,
+                    1,
+                    0
+                ],
+                [
+                    14,
+                    2,
+                    0
+                ],
+                [
+                    14,
+                    3,
+                    0
+                ],
+                [
+                    14,
+                    4,
+                    0
+                ],
+                [
+                    14,
+                    5,
+                    0
+                ],
+                [
+                    14,
+                    6,
+                    0
+                ],
+                [
+                    14,
+                    7,
+                    0
+                ],
+                [
+                    14,
+                    8,
+                    0
+                ],
+                [
+                    14,
+                    9,
+                    0
+                ],
+                [
+                    14,
+                    10,
+                    0
+                ],
+                [
+                    14,
+                    11,
+                    0
+                ],
+                [
+                    14,
+                    12,
+                    13
+                ],
+                [
+                    14,
+                    13,
+                    0
+                ],
+                [
+                    14,
+                    14,
+                    0
+                ],
+                [
+                    14,
+                    15,
+                    0
+                ],
+                [
+                    14,
+                    16,
+                    0
+                ],
+                [
+                    14,
+                    17,
+                    0
+                ],
+                [
+                    14,
+                    18,
+                    0
+                ],
+                [
+                    14,
+                    19,
+                    0
+                ],
+                [
+                    15,
+                    0,
+                    0
+                ],
+                [
+                    15,
+                    1,
+                    0
+                ],
+                [
+                    15,
+                    2,
+                    0
+                ],
+                [
+                    15,
+                    3,
+                    0
+                ],
+                [
+                    15,
+                    4,
+                    0
+                ],
+                [
+                    15,
+                    5,
+                    0
+                ],
+                [
+                    15,
+                    6,
+                    0
+                ],
+                [
+                    15,
+                    7,
+                    0
+                ],
+                [
+                    15,
+                    8,
+                    0
+                ],
+                [
+                    15,
+                    9,
+                    0
+                ],
+                [
+                    15,
+                    10,
+                    0
+                ],
+                [
+                    15,
+                    11,
+                    0
+                ],
+                [
+                    15,
+                    12,
+                    0
+                ],
+                [
+                    15,
+                    13,
+                    0
+                ],
+                [
+                    15,
+                    14,
+                    2
+                ],
+                [
+                    15,
+                    15,
+                    0
+                ],
+                [
+                    15,
+                    16,
+                    0
+                ],
+                [
+                    15,
+                    17,
+                    0
+                ],
+                [
+                    15,
+                    18,
+                    0
+                ],
+                [
+                    15,
+                    19,
+                    0
+                ],
+                [
+                    16,
+                    0,
+                    0
+                ],
+                [
+                    16,
+                    1,
+                    1
+                ],
+                [
+                    16,
+                    2,
+                    0
+                ],
+                [
+                    16,
+                    3,
+                    0
+                ],
+                [
+                    16,
+                    4,
+                    0
+                ],
+                [
+                    16,
+                    5,
+                    1
+                ],
+                [
+                    16,
+                    6,
+                    0
+                ],
+                [
+                    16,
+                    7,
+                    0
+                ],
+                [
+                    16,
+                    8,
+                    0
+                ],
+                [
+                    16,
+                    9,
+                    0
+                ],
+                [
+                    16,
+                    10,
+                    0
+                ],
+                [
+                    16,
+                    11,
+                    0
+                ],
+                [
+                    16,
+                    12,
+                    0
+                ],
+                [
+                    16,
+                    13,
+                    0
+                ],
+                [
+                    16,
+                    14,
+                    0
+                ],
+                [
+                    16,
+                    15,
+                    3
+                ],
+                [
+                    16,
+                    16,
+                    0
+                ],
+                [
+                    16,
+                    17,
+                    0
+                ],
+                [
+                    16,
+                    18,
+                    0
+                ],
+                [
+                    16,
+                    19,
+                    0
+                ],
+                [
+                    17,
+                    0,
+                    0
+                ],
+                [
+                    17,
+                    1,
+                    0
+                ],
+                [
+                    17,
+                    2,
+                    0
+                ],
+                [
+                    17,
+                    3,
+                    0
+                ],
+                [
+                    17,
+                    4,
+                    1
+                ],
+                [
+                    17,
+                    5,
+                    0
+                ],
+                [
+                    17,
+                    6,
+                    0
+                ],
+                [
+                    17,
+                    7,
+                    0
+                ],
+                [
+                    17,
+                    8,
+                    0
+                ],
+                [
+                    17,
+                    9,
+                    0
+                ],
+                [
+                    17,
+                    10,
+                    0
+                ],
+                [
+                    17,
+                    11,
+                    0
+                ],
+                [
+                    17,
+                    12,
+                    0
+                ],
+                [
+                    17,
+                    13,
+                    0
+                ],
+                [
+                    17,
+                    14,
+                    0
+                ],
+                [
+                    17,
+                    15,
+                    0
+                ],
+                [
+                    17,
+                    16,
+                    1
+                ],
+                [
+                    17,
+                    17,
+                    0
+                ],
+                [
+                    17,
+                    18,
+                    0
+                ],
+                [
+                    17,
+                    19,
+                    0
+                ],
+                [
+                    18,
+                    0,
+                    0
+                ],
+                [
+                    18,
+                    1,
+                    0
+                ],
+                [
+                    18,
+                    2,
+                    0
+                ],
+                [
+                    18,
+                    3,
+                    0
+                ],
+                [
+                    18,
+                    4,
+                    0
+                ],
+                [
+                    18,
+                    5,
+                    0
+                ],
+                [
+                    18,
+                    6,
+                    0
+                ],
+                [
+                    18,
+                    7,
+                    0
+                ],
+                [
+                    18,
+                    8,
+                    0
+                ],
+                [
+                    18,
+                    9,
+                    0
+                ],
+                [
+                    18,
+                    10,
+                    0
+                ],
+                [
+                    18,
+                    11,
+                    0
+                ],
+                [
+                    18,
+                    12,
+                    0
+                ],
+                [
+                    18,
+                    13,
+                    0
+                ],
+                [
+                    18,
+                    14,
+                    0
+                ],
+                [
+                    18,
+                    15,
+                    0
+                ],
+                [
+                    18,
+                    16,
+                    0
+                ],
+                [
+                    18,
+                    17,
+                    1
+                ],
+                [
+                    18,
+                    18,
+                    0
+                ],
+                [
+                    18,
+                    19,
+                    0
+                ],
+                [
+                    19,
+                    0,
+                    13
+                ],
+                [
+                    19,
+                    1,
+                    6
+                ],
+                [
+                    19,
+                    2,
+                    9
+                ],
+                [
+                    19,
+                    3,
+                    10
+                ],
+                [
+                    19,
+                    4,
+                    10
+                ],
+                [
+                    19,
+                    5,
+                    4
+                ],
+                [
+                    19,
+                    6,
+                    8
+                ],
+                [
+                    19,
+                    7,
+                    8
+                ],
+                [
+                    19,
+                    8,
+                    4
+                ],
+                [
+                    19,
+                    9,
+                    6
+                ],
+                [
+                    19,
+                    10,
+                    6
+                ],
+                [
+                    19,
+                    11,
+                    1
+                ],
+                [
+                    19,
+                    12,
+                    8
+                ],
+                [
+                    19,
+                    13,
+                    1
+                ],
+                [
+                    19,
+                    14,
+                    1
+                ],
+                [
+                    19,
+                    15,
+                    3
+                ],
+                [
+                    19,
+                    16,
+                    0
+                ],
+                [
+                    19,
+                    17,
+                    2
+                ],
+                [
+                    19,
+                    18,
+                    2
+                ],
+                [
+                    19,
+                    19,
+                    1
+                ]
+            ],
+            "label": {
+                "show": true,
+                "position": "inside",
+                "margin": 8
+            },
+            "selectedMode": false,
+            "zlevel": 0,
+            "z": 2
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "Ronda 1"
+            ],
+            "selected": {},
+            "show": false,
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10,
+            "top": "0%"
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "xAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "axisTick": {
+                "show": true,
+                "alignWithLabel": true,
+                "inside": false
+            },
+            "axisLabel": {
+                "show": true,
+                "rotate": -45,
+                "margin": 8,
+                "interval": 0
+            },
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "data": [
+                "1a argumento",
+                "1a aseveraci\u00f3n",
+                "1a postura",
+                "2a argumento",
+                "2a aseveraci\u00f3n",
+                "2a postura",
+                "3a argumento",
+                "3a aseveraci\u00f3n",
+                "3a postura",
+                "4a argumento",
+                "4a aseveraci\u00f3n",
+                "4a postura",
+                "5a argumento",
+                "5a aseveraci\u00f3n",
+                "5a postura",
+                "6a aseveraci\u00f3n",
+                "6a postura",
+                "7a aseveraci\u00f3n",
+                "7a postura",
+                "FIN"
+            ]
+        }
+    ],
+    "yAxis": [
+        {
+            "type": "category",
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "axisTick": {
+                "show": true,
+                "alignWithLabel": true,
+                "inside": false
+            },
+            "axisLabel": {
+                "show": true,
+                "rotate": 0,
+                "margin": 8,
+                "interval": 0
+            },
+            "inverse": true,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "data": [
+                "INICIO",
+                "1a argumento",
+                "1a aseveraci\u00f3n",
+                "1a postura",
+                "2a argumento",
+                "2a aseveraci\u00f3n",
+                "2a postura",
+                "3a argumento",
+                "3a aseveraci\u00f3n",
+                "3a postura",
+                "4a argumento",
+                "4a aseveraci\u00f3n",
+                "4a postura",
+                "5a argumento",
+                "5a aseveraci\u00f3n",
+                "5a postura",
+                "6a aseveraci\u00f3n",
+                "6a postura",
+                "7a aseveraci\u00f3n",
+                "7a postura"
+            ]
+        }
+    ],
+    "title": [
+        {
+            "show": true,
+            "text": "Transici\u00f3n entre elementos de argumentaci\u00f3n nivel Ronda 1",
+            "target": "blank",
+            "subtext": "Por elemento",
+            "subtarget": "blank",
+            "top": "0%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "auto",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar imagen",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "\u5207\u6362\u4e3a\u5806\u53e0",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    },
+    "visualMap": {
+        "show": false,
+        "type": "continuous",
+        "min": 0,
+        "max": 100,
+        "inRange": {
+            "color": [
+                "#50a3ba",
+                "#eac763",
+                "#d94e5d"
+            ]
+        },
+        "calculable": true,
+        "inverse": false,
+        "splitNumber": 5,
+        "hoverLink": true,
+        "orient": "vertical",
+        "padding": 5,
+        "showLabel": true,
+        "itemWidth": 20,
+        "itemHeight": 140,
+        "borderWidth": 0
+    }
+};
+        chart_2af680ce213d43a5ad39bb6ad762fdf9.setOption(option_2af680ce213d43a5ad39bb6ad762fdf9);
+    </script>
+
+
+
+
+
 
 <script>
         var chart_071f4806983247b39dd1135ccea81c73 = echarts.init(
@@ -16376,7 +34392,7 @@ draft: false
         chart_9fd16479abc443b6b459c383993d24b2.setOption(option_9fd16479abc443b6b459c383993d24b2);
     </script>
 </center>
-</html>
+</center>
 
 
 <script>
@@ -22578,3 +40594,7 @@ draft: false
 };
         chart_1b9a76dc2f564cd587b19d77a30edea8.setOption(option_1b9a76dc2f564cd587b19d77a30edea8);
     </script>
+
+
+</body>
+</html>
