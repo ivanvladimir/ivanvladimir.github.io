@@ -1,5 +1,5 @@
 ---
-name: "Resultados Alianza 2"
+name: "Resultados Selene"
 date: 2024-09-17
 draft: false
 ---
