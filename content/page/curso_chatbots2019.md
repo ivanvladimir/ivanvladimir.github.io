@@ -1,6 +1,6 @@
 ---
 title: "Curso Chatbots"
-date: 2019-16-19
+date: 2019-06-19
 page: True
 type: info
 author: Ivan Vladimir Meza Ruiz
