@@ -50,7 +50,7 @@ Imaginemos que nosotros mismos estamos en una montaña y nuestra visibilidad es 
 
 Otra desventaja del método naïve es que tenemos que dar cuatro pasos (cuatro operaciones) para averiguar en que orientación se baja más. Si sólo tuviéramos una forma de saber la dirección hacia dónde crece/decrece una función.... 
 
-__¡Un minuto lo tenemos!__  La primera [derivada](https://es.wikipedia.org/wiki/Derivada) ([pendiente](://es.wikipedia.org/wiki/Pendiente_(matem%C3%A1ticas))) de una función mide la rapidez con que cambia una función, es decir cuando crece. Podemos calcular la pendiente para un punto específico, esto quiere decir que estando en un punto podemos saber en ese preciso punto cuando crece la función. Si partiendo de un punto buscamos un punto mínimo de la función podemos seguir la dirección contraria a la pendiente e iremos bajando esa pendiente hasta un punto mínimo.
+__¡Un minuto lo tenemos!__  La primera [derivada](https://es.wikipedia.org/wiki/Derivada) ([pendiente](https://es.wikipedia.org/wiki/Pendiente_(matem%C3%A1ticas))) de una función mide la rapidez con que cambia una función, es decir cuando crece. Podemos calcular la pendiente para un punto específico, esto quiere decir que estando en un punto podemos saber en ese preciso punto cuando crece la función. Si partiendo de un punto buscamos un punto mínimo de la función podemos seguir la dirección contraria a la pendiente e iremos bajando esa pendiente hasta un punto mínimo.
 
 En comparación con el método naïve donde damos cuatro pasos para averiguar la dirección, con la pendiente  tenemos la información necesaria para calcular la dirección de mayor descenso.
 

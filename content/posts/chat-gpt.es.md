@@ -126,7 +126,7 @@ cómputo y de datos masivos, sin embargo eso no ha evitado que otras empresas
 repliquen sus sistemas:
 [Stable Difussion](https://stability.ai/blog/stable-diffusion-public-release),
 [Eleutheria](https://www.eleuther.ai/) y
-[BLOOM](://bigscience.huggingface.co/blog/bloom).
+[BLOOM](https://bigscience.huggingface.co/blog/bloom).
 
 ## Los elementos de GPT-3
 
