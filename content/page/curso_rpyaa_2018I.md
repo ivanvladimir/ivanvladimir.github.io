@@ -1,7 +1,7 @@
 
 +++
 title= "Reconocimiento de Patrones y Aprendizaje Automático"
-date= "07-08-2018"
+date= 2018-07-08
 type= "info"
 author= "Ivan Vladimir Meza Ruiz"
 license= "ccbysa"

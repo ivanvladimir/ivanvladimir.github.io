@@ -2,6 +2,7 @@
 name: "Resultados Selene"
 date: 2024-09-17
 draft: false
+no_index: true
 ---
 
 <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/echarts.min.js"></script>

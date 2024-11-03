@@ -1,6 +1,6 @@
 ---
 title: "Fonología forense"
-date: 26-02-2015
+date: 2015-02-26
 type: info
 author: Ivan Vladimir Meza Ruiz
 license: ccbysa
