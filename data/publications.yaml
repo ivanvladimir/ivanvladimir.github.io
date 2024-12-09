@@ -1,6 +1,23 @@
 ---
 !!omap
     - congress:
+        -   bibtex_label: robles24text
+            title: "Text-to-speech for Children's Stories"
+            book:
+                title: "IEEE Mexican International Conference on Computer Science, ENC 2024"
+                link: ""
+            authors:
+                - Carmen Robles
+                - Maya Carrillo
+                - Ivan Meza
+                - Rogelio González
+            year: 2024
+            links: !!omap
+                - pdf: ""
+            pages: "8"
+            info:
+                ISSN:
+
         -   bibtex_label: ebrahimi22findings
             title: "Findings of the Second AmericasNLP Competition on Speech-to-Text Translation"
             book:
