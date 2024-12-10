@@ -1,5 +1,5 @@
 +++
-title= "Tesis supervisadas"
+title= "Trabajos de titulación"
 date= "2018-06-08"
 type= "supervised_theses"
 

@@ -7,8 +7,8 @@ theses:
         en: BsC in Actuarial Science
         es: Licenciada en Actuaría
       topic:
-        es: 'Identificación de eventos en historias de vida para el desarrollo de un Chatbot'
-        en: 'Event identification in life stories for the development of a Chatbot'
+        es: 'Identificación de eventos en historias de vida para el desarrollo de un Chatbot (Reporte de servicio social)'
+        en: 'Event identification in life stories for the development of a Chatbot (Social service report)'
       year: 2024
       date: "27 de sepiemmbre de 2024"
       file: pubs/students.pdf
@@ -22,8 +22,8 @@ theses:
         en: BsC Mecatronics Engineering
         es: Ingeniero Mecatrónico
       topic:
-        es: 'Rediseño de plataforma de pruebas de productos IoT e instalación de servidor'
-        en: 'Redisign of platform for IoT product testing and server instalation'
+        es: 'Rediseño de plataforma de pruebas de productos IoT e instalación de servidor (Rerporte de experiencia profesional)'
+        en: 'Redisign of platform for IoT product testing and server instalation (Profesional experience report)'
       year: 2024
       date: "22 de febrero de 2024"
       file: pubs/students.pdf
@@ -67,7 +67,7 @@ theses:
         en: BsC Computer Engineer
         es: Ingeniero en Computación
       topic:
-        es: 'Reconocimiento de estructuras visuales utilizando aprendizaje no supervizado en corpus de galaxias '
+        es: 'Reconocimiento de estructuras visuales utilizando aprendizaje no supervizado en corpus de galaxias'
         en: 'Visual structure recognition using unsupervised learning in a corpus of Galaxies'
       year: 2023
       date: "20 de febrero de 2023"
@@ -142,8 +142,8 @@ theses:
         en: BsC Computer Engineer
         es: Ingeniero en Computación
       topic:
-        es: 'Análisis de datos para la automatización de procesos y obtención de informes que ayuden a la toma de decisiones'
-        en: "Data analysis for the automatization of proceses and the report generation that will help in taking decisions"
+        es: 'Análisis de datos para la automatización de procesos y obtención de informes que ayuden a la toma de decisiones (Reporte de experiencia profesional)'
+        en: "Data analysis for the automatization of proceses and the report generation that will help in taking decisions (Profesional experience report)"
       year: 2022
       date: "7 de septiembre de 2022"
       file: pubs/students.pdf
@@ -188,8 +188,8 @@ theses:
         en: BsC Mathematics
         es: Licenciado en Matemáticas
       topic:
-        es: 'Modelo de Machine Learning para sistema de recomendación en programa de lealtad bancario'
-        en: 'Machine learning model for system recomenation in a loyalty bank programa'
+        es: 'Modelo de Machine Learning para sistema de recomendación en programa de lealtad bancario (Reporte experiencia profesional)'
+        en: 'Machine learning model for system recomenation in a loyalty bank programa (Profesional profesional experience)'
       year: 2022
       date: "20 de junio de 2022"
       file: pubs/students.pdf
@@ -247,8 +247,8 @@ theses:
         en: BsC Computer Engineer
         es: Ingeniero en Computación
       topic:
-        es: "PreBird: Biblioteca Open Source de Python para el pre-procesamiento de audio, orientado a canto de aves"
-        en: "PreBird: Open Source Python Library for the Preprocessing of audio for bird songs"
+        es: "PreBird: Biblioteca Open Source de Python para el pre-procesamiento de audio, orientado a canto de aves (Reporte de servicio social)"
+        en: "PreBird: Open Source Python Library for the Preprocessing of audio for bird songs (Social service report)"
       year: 2021
       date: "31 de agosto de 2021"
       file: pubs/students/hernandez21prebird.pdf
@@ -415,8 +415,8 @@ theses:
         en: BsC Computer Engineer
         es: Ingeniero en Computación
       topic: 
-        es: "Bibliotecas de interacción humano chatbot (Experiencia profesional)"
-        en: "Interaction libraries human-chatbot (Profesional experience)"
+        es: "Bibliotecas de interacción humano chatbot (Reporte experiencia profesional)"
+        en: "Interaction libraries human-chatbot (Profesional experience report)"
       year: 2018
       file: pubs/students/murrieta18bibliotecas.pdf
       link: "http://www.ptolomeo.unam.mx:8080/xmlui/handle/132.248.52.100/15219"
@@ -550,7 +550,6 @@ theses:
       link: "http://132.248.9.195/ptd2015/abril/306144860/"
       now: "[Telcel](https://www.telcel.com)"
 
-
     - name: Guillermo Nieto Hernández
       school: 
         name: Instituto Tecnológico de Tolúca
@@ -616,6 +615,86 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Luis Escobar
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2024
+      topic:
+        en: "Social Service: Maquinas library"
+        es: "Servicio Social: Librerías máquinas"
+    - name: Oscar Rene
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2024
+      topic:
+        en: "Social Service: Personality expression"
+        es: "Servicio Social: Expresión de personalidad"
+    - name: Patricia Jimenez
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2024
+      topic:
+        en: "Social Service: data labelling"
+        es: "Servicio Social: etiquetado de datos"
+    - name: Oliver Pulido
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2024
+      topic:
+        en: "Social Service: Crawling news"
+        es: "Servicio Social: Obtención de noticias"
+    - name: Jesus Priego
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2024
+      topic:
+        en: "Social Service: Indigenous Languages"
+        es: "Servicio Social: Lenguas indígenas"
+    - name: Kevin Maza
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2024
+      topic:
+        en: "Social Service: Fake news"
+        es: "Servicio Social: Noticias falsas"
+    - name: Mauricio Ventura
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2024
+      topic:
+        en: "Social Service: Fake news"
+        es: "Servicio Social: Noticias falsas"
+    - name: Oscar Berdejo
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2024
+      topic:
+        en: "Social Service: Data labelling"
+        es: "Servicio Social: Etiquetación de datos"
+    - name: Luis Araiza
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2024
+      topic:
+        en: "Social Service: Tourism analysis"
+        es: "Servicio Social: Datos turísticos"
+    - name: Ximena Cruz
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2024
+      topic:
+        en: "Social Service: Indigenous Languages"
+        es: "Servicio Social: Lenguas indígenas"
     - name: Jesus Reyes
       school:
         name: FC-UNAM
@@ -624,6 +703,22 @@ formal:
       topic:
         en: "Social Service: Fake news"
         es: "Servicio Social: Noticias falsas"
+    - name: Ailen Ramirez
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2024
+      topic:
+        en: "Social Service: Data labelling"
+        es: "Servicio Social: Etiquetación de datos"
+    - name: Samantha Padilla
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2024
+      topic:
+        en: "Social Service: Data labelling"
+        es: "Servicio Social: Etiquetación de datos"
     - name: Cárol Trujillo
       school:
         name: ENP 6
@@ -650,7 +745,6 @@ formal:
       topic:
         en: "Social Service: PLN"
         es: "Servicio Social: PLN"
-
     - name: Mónica García
       school:
         name: FC-UNAM
