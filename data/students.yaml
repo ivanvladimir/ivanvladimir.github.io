@@ -1,4 +1,20 @@
 theses:
+    - name: Carmen Victoria Robles Contreras
+      school: 
+        name: Facultad de Ciencias de la Computación, Benemérita Universidad Autónoma de Puebla
+        link: "https://posgrado.cs.buap.mx/wordpress/?page_id=5"
+      degree:
+        en: MsC Computer Science
+        es: Ciencias de la Computación
+      topic: 
+        es: "Text-To-Speech para Narraciones Infantiles"
+        en: "Text-To-Speech fro children stories"
+      year: 2024
+      supervisor: Dra. Maya Carrillo Ruiz
+      now:
+      file: pubs/students/robles24textf
+      link: ""
+
     - name: Ariadna Meliza Martínez Anaya
       school:
         name: Facultad de Ciencias -- UNAM
