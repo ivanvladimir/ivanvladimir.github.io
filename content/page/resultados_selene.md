@@ -1,5 +1,5 @@
 ---
-name: "Resultados Selene"
+title: "Resultados Selene"
 date: 2024-10-27
 draft: false
 no_index: true
@@ -9,78 +9,133 @@ no_index: true
 
 ## Vizualizaciones
 
-### Grados por tipo de escuela
+### [001] Grados por tipo de escuela
 
-<div id="9b47be51bf564226ad991e1251fd54a6" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="a523fb9b913f4e22b0a5d134c8dbd7ce" class="chart-container" style="width:900px; height:500px; "></div>
 
-### Grados por tipo de texto
+### [002] Grados por tipo de texto
 
-<div id="606265a457b34160be0dc1bc8836986b" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="f382760184f543f1b2e4255373873af5" class="chart-container" style="width:900px; height:500px; "></div>
 
-### Cuentas de palabras por tipo de escuela
+### [003] Cuentas de palabras por tipo de escuela
 
-<div id="afd4227c9150409d8ba6e38aac5538a0" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="7dcab6cce69b46ffb3ee4ae95e8aa1b8" class="chart-container" style="width:900px; height:500px; "></div>
 
-### Cuentas de palabras por grado
+### [004] Cuentas de palabras por grado
 
-<div id="034d4014007c4cb9be2908377e7a5150" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="7a7ed3b6e402450fb2cc7d307ed73e51" class="chart-container" style="width:900px; height:500px; "></div>
 
-### Cuentas de palabras por tipo de texto
+### [005] Cuentas de palabras por tipo de texto
 
-<div id="8f880ba7e1d6429a8c09bfdacbbfc4c7" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="bf126b9e24ad4fd49e1d33694fdfa7b8" class="chart-container" style="width:900px; height:500px; "></div>
 
-### Cuentas de palabras por tipo de texto [grado 2]
+### [006] Cuentas de palabras por tipo de texto [grado 2]
 
-<div id="39feed222479409e875587715c38d122" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="c8308a1eeabf4819a138894599ae2cc2" class="chart-container" style="width:900px; height:500px; "></div>
 
-### Cuentas de palabras por tipo de texto [grado 4]
+### [007] Cuentas de palabras por tipo de texto [grado 4]
 
-<div id="e68507cffeb84a949e28a1fc7f5f7d85" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="4042e84617d049b9ba2fc01d5bbeead3" class="chart-container" style="width:900px; height:500px; "></div>
 
-### Cuentas de palabras por tipo de texto [grado 6]
+### [008] Cuentas de palabras por tipo de texto [grado 6]
 
-<div id="f22da83f25144e21bf126912db3c8be7" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="249e99f2eb074ca09f99ce1bf8349cfd" class="chart-container" style="width:900px; height:500px; "></div>
 
-### Cuentas de palabras por tipo de texto [grado 9]
+### [009] Cuentas de palabras por tipo de texto [grado 9]
 
-<div id="e7a64b69cf4042f4ac692922b0c12cc8" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="3b2e4cea78974d6bb48022f9c6df4dc8" class="chart-container" style="width:900px; height:500px; "></div>
 
-### Cuentas de palabras por tipo de texto [privadas]
+### [010] Cuentas de palabras por tipo de texto [privadas]
 
-<div id="8099540b79e64aa3a0b67578104f7197" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="dd9fb58e71f24156b74a714bd75d9dc0" class="chart-container" style="width:900px; height:500px; "></div>
 
-### Cuentas de palabras por tipo de texto [generales]
+### [011] Cuentas de palabras por tipo de texto [generales]
 
-<div id="4a775bfd252049ea91bde95c909b1a95" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="d3113bd78d114003b72bd594face4838" class="chart-container" style="width:900px; height:500px; "></div>
 
-### Cuentas de palabras por tipo de escuela
+### [012] Cuentas de palabras por tipo de escuela
 
-<div id="eb289e1cfc254903bf8798b07fbd7d86" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="6ea7211c698048379e3d8dd02ae049ee" class="chart-container" style="width:900px; height:500px; "></div>
 
-### Longitudes en palabras de los textos por tipo de texto
+### [013] Longitudes en palabras de los textos por tipo de texto
 
-<div id="d5f646c269dd4c4e853885e2237fb9a9" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="accd1a27137f47ae80d907cbc5e36a2a" class="chart-container" style="width:900px; height:500px; "></div>
 
-### Longitudes en palabras de los textos por grado
+### [014] Longitudes en palabras de los textos por grado
 
-<div id="1da668425cc54258aac9fa820da92cbb" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="5b5e9020b81b47d19c97f5e94985bdea" class="chart-container" style="width:900px; height:500px; "></div>
 
-### Longitudes en palabras de los textos por tipo escuela
+### [015] Longitudes de textos por grado
 
-<div id="1abb3ec71596419e82f69a23da990b46" class="chart-container" style="width:900px; height:500px; "></div>
+<h4>Promedio de longitudes de texto</h4>
 
-### Número de correciones por grado
+| Tipo texto \ Grupo |2 | 4 | 6 | 9 |
+|---|---|---|---|---|
+| argumentativosanimales | 53.61 | 94.73 | 138.18 | 278.63 |
+| descriptivosescuela | 76.57 | 169.36 | 160.07 | 0.0 |
+| narrativosmiedo | 64.30 | 107.08 | 137.12 | 287.03 |
+| narrativosperro | 83.18 | 128.08 | 172.28 | 234.77 |
 
-<div id="b707de84ab4e45ed825e9a9814d6a1ba" class="chart-container" style="width:900px; height:500px; "></div>
+<h4>Medianas de longitudes de texto</h4>
 
-### Promedio de correciones por grado por grado
+| Tipo texto \ Grupo |2 | 4 | 6 | 9 |
+|---|---|---|---|---|
+| argumentativosanimales | 44.00 | 77.00 | 127.00 | 240.00 |
+| descriptivosescuela | 58.00 | 149.00 | 132.00 | 0.0 |
+| narrativosmiedo | 54.00 | 92.50 | 118.00 | 233.00 |
+| narrativosperro | 77.00 | 112.50 | 151.00 | 228.50 |
 
-<div id="db3d7b15afba4d93877d7dba97c381ef" class="chart-container" style="width:900px; height:500px; "></div>
+<h4>Totales textos</h4>
+
+| Tipo texto \ Grupo |2 | 4 | 6 | 9 |
+|---|---|---|---|---|
+| argumentativosanimales | 59.00 | 60.00 | 60.00 | 60.00 |
+| descriptivosescuela | 60.00 | 59.00 | 60.00 | 0.0 |
+| narrativosmiedo | 60.00 | 60.00 | 60.00 | 60.00 |
+| narrativosperro | 60.00 | 60.00 | 60.00 | 60.00 |
+
+<h4>Número de correcciones</h4>
+
+| Tipo texto \ Grupo |2 | 4 | 6 | 9 |
+|---|---|---|---|---|
+| argumentativosanimales | 866.00 | 832.00 | 828.00 | 744.00 |
+| descriptivosescuela | 1268.00 | 1506.00 | 1052.00 | 0.0 |
+| narrativosmiedo | 1146.00 | 1098.00 | 927.00 | 959.00 |
+| narrativosperro | 1585.00 | 1305.00 | 1093.00 | 927.00 |
+
+
+
+### [016] Longitudes en palabras de los textos por tipo escuela
+
+<div id="1325e67dca4f41d3bdfcfe6f3a591354" class="chart-container" style="width:900px; height:500px; "></div>
+
+### [017] Número de correciones por grado
+
+<div id="3f7b0c37aae54dd89f6dd73d66d24d1f" class="chart-container" style="width:900px; height:500px; "></div>
+
+### [018] Porcentajes de correciones por grado por grado
+
+<div id="ab79768881624c48b58918ce0b1de639" class="chart-container" style="width:900px; height:500px; "></div>
+
+### [019] Porcentaje de una letra en una palabra por grado
+
+<div id="4a4845dbc7e3433f9ff0d0a2aced0c40" class="chart-container" style="width:900px; height:500px; "></div>
+
+**Notas**
+
+  * Existen palabras que tienen más de un corrección, en este análisis no están consideradas. Es la diferencie antre las siguientes cantidades.
+  * Total de correcciones sin filtrar: 16136
+  * Total de plabras con un remplazo: 8789.0
+
+
+### [020] Porcentaje de cambio por mayúscula/minúscula primera posición por grado
+
+<div id="ce7896f3949f40f396931115119c15e5" class="chart-container" style="width:900px; height:500px; "></div>
 
 <script>
-        var chart_9b47be51bf564226ad991e1251fd54a6 = echarts.init(
-            document.getElementById('9b47be51bf564226ad991e1251fd54a6'), 'light', {renderer: 'canvas'});
-        var option_9b47be51bf564226ad991e1251fd54a6 = {
+        var chart_a523fb9b913f4e22b0a5d134c8dbd7ce = echarts.init(
+            document.getElementById('a523fb9b913f4e22b0a5d134c8dbd7ce'), 'light', {renderer: 'canvas'});
+        var option_a523fb9b913f4e22b0a5d134c8dbd7ce = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -291,10 +346,10 @@ no_index: true
         "feature": {
             "saveAsImage": {
                 "type": "png",
-                "backgroundColor": "auto",
+                "backgroundColor": "white",
                 "connectedBackgroundColor": "#fff",
                 "show": true,
-                "title": "Bajar imagen",
+                "title": "Bajar image",
                 "pixelRatio": 1
             },
             "restore": {
@@ -344,13 +399,13 @@ no_index: true
         }
     }
 };
-        chart_9b47be51bf564226ad991e1251fd54a6.setOption(option_9b47be51bf564226ad991e1251fd54a6);
+        chart_a523fb9b913f4e22b0a5d134c8dbd7ce.setOption(option_a523fb9b913f4e22b0a5d134c8dbd7ce);
     </script>
 
 <script>
-        var chart_606265a457b34160be0dc1bc8836986b = echarts.init(
-            document.getElementById('606265a457b34160be0dc1bc8836986b'), 'light', {renderer: 'canvas'});
-        var option_606265a457b34160be0dc1bc8836986b = {
+        var chart_f382760184f543f1b2e4255373873af5 = echarts.init(
+            document.getElementById('f382760184f543f1b2e4255373873af5'), 'light', {renderer: 'canvas'});
+        var option_f382760184f543f1b2e4255373873af5 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -623,10 +678,10 @@ no_index: true
         "feature": {
             "saveAsImage": {
                 "type": "png",
-                "backgroundColor": "auto",
+                "backgroundColor": "white",
                 "connectedBackgroundColor": "#fff",
                 "show": true,
-                "title": "Bajar imagen",
+                "title": "Bajar image",
                 "pixelRatio": 1
             },
             "restore": {
@@ -676,13 +731,13 @@ no_index: true
         }
     }
 };
-        chart_606265a457b34160be0dc1bc8836986b.setOption(option_606265a457b34160be0dc1bc8836986b);
+        chart_f382760184f543f1b2e4255373873af5.setOption(option_f382760184f543f1b2e4255373873af5);
     </script>
 
 <script>
-        var chart_afd4227c9150409d8ba6e38aac5538a0 = echarts.init(
-            document.getElementById('afd4227c9150409d8ba6e38aac5538a0'), 'light', {renderer: 'canvas'});
-        var option_afd4227c9150409d8ba6e38aac5538a0 = {
+        var chart_7dcab6cce69b46ffb3ee4ae95e8aa1b8 = echarts.init(
+            document.getElementById('7dcab6cce69b46ffb3ee4ae95e8aa1b8'), 'light', {renderer: 'canvas'});
+        var option_7dcab6cce69b46ffb3ee4ae95e8aa1b8 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -876,10 +931,10 @@ no_index: true
         "feature": {
             "saveAsImage": {
                 "type": "png",
-                "backgroundColor": "auto",
+                "backgroundColor": "white",
                 "connectedBackgroundColor": "#fff",
                 "show": true,
-                "title": "Bajar imagen",
+                "title": "Bajar image",
                 "pixelRatio": 1
             },
             "restore": {
@@ -929,13 +984,13 @@ no_index: true
         }
     }
 };
-        chart_afd4227c9150409d8ba6e38aac5538a0.setOption(option_afd4227c9150409d8ba6e38aac5538a0);
+        chart_7dcab6cce69b46ffb3ee4ae95e8aa1b8.setOption(option_7dcab6cce69b46ffb3ee4ae95e8aa1b8);
     </script>
 
 <script>
-        var chart_034d4014007c4cb9be2908377e7a5150 = echarts.init(
-            document.getElementById('034d4014007c4cb9be2908377e7a5150'), 'light', {renderer: 'canvas'});
-        var option_034d4014007c4cb9be2908377e7a5150 = {
+        var chart_7a7ed3b6e402450fb2cc7d307ed73e51 = echarts.init(
+            document.getElementById('7a7ed3b6e402450fb2cc7d307ed73e51'), 'light', {renderer: 'canvas'});
+        var option_7a7ed3b6e402450fb2cc7d307ed73e51 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -1187,10 +1242,10 @@ no_index: true
         "feature": {
             "saveAsImage": {
                 "type": "png",
-                "backgroundColor": "auto",
+                "backgroundColor": "white",
                 "connectedBackgroundColor": "#fff",
                 "show": true,
-                "title": "Bajar imagen",
+                "title": "Bajar image",
                 "pixelRatio": 1
             },
             "restore": {
@@ -1240,13 +1295,13 @@ no_index: true
         }
     }
 };
-        chart_034d4014007c4cb9be2908377e7a5150.setOption(option_034d4014007c4cb9be2908377e7a5150);
+        chart_7a7ed3b6e402450fb2cc7d307ed73e51.setOption(option_7a7ed3b6e402450fb2cc7d307ed73e51);
     </script>
 
 <script>
-        var chart_8f880ba7e1d6429a8c09bfdacbbfc4c7 = echarts.init(
-            document.getElementById('8f880ba7e1d6429a8c09bfdacbbfc4c7'), 'light', {renderer: 'canvas'});
-        var option_8f880ba7e1d6429a8c09bfdacbbfc4c7 = {
+        var chart_bf126b9e24ad4fd49e1d33694fdfa7b8 = echarts.init(
+            document.getElementById('bf126b9e24ad4fd49e1d33694fdfa7b8'), 'light', {renderer: 'canvas'});
+        var option_bf126b9e24ad4fd49e1d33694fdfa7b8 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -1498,10 +1553,10 @@ no_index: true
         "feature": {
             "saveAsImage": {
                 "type": "png",
-                "backgroundColor": "auto",
+                "backgroundColor": "white",
                 "connectedBackgroundColor": "#fff",
                 "show": true,
-                "title": "Bajar imagen",
+                "title": "Bajar image",
                 "pixelRatio": 1
             },
             "restore": {
@@ -1551,13 +1606,13 @@ no_index: true
         }
     }
 };
-        chart_8f880ba7e1d6429a8c09bfdacbbfc4c7.setOption(option_8f880ba7e1d6429a8c09bfdacbbfc4c7);
+        chart_bf126b9e24ad4fd49e1d33694fdfa7b8.setOption(option_bf126b9e24ad4fd49e1d33694fdfa7b8);
     </script>
 
 <script>
-        var chart_39feed222479409e875587715c38d122 = echarts.init(
-            document.getElementById('39feed222479409e875587715c38d122'), 'light', {renderer: 'canvas'});
-        var option_39feed222479409e875587715c38d122 = {
+        var chart_c8308a1eeabf4819a138894599ae2cc2 = echarts.init(
+            document.getElementById('c8308a1eeabf4819a138894599ae2cc2'), 'light', {renderer: 'canvas'});
+        var option_c8308a1eeabf4819a138894599ae2cc2 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -1810,10 +1865,10 @@ no_index: true
         "feature": {
             "saveAsImage": {
                 "type": "png",
-                "backgroundColor": "auto",
+                "backgroundColor": "white",
                 "connectedBackgroundColor": "#fff",
                 "show": true,
-                "title": "Bajar imagen",
+                "title": "Bajar image",
                 "pixelRatio": 1
             },
             "restore": {
@@ -1863,13 +1918,13 @@ no_index: true
         }
     }
 };
-        chart_39feed222479409e875587715c38d122.setOption(option_39feed222479409e875587715c38d122);
+        chart_c8308a1eeabf4819a138894599ae2cc2.setOption(option_c8308a1eeabf4819a138894599ae2cc2);
     </script>
 
 <script>
-        var chart_e68507cffeb84a949e28a1fc7f5f7d85 = echarts.init(
-            document.getElementById('e68507cffeb84a949e28a1fc7f5f7d85'), 'light', {renderer: 'canvas'});
-        var option_e68507cffeb84a949e28a1fc7f5f7d85 = {
+        var chart_4042e84617d049b9ba2fc01d5bbeead3 = echarts.init(
+            document.getElementById('4042e84617d049b9ba2fc01d5bbeead3'), 'light', {renderer: 'canvas'});
+        var option_4042e84617d049b9ba2fc01d5bbeead3 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -2122,10 +2177,10 @@ no_index: true
         "feature": {
             "saveAsImage": {
                 "type": "png",
-                "backgroundColor": "auto",
+                "backgroundColor": "white",
                 "connectedBackgroundColor": "#fff",
                 "show": true,
-                "title": "Bajar imagen",
+                "title": "Bajar image",
                 "pixelRatio": 1
             },
             "restore": {
@@ -2175,13 +2230,13 @@ no_index: true
         }
     }
 };
-        chart_e68507cffeb84a949e28a1fc7f5f7d85.setOption(option_e68507cffeb84a949e28a1fc7f5f7d85);
+        chart_4042e84617d049b9ba2fc01d5bbeead3.setOption(option_4042e84617d049b9ba2fc01d5bbeead3);
     </script>
 
 <script>
-        var chart_f22da83f25144e21bf126912db3c8be7 = echarts.init(
-            document.getElementById('f22da83f25144e21bf126912db3c8be7'), 'light', {renderer: 'canvas'});
-        var option_f22da83f25144e21bf126912db3c8be7 = {
+        var chart_249e99f2eb074ca09f99ce1bf8349cfd = echarts.init(
+            document.getElementById('249e99f2eb074ca09f99ce1bf8349cfd'), 'light', {renderer: 'canvas'});
+        var option_249e99f2eb074ca09f99ce1bf8349cfd = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -2434,10 +2489,10 @@ no_index: true
         "feature": {
             "saveAsImage": {
                 "type": "png",
-                "backgroundColor": "auto",
+                "backgroundColor": "white",
                 "connectedBackgroundColor": "#fff",
                 "show": true,
-                "title": "Bajar imagen",
+                "title": "Bajar image",
                 "pixelRatio": 1
             },
             "restore": {
@@ -2487,13 +2542,13 @@ no_index: true
         }
     }
 };
-        chart_f22da83f25144e21bf126912db3c8be7.setOption(option_f22da83f25144e21bf126912db3c8be7);
+        chart_249e99f2eb074ca09f99ce1bf8349cfd.setOption(option_249e99f2eb074ca09f99ce1bf8349cfd);
     </script>
 
 <script>
-        var chart_e7a64b69cf4042f4ac692922b0c12cc8 = echarts.init(
-            document.getElementById('e7a64b69cf4042f4ac692922b0c12cc8'), 'light', {renderer: 'canvas'});
-        var option_e7a64b69cf4042f4ac692922b0c12cc8 = {
+        var chart_3b2e4cea78974d6bb48022f9c6df4dc8 = echarts.init(
+            document.getElementById('3b2e4cea78974d6bb48022f9c6df4dc8'), 'light', {renderer: 'canvas'});
+        var option_3b2e4cea78974d6bb48022f9c6df4dc8 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -2717,10 +2772,10 @@ no_index: true
         "feature": {
             "saveAsImage": {
                 "type": "png",
-                "backgroundColor": "auto",
+                "backgroundColor": "white",
                 "connectedBackgroundColor": "#fff",
                 "show": true,
-                "title": "Bajar imagen",
+                "title": "Bajar image",
                 "pixelRatio": 1
             },
             "restore": {
@@ -2770,13 +2825,13 @@ no_index: true
         }
     }
 };
-        chart_e7a64b69cf4042f4ac692922b0c12cc8.setOption(option_e7a64b69cf4042f4ac692922b0c12cc8);
+        chart_3b2e4cea78974d6bb48022f9c6df4dc8.setOption(option_3b2e4cea78974d6bb48022f9c6df4dc8);
     </script>
 
 <script>
-        var chart_8099540b79e64aa3a0b67578104f7197 = echarts.init(
-            document.getElementById('8099540b79e64aa3a0b67578104f7197'), 'light', {renderer: 'canvas'});
-        var option_8099540b79e64aa3a0b67578104f7197 = {
+        var chart_dd9fb58e71f24156b74a714bd75d9dc0 = echarts.init(
+            document.getElementById('dd9fb58e71f24156b74a714bd75d9dc0'), 'light', {renderer: 'canvas'});
+        var option_dd9fb58e71f24156b74a714bd75d9dc0 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -3029,10 +3084,10 @@ no_index: true
         "feature": {
             "saveAsImage": {
                 "type": "png",
-                "backgroundColor": "auto",
+                "backgroundColor": "white",
                 "connectedBackgroundColor": "#fff",
                 "show": true,
-                "title": "Bajar imagen",
+                "title": "Bajar image",
                 "pixelRatio": 1
             },
             "restore": {
@@ -3082,13 +3137,13 @@ no_index: true
         }
     }
 };
-        chart_8099540b79e64aa3a0b67578104f7197.setOption(option_8099540b79e64aa3a0b67578104f7197);
+        chart_dd9fb58e71f24156b74a714bd75d9dc0.setOption(option_dd9fb58e71f24156b74a714bd75d9dc0);
     </script>
 
 <script>
-        var chart_4a775bfd252049ea91bde95c909b1a95 = echarts.init(
-            document.getElementById('4a775bfd252049ea91bde95c909b1a95'), 'light', {renderer: 'canvas'});
-        var option_4a775bfd252049ea91bde95c909b1a95 = {
+        var chart_d3113bd78d114003b72bd594face4838 = echarts.init(
+            document.getElementById('d3113bd78d114003b72bd594face4838'), 'light', {renderer: 'canvas'});
+        var option_d3113bd78d114003b72bd594face4838 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -3341,10 +3396,10 @@ no_index: true
         "feature": {
             "saveAsImage": {
                 "type": "png",
-                "backgroundColor": "auto",
+                "backgroundColor": "white",
                 "connectedBackgroundColor": "#fff",
                 "show": true,
-                "title": "Bajar imagen",
+                "title": "Bajar image",
                 "pixelRatio": 1
             },
             "restore": {
@@ -3394,13 +3449,13 @@ no_index: true
         }
     }
 };
-        chart_4a775bfd252049ea91bde95c909b1a95.setOption(option_4a775bfd252049ea91bde95c909b1a95);
+        chart_d3113bd78d114003b72bd594face4838.setOption(option_d3113bd78d114003b72bd594face4838);
     </script>
 
 <script>
-        var chart_eb289e1cfc254903bf8798b07fbd7d86 = echarts.init(
-            document.getElementById('eb289e1cfc254903bf8798b07fbd7d86'), 'light', {renderer: 'canvas'});
-        var option_eb289e1cfc254903bf8798b07fbd7d86 = {
+        var chart_6ea7211c698048379e3d8dd02ae049ee = echarts.init(
+            document.getElementById('6ea7211c698048379e3d8dd02ae049ee'), 'light', {renderer: 'canvas'});
+        var option_6ea7211c698048379e3d8dd02ae049ee = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -3660,10 +3715,10 @@ no_index: true
         "feature": {
             "saveAsImage": {
                 "type": "png",
-                "backgroundColor": "auto",
+                "backgroundColor": "white",
                 "connectedBackgroundColor": "#fff",
                 "show": true,
-                "title": "Bajar imagen",
+                "title": "Bajar image",
                 "pixelRatio": 1
             },
             "restore": {
@@ -3713,13 +3768,13 @@ no_index: true
         }
     }
 };
-        chart_eb289e1cfc254903bf8798b07fbd7d86.setOption(option_eb289e1cfc254903bf8798b07fbd7d86);
+        chart_6ea7211c698048379e3d8dd02ae049ee.setOption(option_6ea7211c698048379e3d8dd02ae049ee);
     </script>
 
 <script>
-        var chart_d5f646c269dd4c4e853885e2237fb9a9 = echarts.init(
-            document.getElementById('d5f646c269dd4c4e853885e2237fb9a9'), 'white', {renderer: 'canvas'});
-        var option_d5f646c269dd4c4e853885e2237fb9a9 = {
+        var chart_accd1a27137f47ae80d907cbc5e36a2a = echarts.init(
+            document.getElementById('accd1a27137f47ae80d907cbc5e36a2a'), 'white', {renderer: 'canvas'});
+        var option_accd1a27137f47ae80d907cbc5e36a2a = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -3936,10 +3991,10 @@ no_index: true
         "feature": {
             "saveAsImage": {
                 "type": "png",
-                "backgroundColor": "auto",
+                "backgroundColor": "white",
                 "connectedBackgroundColor": "#fff",
                 "show": true,
-                "title": "Bajar imagen",
+                "title": "Bajar image",
                 "pixelRatio": 1
             },
             "restore": {
@@ -4002,13 +4057,13 @@ no_index: true
         }
     ]
 };
-        chart_d5f646c269dd4c4e853885e2237fb9a9.setOption(option_d5f646c269dd4c4e853885e2237fb9a9);
+        chart_accd1a27137f47ae80d907cbc5e36a2a.setOption(option_accd1a27137f47ae80d907cbc5e36a2a);
     </script>
 
 <script>
-        var chart_1da668425cc54258aac9fa820da92cbb = echarts.init(
-            document.getElementById('1da668425cc54258aac9fa820da92cbb'), 'white', {renderer: 'canvas'});
-        var option_1da668425cc54258aac9fa820da92cbb = {
+        var chart_5b5e9020b81b47d19c97f5e94985bdea = echarts.init(
+            document.getElementById('5b5e9020b81b47d19c97f5e94985bdea'), 'white', {renderer: 'canvas'});
+        var option_5b5e9020b81b47d19c97f5e94985bdea = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -4435,10 +4490,10 @@ no_index: true
         "feature": {
             "saveAsImage": {
                 "type": "png",
-                "backgroundColor": "auto",
+                "backgroundColor": "white",
                 "connectedBackgroundColor": "#fff",
                 "show": true,
-                "title": "Bajar imagen",
+                "title": "Bajar image",
                 "pixelRatio": 1
             },
             "restore": {
@@ -4503,13 +4558,13 @@ no_index: true
         }
     ]
 };
-        chart_1da668425cc54258aac9fa820da92cbb.setOption(option_1da668425cc54258aac9fa820da92cbb);
+        chart_5b5e9020b81b47d19c97f5e94985bdea.setOption(option_5b5e9020b81b47d19c97f5e94985bdea);
     </script>
 
 <script>
-        var chart_1abb3ec71596419e82f69a23da990b46 = echarts.init(
-            document.getElementById('1abb3ec71596419e82f69a23da990b46'), 'white', {renderer: 'canvas'});
-        var option_1abb3ec71596419e82f69a23da990b46 = {
+        var chart_1325e67dca4f41d3bdfcfe6f3a591354 = echarts.init(
+            document.getElementById('1325e67dca4f41d3bdfcfe6f3a591354'), 'white', {renderer: 'canvas'});
+        var option_1325e67dca4f41d3bdfcfe6f3a591354 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -4804,10 +4859,10 @@ no_index: true
         "feature": {
             "saveAsImage": {
                 "type": "png",
-                "backgroundColor": "auto",
+                "backgroundColor": "white",
                 "connectedBackgroundColor": "#fff",
                 "show": true,
-                "title": "Bajar imagen",
+                "title": "Bajar image",
                 "pixelRatio": 1
             },
             "restore": {
@@ -4872,13 +4927,13 @@ no_index: true
         }
     ]
 };
-        chart_1abb3ec71596419e82f69a23da990b46.setOption(option_1abb3ec71596419e82f69a23da990b46);
+        chart_1325e67dca4f41d3bdfcfe6f3a591354.setOption(option_1325e67dca4f41d3bdfcfe6f3a591354);
     </script>
 
 <script>
-        var chart_b707de84ab4e45ed825e9a9814d6a1ba = echarts.init(
-            document.getElementById('b707de84ab4e45ed825e9a9814d6a1ba'), 'white', {renderer: 'canvas'});
-        var option_b707de84ab4e45ed825e9a9814d6a1ba = {
+        var chart_3f7b0c37aae54dd89f6dd73d66d24d1f = echarts.init(
+            document.getElementById('3f7b0c37aae54dd89f6dd73d66d24d1f'), 'white', {renderer: 'canvas'});
+        var option_3f7b0c37aae54dd89f6dd73d66d24d1f = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -5169,10 +5224,10 @@ no_index: true
         "feature": {
             "saveAsImage": {
                 "type": "png",
-                "backgroundColor": "auto",
+                "backgroundColor": "white",
                 "connectedBackgroundColor": "#fff",
                 "show": true,
-                "title": "Bajar imagen",
+                "title": "Bajar image",
                 "pixelRatio": 1
             },
             "restore": {
@@ -5237,13 +5292,13 @@ no_index: true
         }
     ]
 };
-        chart_b707de84ab4e45ed825e9a9814d6a1ba.setOption(option_b707de84ab4e45ed825e9a9814d6a1ba);
+        chart_3f7b0c37aae54dd89f6dd73d66d24d1f.setOption(option_3f7b0c37aae54dd89f6dd73d66d24d1f);
     </script>
 
 <script>
-        var chart_db3d7b15afba4d93877d7dba97c381ef = echarts.init(
-            document.getElementById('db3d7b15afba4d93877d7dba97c381ef'), 'white', {renderer: 'canvas'});
-        var option_db3d7b15afba4d93877d7dba97c381ef = {
+        var chart_ab79768881624c48b58918ce0b1de639 = echarts.init(
+            document.getElementById('ab79768881624c48b58918ce0b1de639'), 'white', {renderer: 'canvas'});
+        var option_ab79768881624c48b58918ce0b1de639 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -5274,10 +5329,10 @@ no_index: true
             "yAxisIndex": 0,
             "legendHoverLink": true,
             "data": [
-                16.154,
-                16.561,
-                17.823,
-                19.054
+                "27.38",
+                "27.60",
+                "29.70",
+                "31.76"
             ],
             "realtimeSort": false,
             "showBackground": false,
@@ -5305,10 +5360,10 @@ no_index: true
             "yAxisIndex": 0,
             "legendHoverLink": true,
             "data": [
-                8.783,
-                8.893,
-                10.254,
-                10.189
+                "14.64",
+                "15.07",
+                "17.09",
+                "16.98"
             ],
             "realtimeSort": false,
             "showBackground": false,
@@ -5336,10 +5391,10 @@ no_index: true
             "yAxisIndex": 0,
             "legendHoverLink": true,
             "data": [
-                5.992,
-                6.572,
-                6.761,
-                6.344
+                "9.99",
+                "10.95",
+                "11.27",
+                "10.57"
             ],
             "realtimeSort": false,
             "showBackground": false,
@@ -5367,10 +5422,10 @@ no_index: true
             "yAxisIndex": 0,
             "legendHoverLink": true,
             "data": [
-                2.67,
-                0.0,
-                3.341,
-                3.949
+                "4.45",
+                "0.00",
+                "5.57",
+                "6.58"
             ],
             "realtimeSort": false,
             "showBackground": false,
@@ -5513,7 +5568,7 @@ no_index: true
     "title": [
         {
             "show": true,
-            "text": "Promedio de correciones por grado",
+            "text": "Porcentajes de correciones por grado",
             "target": "blank",
             "subtext": "Por grado",
             "subtarget": "blank",
@@ -5534,10 +5589,10 @@ no_index: true
         "feature": {
             "saveAsImage": {
                 "type": "png",
-                "backgroundColor": "auto",
+                "backgroundColor": "white",
                 "connectedBackgroundColor": "#fff",
                 "show": true,
-                "title": "Bajar imagen",
+                "title": "Bajar image",
                 "pixelRatio": 1
             },
             "restore": {
@@ -5602,6 +5657,709 @@ no_index: true
         }
     ]
 };
-        chart_db3d7b15afba4d93877d7dba97c381ef.setOption(option_db3d7b15afba4d93877d7dba97c381ef);
+        chart_ab79768881624c48b58918ce0b1de639.setOption(option_ab79768881624c48b58918ce0b1de639);
+    </script>
+
+<script>
+        var chart_4a4845dbc7e3433f9ff0d0a2aced0c40 = echarts.init(
+            document.getElementById('4a4845dbc7e3433f9ff0d0a2aced0c40'), 'white', {renderer: 'canvas'});
+        var option_4a4845dbc7e3433f9ff0d0a2aced0c40 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "bar",
+            "name": "2",
+            "xAxisIndex": 0,
+            "yAxisIndex": 0,
+            "legendHoverLink": true,
+            "data": [
+                "11.29",
+                "12.44",
+                "13.73",
+                "13.29"
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": true,
+                "margin": 8
+            }
+        },
+        {
+            "type": "bar",
+            "name": "4",
+            "xAxisIndex": 0,
+            "yAxisIndex": 0,
+            "legendHoverLink": true,
+            "data": [
+                "10.13",
+                "8.27",
+                "10.83",
+                "11.59"
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": true,
+                "margin": 8
+            }
+        },
+        {
+            "type": "bar",
+            "name": "6",
+            "xAxisIndex": 0,
+            "yAxisIndex": 0,
+            "legendHoverLink": true,
+            "data": [
+                "5.97",
+                "7.35",
+                "8.77",
+                "8.20"
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": true,
+                "margin": 8
+            }
+        },
+        {
+            "type": "bar",
+            "name": "9",
+            "xAxisIndex": 0,
+            "yAxisIndex": 0,
+            "legendHoverLink": true,
+            "data": [
+                "3.44",
+                "0.00",
+                "5.24",
+                "5.70"
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": true,
+                "margin": 8
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "2",
+                "4",
+                "6",
+                "9"
+            ],
+            "selected": {},
+            "show": true,
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "xAxis": [
+        {
+            "type": "category",
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "axisLabel": {
+                "show": true,
+                "rotate": 30,
+                "margin": 8,
+                "interval": 0
+            },
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "boundaryGap": true,
+            "minInterval": 0,
+            "splitLine": {
+                "show": false,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "splitArea": {
+                "show": true,
+                "areaStyle": {
+                    "opacity": 0
+                }
+            },
+            "data": [
+                "argumentativosanimales",
+                "descriptivosescuela",
+                "narrativosmiedo",
+                "narrativosperro"
+            ]
+        }
+    ],
+    "yAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            }
+        }
+    ],
+    "title": [
+        {
+            "show": true,
+            "text": "Porcentaje de una letra en una palabra",
+            "target": "blank",
+            "subtext": "Por grado",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "white",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar image",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [
+                    "stack"
+                ],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "Apilado",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    },
+    "grid": [
+        {
+            "show": false,
+            "zlevel": 0,
+            "z": 2,
+            "left": "5%",
+            "top": "15%",
+            "right": "5%",
+            "bottom": "15%",
+            "containLabel": true,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderWidth": 1,
+            "shadowOffsetX": 0,
+            "shadowOffsetY": 0
+        }
+    ]
+};
+        chart_4a4845dbc7e3433f9ff0d0a2aced0c40.setOption(option_4a4845dbc7e3433f9ff0d0a2aced0c40);
+    </script>
+
+<script>
+        var chart_ce7896f3949f40f396931115119c15e5 = echarts.init(
+            document.getElementById('ce7896f3949f40f396931115119c15e5'), 'white', {renderer: 'canvas'});
+        var option_ce7896f3949f40f396931115119c15e5 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "bar",
+            "name": "Inicio",
+            "xAxisIndex": 0,
+            "yAxisIndex": 0,
+            "legendHoverLink": true,
+            "data": [
+                "0.06",
+                "0.04",
+                "0.05",
+                "0.20",
+                "0.13",
+                "0.11",
+                "0.06",
+                "0.00",
+                "0.26",
+                "0.02",
+                "0.02",
+                "0.00",
+                "0.10",
+                "0.01",
+                "0.03",
+                "0.15"
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": true,
+                "margin": 8
+            }
+        },
+        {
+            "type": "bar",
+            "name": "Enmedio",
+            "xAxisIndex": 0,
+            "yAxisIndex": 0,
+            "legendHoverLink": true,
+            "data": [
+                "1.39",
+                "0.72",
+                "0.77",
+                "0.38",
+                "2.76",
+                "2.41",
+                "2.34",
+                "0.00",
+                "2.28",
+                "0.81",
+                "0.84",
+                "0.53",
+                "1.66",
+                "0.92",
+                "0.59",
+                "0.54"
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": true,
+                "margin": 8
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "Inicio",
+                "Enmedio"
+            ],
+            "selected": {},
+            "show": true,
+            "top": 100,
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "xAxis": [
+        {
+            "type": "category",
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "axisLabel": {
+                "show": true,
+                "rotate": 30,
+                "margin": 8,
+                "interval": 0
+            },
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "boundaryGap": true,
+            "minInterval": 0,
+            "splitLine": {
+                "show": false,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "splitArea": {
+                "show": true,
+                "areaStyle": {
+                    "opacity": 0
+                }
+            },
+            "data": [
+                "2 argumentativosanimales",
+                "4 argumentativosanimales",
+                "6 argumentativosanimales",
+                "9 argumentativosanimales",
+                "2 descriptivosescuela",
+                "4 descriptivosescuela",
+                "6 descriptivosescuela",
+                "9 descriptivosescuela",
+                "2 narrativosmiedo",
+                "4 narrativosmiedo",
+                "6 narrativosmiedo",
+                "9 narrativosmiedo",
+                "2 narrativosperro",
+                "4 narrativosperro",
+                "6 narrativosperro",
+                "9 narrativosperro"
+            ]
+        }
+    ],
+    "yAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            }
+        }
+    ],
+    "title": [
+        {
+            "show": true,
+            "text": "Porcentaje de cambio por may\u00fascula/min\u00fascula primera posici\u00f3n",
+            "target": "blank",
+            "subtext": "Por grado",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "white",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar image",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [
+                    "stack"
+                ],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "Apilado",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    },
+    "grid": [
+        {
+            "show": false,
+            "zlevel": 0,
+            "z": 2,
+            "left": "5%",
+            "top": "25%",
+            "right": "5%",
+            "bottom": "15%",
+            "containLabel": true,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderWidth": 1,
+            "shadowOffsetX": 0,
+            "shadowOffsetY": 0
+        }
+    ]
+};
+        chart_ce7896f3949f40f396931115119c15e5.setOption(option_ce7896f3949f40f396931115119c15e5);
     </script>
 
