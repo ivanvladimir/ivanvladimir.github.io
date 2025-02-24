@@ -11,59 +11,59 @@ no_index: true
 
 ### [001] Grados por tipo de escuela
 
-<div id="a523fb9b913f4e22b0a5d134c8dbd7ce" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="f1c021ad6a2646aa83268cfd4b35aaca" class="chart-container" style="width:900px; height:500px; "></div>
 
 ### [002] Grados por tipo de texto
 
-<div id="f382760184f543f1b2e4255373873af5" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="c69036b2c46c4c8298de17f9d77557e3" class="chart-container" style="width:900px; height:500px; "></div>
 
 ### [003] Cuentas de palabras por tipo de escuela
 
-<div id="7dcab6cce69b46ffb3ee4ae95e8aa1b8" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="a6593fd77d094b0ebda87a862aa04a3f" class="chart-container" style="width:900px; height:500px; "></div>
 
 ### [004] Cuentas de palabras por grado
 
-<div id="7a7ed3b6e402450fb2cc7d307ed73e51" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="2a5c61c465b84b04b88ab945ccb029eb" class="chart-container" style="width:900px; height:500px; "></div>
 
 ### [005] Cuentas de palabras por tipo de texto
 
-<div id="bf126b9e24ad4fd49e1d33694fdfa7b8" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="c157bf8b11fd4b09a03b16b57beab2d2" class="chart-container" style="width:900px; height:500px; "></div>
 
 ### [006] Cuentas de palabras por tipo de texto [grado 2]
 
-<div id="c8308a1eeabf4819a138894599ae2cc2" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="ea373d49d434416cb65576bc46840d92" class="chart-container" style="width:900px; height:500px; "></div>
 
 ### [007] Cuentas de palabras por tipo de texto [grado 4]
 
-<div id="4042e84617d049b9ba2fc01d5bbeead3" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="6d3cd7c8bd4941d1b9874b93ec0dfabc" class="chart-container" style="width:900px; height:500px; "></div>
 
 ### [008] Cuentas de palabras por tipo de texto [grado 6]
 
-<div id="249e99f2eb074ca09f99ce1bf8349cfd" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="bbef3d6f901c48249181507421f7691f" class="chart-container" style="width:900px; height:500px; "></div>
 
 ### [009] Cuentas de palabras por tipo de texto [grado 9]
 
-<div id="3b2e4cea78974d6bb48022f9c6df4dc8" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="81f5427a3ec941ab96c142a9650bac6d" class="chart-container" style="width:900px; height:500px; "></div>
 
 ### [010] Cuentas de palabras por tipo de texto [privadas]
 
-<div id="dd9fb58e71f24156b74a714bd75d9dc0" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="4bf7006d38344fb5a0d53e947c507d30" class="chart-container" style="width:900px; height:500px; "></div>
 
 ### [011] Cuentas de palabras por tipo de texto [generales]
 
-<div id="d3113bd78d114003b72bd594face4838" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="00b0bd13a5294ddd9b2446ea1ca80e5a" class="chart-container" style="width:900px; height:500px; "></div>
 
 ### [012] Cuentas de palabras por tipo de escuela
 
-<div id="6ea7211c698048379e3d8dd02ae049ee" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="19bcfaa70894429f9a4e218ce7be4e0f" class="chart-container" style="width:900px; height:500px; "></div>
 
 ### [013] Longitudes en palabras de los textos por tipo de texto
 
-<div id="accd1a27137f47ae80d907cbc5e36a2a" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="6c0af7cacbea438b9dfd42402bc224e7" class="chart-container" style="width:900px; height:500px; "></div>
 
 ### [014] Longitudes en palabras de los textos por grado
 
-<div id="5b5e9020b81b47d19c97f5e94985bdea" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="e68864dc7e9147bb9e6074c5bf86e19b" class="chart-container" style="width:900px; height:500px; "></div>
 
 ### [015] Longitudes de textos por grado
 
@@ -107,19 +107,19 @@ no_index: true
 
 ### [016] Longitudes en palabras de los textos por tipo escuela
 
-<div id="1325e67dca4f41d3bdfcfe6f3a591354" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="ccc5bff104974af798f3b69b032dedc4" class="chart-container" style="width:900px; height:500px; "></div>
 
 ### [017] Número de correciones por grado
 
-<div id="3f7b0c37aae54dd89f6dd73d66d24d1f" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="75f5887cbdf04440a6f88c267068fd9c" class="chart-container" style="width:900px; height:500px; "></div>
 
 ### [018] Porcentajes de correciones por grado por grado
 
-<div id="ab79768881624c48b58918ce0b1de639" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="d4654073247a42e9b52d3ee67fc9a12a" class="chart-container" style="width:900px; height:500px; "></div>
 
 ### [019] Porcentaje de una letra en una palabra por grado
 
-<div id="4a4845dbc7e3433f9ff0d0a2aced0c40" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="dd98e6880205400b85b6b2086a9b494f" class="chart-container" style="width:900px; height:500px; "></div>
 
 **Notas**
 
@@ -128,14 +128,18 @@ no_index: true
   * Total de plabras con un remplazo: 8789.0
 
 
-### [020] Porcentaje de cambio por mayúscula/minúscula primera posición por grado
+### [020] Porcentaje de cambio por mayúscula/minúscula primera posición (una corrección) por grado
 
-<div id="ce7896f3949f40f396931115119c15e5" class="chart-container" style="width:900px; height:500px; "></div>
+<div id="c0c8e72bcede47a5ade0c5df72cdd63e" class="chart-container" style="width:900px; height:500px; "></div>
+
+### [021] Porcentaje de cambio por mayúscula/minúscula primera posición (hasta varias correcciones) por grado
+
+<div id="8d0c930606774f20b075427eb56ef167" class="chart-container" style="width:900px; height:500px; "></div>
 
 <script>
-        var chart_a523fb9b913f4e22b0a5d134c8dbd7ce = echarts.init(
-            document.getElementById('a523fb9b913f4e22b0a5d134c8dbd7ce'), 'light', {renderer: 'canvas'});
-        var option_a523fb9b913f4e22b0a5d134c8dbd7ce = {
+        var chart_f1c021ad6a2646aa83268cfd4b35aaca = echarts.init(
+            document.getElementById('f1c021ad6a2646aa83268cfd4b35aaca'), 'light', {renderer: 'canvas'});
+        var option_f1c021ad6a2646aa83268cfd4b35aaca = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -399,13 +403,13 @@ no_index: true
         }
     }
 };
-        chart_a523fb9b913f4e22b0a5d134c8dbd7ce.setOption(option_a523fb9b913f4e22b0a5d134c8dbd7ce);
+        chart_f1c021ad6a2646aa83268cfd4b35aaca.setOption(option_f1c021ad6a2646aa83268cfd4b35aaca);
     </script>
 
 <script>
-        var chart_f382760184f543f1b2e4255373873af5 = echarts.init(
-            document.getElementById('f382760184f543f1b2e4255373873af5'), 'light', {renderer: 'canvas'});
-        var option_f382760184f543f1b2e4255373873af5 = {
+        var chart_c69036b2c46c4c8298de17f9d77557e3 = echarts.init(
+            document.getElementById('c69036b2c46c4c8298de17f9d77557e3'), 'light', {renderer: 'canvas'});
+        var option_c69036b2c46c4c8298de17f9d77557e3 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -731,13 +735,13 @@ no_index: true
         }
     }
 };
-        chart_f382760184f543f1b2e4255373873af5.setOption(option_f382760184f543f1b2e4255373873af5);
+        chart_c69036b2c46c4c8298de17f9d77557e3.setOption(option_c69036b2c46c4c8298de17f9d77557e3);
     </script>
 
 <script>
-        var chart_7dcab6cce69b46ffb3ee4ae95e8aa1b8 = echarts.init(
-            document.getElementById('7dcab6cce69b46ffb3ee4ae95e8aa1b8'), 'light', {renderer: 'canvas'});
-        var option_7dcab6cce69b46ffb3ee4ae95e8aa1b8 = {
+        var chart_a6593fd77d094b0ebda87a862aa04a3f = echarts.init(
+            document.getElementById('a6593fd77d094b0ebda87a862aa04a3f'), 'light', {renderer: 'canvas'});
+        var option_a6593fd77d094b0ebda87a862aa04a3f = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -984,13 +988,13 @@ no_index: true
         }
     }
 };
-        chart_7dcab6cce69b46ffb3ee4ae95e8aa1b8.setOption(option_7dcab6cce69b46ffb3ee4ae95e8aa1b8);
+        chart_a6593fd77d094b0ebda87a862aa04a3f.setOption(option_a6593fd77d094b0ebda87a862aa04a3f);
     </script>
 
 <script>
-        var chart_7a7ed3b6e402450fb2cc7d307ed73e51 = echarts.init(
-            document.getElementById('7a7ed3b6e402450fb2cc7d307ed73e51'), 'light', {renderer: 'canvas'});
-        var option_7a7ed3b6e402450fb2cc7d307ed73e51 = {
+        var chart_2a5c61c465b84b04b88ab945ccb029eb = echarts.init(
+            document.getElementById('2a5c61c465b84b04b88ab945ccb029eb'), 'light', {renderer: 'canvas'});
+        var option_2a5c61c465b84b04b88ab945ccb029eb = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -1295,13 +1299,13 @@ no_index: true
         }
     }
 };
-        chart_7a7ed3b6e402450fb2cc7d307ed73e51.setOption(option_7a7ed3b6e402450fb2cc7d307ed73e51);
+        chart_2a5c61c465b84b04b88ab945ccb029eb.setOption(option_2a5c61c465b84b04b88ab945ccb029eb);
     </script>
 
 <script>
-        var chart_bf126b9e24ad4fd49e1d33694fdfa7b8 = echarts.init(
-            document.getElementById('bf126b9e24ad4fd49e1d33694fdfa7b8'), 'light', {renderer: 'canvas'});
-        var option_bf126b9e24ad4fd49e1d33694fdfa7b8 = {
+        var chart_c157bf8b11fd4b09a03b16b57beab2d2 = echarts.init(
+            document.getElementById('c157bf8b11fd4b09a03b16b57beab2d2'), 'light', {renderer: 'canvas'});
+        var option_c157bf8b11fd4b09a03b16b57beab2d2 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -1606,13 +1610,13 @@ no_index: true
         }
     }
 };
-        chart_bf126b9e24ad4fd49e1d33694fdfa7b8.setOption(option_bf126b9e24ad4fd49e1d33694fdfa7b8);
+        chart_c157bf8b11fd4b09a03b16b57beab2d2.setOption(option_c157bf8b11fd4b09a03b16b57beab2d2);
     </script>
 
 <script>
-        var chart_c8308a1eeabf4819a138894599ae2cc2 = echarts.init(
-            document.getElementById('c8308a1eeabf4819a138894599ae2cc2'), 'light', {renderer: 'canvas'});
-        var option_c8308a1eeabf4819a138894599ae2cc2 = {
+        var chart_ea373d49d434416cb65576bc46840d92 = echarts.init(
+            document.getElementById('ea373d49d434416cb65576bc46840d92'), 'light', {renderer: 'canvas'});
+        var option_ea373d49d434416cb65576bc46840d92 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -1918,13 +1922,13 @@ no_index: true
         }
     }
 };
-        chart_c8308a1eeabf4819a138894599ae2cc2.setOption(option_c8308a1eeabf4819a138894599ae2cc2);
+        chart_ea373d49d434416cb65576bc46840d92.setOption(option_ea373d49d434416cb65576bc46840d92);
     </script>
 
 <script>
-        var chart_4042e84617d049b9ba2fc01d5bbeead3 = echarts.init(
-            document.getElementById('4042e84617d049b9ba2fc01d5bbeead3'), 'light', {renderer: 'canvas'});
-        var option_4042e84617d049b9ba2fc01d5bbeead3 = {
+        var chart_6d3cd7c8bd4941d1b9874b93ec0dfabc = echarts.init(
+            document.getElementById('6d3cd7c8bd4941d1b9874b93ec0dfabc'), 'light', {renderer: 'canvas'});
+        var option_6d3cd7c8bd4941d1b9874b93ec0dfabc = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -2230,13 +2234,13 @@ no_index: true
         }
     }
 };
-        chart_4042e84617d049b9ba2fc01d5bbeead3.setOption(option_4042e84617d049b9ba2fc01d5bbeead3);
+        chart_6d3cd7c8bd4941d1b9874b93ec0dfabc.setOption(option_6d3cd7c8bd4941d1b9874b93ec0dfabc);
     </script>
 
 <script>
-        var chart_249e99f2eb074ca09f99ce1bf8349cfd = echarts.init(
-            document.getElementById('249e99f2eb074ca09f99ce1bf8349cfd'), 'light', {renderer: 'canvas'});
-        var option_249e99f2eb074ca09f99ce1bf8349cfd = {
+        var chart_bbef3d6f901c48249181507421f7691f = echarts.init(
+            document.getElementById('bbef3d6f901c48249181507421f7691f'), 'light', {renderer: 'canvas'});
+        var option_bbef3d6f901c48249181507421f7691f = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -2542,13 +2546,13 @@ no_index: true
         }
     }
 };
-        chart_249e99f2eb074ca09f99ce1bf8349cfd.setOption(option_249e99f2eb074ca09f99ce1bf8349cfd);
+        chart_bbef3d6f901c48249181507421f7691f.setOption(option_bbef3d6f901c48249181507421f7691f);
     </script>
 
 <script>
-        var chart_3b2e4cea78974d6bb48022f9c6df4dc8 = echarts.init(
-            document.getElementById('3b2e4cea78974d6bb48022f9c6df4dc8'), 'light', {renderer: 'canvas'});
-        var option_3b2e4cea78974d6bb48022f9c6df4dc8 = {
+        var chart_81f5427a3ec941ab96c142a9650bac6d = echarts.init(
+            document.getElementById('81f5427a3ec941ab96c142a9650bac6d'), 'light', {renderer: 'canvas'});
+        var option_81f5427a3ec941ab96c142a9650bac6d = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -2825,13 +2829,13 @@ no_index: true
         }
     }
 };
-        chart_3b2e4cea78974d6bb48022f9c6df4dc8.setOption(option_3b2e4cea78974d6bb48022f9c6df4dc8);
+        chart_81f5427a3ec941ab96c142a9650bac6d.setOption(option_81f5427a3ec941ab96c142a9650bac6d);
     </script>
 
 <script>
-        var chart_dd9fb58e71f24156b74a714bd75d9dc0 = echarts.init(
-            document.getElementById('dd9fb58e71f24156b74a714bd75d9dc0'), 'light', {renderer: 'canvas'});
-        var option_dd9fb58e71f24156b74a714bd75d9dc0 = {
+        var chart_4bf7006d38344fb5a0d53e947c507d30 = echarts.init(
+            document.getElementById('4bf7006d38344fb5a0d53e947c507d30'), 'light', {renderer: 'canvas'});
+        var option_4bf7006d38344fb5a0d53e947c507d30 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -3137,13 +3141,13 @@ no_index: true
         }
     }
 };
-        chart_dd9fb58e71f24156b74a714bd75d9dc0.setOption(option_dd9fb58e71f24156b74a714bd75d9dc0);
+        chart_4bf7006d38344fb5a0d53e947c507d30.setOption(option_4bf7006d38344fb5a0d53e947c507d30);
     </script>
 
 <script>
-        var chart_d3113bd78d114003b72bd594face4838 = echarts.init(
-            document.getElementById('d3113bd78d114003b72bd594face4838'), 'light', {renderer: 'canvas'});
-        var option_d3113bd78d114003b72bd594face4838 = {
+        var chart_00b0bd13a5294ddd9b2446ea1ca80e5a = echarts.init(
+            document.getElementById('00b0bd13a5294ddd9b2446ea1ca80e5a'), 'light', {renderer: 'canvas'});
+        var option_00b0bd13a5294ddd9b2446ea1ca80e5a = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -3449,13 +3453,13 @@ no_index: true
         }
     }
 };
-        chart_d3113bd78d114003b72bd594face4838.setOption(option_d3113bd78d114003b72bd594face4838);
+        chart_00b0bd13a5294ddd9b2446ea1ca80e5a.setOption(option_00b0bd13a5294ddd9b2446ea1ca80e5a);
     </script>
 
 <script>
-        var chart_6ea7211c698048379e3d8dd02ae049ee = echarts.init(
-            document.getElementById('6ea7211c698048379e3d8dd02ae049ee'), 'light', {renderer: 'canvas'});
-        var option_6ea7211c698048379e3d8dd02ae049ee = {
+        var chart_19bcfaa70894429f9a4e218ce7be4e0f = echarts.init(
+            document.getElementById('19bcfaa70894429f9a4e218ce7be4e0f'), 'light', {renderer: 'canvas'});
+        var option_19bcfaa70894429f9a4e218ce7be4e0f = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -3768,13 +3772,13 @@ no_index: true
         }
     }
 };
-        chart_6ea7211c698048379e3d8dd02ae049ee.setOption(option_6ea7211c698048379e3d8dd02ae049ee);
+        chart_19bcfaa70894429f9a4e218ce7be4e0f.setOption(option_19bcfaa70894429f9a4e218ce7be4e0f);
     </script>
 
 <script>
-        var chart_accd1a27137f47ae80d907cbc5e36a2a = echarts.init(
-            document.getElementById('accd1a27137f47ae80d907cbc5e36a2a'), 'white', {renderer: 'canvas'});
-        var option_accd1a27137f47ae80d907cbc5e36a2a = {
+        var chart_6c0af7cacbea438b9dfd42402bc224e7 = echarts.init(
+            document.getElementById('6c0af7cacbea438b9dfd42402bc224e7'), 'white', {renderer: 'canvas'});
+        var option_6c0af7cacbea438b9dfd42402bc224e7 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -4057,13 +4061,13 @@ no_index: true
         }
     ]
 };
-        chart_accd1a27137f47ae80d907cbc5e36a2a.setOption(option_accd1a27137f47ae80d907cbc5e36a2a);
+        chart_6c0af7cacbea438b9dfd42402bc224e7.setOption(option_6c0af7cacbea438b9dfd42402bc224e7);
     </script>
 
 <script>
-        var chart_5b5e9020b81b47d19c97f5e94985bdea = echarts.init(
-            document.getElementById('5b5e9020b81b47d19c97f5e94985bdea'), 'white', {renderer: 'canvas'});
-        var option_5b5e9020b81b47d19c97f5e94985bdea = {
+        var chart_e68864dc7e9147bb9e6074c5bf86e19b = echarts.init(
+            document.getElementById('e68864dc7e9147bb9e6074c5bf86e19b'), 'white', {renderer: 'canvas'});
+        var option_e68864dc7e9147bb9e6074c5bf86e19b = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -4558,13 +4562,13 @@ no_index: true
         }
     ]
 };
-        chart_5b5e9020b81b47d19c97f5e94985bdea.setOption(option_5b5e9020b81b47d19c97f5e94985bdea);
+        chart_e68864dc7e9147bb9e6074c5bf86e19b.setOption(option_e68864dc7e9147bb9e6074c5bf86e19b);
     </script>
 
 <script>
-        var chart_1325e67dca4f41d3bdfcfe6f3a591354 = echarts.init(
-            document.getElementById('1325e67dca4f41d3bdfcfe6f3a591354'), 'white', {renderer: 'canvas'});
-        var option_1325e67dca4f41d3bdfcfe6f3a591354 = {
+        var chart_ccc5bff104974af798f3b69b032dedc4 = echarts.init(
+            document.getElementById('ccc5bff104974af798f3b69b032dedc4'), 'white', {renderer: 'canvas'});
+        var option_ccc5bff104974af798f3b69b032dedc4 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -4927,13 +4931,13 @@ no_index: true
         }
     ]
 };
-        chart_1325e67dca4f41d3bdfcfe6f3a591354.setOption(option_1325e67dca4f41d3bdfcfe6f3a591354);
+        chart_ccc5bff104974af798f3b69b032dedc4.setOption(option_ccc5bff104974af798f3b69b032dedc4);
     </script>
 
 <script>
-        var chart_3f7b0c37aae54dd89f6dd73d66d24d1f = echarts.init(
-            document.getElementById('3f7b0c37aae54dd89f6dd73d66d24d1f'), 'white', {renderer: 'canvas'});
-        var option_3f7b0c37aae54dd89f6dd73d66d24d1f = {
+        var chart_75f5887cbdf04440a6f88c267068fd9c = echarts.init(
+            document.getElementById('75f5887cbdf04440a6f88c267068fd9c'), 'white', {renderer: 'canvas'});
+        var option_75f5887cbdf04440a6f88c267068fd9c = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -5292,13 +5296,13 @@ no_index: true
         }
     ]
 };
-        chart_3f7b0c37aae54dd89f6dd73d66d24d1f.setOption(option_3f7b0c37aae54dd89f6dd73d66d24d1f);
+        chart_75f5887cbdf04440a6f88c267068fd9c.setOption(option_75f5887cbdf04440a6f88c267068fd9c);
     </script>
 
 <script>
-        var chart_ab79768881624c48b58918ce0b1de639 = echarts.init(
-            document.getElementById('ab79768881624c48b58918ce0b1de639'), 'white', {renderer: 'canvas'});
-        var option_ab79768881624c48b58918ce0b1de639 = {
+        var chart_d4654073247a42e9b52d3ee67fc9a12a = echarts.init(
+            document.getElementById('d4654073247a42e9b52d3ee67fc9a12a'), 'white', {renderer: 'canvas'});
+        var option_d4654073247a42e9b52d3ee67fc9a12a = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -5657,13 +5661,13 @@ no_index: true
         }
     ]
 };
-        chart_ab79768881624c48b58918ce0b1de639.setOption(option_ab79768881624c48b58918ce0b1de639);
+        chart_d4654073247a42e9b52d3ee67fc9a12a.setOption(option_d4654073247a42e9b52d3ee67fc9a12a);
     </script>
 
 <script>
-        var chart_4a4845dbc7e3433f9ff0d0a2aced0c40 = echarts.init(
-            document.getElementById('4a4845dbc7e3433f9ff0d0a2aced0c40'), 'white', {renderer: 'canvas'});
-        var option_4a4845dbc7e3433f9ff0d0a2aced0c40 = {
+        var chart_dd98e6880205400b85b6b2086a9b494f = echarts.init(
+            document.getElementById('dd98e6880205400b85b6b2086a9b494f'), 'white', {renderer: 'canvas'});
+        var option_dd98e6880205400b85b6b2086a9b494f = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -6022,13 +6026,13 @@ no_index: true
         }
     ]
 };
-        chart_4a4845dbc7e3433f9ff0d0a2aced0c40.setOption(option_4a4845dbc7e3433f9ff0d0a2aced0c40);
+        chart_dd98e6880205400b85b6b2086a9b494f.setOption(option_dd98e6880205400b85b6b2086a9b494f);
     </script>
 
 <script>
-        var chart_ce7896f3949f40f396931115119c15e5 = echarts.init(
-            document.getElementById('ce7896f3949f40f396931115119c15e5'), 'white', {renderer: 'canvas'});
-        var option_ce7896f3949f40f396931115119c15e5 = {
+        var chart_c0c8e72bcede47a5ade0c5df72cdd63e = echarts.init(
+            document.getElementById('c0c8e72bcede47a5ade0c5df72cdd63e'), 'white', {renderer: 'canvas'});
+        var option_c0c8e72bcede47a5ade0c5df72cdd63e = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -6271,7 +6275,7 @@ no_index: true
     "title": [
         {
             "show": true,
-            "text": "Porcentaje de cambio por may\u00fascula/min\u00fascula primera posici\u00f3n",
+            "text": "Porcentaje de cambio por may\u00fascula/min\u00fascula primera posici\u00f3n (una correcci\u00f3n)",
             "target": "blank",
             "subtext": "Por grado",
             "subtarget": "blank",
@@ -6360,6 +6364,344 @@ no_index: true
         }
     ]
 };
-        chart_ce7896f3949f40f396931115119c15e5.setOption(option_ce7896f3949f40f396931115119c15e5);
+        chart_c0c8e72bcede47a5ade0c5df72cdd63e.setOption(option_c0c8e72bcede47a5ade0c5df72cdd63e);
+    </script>
+
+<script>
+        var chart_8d0c930606774f20b075427eb56ef167 = echarts.init(
+            document.getElementById('8d0c930606774f20b075427eb56ef167'), 'white', {renderer: 'canvas'});
+        var option_8d0c930606774f20b075427eb56ef167 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "bar",
+            "name": "Inicio",
+            "xAxisIndex": 0,
+            "yAxisIndex": 0,
+            "legendHoverLink": true,
+            "data": [
+                "0.06",
+                "0.04",
+                "0.07",
+                "0.27",
+                "0.22",
+                "0.16",
+                "0.10",
+                "0.00",
+                "0.39",
+                "0.06",
+                "0.04",
+                "0.01",
+                "0.18",
+                "0.04",
+                "0.03",
+                "0.18"
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": true,
+                "margin": 8
+            }
+        },
+        {
+            "type": "bar",
+            "name": "Enmedio",
+            "xAxisIndex": 0,
+            "yAxisIndex": 0,
+            "legendHoverLink": true,
+            "data": [
+                "1.80",
+                "0.77",
+                "0.87",
+                "0.54",
+                "4.42",
+                "3.52",
+                "3.18",
+                "0.00",
+                "3.42",
+                "1.07",
+                "0.98",
+                "0.60",
+                "2.10",
+                "1.11",
+                "0.74",
+                "0.58"
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": true,
+                "margin": 8
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "Inicio",
+                "Enmedio"
+            ],
+            "selected": {},
+            "show": true,
+            "top": 100,
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "xAxis": [
+        {
+            "type": "category",
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "axisLabel": {
+                "show": true,
+                "rotate": 30,
+                "margin": 8,
+                "interval": 0
+            },
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "boundaryGap": true,
+            "minInterval": 0,
+            "splitLine": {
+                "show": false,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "splitArea": {
+                "show": true,
+                "areaStyle": {
+                    "opacity": 0
+                }
+            },
+            "data": [
+                "2 argumentativosanimales",
+                "4 argumentativosanimales",
+                "6 argumentativosanimales",
+                "9 argumentativosanimales",
+                "2 descriptivosescuela",
+                "4 descriptivosescuela",
+                "6 descriptivosescuela",
+                "9 descriptivosescuela",
+                "2 narrativosmiedo",
+                "4 narrativosmiedo",
+                "6 narrativosmiedo",
+                "9 narrativosmiedo",
+                "2 narrativosperro",
+                "4 narrativosperro",
+                "6 narrativosperro",
+                "9 narrativosperro"
+            ]
+        }
+    ],
+    "yAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            }
+        }
+    ],
+    "title": [
+        {
+            "show": true,
+            "text": "Porcentaje de cambio por may\u00fascula/min\u00fascula primera posici\u00f3n (hasta varias correcciones)",
+            "target": "blank",
+            "subtext": "Por grado",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "top": "0%",
+        "feature": {
+            "saveAsImage": {
+                "type": "png",
+                "backgroundColor": "white",
+                "connectedBackgroundColor": "#fff",
+                "show": true,
+                "title": "Bajar image",
+                "pixelRatio": 1
+            },
+            "restore": {
+                "show": true,
+                "title": "Restaurar"
+            },
+            "dataView": {
+                "show": true,
+                "title": "Ver datos",
+                "readOnly": false,
+                "lang": [
+                    "Ver datos",
+                    "Cerrar",
+                    "Actualizar"
+                ],
+                "backgroundColor": "#fff",
+                "textareaColor": "#fff",
+                "textareaBorderColor": "#333",
+                "textColor": "#000",
+                "buttonColor": "#c23531",
+                "buttonTextColor": "#fff"
+            },
+            "dataZoom": {
+                "show": true,
+                "title": {
+                    "zoom": "Acercarse",
+                    "back": "Alejarse"
+                },
+                "icon": {},
+                "filterMode": "filter"
+            },
+            "magicType": {
+                "show": true,
+                "type": [
+                    "stack"
+                ],
+                "title": {
+                    "line": "Linea",
+                    "bar": "barra",
+                    "stack": "Apilado",
+                    "tiled": "\u5207\u6362\u4e3a\u5e73\u94fa"
+                },
+                "icon": {}
+            }
+        }
+    },
+    "grid": [
+        {
+            "show": false,
+            "zlevel": 0,
+            "z": 2,
+            "left": "5%",
+            "top": "25%",
+            "right": "5%",
+            "bottom": "15%",
+            "containLabel": true,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderWidth": 1,
+            "shadowOffsetX": 0,
+            "shadowOffsetY": 0
+        }
+    ]
+};
+        chart_8d0c930606774f20b075427eb56ef167.setOption(option_8d0c930606774f20b075427eb56ef167);
     </script>
 
