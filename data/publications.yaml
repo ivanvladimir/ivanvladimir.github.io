@@ -793,6 +793,44 @@
                 DOI: 10.5772/56906
 
     - journal:
+        -   bibtex_label: varona25experimentos
+            title: "Experimentos en apertura y consciencia:  modificando  aspectos  de personalidad con MML y prompting"
+            book:
+                title: "Tecnología e Innovación en Educación Superior"
+                link: "https://www.ties.unam.mx/index.php/ties"
+            authors:
+                - Israel Varona
+                - Oscar Garzón
+                - Ivan Meza
+            year: 2025
+            num: "12"
+            pages: "16-25"
+            links: !!omap
+                - pdf: "https://www.ties.unam.mx/ties/article/view/74/28"
+            info:
+                ISSN:
+                    online: 2683-2968
+                DOI: "10.22201/dgtic.26832968e.2025.12.74"
+
+
+        -   bibtex_label: robles24detección
+            title: "Detección de emociones en texto en español utilizando transformers"
+            book:
+                title: "Abstraction & Application"
+                link: "https://intranet.matematicas.uady.mx/journal/"
+            authors:
+                - Carmen Robles
+                - Maya Carrillo
+                - Ivan Meza
+            year: 2024
+            vol: "47"
+            pages: "87-97"
+            links: !!omap
+                - pdf: "https://intranet.matematicas.uady.mx/journal/descargar.php?id=373"
+            info:
+                ISSN:
+                    online: 2007-2635 
+
         -   bibtex_label: aguilera23agente
             title: "Agente de navegación web para detección de noticias falsas usando aprendizaje profundo por refuerzo y listas de argumentos"
             book:
