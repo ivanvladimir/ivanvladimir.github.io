@@ -372,6 +372,29 @@
 
 
     - journal_jcr:
+        -   bibtex_label: lopez25kahlo
+            title: The Voice of Frida Kahlo? An Acoustic–Phonetic Approach to the Case
+            book:
+                 title: The International Journal of Speech, Language and the Law
+                 link: "https://utppublishing.com/journal/ijsll"
+            authors:
+                 - Fernanda López
+                 - Sofía Huerta
+                 - Ivan Meza
+            pages: "1-7"
+            volumen: 0
+            number: 0
+            links: !!omap
+              - link: "https://www.tandfonline.com/doi/full/10.1080/10494820.2023.2165509"
+              - doi: "https://doi.org/10.3138/ijsll-2024-0028"
+            file: ""
+            year: 2025
+            Published: 3 de julio 2025
+            info:
+                 ISSN: 
+                     printed: 1748-8885
+                     e-printed: 1748-8893
+
         -   bibtex_label: reyes23university
             title: University membership through immersive virtual environments and a sense of belongingnes
             book:
