@@ -632,6 +632,154 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Victor Gonzalez
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        topic:
+        en: "Social Service: Bird singing"
+        es: "Servicio Social: Cantos de aves"
+      year: 2025
+ 
+    - name: Emilio Vega
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Math problems"
+        es: "Servicio Social: Problemas matemáticos"
+
+    - name: Julieta Gutierrez
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Maquinas library"
+        es: "Servicio Social: Librerías máquinas"
+
+    - name: Aldo Santiago
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        topic:
+        en: "Social Service: Sign Languages"
+        es: "Servicio Social: Lenguaje de señas"
+      year: 2025
+    - name: Emanuel Martinez
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Theses analysis"
+        es: "Servicio Social: Análisis de tesis"
+    - name: Laura Moreno
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        topic:
+        en: "Social Service: Argumentation evaluation"
+        es: "Servicio Social: Evaluación de argumentación"
+      year: 2025
+    - name: Jesús Toledo
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        topic:
+        en: "Social Service: Forensic speech"
+        es: "Servicio Social: Voz forense"
+      year: 2025
+    - name: Nadya Sosa
+      school:
+        name: FCA-UNAM
+        link: "https://fca.unam.mx/"
+      topic:
+        topic:
+        en: "Social Service: Mining galaxies"
+        es: "Servicio Social: Minado de galaxias"
+      year: 2025
+    - name: Israel Varona
+      school:
+        name: FP-UNAM
+        link: "https://www.psicologia.unam.mx/"
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+      year: 2025
+    - name: José Raya
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Data labelling"
+        es: "Servicio Social: Etiquetación de datos"
+    - name: Carlos Castañón
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Forensic speech"
+        es: "Servicio Social: Voz Forense"
+    - name: Carlos Castañón
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Forensic speech"
+        es: "Servicio Social: Voz Forense"
+    - name: Ángel Alvarado
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        en: "Social Service: data labelling"
+        es: "Servicio Social: etiquetado de datos"
+    - name: Dereck Miguel
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Theses Analysis"
+        es: "Servicio Social: Analisis de tesis"
+    - name: Antonio Hernandez
+      school:
+        name: CD-UNAM
+        link: "https://www.iimas.unam.mx/ciencia-de-datos/"
+      year: 2025
+      topic:
+        en: "Social Service: data labelling"
+        es: "Servicio Social: etiquetado de datos"
+    - name: Ernesto López
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        en: "Social Service: data labelling"
+        es: "Servicio Social: etiquetado de datos"
+    - name: Alberto Olvera
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Chatvoice"
+        es: "Servicio Social: Chatvoice"
     - name: Luis Escobar
       school:
         name: FC-UNAM
