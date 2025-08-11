@@ -13,9 +13,9 @@ Esta es la página para el curso de Lenguajes Formales y Autómatas, por el mome
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
 * [El calendario de la
-    clases](https://docs.google.com/document/d/e/2PACX-1vQdH00j8j2egOCxMb4tHFLY-XSG3nx_2zq1wWMgwCFUh06Q_HOoINpL3cdnXrqWterTyFwlq72PXghi/pub)
+    clases](https://docs.google.com/document/d/e/2PACX-1vTRIQ5Fcu1LYE4ngfYRJEA5Qn8D8FMNoDWaEDHEhtrEQ_AnILWaoEHF2qBo7CtsAjOzncW38FHR1fRI/pub)
 * [Presentación del
-    curso](https://docs.google.com/presentation/d/e/2PACX-1vTrxP9PZOjgMTTqeKorm7EDJvmC5L4UdTkDl76z9JXz6VQG4q8NSMEe58oJfau22evCTkccEjlQuzrH/pub?start=false&loop=false&delayms=3000)
+    curso](https://docs.google.com/presentation/d/e/2PACX-1vSbCOrUoyAx_HZCcdX0cRuYL0E-N7nKtMHDtRvCv0D2lVdlIamCaSNfcDfIr7DSGk1cGpkgXZfHHpBX/pub?start=false&loop=false&delayms=3000)
 * [Bibliografía](https://docs.google.com/document/d/e/2PACX-1vT4VCQhN2XyPNx3GhwFt1CZ9Do-mv5DVV0E_uf8Joaq0B-6-Vy4how-c3gnrMkDMrxAox0tDNlKYu7-/pub)
 * [Notas/libro del curso](https://ivanvladimir.gitlab.io/lfya_book/)
 
@@ -154,6 +154,7 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 Cursos anteriores
 =================
 
+* <a href='{{< ref "curso_lfya_2025II" >}}'>2025-II</a>
 * <a href='{{< ref "curso_lfya_2025I" >}}'>2025-I</a>
 * <a href='{{< ref "curso_lfya_2024II" >}}'>2024-II</a>
 * <a href='{{< ref "curso_lfya_2024I" >}}'>2024-I</a>
