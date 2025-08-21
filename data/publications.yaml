@@ -1,6 +1,30 @@
 ---
 !!omap
     - congress:
+        -   bibtex_label: mena25optimizing
+            title: "Optimizing ASR for Catalan-Spanish Code-Switching: A Comparative Analysis of Methodologies"
+            book:
+                title: "Interspeech 2025"
+                link: "https://www.isca-archive.org/interspeech_2025/"
+            authors:
+                - Carlos Mena
+                - Pol Serra 
+                - Jacobo Romero
+                - Abir Messaoudi
+                - Jose Giraldo 
+                - Carmen Armentano-Oller
+                - Rodolfo Zevallos
+                - Ivan Meza
+                - Javier Hernando
+            year: 2025
+            links: !!omap
+                - pdf: "https://www.isca-archive.org/interspeech_2025/mena25_interspeech.pdf"
+                - absract: "https://www.isca-archive.org/interspeech_2025/mena25_interspeech.html"
+            pages: "4298-4302"
+            info:
+                ISSN: 2958-1796
+                DOI: 10.21437/Interspeech.2025-1078
+
         -   bibtex_label: robles24text
             title: "Text-to-speech for Children's Stories"
             book:
