@@ -19,11 +19,12 @@
             year: 2025
             links: !!omap
                 - pdf: "https://www.isca-archive.org/interspeech_2025/mena25_interspeech.pdf"
+                - doi: "https://doi.org/10.21437/Interspeech.2025-1078"
                 - absract: "https://www.isca-archive.org/interspeech_2025/mena25_interspeech.html"
             pages: "4298-4302"
             info:
                 ISSN: 2958-1796
-                DOI: 10.21437/Interspeech.2025-1078
+                DOI: 
 
         -   bibtex_label: robles24text
             title: "Text-to-speech for Children's Stories"
