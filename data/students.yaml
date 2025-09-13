@@ -1,4 +1,20 @@
 theses:
+    - name: Adolfo Tonatihu Camacho González
+      school: 
+        name: Facultad de Ciencias -- UNAM
+        link: "https://www.fciencias.unam.mx"
+      degree:
+        en: Mathematics
+        es: Licenciatura en Matemáticas
+      topic: 
+        es: "Caracterización de Perfiles en Twitter con Random Forest"
+        en: "Characterization of Profiles on Twitter with Random Forest"
+      year: 2025
+      date: "12 de septiembre de 2025"
+      now:
+      file: pubs/students/robles24textf
+      link: ""
+
     - name: Carmen Victoria Robles Contreras
       school: 
         name: Facultad de Ciencias de la Computación, Benemérita Universidad Autónoma de Puebla
