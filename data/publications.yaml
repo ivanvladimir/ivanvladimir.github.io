@@ -1,6 +1,26 @@
 ---
 !!omap
     - congress:
+        -   bibtex_label: dominguez25alternatives
+            title: "Alternative Strategies for Feature Engineering in a Mexican Sign Language Recognition"
+            book:
+                title: "Artificial Intelligence – COMIA 2025, 17th Mexican Congress, Mexico City, Mexico, May 12–16, 2025, Proceedings, Part II"
+                link: "https://link.springer.com/book/10.1007/978-3-031-97910-1"
+            authors:
+                - Erik Domínguez
+                - Yael Badillo
+                - Efrén Hernández
+                - Aldo Santiago
+                - Ivan Meza
+            year: 2025
+            links: !!omap
+                - link: "https://link.springer.com/chapter/10.1007/978-3-031-97910-1_12"
+                - doi: "https://doi.org/10.1007/978-3-031-97910-1_12"
+            pages: "4298-4302"
+            info:
+                ISBN: 978-3-031-97909-5
+                eISBN: 978-3-031-97910-1
+                DOI: https://doi.org/10.1007/978-3-031-97910-1
         -   bibtex_label: mena25optimizing
             title: "Optimizing ASR for Catalan-Spanish Code-Switching: A Comparative Analysis of Methodologies"
             book:
