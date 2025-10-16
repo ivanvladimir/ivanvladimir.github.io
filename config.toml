@@ -4,8 +4,8 @@ languageCode = "en-us"
 staticDir = ['static']
 
 # Pagination
-paginate = 7
-paginatePath = "page"
+pagination.pagerSize = 7
+pagination.paginatePath = "page"
 
 # Theme to use
 theme = "hugo-bulma"
