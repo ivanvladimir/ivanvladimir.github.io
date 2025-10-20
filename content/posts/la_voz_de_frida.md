@@ -8,6 +8,20 @@ language: es
 license: ccbysa
 ---
 
+<details>
+  <summary><strong>Índice</strong></summary>
+
+- [La grabación](#la-grabación)
+- [Las inconsistencias](#las-inconsistencias)
+- [El escenario forense](#el-escenario-forense)
+- [El estándar forense](#el-estándar-forense)
+- [Los retos para el caso Frida Kahlo](#retos-para-el-caso-de-frida-kahlo)
+- [¿Entonces qué descrubrimos?](#entonces-qué-descubrimos)
+
+</details>
+
+</br>
+
 Hace más de tres años la [Dra. Fernanda Lopez](https://www.enacif.unam.mx/?page_id=2118) me invitó a participar en un proyecto que dirigió alrededor de una grabación de voz que se le atribuye a [Frida Kahlo](https://es.wikipedia.org/wiki/Frida_Kahlo), finalmente hace un par de meses se publicaron los resultados de ese proyecto, en la investigación fue fundamental las contribuciones y el desarrollo que hizo la [Dra. Sofía Huerta](https://www.enacif.unam.mx/?page_id=6153), así como el apoyo de la [Fonoteca Nacional de México](https://fonotecanacional.cultura.gob.mx/) (más adelante detalles). Aquí la referencia al trabajo:
 
 * López, F. , Huerta, S. y Meza, I.: [The Voice of Frida Kahlo? An Acoustic–Phonetic Approach to the Case](https://doi.org/10.3138/ijsll-2024-0028). _[The International Journal of Speech, Language and the Law](https://utppublishing.com/journal/ijsll)_. 2025. 

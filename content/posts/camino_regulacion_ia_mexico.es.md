@@ -14,6 +14,12 @@ license: ccbysa
 <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/echarts.min.js"></script>
 <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/themes/westeros.js"></script>
 
+<div class="notification is-success is-size-9" target="_blank">
+Para ver una actualización sobre el estado de las iniciativas ver esta presentación: <a href="https://ivanvladimir.gitlab.io/presentaciones/outreach/icie_2025">Análisis de la regulación de inteligencia artificial en México, sueños éticos y pragmatismo comercial</a>; pronto, un post actualizado y el próximo año un artículo en la temáticai. <span class="tag is-warning">20/10/2025</span>.
+</div>
+
+
+
 <details>
   <summary><strong>Índice</strong></summary>
 
@@ -306,6 +312,10 @@ Aquí la lista de iniciativas que se utilizó como fuente de este análisis, obt
 [^1]: Para obtener más información sobre otras naciones pueden visitar este [sitio](https://www.whitecase.com/insight-our-thinking/ai-watch-global-regulatory-tracker).
 [^2]: La legislación fue extraída automáticamente usando un sistema general de razonamiento/conversación (sistema LLM). Tomar con un grano de sal estas estadísticas.
 [^3]: Negrillas representan el texto adicional a la versión de la Constitución Política de los Estados Unidos Mexicanos, tomada de las iniciativas originales.
+
+
+
+
 
 <script>
         var chart_a146744b6cc247b988bb56edfb41b94f = echarts.init(
