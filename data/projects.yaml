@@ -1,5 +1,21 @@
 -   type: oficial
     codename:
+        es: "Banxico IA"
+        en: "Banxico IA"
+    name:
+        es: "Análisis de aplicabilidad de inteligencia artificial (IA) en la Gerencia de Desarrollo y Reingeniería de Procesos"
+        en: "Analysis of the applicability of artificial intelligence (AI) in the Management of Development and Process Reengineering"
+    role:
+        es: Responsable técnico
+        en: Coordinator
+    agency:
+        link: "https://www.banxico.org.mx/"
+        name: "Banco de México"
+        id: "62393-1423-7-XII-23"
+    years : 2024-2025
+
+-   type: oficial
+    codename:
         es: "Alianza - Escritura "
         en: "Alianza - Escritura"
     name:
@@ -78,6 +94,22 @@ universitaria"
         name: "PAPIIT-UNAM: Programa de Apoyo a Proyectos de Investigación e Innovación Tecnológica UNAM"
         id: "PAPIIT IA104420"
     years : 2020-2021
+
+-   type: oficial
+    codename:
+        es: "Escuela de código"
+        en: "Coding school"
+    name:
+        es: "Diseño de un programa de estudios para la capacitación en programación y habilidades en tecnologías de información y comunicación para la escuela de código dentro de PILARES de la Ciudad de México"
+        en: "Design of a curriculum for training in programming and information and communication technology skills for the code school within PILARES of Mexico City "
+    role:
+        es: Responsable Técnico
+        en: Responsable Técnico
+    agency:
+        link: "https://www.sectei.cdmx.gob.mx/"
+        name: "Secretaría de Educación, Ciencia, Tecnología e Innovación"
+        id: "SECTEI/284/2019"
+    years : 2019-2020
 
 -   type: oficial
     codename:

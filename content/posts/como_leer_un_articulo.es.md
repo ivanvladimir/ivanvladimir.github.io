@@ -2,7 +2,6 @@
 title: "Como leer un artículo científico... (en computación... en aprendizaje automático :-)"
 title_small: "Como leer un artículo"
 date: 2014-03-22
-date: 2014-06-19
 publish: True
 tags: [computing, article, methodology, science, metodologia, ciencia]
 author: Ivan Vladimir Meza Ruiz

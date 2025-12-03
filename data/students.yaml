@@ -1,4 +1,36 @@
 theses:
+    - name: Karina Flores García
+      school:
+        name: Facultad de Ingeniería -- UNAM
+        link: "https://www.ingenieria.unam.mx/"
+      degree:
+        en: Computer Engineering
+        es: Ingeniería en Computación
+      topic: 
+        es: "Enseñanza de las tecnologías con perspectiva de género como eje transversal, para incentivar la participación de las mujeres la TIC"
+        en: "Teaching technologies with a gender perspective as a cross-cutting theme, to encourage women's participation in ICT"
+      year: 2025
+      date: "25 de septiembre de 2025"
+      now: 
+      file: pubs/students/flores25.pdf
+      link: "https://tesiunamdocumentos.dgb.unam.mx/ptd2025/abr_jun/0870780/0870780.pdf"
+
+    - name: Adolfo Tonatihu Camacho González
+      school: 
+        name: Facultad de Ciencias -- UNAM
+        link: "https://www.fciencias.unam.mx"
+      degree:
+        en: Mathematics
+        es: Licenciatura en Matemáticas
+      topic: 
+        es: "Caracterización de Perfiles en Twitter con Random Forest"
+        en: "Characterization of Profiles on Twitter with Random Forest"
+      year: 2025
+      date: "12 de septiembre de 2025"
+      now: 
+      file: pubs/students/camacho25.pdf
+      link: "https://tesiunamdocumentos.dgb.unam.mx/ptd2025/abr_jun/0868076/0868076.pdf"
+
     - name: Carmen Victoria Robles Contreras
       school: 
         name: Facultad de Ciencias de la Computación, Benemérita Universidad Autónoma de Puebla
@@ -467,10 +499,9 @@ theses:
         en: "Hybrid translator for Wixarika-Spanish with scarse resources"
       year: 2017
       supervisor: Dr. Carlos Barrón Romero
-      now:
       file: pubs/students/mager17.pdf
       link: "http://code.kiutz.com/tesism/tesis.pdf"
-      now: "PhD [Universität Stuttgart](https://www.uni-stuttgart.de/), Alemania"
+      now: "Intern profesor, Alemania"
 
     - name: Rodrigo Martínez Arzate
       school: 
@@ -626,12 +657,155 @@ theses:
         es: "Desarrollo e implementación de un parser sematico para el sistema Golem-Universum"
         en: "Development and implementation of a semantic parser for the Golem-Universum system"
       supervisor: Dr. Manuel Hernandez
-      now:
       file: pubs/students/fabian11.pdf
       link: http://turing.iimas.unam.mx/~ivanvladimir/static/pubs/students/fabian11.pdf
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Victor Gonzalez
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        topic:
+        en: "Social Service: Bird singing"
+        es: "Servicio Social: Cantos de aves"
+ 
+    - name: Emilio Vega
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Math problems"
+        es: "Servicio Social: Problemas matemáticos"
+
+    - name: Julieta Gutierrez
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Maquinas library"
+        es: "Servicio Social: Librerías máquinas"
+
+    - name: Aldo Santiago
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        topic:
+        en: "Social Service: Sign Languages"
+        es: "Servicio Social: Lenguaje de señas"
+    - name: Emanuel Martinez
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Theses analysis"
+        es: "Servicio Social: Análisis de tesis"
+    - name: Laura Moreno
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        topic:
+        en: "Social Service: Argumentation evaluation"
+        es: "Servicio Social: Evaluación de argumentación"
+    - name: Jesús Toledo
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        topic:
+        en: "Social Service: Forensic speech"
+        es: "Servicio Social: Voz forense"
+    - name: Nadya Sosa
+      school:
+        name: FCA-UNAM
+        link: "https://fca.unam.mx/"
+      topic:
+        topic:
+        en: "Social Service: Mining galaxies"
+        es: "Servicio Social: Minado de galaxias"
+      year: 2025
+    - name: Israel Varona
+      school:
+        name: FP-UNAM
+        link: "https://www.psicologia.unam.mx/"
+      topic:
+        en: "Social Service: Chatbots"
+        es: "Servicio Social: Chatbots"
+      year: 2025
+    - name: José Raya
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Data labelling"
+        es: "Servicio Social: Etiquetación de datos"
+    - name: Carlos Castañón
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Forensic speech"
+        es: "Servicio Social: Voz Forense"
+    - name: Carlos Castañón
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Forensic speech"
+        es: "Servicio Social: Voz Forense"
+    - name: Ángel Alvarado
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        en: "Social Service: data labelling"
+        es: "Servicio Social: etiquetado de datos"
+    - name: Dereck Miguel
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Theses Analysis"
+        es: "Servicio Social: Analisis de tesis"
+    - name: Antonio Hernandez
+      school:
+        name: CD-UNAM
+        link: "https://www.iimas.unam.mx/ciencia-de-datos/"
+      year: 2025
+      topic:
+        en: "Social Service: data labelling"
+        es: "Servicio Social: etiquetado de datos"
+    - name: Ernesto López
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        en: "Social Service: data labelling"
+        es: "Servicio Social: etiquetado de datos"
+    - name: Alberto Olvera
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Chatvoice"
+        es: "Servicio Social: Chatvoice"
     - name: Luis Escobar
       school:
         name: FC-UNAM
@@ -1099,7 +1273,6 @@ formal:
       topic:
         en: "Social Service: Chatbots"
         es: "Servicio Social: Chatbots"
-      year: 2022
 
     - name: Ulrich Villavicencio
       school: 
@@ -2326,7 +2499,6 @@ formal:
       topic:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
-      year: 2014/2015/2016
 
     - name: Oscar Bacilio
       school: 
@@ -2419,7 +2591,6 @@ formal:
       topic:
         en: "Intership at IIMAS, irony corpus verification"
         es: "Estadía en el IIMAS, verificación de corpus de ironía"
-      year: 2015
 
     - name: Antonio Mora
       school: 
@@ -2429,8 +2600,6 @@ formal:
       topic:
         en: "Intership at IIMAS, irony corpus verification"
         es: "Estadía en el IIMAS, verificación de corpus de ironía"
-      year: 2015
-
 
     - name: Adrian Espino
       school: 
@@ -2440,7 +2609,6 @@ formal:
       topic:
         en: "Social Service: Genre music corpus"
         es: "Servicio Social: Corpus de géneros musicales"
-      year: 2015
 
     - name: Frine Solano
       school: 
@@ -2450,7 +2618,6 @@ formal:
       topic:
         en: "Social Service: Genre music corpus"
         es: "Servicio Social: Corpus de géneros musicales"
-      year: 2015
 
     - name: Veronica Trinidad
       school: 
@@ -2460,7 +2627,6 @@ formal:
       topic:
         en: "Social Service: Faces emotion corpus"
         es: "Servicio Social: Corpus de caras con emociones"
-      year: 2015
 
     - name: Jorge Acosta
       school: 
@@ -2470,7 +2636,6 @@ formal:
       topic:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
-      year: 2015
 
     - name: José Corona
       school: 
@@ -2480,7 +2645,6 @@ formal:
       topic:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
-      year: 2015
 
     - name: Mario Fuentes
       school: 
@@ -2490,7 +2654,6 @@ formal:
       topic:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
-      year: 2015
 
     - name: Luis Macedo
       school:  
@@ -2500,7 +2663,6 @@ formal:
       topic:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
-      year: 2015
 
     - name: Eliseo Martín
       school:  
@@ -2510,7 +2672,6 @@ formal:
       topic:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
-      year: 2015
 
     - name: Manuel Ramírez
       school:  
@@ -2520,7 +2681,6 @@ formal:
       topic:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
-      year: 2015
 
     - name: Alan Villalvazo
       school:  
@@ -2530,13 +2690,11 @@ formal:
       topic:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
-      year: 2015
 
     - name: Tegjeev Sighn
       school:  
         name: Greengates School, The British International School
         link: "http://www.greengates.edu.mx/"
-      year: 2015
       topic:
         en: "Valence of short texts"
         es: "Valencia de textos cortos"
@@ -2546,7 +2704,6 @@ formal:
       school: 
         name: UAS
         link: "http://web.uas.edu.mx/web"
-      year: 2014
       topic:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
@@ -2560,7 +2717,6 @@ formal:
       topic:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
-      year: 2014/2015
 
     - name: Rocela Durazo
       school: 
@@ -2570,13 +2726,11 @@ formal:
       topic:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
-      year: 2014
 
     - name: Alfredo Ibarra 
       school: 
         name: USON
         link: "http://www.uson.mx/"
-      year: 2014
       topic:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
@@ -2586,7 +2740,6 @@ formal:
       school: 
         name: USON
         link: "http://www.uson.mx/"
-      year: 2014
       topic:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
@@ -2600,7 +2753,6 @@ formal:
       topic:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
-      year: 2013
 
     - name: Cristhian Mayor
       school: 
@@ -2610,7 +2762,6 @@ formal:
       topic:
         en: "Intership at IIMAS, Author identification PAN 2014"
         es: "Estancia en el IIMAS, Identificación de author PAN 2014"
-      year: 2014
 
     - name: Maricela Amado
       school: 
@@ -2620,7 +2771,6 @@ formal:
       topic:
         en: "Intership at IIMAS, Corpora website"
         es: "Estancia en el IIMAS, sitio web corpora"
-      year: 2014
 
     - name: Juan Monroy
       school: 
@@ -2630,7 +2780,6 @@ formal:
       topic:
         en: "Intership at IIMAS, Corpora website"
         es: "Estancia en el IIMAS, sitio web corpora"
-      year: 2014
 
     - name: Kevin Basto
       school: 
@@ -2640,7 +2789,6 @@ formal:
       topic:
         en: "Summer intership: Jaguar"
         es: "Verano científico: Programa Jaguar"
-      year: 2013
 
     - name: Sebastían Chimal
       school: 
@@ -2650,7 +2798,6 @@ formal:
       topic:
         en: "Summer intership"
         es: "Verano científico"
-      year: 2013
 
     - name: Sergio Cuevas
       school: 
@@ -2660,7 +2807,6 @@ formal:
       topic:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
-      year: 2013
 
     - name: Lília Domínguez
       school: 
@@ -2670,7 +2816,6 @@ formal:
       topic:
         en: "Summer intership: Jaguar"
         es: "Verano científico: Programa Jaguar"
-      year: 2013
 
     - name: Agustín Flores
       school: 
@@ -2680,7 +2825,6 @@ formal:
       topic:
         en: "Summer intership: AMC"
         es: "Verano científico: AMC"
-      year: 2013
       supervisor: Luis Pineda
 
     - name: Luis Martínez
@@ -2691,7 +2835,6 @@ formal:
       topic:
         en: "Summer intership"
         es: "Verano científico"
-      year: 2013
 
     - name: Melisa Pérez
       school: 
@@ -2701,7 +2844,6 @@ formal:
       topic:
         en: "Summer intership: AMC"
         es: "Verano científico: AMC"
-      year: 2013
       supervisor: Luis Pineda
 
     - name: Martín Ramirez
@@ -2712,13 +2854,11 @@ formal:
       topic:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
-      year: 2013
 
     - name: Jesús Sánchez
       school: 
         name: ITSU
         link: "http://www.tecuruapan.edu.mx/"
-      year: 2013
       topic:
         en: "Summer intership: Delfin"
         es: "Verano científico: Programa Delfín"
@@ -2738,7 +2878,6 @@ formal:
       school: 
         name: ITLM
         link: "http://www.itmochis.edu.mx/"
-      year: 2013
       topic:
         en: "Summer intership: AMC"
         es: "Verano científico: AMC"
@@ -2754,7 +2893,6 @@ formal:
         en: "Social Service: Head recognition"
         es: "Servicio Social: Reconocimeinto de cabezas"
       supervisor: Dr. Gibran Fuentes
-      year: 2012
 
     - name: Daniel Abraján
       school: 
@@ -2765,13 +2903,11 @@ formal:
         en: "Social Service: Sentiment labelling"
         es: "Servicio Social: Etiquetación de sentimientos"
       now:
-      year: 2012
 
     - name: Grecia Saquelares
       school: 
         name: UAS
         link: "http://www.uas.edu.mx/"
-      year: 2012
       topic:
         en: "Delfin Program: Golem plays Marco Polo"
         es: "Programa Delfin: Golem juega Marco Polo"
@@ -2787,7 +2923,6 @@ formal:
         en: "Delfin Program: Golem plays Marco Polo"
         es: "Programa Delfin: Golem juega Marco Polo"
       supervisor: Dr. Caleb Rascón
-      year: 2012
 
     - name: Marco Juárez
       school: 
@@ -2798,13 +2933,11 @@ formal:
         en: "Social Service: Reingineering of Golem modules"
         es: "Servicio Social: Reingenierìa de módulos de Golem"
       now:
-      year: 2011
 
     - name: Octavio Arias
       school: 
         name: FES Aragon
         link: "http://www.aragon.unam.mx/"
-      year: 2011
       topic:
         en: "Social Service: Reingineering of Golem modules"
         es: "Servicio Social: Reingenierìa de módulos de Golem"
@@ -2815,7 +2948,6 @@ formal:
       school: 
         name: FES Cuatitlan
         link: "http://www.cuautitlan.unam.mx/"
-      year: 2011
       topic:
         en: "Social Service: Redesign of Golem Group's webpage"
         es: "Servicio Social: Re-diseño de la página del Grupo Golem"
@@ -2852,7 +2984,6 @@ informal:
       topic:
         en: "Gestures for Golem-III"
         es: "Gestos para Golem-III"
-      year: 2015
 
  
     - name: Adolfo Camacho
