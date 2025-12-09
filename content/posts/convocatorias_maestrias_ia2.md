@@ -21,9 +21,9 @@ crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <details>
   <summary>Índice</summary>
   <ul>
-  <li><a href="#por-qué-estudiar-maestría-en-inteligencia-artificial">¿Por qué estudiar maestría en IA?</a></li>
-  <li><a href="#cuál-es-la-mejor-maestría-para-estudiar-inteligencia-artificial-en-méxico">¿Cuál es la mejor maestría para estudiar Inteligencia Artificial en México?</a></li>
-  <li><a href="#cómo-estudiar-maestría-en-ia-si-vienes-de-una-carrera-alterna">¿Cómo estudiar maestría en IA si vienes de una carrera alterna?</a></li>
+  <li><a href="#por-qué-estudiar-una-maestría-en-inteligencia-artificial">¿Por qué estudiar una maestría en IA?</a></li>
+  <li><a href="#cuál-es-la-mejor-maestría-para-estudiar-inteligencia-artificial-en-méxico">¿Cuál es la mejor maestría para estudiar IA en México?</a></li>
+  <li><a href="#cómo-estudiar-una-maestría-en-ia-si-vienes-de-una-carrera-alterna">¿Cómo estudiar una maestría en IA si vienes de una carrera alterna?</a></li>
   <li><a href="#lista-de-maestrías-en-ia-en-méxico">Lista de maestrías en IA en México</a></li>
   </ul>
 </details>
@@ -31,7 +31,7 @@ crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <br/>
 Hace menos de dos años publiqué <a href='{{< ref "convocatorias_maestrias_ia" >}}'> una lista de maestrías públicas en las que podía estudiar Inteligencia Artificial (IA)</a>, dado que el ecosistema ha cambiado mucho, he decidido ampliar la lista y agregar un par de respuestas a preguntas comunes que me han hecho.
 
-### ¿Por qué estudiar maestría en Inteligencia Artificial?
+### ¿Por qué estudiar una maestría en Inteligencia Artificial?
 
 El por qué estudiar una maestría es una decisión muy personal, algunas de las razones que he escuchado a través de los años son: el deseo de especializarse para acercarse y/o profundizar en el campo de estudio, para mejorar las perspectivas laborales, por querer continuar o regresar a ser estudiante, para participar en la práctica o investigación de técnicas y metodologías del campo, etc. Desafortunadamente, el estudio de una maestría no está garantizado ya que uno depende de circunstancias externas como: ser aceptado/da en un posgrado o tener el apoyo para pasar de un año a dos siendo estudiante de nuevo; también hay otras circunstancias personales como si uno trabaja, la disposición a abandonar ese estilo de vida para ser estudiante de nuevo o tener acceso a otras vías de especialización como son diplomados o certificaciones. 
 
@@ -51,7 +51,7 @@ En realidad no existe una mejor, de hecho veremos que muchas no son de IA sino d
 * **Tema de proyecto terminal** No solo es necesario hacer un _match_ entre el tema y la tutora o turor, sino también es importante, y en realidad mucho más importante la relación entre el tema y estudiante. Al final de la experiencia, el tema del trabajo terminal será un diferenciador de la especialización alcanzada, por lo que el tema debe escogerse para satisfacer la curiosidad de este y uno debe tener la certeza ante las barreras que se enfrenten se podrá voltear a ver el tema y decidir continuar trabajando.  
 * **Tiempo efectivo para realizar proyecto final** De los puntos anteriores queda claro que el tiempo de esfuerzo dedicado a la maestría es muy importante. De este esfuerzo, es deseable que se le dedique al proyecto terminal una buena cantidad. Diferentes posgrados determinan diferentes estrategias y calendarios para la realización del proyecto. Entre más tiempo esté destinado al proyecto esto repercute en un mejor proyecto, que potencialmente desemboca en una experiencia más completa que permite la publicación de resultados robustos, presentación de dichos resultados a diferentes audiencias y lo más seguro que sea un trabajo del cual se está muy orgulloso. 
 
-### ¿Cómo estudiar maestría en IA si vienes de una carrera alterna?
+### ¿Cómo estudiar una maestría en IA si vienes de una carrera alterna?
 
 En los últimos años una pregunta recurrente es como estudiar una maestría en IA si uno no tiene antecedentes de los campos conocidos como STEM (ciencia, tecnología, ingeniería y matemáticas). Esto en realidad es una desventaja mayor ya que los programas en México no están preparados para lograr una transición sistematizada, los programas requieren que uno provenga de campos afines, lo cual evidentemente es una lástima y en el caso del estudio y práctica de la IA una oportunidad perdida. Ante esta circunstancia algunas opciones que hemos identificado:
 
@@ -137,7 +137,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
     </tr>
     <tr>
         <td><a href="https://www.matematicas.uady.mx/planes-de-estudio/maestrias/maestria-en-ciencias-de-la-computacion" target="_blank">Ciencias de la Computación</a></td>
-        <td>Universidad Autónoma de Yucatán</td>
+        <td>Universidad Autónoma de Yucatán (UADY)</td>
         <td>Pública</td>
         <td>Mérida</td>
         <td>Yucatán</td>
@@ -188,16 +188,16 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td></td>
     </tr>
     <tr>
-        <td><a href="https://posgrados.misantla.tecnm.mx/msc_inicio.html" target="_blank">Sistemas Computacionales</a></td>
-        <td>Instituto Tecnológico Superior de Misantla
+        <td><a href="https://www.cic.ipn.mx/index.php/posgradomctiaycd/presentacion-mctiaycd" target="_blank">Ciencia y Tecnología de Inteligencia Artificial y Ciencia de Datos</a></td>
+        <td>Instituto Politecnico Computacionales</td>
         <td>Pública</td>
-        <td>Misantla</td>
-        <td>Veracruz</td>
-        <td><a href="https://msc.itsm.edu.mx/docs/CONVOCATORIA%20MSC%202025-2.pdf" target="_blank">📑</a></td>
-        <td>Anual</td>
-        <td></td>
+        <td>Ciudad de México</td>
+        <td>Ciudad de México</td>
+        <td><a href="https://www.cic.ipn.mx/academica/convocatorias/A26/Convocatoria_A26_MCTIAyCD_8Sep2025.pdf" target="_blank">📑</a></td>
+        <td>Semestral</td>
+        <td>Tener presentado examen GRE y EXANI-III</td>
     </tr>
-    <tr>
+   <tr>
         <td><a href="https://mce.cimat.mx/es/Inicio_MCE" target="_blank">Cómputo estadístico</a></td>
         <td>Centro de Investigaciones en Matemáticas, AC (CIMAT)</td>
         <td>Pública</td>
@@ -336,6 +336,16 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Jalisco</td>
         <td><a href="https://www.cucei.udg.mx/maestrias/roboticintart/" target="_blank">📑</a></td>
         <td>Semestral</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><a href="https://posgrados.misantla.tecnm.mx/msc_inicio.html" target="_blank">Sistemas Computacionales</a></td>
+        <td>Instituto Tecnológico Superior de Misantla
+        <td>Pública</td>
+        <td>Misantla</td>
+        <td>Veracruz</td>
+        <td><a href="https://msc.itsm.edu.mx/docs/CONVOCATORIA%20MSC%202025-2.pdf" target="_blank">📑</a></td>
+        <td>Anual</td>
         <td></td>
     </tr>
     <tr>
