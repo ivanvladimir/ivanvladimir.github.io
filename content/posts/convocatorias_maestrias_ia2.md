@@ -29,11 +29,11 @@ crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </details>
 
 <br/>
-Hace menos de dos años publiqué <a href='{{< ref "convocatorias_maestrias_ia" >}}'> una lista de maestrías públicas en las que podía estudiar Inteligencia Artificial (IA)</a>, dado que el ecosistema ha cambiado mucho, he decidido ampliar la lista y agregar un par de respuestas a preguntas comunes que me han hecho.
+Hace menos de dos años publiqué <a href='{{< ref "convocatorias_maestrias_ia" >}}'> una lista de maestrías públicas en las que se puede estudiar Inteligencia Artificial (IA)</a>, dado que el ecosistema ha cambiado mucho, he decidido ampliar la lista y agregar un par de respuestas a preguntas comunes que me han hecho.
 
 ### ¿Por qué estudiar una maestría en Inteligencia Artificial?
 
-El por qué estudiar una maestría es una decisión muy personal, algunas de las razones que he escuchado a través de los años son: el deseo de especializarse para acercarse y/o profundizar en el campo de estudio, para mejorar las perspectivas laborales, por querer continuar o regresar a ser estudiante, para participar en la práctica o investigación de técnicas y metodologías del campo, etc. Desafortunadamente, el estudio de una maestría no está garantizado ya que uno depende de circunstancias externas como: ser aceptado/da en un posgrado o tener el apoyo para pasar de un año a dos siendo estudiante de nuevo; también hay otras circunstancias personales como si uno trabaja, la disposición a abandonar ese estilo de vida para ser estudiante de nuevo o tener acceso a otras vías de especialización como son diplomados o certificaciones. 
+El por qué estudiar una maestría es una decisión muy personal, algunas de las razones que he escuchado a través de los años son: el deseo de especializarse para acercarse y/o profundizar en el campo de estudio, para mejorar las perspectivas laborales, por querer continuar o regresar a ser estudiante, para participar en la práctica o investigación de técnicas y metodologías del campo, etc. Desafortunadamente, el estudio de una maestría no está garantizado ya que uno depende de circunstancias externas como: ser aceptado/da en un posgrado o tener el apoyo para pasar de un año a dos siendo estudiante de nuevo; también hay otras circunstancias personales como si uno trabaja, la disposición a abandonar ese estilo de vida para ser estudiante de nuevo, o tener acceso a otras vías de especialización como son diplomados o certificaciones. 
 
 Por otro lado en los últimos años la IA se ha vuelto un campo de estudio muy interesante. En este campo se estudian los **sistemas computacionales** que toman **decisiones primitivas** (decisiones básicas) de forma **"autónoma"**[^1]. En las últimas dos décadas se consolidó la forma más efectiva para configurar a un sistema a que tome decisiones, esto fue a través del análisis algorítmico/procedural de ejemplos de decisiones pasadas. Habitualmente, llamamos a esos ejemplos _datos_ y el conjunto de algoritmos y métodos más apropiado hasta ahora es el de **redes profundas neuronales**. El campo se ha tornado muy emocionante, porque las decisiones tomadas por estos sistemas pueden ser comparables con las que toma una persona, y para algunos casos son <mark>mejores</mark>. Además que se pueden hacer sistemas en el dominio en el que ningún humano tomaría decisiones (ej., decidir si una solicitud de acceso a un servidor es válida o no). Otro aspecto que ha hecho del campo un campo fértil para su aplicación y estudio, es el hecho de qué a través de las decisiones básicas se pueden construir comportamientos complejos (ej. hablar con un chatbot), o también se puede estudiar el orden natural del universo (ej. Alphafold[^2]).    
 
@@ -48,23 +48,25 @@ En realidad no existe una mejor, de hecho veremos que muchas no son de IA sino d
 * **Orientación del programa** En los posgrados hay dos orientaciones, una es profesionalizante que se enfoca a la práctica del campo de estudio y establece un lazo con la industria, y la otra es de investigación, en esta se enfoca hacía la investigación y establece un lazo con academia. Aunque luego los posgrados tienen una orientación especifica que los define formalmente, generalmente no los limita a proporcionar en la práctica las dos orientaciones, por lo que recae en el estudiante tener muy clara la orientación que desea seguir.
 * **Disponibilidad de tiempo** En los últimos años se ha abierto la posibilidad de trabajar mientras se estudia la maestría, esta y otras circunstancias a veces limitan la disponibilidad de estudiantes a dedicarles el tiempo a la profundización en los temas de estudio y el trabajo asociado a ellos. En mi experiencia, la falta de tiempo para profundizar en los temas es un factor que crea mucha desventajas. Esto se puede reducir si se pone atención a la orientación del programa, los programas profesionalizantes, consideran la poca disponibilidad de tiempo del estudiante. 
 * **Tutores y sus líneas de especialización** En la mayoría de los posgrados al final de estos se desarrolla un proyecto terminal que es necesario para obtener el título. La dinámica alrededor del proyecto terminal necesita de un seguimiento puntual departe de una tutora o tutor. La temática del proyecto generalmente está asociado a los temas de especialización de la tutora o tutor. Esta circunstancia impone que la relación entre estudiante y tutor sea muy importante para focalizar el tema de interés, alcanzar los objetivos del trabajo terminal, y en general en la buena experiencia del posgrado.
-* **Tema de proyecto terminal** No solo es necesario hacer un _match_ entre el tema y la tutora o turor, sino también es importante, y en realidad mucho más importante la relación entre el tema y estudiante. Al final de la experiencia, el tema del trabajo terminal será un diferenciador de la especialización alcanzada, por lo que el tema debe escogerse para satisfacer la curiosidad de este y uno debe tener la certeza ante las barreras que se enfrenten se podrá voltear a ver el tema y decidir continuar trabajando.  
-* **Tiempo efectivo para realizar proyecto final** De los puntos anteriores queda claro que el tiempo de esfuerzo dedicado a la maestría es muy importante. De este esfuerzo, es deseable que se le dedique al proyecto terminal una buena cantidad. Diferentes posgrados determinan diferentes estrategias y calendarios para la realización del proyecto. Entre más tiempo esté destinado al proyecto esto repercute en un mejor proyecto, que potencialmente desemboca en una experiencia más completa que permite la publicación de resultados robustos, presentación de dichos resultados a diferentes audiencias y lo más seguro que sea un trabajo del cual se está muy orgulloso. 
+* **Tema de proyecto terminal** No solo es necesario hacer un _match_ entre el tema y la tutora o turor, sino también es importante, y en realidad mucho más importante la relación entre el tema y estudiante. Al final de la experiencia, el tema del trabajo terminal será un diferenciador de la especialización alcanzada, por lo que el tema debe escogerse para satisfacer la curiosidad de este y uno debe tener la certeza que ante las barreras que se enfrenten se podrá voltear a ver el tema y decidir continuar trabajando.  
+* **Tiempo efectivo para realizar proyecto final** De los puntos anteriores queda claro que el tiempo de esfuerzo dedicado a la maestría es muy importante. De este esfuerzo, es deseable que se le dedique al proyecto terminal una buena cantidad. Diferentes posgrados determinan diferentes estrategias y calendarios para la realización del proyecto. Entre más tiempo esté destinado al proyecto esto repercute en un mejor proyecto, que potencialmente desemboca en una experiencia más completa que permite la publicación de resultados robustos, presentación de dichos resultados a diferentes audiencias y lo más seguro que sea un trabajo del cual se esté muy orgulloso. 
 
 ### ¿Cómo estudiar una maestría en IA si vienes de una carrera alterna?
 
-En los últimos años una pregunta recurrente es como estudiar una maestría en IA si uno no tiene antecedentes de los campos conocidos como STEM (ciencia, tecnología, ingeniería y matemáticas). Esto en realidad es una desventaja mayor ya que los programas en México no están preparados para lograr una transición sistematizada, los programas requieren que uno provenga de campos afines, lo cual evidentemente es una lástima y en el caso del estudio y práctica de la IA una oportunidad perdida. Ante esta circunstancia algunas opciones que hemos identificado:
+En los últimos años una pregunta recurrente es como estudiar una maestría en IA si uno no tiene antecedentes de los campos conocidos como STEM (ciencia, tecnología, ingeniería y matemáticas). Esto en realidad es una desventaja mayor ya que los programas en México no están preparados para lograr una transición sistematizada, los programas requieren que uno provenga de campos afines, lo cual evidentemente es una lástima y en el caso del estudio y práctica de la IA una oportunidad perdida. Ante esta circunstancia algunas opciones que hemos identificado son:
 
 * **Hacer la maestría en el extranjero** En otros países existen programas preparados para lograr la transición.
 * **Cursar una segunda carrera** En años recientes he visto estudiantes que han tomado una segunda carrera en el área STEM, en particular ha escogido esquemas semi-escolarizados como carreras en universidades a distancia. Con esta preparación se abre la posibilidad de una maestría en el campo. 
-* **Optar por una vía de especialización alterna** Estudiantes han tenido éxito logrando una transición participando en _bootcamps_, _diplomados_, _cursos para certificaciones_, _obteniendo las certificaciones_, _tomando cursos en línea_, etc. Todas estas son vías alternas para lograr algunos de los objetivos al querer estudiar una maestría. 
+* **Optar por una vía de especialización alterna** Estudiantes han tenido éxito logrando una transición participando en _bootcamps_,  tomando cursos especializados,_diplomados_, _cursos para certificaciones_, _obteniendo las certificaciones_, _tomando cursos en línea_, autodidacta, etc. Todas estas son vías alternas para lograr algunos de los objetivos al querer estudiar una maestría. 
+
+Dejo <a href="https://ivanvladimir.notion.site/Lista-de-recursos-8695b4dfdffc46dbb6c4f3f2ed7e51c9">esta lista con algunos de los recursos que hemos recolectado</a> en <a href="https://l52mas.gitlab.io/">el laboratorio que coordino</a> para comenzar de forma autodidacta.
 
 ### Lista de maestrías en IA en México
-
+                                                                                                                                                                                                                                                             
 <div class="notification is-warning is-size-7" target="_blank">
 Estaré actualizando la información periódicamente; si ves un error o quieres agregar información puedes escribirme <a href="mailto:ivanvladimir+maestria@gmail.com" target="_blank">aquí.</a>
 </div>
-
+                                                                                                                                                                                                                                                            d
 <div class="notification is-danger is-size-7" target="_blank">
 La información aquí no necesariamente corresponde con los procesos de cada institución, checa las
 convocatorias y las páginas oficiales para entender bien estos procesos y las fechas asociadas. 
@@ -189,7 +191,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
     </tr>
     <tr>
         <td><a href="https://www.cic.ipn.mx/index.php/posgradomctiaycd/presentacion-mctiaycd" target="_blank">Ciencia y Tecnología de Inteligencia Artificial y Ciencia de Datos</a></td>
-        <td>Instituto Politecnico Computacionales</td>
+        <td>Instituto Politecnico Nacional (IPN)</td>
         <td>Pública</td>
         <td>Ciudad de México</td>
         <td>Ciudad de México</td>
@@ -265,7 +267,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>En línea</td>
         <td><a href="https://nlaredo.tecnm.mx/recursos/pdf/ConvocatoriaMIA/CONVOCATORIA%20MIA%20AGO-DIC%202026%20FINAL.pdf" target="_blank">📑</a></td>
         <td>Semestral</td>
-        <td><span class="tag is-success" target="_blank">2026</span>, profesionalizante, 1ra generación 2026, visitar <a href="https://www.tecnm.mx/?vista=Posgrados">aquí</a> para buscar. Disponible en los tecnológicos de las coudadesd de: Aguascalientes, El Llano Aguascalientes, Tijuana, Los Cabos, Ciudad Consitutición, Calkini, Tapachula, Tláhuac, Jocotitlán, San Felipe del Progreso, León, Ciudad Altamirano, Lázaro Cárdienas, Zacatepec, Linares, Atlixco, Tezuitlán, Zacapoaxtla, Ciudad Valles, Nogales, Nuevo Ladero, Orizaba, Veracruz,
+        <td><span class="tag is-success" target="_blank">2026</span>, profesionalizante, 1ra generación 2026, visitar <a href="https://www.tecnm.mx/?vista=Posgrados">aquí</a> para buscar. Disponible en los tecnológicos de las ciudades de: Aguascalientes, El Llano Aguascalientes, Tijuana, Los Cabos, Ciudad Consitutición, Calkini, Tapachula, Tláhuac, Jocotitlán, San Felipe del Progreso, León, Ciudad Altamirano, Lázaro Cárdienas, Zacatepec, Linares, Atlixco, Tezuitlán, Zacapoaxtla, Ciudad Valles, Nogales, Nuevo Ladero, Orizaba, Veracruz,
   </td>
     </tr>
     <tr>
@@ -286,7 +288,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>En línea</td>
         <td><a href="https://maestriasydiplomados.tec.mx/posgrados/maestria-en-inteligencia-artificial-aplicada" target="_blank">📑</a></td>
         <td>Trimestral</td>
-        <td>Para convocatoria solicitar infomración.</td>
+        <td>Para convocatoria solicitar información.</td>
     </tr>
     <tr>
         <td><a href="https://www.uacj.mx/oferta/programas.html?programa=45210&277&email=miaad@uacj.mx" target="_blank">Inteligencia Artificial y Analítica de Datos</a></td>
@@ -296,7 +298,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Chihuahua</td>
         <td><a href="https://www.uacj.mx/oferta/convocatorias/miaad.html" target="_blank">📑</a></td>
         <td>Anual</td>
-        <td>Profesionalizanto, en línea.</td>
+        <td>Profesionalizante, en línea.</td>
     </tr>
     <tr>
         <td><a href="https://itson.mx/oferta/miacs/Paginas/miacs.aspx" target="_blank">Inteligencia Artificial Centrada en la Sociedad</a></td>
@@ -316,7 +318,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Aguascalientes</td>
         <td><a href="https://mkt.up.edu.mx/ags/maestria-en-inteligencia-artificial" target="_blank">📑</a></td>
         <td>Trimestral</td>
-        <td>Para convocatoria solicitar infomración.</td>
+        <td>Para convocatoria solicitar información.</td>
     </tr>
     <tr>
         <td><a href="https://posgrado.uanl.mx/ofertas_educativas/maestria-en-ciencias-en-inteligencia-artificial-y-optimizacion/" target="_blank">Inteligencia Artificial y Optimización</a></td>
