@@ -14,7 +14,7 @@ theme = "hugo-bulma"
 googleAnalytics = "G-PZZ0XY53MJ"
 
 # Disqus
-#disqusShortname = "ivanvladimir"
+disqusShortname = "ivanvladimir"
 
 # Languages
 defaultContentLanguage = "es"
