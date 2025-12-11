@@ -66,7 +66,6 @@ Dejo <a href="https://ivanvladimir.notion.site/Lista-de-recursos-8695b4dfdffc46d
 <div class="notification is-warning is-size-7" target="_blank">
 Estaré actualizando la información periódicamente; si ves un error o quieres agregar información puedes escribirme <a href="mailto:ivanvladimir+maestria@gmail.com" target="_blank">aquí.</a>
 </div>
-                                                                                                                                                                                                                                                            d
 <div class="notification is-danger is-size-7" target="_blank">
 La información aquí no necesariamente corresponde con los procesos de cada institución, checa las
 convocatorias y las páginas oficiales para entender bien estos procesos y las fechas asociadas. 
@@ -87,6 +86,37 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <th>Observaciones</th>
     </tr>
 	</thead>
+	<tbody>
+    <tr>
+        <td><a href="https://mcd.unison.mx/" target="_blank">Ciencia de Datos</a></td>
+        <td>Universidad de Sonora (UNISON)</td>
+        <td>Pública</td>
+        <td>Hermosillo</td>
+        <td>Sonora</td>
+        <td><a href="https://mcd.unison.mx/wp-content/uploads/2025/11/convocatoria2026.pdf" target="_blank">📑</a></td>
+        <td>Anual</td>
+        <td>Existe una colegiatura <span class="tag is-success" target="_blank">Próximamente</span> </td>
+    </tr>
+    <tr>
+        <td><a href="https://www.infotec.mx/MCDI" target="_blank">Maestría en Ciencia de Datos e Información</a></td>
+        <td>Centro de Investigación e Innovación en Tecnologías de la Información y Comunicación (INFOTEC Ciudad de México)</td>
+        <td>Pública</td>
+        <td>Tlalpan</td>
+        <td>Ciudad de México</td>
+        <td><a href="https://www.infotec.mx/work/models/Infotec/Resource/613/30/images/CONVOCATORIA_MAESTRIA_INFOTEC_2026.pdf" target="_blank">📑</a></td>
+        <td>Anual</td>
+        <td>Es una maestría que dos cedes: Ciudad de México y Aguascalientes</td>
+    </tr>
+    <tr>
+        <td><a href="https://www.infotec.mx/MCDI" target="_blank">Maestría en Ciencia de Datos e Información</a></td>
+        <td>Centro de Investigación e Innovación en Tecnologías de la Información y Comunicación (INFOTEC Aguascalientes)</td>
+        <td>Pública</td>
+        <td>Aguascalientes</td>
+        <td>Aguascalientes</td>
+        <td><a href="https://www.infotec.mx/work/models/Infotec/Resource/613/30/images/CONVOCATORIA_MAESTRIA_INFOTEC_2026.pdf" target="_blank">📑</a></td>
+        <td>Anual</td>
+        <td>Es una maestría que dos cedes: Ciudad de México y Aguascalientes</td>
+    </tr>
     <tr>
         <td><a href="https://posgradoscbi.azc.uam.mx/maestria-en-ciencias-de-la-computacion/" target="_blank">Ciencias de la Computación</a></td>
         <td>Unidad Azcapotzalco de la Universidad Autónoma Metropolitana (UAM)</td>
@@ -229,17 +259,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Anual</td>
         <td></td>
     </tr>
-    <tr>
-        <td><a href="https://mcd.unison.mx/" target="_blank">Ciencia de Datos</a></td>
-        <td>Universidad de Sonora (UNISON)</td>
-        <td>Pública</td>
-        <td>Hermosillo</td>
-        <td>Sonora</td>
-        <td><a href="https://mcd.unison.mx/wp-content/uploads/2025/11/convocatoria2026.pdf" target="_blank">📑</a></td>
-        <td>Anual</td>
-        <td>Existe una colegiatura <span class="tag is-success" target="_blank">Próximamente</span> </td>
-    </tr>
-    <tr>
+   <tr>
         <td><a href="https://www.pcic.unam.mx/" target="_blank">Ciencia e Ingeniería de la Computación</a></td>
         <td>Universidad Nacional Autónoma de México (UNAM)</td>
         <td>Pública</td>
@@ -247,7 +267,17 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Ciudad de México</td>
         <td><a href="https://gaceta.unam.mx/wp-content/uploads/2025/11/251118-suplemento-posgrado-noviembre2025.pdf" target="_blank">📑</a></td>
         <td>Anual</td>
-        <td><span class="tag is-success" target="_blank">2026</span>  </td>
+        <td><span class="tag is-success" target="_blank">2026</span>, es una maestría que dos cedes: Ciudad de México y Mérida</td>
+    </tr>
+    <tr>
+        <td><a href="https://www.pcic.unam.mx/" target="_blank">Ciencia e Ingeniería de la Computación</a></td>
+        <td>Universidad Nacional Autónoma de México (UNAM)</td>
+        <td>Pública</td>
+        <td>Mérida</td>
+        <td>Yucatán</td>
+        <td><a href="https://gaceta.unam.mx/wp-content/uploads/2025/11/251118-suplemento-posgrado-noviembre2025.pdf" target="_blank">📑</a></td>
+        <td>Anual</td>
+        <td><span class="tag is-success" target="_blank">2026</span>, es una maestría que dos cedes: Ciudad de México y Mérida</td>
     </tr>
     <tr>
         <td><a href="https://www.upmetropolitana.edu.mx/oferta-educativa/MART" target="_blank">Inteligencia Artificial</a></td>
