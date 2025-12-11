@@ -98,7 +98,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Existe una colegiatura <span class="tag is-success" target="_blank">Próximamente</span> </td>
     </tr>
     <tr>
-        <td><a href="https://www.infotec.mx/MCDI" target="_blank">Maestría en Ciencia de Datos e Información</a></td>
+        <td><a href="https://www.infotec.mx/MCDI" target="_blank">Ciencia de Datos e Información</a></td>
         <td>Centro de Investigación e Innovación en Tecnologías de la Información y Comunicación (INFOTEC Ciudad de México)</td>
         <td>Pública</td>
         <td>Tlalpan</td>
@@ -108,7 +108,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Es una maestría que dos cedes: Ciudad de México y Aguascalientes</td>
     </tr>
     <tr>
-        <td><a href="https://www.infotec.mx/MCDI" target="_blank">Maestría en Ciencia de Datos e Información</a></td>
+        <td><a href="https://www.infotec.mx/MCDI" target="_blank">Ciencia de Datos e Información</a></td>
         <td>Centro de Investigación e Innovación en Tecnologías de la Información y Comunicación (INFOTEC Aguascalientes)</td>
         <td>Pública</td>
         <td>Aguascalientes</td>
