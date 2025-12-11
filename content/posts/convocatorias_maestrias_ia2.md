@@ -105,7 +105,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Ciudad de México</td>
         <td><a href="https://www.infotec.mx/work/models/Infotec/Resource/613/30/images/CONVOCATORIA_MAESTRIA_INFOTEC_2026.pdf" target="_blank">📑</a></td>
         <td>Anual</td>
-        <td>Es una maestría que dos cedes: Ciudad de México y Aguascalientes</td>
+        <td>Es una maestría con dos cedes: Ciudad de México y Aguascalientes</td>
     </tr>
     <tr>
         <td><a href="https://www.infotec.mx/MCDI" target="_blank">Ciencia de Datos e Información</a></td>
@@ -115,7 +115,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Aguascalientes</td>
         <td><a href="https://www.infotec.mx/work/models/Infotec/Resource/613/30/images/CONVOCATORIA_MAESTRIA_INFOTEC_2026.pdf" target="_blank">📑</a></td>
         <td>Anual</td>
-        <td>Es una maestría que dos cedes: Ciudad de México y Aguascalientes</td>
+        <td>Es una maestría con dos cedes: Ciudad de México y Aguascalientes</td>
     </tr>
     <tr>
         <td><a href="https://posgradoscbi.azc.uam.mx/maestria-en-ciencias-de-la-computacion/" target="_blank">Ciencias de la Computación</a></td>
@@ -267,7 +267,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Ciudad de México</td>
         <td><a href="https://gaceta.unam.mx/wp-content/uploads/2025/11/251118-suplemento-posgrado-noviembre2025.pdf" target="_blank">📑</a></td>
         <td>Anual</td>
-        <td><span class="tag is-success" target="_blank">2026</span>, es una maestría que dos cedes: Ciudad de México y Mérida</td>
+        <td><span class="tag is-success" target="_blank">2026</span>, es una maestría con dos cedes: Ciudad de México y Mérida</td>
     </tr>
     <tr>
         <td><a href="https://www.pcic.unam.mx/" target="_blank">Ciencia e Ingeniería de la Computación</a></td>
@@ -277,7 +277,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Yucatán</td>
         <td><a href="https://gaceta.unam.mx/wp-content/uploads/2025/11/251118-suplemento-posgrado-noviembre2025.pdf" target="_blank">📑</a></td>
         <td>Anual</td>
-        <td><span class="tag is-success" target="_blank">2026</span>, es una maestría que dos cedes: Ciudad de México y Mérida</td>
+        <td><span class="tag is-success" target="_blank">2026</span>, es una maestría con dos cedes: Ciudad de México y Mérida</td>
     </tr>
     <tr>
         <td><a href="https://www.upmetropolitana.edu.mx/oferta-educativa/MART" target="_blank">Inteligencia Artificial</a></td>
