@@ -662,6 +662,106 @@ theses:
       now: "[North American Power](https://www.napower.com/)"
 
 formal:
+    - name: Carlos Morales
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        topic:
+        en: "Social Service: Data labelling - Voice"
+        es: "Servicio Social: Etiquetación de datos - Voz"
+
+    - name: José Carranza
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        topic:
+        en: "Social Service: Data labelling - Voice"
+        es: "Servicio Social: Etiquetación de datos - Voz"
+ 
+    - name: Emiliano Fernandez
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        topic:
+        en: "Social Service: Data labelling - Voice"
+        es: "Servicio Social: Etiquetación de datos - Voz"
+
+    - name: Carlos Franco
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        topic:
+        en: "Social Service: Data labelling - Voice"
+        es: "Servicio Social: Etiquetación de datos - Voz"
+ 
+    - name: Diego Ramírez
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        topic:
+        en: "Social Service: Data labelling - Voice"
+        es: "Servicio Social: Etiquetación de datos - Voz"
+ 
+    - name: Santiago Rodriguez
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        topic:
+        en: "Social Service: Chatbot"
+        es: "Servicio Social: Chatvoice"
+ 
+    - name: Carlos Franco
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        topic:
+        en: "Social Service: Data labelling - Voice"
+        es: "Servicio Social: Etiquetación de datos - Voz"
+ 
+    - name: Carlos Villaseñor
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        topic:
+        en: "Social Service: Chatbot"
+        es: "Servicio Social: Chatvoice"
+ 
+    - name: Donovan Carrasco
+      school: 
+        name: FES Aragon
+        link: "http://www.aragon.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Chatvoice"
+        es: "Servicio Social: Chatbot voz"
+      now:
+
+    - name: Juan Huitrón
+      school:
+        name: FI-UNAM
+        link: "http://www.ingenieria.unam.mx"
+      year: 2025
+      topic:
+        topic:
+        en: "Social Service: Data labelling - speech"
+        es: "Servicio Social: Etiquetació de datos - voz"
+  
     - name: Victor Gonzalez
       school:
         name: FI-UNAM
@@ -671,7 +771,17 @@ formal:
         topic:
         en: "Social Service: Bird singing"
         es: "Servicio Social: Cantos de aves"
- 
+  
+    - name: Ximena Santiago
+      school:
+        name: FC-UNAM
+        link: "http://www.fciencias.unam.mx/"
+      year: 2025
+      topic:
+        en: "Social Service: Chatvoice documentation"
+        es: "Servicio Social: Documentation chatvoice"
+
+
     - name: Emilio Vega
       school:
         name: FC-UNAM
