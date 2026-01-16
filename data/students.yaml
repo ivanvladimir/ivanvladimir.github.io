@@ -1,4 +1,20 @@
 theses:
+    - name: Victor Sebastian Martinez Pozos 
+      school: 
+        name: Posgrado en Ciencias e Ingeniería en Computación
+        link: ""
+      degree:
+        en: MsC Computer Science
+        es: Ciencias de la Computación
+      topic: 
+        es: "Representaciones simbólicas secuenciales mediante aprendizaje autosupervisado"
+        en: "Sequential Symbolic Representations Through Self-Supervised Learning"
+      year: 2026
+      date: 15 de enero de 2026"
+      now:
+      file: pubs/students/robles24textf
+      link: ""
+
     - name: Karina Flores García
       school:
         name: Facultad de Ingeniería -- UNAM
