@@ -2345,6 +2345,19 @@ for Neural Text Summarization with Transformers"
             draft: "pubs/2013/ledesma13distanceA.pdf"
 
     - divulgation:
+        -   bibtex_label: meza26cuando
+            title: "Cuando la IA no puede sola: el caso para las Lenguas Originarias de México"
+            book:
+                title: Capitel
+                link: "https://capitel.humanitas.edu.mx/"
+            authors:
+                - Ivan Meza
+            year: 2026
+            volume: "41"
+            pages: "144-147"
+            links: !!omap
+              - link: "https://issuu.com/universidadhumanitas/docs/capitel._misi_n/146"
+
         -   bibtex_label: meza22elarte
             title: "El arte de escribir… según las computadoras"
             book:
