@@ -11,11 +11,11 @@ Esta es la página para el curso de Lenguajes Formales y Autómatas, por el mome
 
 # Información general
 
-* [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
+* [Programa de estudio (2023, pp 171)](https://www.ingenieria.unam.mx/programas_academicos/images/licenciatura/Computacion/2023/asignaturas_computacion_2023.pdf)
 * [El calendario de la
-    clases](https://docs.google.com/document/d/e/2PACX-1vTRIQ5Fcu1LYE4ngfYRJEA5Qn8D8FMNoDWaEDHEhtrEQ_AnILWaoEHF2qBo7CtsAjOzncW38FHR1fRI/pub)
+    clases](https://docs.google.com/document/d/e/2PACX-1vQIcghg3QNRKSui_MAIAQR9Ia1hlCndum18joHI_5-VeJWJVCKWahgaUkmu_IDqJthtap64l-9SII-3/pub)
 * [Presentación del
-    curso](https://docs.google.com/presentation/d/e/2PACX-1vSbCOrUoyAx_HZCcdX0cRuYL0E-N7nKtMHDtRvCv0D2lVdlIamCaSNfcDfIr7DSGk1cGpkgXZfHHpBX/pub?start=false&loop=false&delayms=3000)
+    curso](https://docs.google.com/presentation/d/e/2PACX-1vRAnHL3xav64DsIrDt6gTPhTtQ8JMcjT47ggIjxb9_qyXO9PULjdNPOPj3216qUz6hop8EXMgjqdM3u/pub?start=false&loop=false&delayms=600000)
 * [Bibliografía](https://docs.google.com/document/d/e/2PACX-1vT4VCQhN2XyPNx3GhwFt1CZ9Do-mv5DVV0E_uf8Joaq0B-6-Vy4how-c3gnrMkDMrxAox0tDNlKYu7-/pub)
 * [Notas/libro del curso](https://ivanvladimir.gitlab.io/lfya_book/)
 
@@ -23,9 +23,10 @@ Esta es la página para el curso de Lenguajes Formales y Autómatas, por el mome
 Adicionalmente recomiendo la lectura de estos documentos:
 
 * [Código de ética de la Universidad Nacional Autónoma de México](http://www.ifc.unam.mx/pdf/codigo-etica-unam.pdf)
+* [Código de Ética y Conducta Profesional de ACM](https://www.acm.org/about-acm/code-of-ethics-in-spanish)
 * [Guía de derechos y deberes de los estudiantes de la UNAM](https://archivos.juridicas.unam.mx/www/bjv/libros/10/4603/2.pdf)
-* [Protocolo para la atención integral de los casos de violencia por razón de género en la UNAM](https://www.gaceta.unam.mx/wp-content/uploads/2022/11/221117-suplemento-protocolo-para-atencion-integral-de-violencia-por-razones-de-genero.pdf)
-* [Paquete informativo de Igualdad de Género 25N](https://www.ingenieria.unam.mx/paginas/paquete_igualdad_genero/)
+* [Género-FI](https://www.ingenieria.unam.mx/genero.php)
+* [Programa de Salud de Mental FI](https://psm.fidigital.unam.mx/)
 
 * * * 
 <a id="forms"></a>
