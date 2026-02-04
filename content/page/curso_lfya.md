@@ -19,7 +19,6 @@ Esta es la página para el curso de Lenguajes Formales y Autómatas, por el mome
 * [Bibliografía](https://docs.google.com/document/d/e/2PACX-1vT4VCQhN2XyPNx3GhwFt1CZ9Do-mv5DVV0E_uf8Joaq0B-6-Vy4how-c3gnrMkDMrxAox0tDNlKYu7-/pub)
 * [Notas/libro del curso](https://ivanvladimir.gitlab.io/lfya_book/)
 
-
 Adicionalmente recomiendo la lectura de estos documentos:
 
 * [Código de ética de la Universidad Nacional Autónoma de México](http://www.ifc.unam.mx/pdf/codigo-etica-unam.pdf)
@@ -27,7 +26,7 @@ Adicionalmente recomiendo la lectura de estos documentos:
 * [Protocolo para la atención integral de los casos de violencia por razón de género en la UNAM](https://www.gaceta.unam.mx/wp-content/uploads/2022/11/221117-suplemento-protocolo-para-atencion-integral-de-violencia-por-razones-de-genero.pdf)
 * [Paquete informativo de Igualdad de Género 25N](https://www.ingenieria.unam.mx/paginas/paquete_igualdad_genero/)
 
-* * * 
+* * *
 <a id="forms"></a>
 
 Solicitudes
@@ -41,6 +40,7 @@ Solicitudes
 
 Sesiones
 ========
+
 | Semana | Tema     | Presentaciones | Notas   | Vídeos  | Notebook |
 |--------|:---------|:--------------:|:-------:|:-------:|:--------:|
 | 0  | Introducción | [🖥️](https://docs.google.com/presentation/d/e/2PACX-1vT-kGUqg4MtKdMTXLCyEwBH4hqCXQIgIQMtr_MTl8vLR5Jw90uZJVcm4paIZOsF8dJBOh81b10t-HwH/pub?start=true&loop=false&delayms=60000) |  [🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/00intro/) |  [📺](https://www.youtube.com/watch?v=vxQGicbsdFQ) | |
@@ -54,7 +54,6 @@ Sesiones
 | 8  | La máquina con cinta | [🖥️](https://docs.google.com/presentation/d/e/2PACX-1vRZk39eT626zJkSSLUvxvfMWA6dHojVMzjwWfd-KtIZ0sY_mkyk4DQ0yQJm-sIWK4V6-LLvAj-V0LBi/pub?start=false&loop=false&delayms=60000) | [🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/08lam%C3%A1quinaconcinta/) | [📺](https://www.youtube.com/watch?v=E2j91b4MoQw) | [📓](https://colab.research.google.com/github/ivanvladimir/maquinas_notebooks/blob/main/lfya/08%20Maquinas%20con%20cinta.ipynb) |
 | 9  | Máquinas que comen máquinas | [🖥️](https://docs.google.com/presentation/d/e/2PACX-1vTYlRbNWyngeP9N7_sYlKquR6FE_LkWL7W6lbrjCTSlgXbKuRGaUl6h5ugan_CWCc1ur_YhK8DqAN1W/pub?start=false&loop=false&delayms=60000) | [🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/09m%C3%A1quinasquecomenotrasm%C3%A1quinas/) | [📺](https://www.youtube.com/watch?v=vIsyjCCcrZA) [📺](https://www.youtube.com/watch?v=_RXz6Sqa9Sc)  |  |
 | 10 | Extra: Recapitulación | [🖥️](https://docs.google.com/presentation/d/e/2PACX-1vS7Q-1YnvAf2SOE932uScwUMQeR258MHl7NBEzgwYN5UHYOsM4Z1Y9zHSDuj7ovLzcxclJyE9RoO1Az/pub?start=false&loop=false&delayms=60000) | | | |
-
 
 * * *
 
@@ -72,7 +71,7 @@ lenguajes](https://ivanvladimir.github.io/lfya_ejercicios/01_problemas_lenguajes
 contexto](https://ivanvladimir.github.io/lfya_ejercicios/04_problemas_gramaticas.html)
 6. [Autómata de
 pila](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/06_2_ap_examples.html)
-7.  [Autómatas de pila y sus
+7. [Autómatas de pila y sus
 límites](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/07_2_ldc_examples.html)
 8. [Autómatas lineales con
 frontera](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/08_2_alf_examples.html)
@@ -81,7 +80,6 @@ Turing](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/09_2_mt_examples.h
 10. [Máquinas de Turing
 Calculadora](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/10_2_mt_calculator.html)
 [Actividad](https://docs.google.com/document/d/1me6MlM9caQ2_RGlBeB1zCYPWLQQf7j_E2apqMy13y1w/pub)
-
 
 * * *
 
@@ -106,7 +104,6 @@ Revisiones
 * [Batería de preguntas]()
 * [Rúbrica]()
 
-
 * * *
 
 <a id="revision"></a>
@@ -116,7 +113,6 @@ Hilos de twitter
 
 1. [Motivación](https://twitter.com/ivanvladimir/status/1488036310514237443?s=20&t=6nK1kR8QVqZt-hVx8LUdfQ)
 2. [Qué hacen las máquinas computacionales](https://twitter.com/ivanvladimir/status/1493528264345804802?s=20&t=kzItbE5Dl7H_74YwVB62gA)
-
 
 Recursos externos
 =================
@@ -146,7 +142,6 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 14. [Máquina de Turing](https://martinugarte.com/turingmachine/)
 15. [Links interesantes en el tema](http://ivanvladimir.tumblr.com/tagged/lfya)
 
-
 * * *
 
 <a id="previous"></a>
@@ -154,6 +149,7 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 Cursos anteriores
 =================
 
+* <a href='{{< ref "curso_lfya_2026I" >}}'>2026-I</a>
 * <a href='{{< ref "curso_lfya_2025II" >}}'>2025-II</a>
 * <a href='{{< ref "curso_lfya_2025I" >}}'>2025-I</a>
 * <a href='{{< ref "curso_lfya_2024II" >}}'>2024-II</a>
@@ -172,4 +168,3 @@ Cursos anteriores
 * <a href='{{< ref "curso_lfya_2017II" >}}'>2017-II</a>
 * <a href='{{< ref "curso_lfya_2016II" >}}'>2016-II</a>
 * <a href='{{< ref "curso_lfya_2016I" >}}'>2016-I</a>
-
