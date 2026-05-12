@@ -1,6 +1,29 @@
 ---
 !!omap
     - congress:
+        -   bibtex_label: meza-etal-2026-construction
+            title: "The Construction of a Mixe Variant Parallel Corpus"
+            book:
+                title: "Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)"
+                link: "https://lrec.elra.info/conference/2026/main"
+            authors:
+                - Ivan Meza
+                - Delfino Marquez
+                - Martha Ramírez
+                - Victoriano Santiago 
+                - Jonathan Santiago
+                - Carlos Hernández
+            year: 2026
+            links: !!omap
+                - link: "https://lrec.elra.info/lrec2026-main-274"
+                - pdf: "http://www.lrec-conf.org/proceedings/lrec2026/pdf/2026.lrec2026-1.274.pdf"
+                - doi: "https://doi.org/10.63317/4iizmd3in9aj"
+            pages: "3456--3461"
+            info:
+                ISSN: "2522-2686"
+                ISBN: "978-2-493814-49-4"
+                DOI: "https://doi.org/10.63317/4fxzgre27xzj"
+
         -   bibtex_label: dominguez25alternatives
             title: "Alternative Strategies for Feature Engineering in a Mexican Sign Language Recognition"
             book:
