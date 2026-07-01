@@ -884,6 +884,27 @@
                 DOI: 10.5772/56906
 
     - journal:
+        -   bibtex_label: flores_muñoz26modeling
+            title: "Modeling Oral Narrative in Central Veracruz, Mexico: A Digital Itinerant Community-Based Library/Museum "
+            book:
+                title: "Journal of Cultural Analytics"
+                link: "https://culturalanalytics.org/"
+            authors:
+                - "Julieta Flores-Muñoz"
+                - Ivan Meza
+                - Zian Fanti
+                - "Alicia Mayahua-Calihua"
+                - Victor Quiahua
+                - "Aracely Mayahua-Calihua"
+            year: 2026
+            num: "Computational Approaches to Cultural Heritage in the Global South"
+            pages: "29"
+            links: !!omap
+                - pdf: "Modeling Oral Narrative in Central Veracruz, Mexico: A Digital Itinerant Community-Based Library/Museum "
+            info:
+                ISSN:
+                    online: 2371-4549
+                DOI: "https://doi.org/10.22148/jca.1059"
         -   bibtex_label: reyes35chatbot
             title: "Chatbot Mar para Primeros Auxilios Psicológicos: una innovación en la atención inmediata de crisis por accidentes de tránsito"
             book:
@@ -1626,6 +1647,26 @@
                 DOI: "10.1007/3-540-45715-1_18"
 
     - chapter:
+        -   bibtex_label: meza26ethical
+            title: Ethical Representation of Cultural Aspects in Robots
+            book: 
+                title: "Handbook of Intelligent Robots"
+                link: "https://doi.org/10.1201/9781003643456"
+            authors:
+                - Ivan Meza
+                - "Carlos Cruz-Mendoza"
+                - Mauricio Reyes
+                - Ximena Gutierrez
+            pages: "2015-227"
+            year: 2026
+            info:
+                ISBN: "978-1-041-07979-8"
+                eISBN: "978-1-003-64345-6"
+                DOI: "https://doi.org/10.1201/9781003643456"
+            links: !!omap
+                - link: "https://www.taylorfrancis.com/chapters/edit/10.1201/9781003643456-13/ethical-representation-cultural-aspects-robots-ivan-meza-ruiz-carlos-cruz-mendoza-mauricio-reyes-ximena-gutierrez"
+
+
         -   bibtex_label: alizadeh24reinforcement
             title: Reinforcement Learning for Expert Finding from Web Search Results
             book: 
