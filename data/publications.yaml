@@ -1743,7 +1743,7 @@
                 link: "https://aclanthology.org/volumes/2026.iwslt-1/"
             authors:
                 - Diego Barriga
-                - Amilkar Gazqu
+                - Amilkar Gazque
                 - Mikel Segura
                 - "Carlos Hernández-Mena"
                 - "Ximena Gutierrez-Vasques"
@@ -1751,14 +1751,12 @@
             year: 2006
             pages: "232–237"
             links: !!omap
-                - pdf: "https://aclanthology.org/2026.semeval-1.291.pdf"
-                - abstract: "https://aclanthology.org/2026.semeval-1.291/"
-                - doi: "https://doi.org/10.18653/v1/2026.semeval-1.291"
+                - pdf: "https://aclanthology.org/2026.iwslt-1.26.pdf"
+                - abstract: "https://aclanthology.org/2026.iwslt-1.26/"
+                - doi: "https://doi.org/10.18653/v1/2026.iwslt-1.26"
             info:
                 ISBN: "979-8-89176-414-9"
-                DOI: "https://doi.org/10.18653/v1/2026.semeval-1"
-
-
+                DOI: "https://doi.org/10.18653/v1/2026.iwslt-1.0"
 
         -   bibtex_label: camacho-gonzalez-etal-2026-l52
             title: "L52+IIMA-UNAM at SemEval-2026 Task 1 (MWAHAHA): Joke Selection Through a Multi-Stage Prompt-Engineering and Heuristic Pipeline"
@@ -1775,11 +1773,12 @@
             year: 2006
             pages: "2301–2306"
             links: !!omap
-                - pdf: "https://aclanthology.org/2026.iwslt-1.26.pdf"
-                - abstract: "https://aclanthology.org/2026.iwslt-1.26/"
-                - doi: "https://doi.org/10.18653/v1/2026.iwslt-1.26"
+                - pdf: "https://aclanthology.org/2026.semeval-1.291.pdf"
+                - abstract: "https://aclanthology.org/2026.semeval-1.291/"
+                - doi: "https://doi.org/10.18653/v1/2026.semeval-1.291"
             info:
-                DOI: "https://doi.org/10.18653/v1/2026.iwslt-1.0"
+                ISBN: "979-8-89176-414-9"
+                DOI: "https://doi.org/10.18653/v1/2026.semeval-1"
 
         -   bibtex_label: baez23iimas
             title: "IIMAS-UNAM Team entry: Transformer Adapters for Sentiment Analysis of REST-MEX 2023"
