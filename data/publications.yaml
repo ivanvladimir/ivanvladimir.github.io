@@ -1657,7 +1657,7 @@
                 - "Carlos Cruz-Mendoza"
                 - Mauricio Reyes
                 - Ximena Gutierrez
-            pages: "2015-227"
+            pages: "215-227"
             year: 2026
             info:
                 ISBN: "978-1-041-07979-8"
@@ -1736,6 +1736,51 @@
                 ISBN: "978-190-430-386-2"
 
     - workshop:
+        -   bibtex_label: barriga-martinez-etal-2026-mapudungun
+            title: "Mapudungun-Spanish Speech Translation: A Low-Resource End-to-End System for the IWSLT 2026 Shared Task"
+            book:
+                title: "Proceedings of the 23rd International Conference on Spoken Language Translation (IWSLT 2026)"
+                link: "https://aclanthology.org/volumes/2026.iwslt-1/"
+            authors:
+                - Diego Barriga
+                - Amilkar Gazqu
+                - Mikel Segura
+                - "Carlos Hernández-Mena"
+                - "Ximena Gutierrez-Vasques"
+                - Ivan Meza
+            year: 2006
+            pages: "232–237"
+            links: !!omap
+                - pdf: "https://aclanthology.org/2026.semeval-1.291.pdf"
+                - abstract: "https://aclanthology.org/2026.semeval-1.291/"
+                - doi: "https://doi.org/10.18653/v1/2026.semeval-1.291"
+            info:
+                ISBN: "979-8-89176-414-9"
+                DOI: "https://doi.org/10.18653/v1/2026.semeval-1"
+
+
+
+        -   bibtex_label: camacho-gonzalez-etal-2026-l52
+            title: "L52+IIMA-UNAM at SemEval-2026 Task 1 (MWAHAHA): Joke Selection Through a Multi-Stage Prompt-Engineering and Heuristic Pipeline"
+            book:
+                title: "Proceedings of the 20th International Workshop on Semantic Evaluation (2026)"
+                link: "https://aclanthology.org/volumes/2026.semeval-1/"
+            authors:
+                - Adolfo Camacho
+                - Ximena Cruz
+                - "Natalia Godíne-Aldana"
+                - "Lizeth Placios-Patiño"
+                - Ramón Rangel
+                - Ivan Meza
+            year: 2006
+            pages: "2301–2306"
+            links: !!omap
+                - pdf: "https://aclanthology.org/2026.iwslt-1.26.pdf"
+                - abstract: "https://aclanthology.org/2026.iwslt-1.26/"
+                - doi: "https://doi.org/10.18653/v1/2026.iwslt-1.26"
+            info:
+                DOI: "https://doi.org/10.18653/v1/2026.iwslt-1.0"
+
         -   bibtex_label: baez23iimas
             title: "IIMAS-UNAM Team entry: Transformer Adapters for Sentiment Analysis of REST-MEX 2023"
             book:

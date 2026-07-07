@@ -11,6 +11,54 @@
         es: "Facultad de ingeniría, UNAM"
     link:
         "http://www.ingenieria.unam.mx/"
+  link: "curso_lfya_2026II"
+  year: "2026II"
+
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer
+  class:
+    en: Formal Languages and Automata
+    es: Lenguajes formales y autómatas
+  school:
+    name:
+        en: "Engineering School, UNAM"
+        es: "Facultad de ingeniría, UNAM"
+    link:
+        "http://www.ingenieria.unam.mx/"
+  link: "curso_lfya_2026I"
+  year: "2026I"
+
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer
+  class:
+    en: Formal Languages and Automata
+    es: Lenguajes formales y autómatas
+  school:
+    name:
+        en: "Engineering School, UNAM"
+        es: "Facultad de ingeniría, UNAM"
+    link:
+        "http://www.ingenieria.unam.mx/"
+  link: "curso_lfya_2025II"
+  year: "2025II"
+
+- type: normal
+  role:
+    es: Maestro
+    en: Lecturer
+  class:
+    en: Formal Languages and Automata
+    es: Lenguajes formales y autómatas
+  school:
+    name:
+        en: "Engineering School, UNAM"
+        es: "Facultad de ingeniría, UNAM"
+    link:
+        "http://www.ingenieria.unam.mx/"
   link: "curso_lfya_2025I"
   year: "2025I"
 
