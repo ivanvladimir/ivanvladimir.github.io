@@ -32,6 +32,9 @@ footnote= true
   tag = "tags"
   category = "categories"
 
+[sitemap]
+  changeFreq = 'weekly'
+
 [languages.en]
   languageName = "English"
 
