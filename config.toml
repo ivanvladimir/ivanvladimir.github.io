@@ -33,7 +33,7 @@ footnote= true
   category = "categories"
 
 [sitemap]
-  changeFreq = 'weekly'
+  changeFreq = 'monthly'
 
 [languages.en]
   languageName = "English"
