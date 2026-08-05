@@ -13,9 +13,9 @@ Esta es la página para el curso de Lenguajes Formales y Autómatas, por el mome
 
 * [Programa de estudio (2023, pp 171)](https://www.ingenieria.unam.mx/programas_academicos/images/licenciatura/Computacion/2023/asignaturas_computacion_2023.pdf)
 * [El calendario de la
-    clases](https://docs.google.com/document/d/e/2PACX-1vQIcghg3QNRKSui_MAIAQR9Ia1hlCndum18joHI_5-VeJWJVCKWahgaUkmu_IDqJthtap64l-9SII-3/pub)
+    clases](https://docs.google.com/document/d/e/2PACX-1vTG8UQPOfoE4TVxdp7SGB7M0ONNApIfPaYH9viGXEgAfjNVIDEyAzLMtzgajOEp3UnqlNDqYq_Iyv6-/pub)
 * [Presentación del
-    curso](https://docs.google.com/presentation/d/e/2PACX-1vRAnHL3xav64DsIrDt6gTPhTtQ8JMcjT47ggIjxb9_qyXO9PULjdNPOPj3216qUz6hop8EXMgjqdM3u/pub?start=false&loop=false&delayms=600000)
+    curso]()
 * [Bibliografía](https://docs.google.com/document/d/e/2PACX-1vT4VCQhN2XyPNx3GhwFt1CZ9Do-mv5DVV0E_uf8Joaq0B-6-Vy4how-c3gnrMkDMrxAox0tDNlKYu7-/pub)
 * [Notas/libro del curso](https://ivanvladimir.gitlab.io/lfya_book/)
 
@@ -60,27 +60,21 @@ Sesiones
 
 <a id="practicas"></a>
 
-Sesiones prácticas
-==================
+Sesiones de ejercicios
+======================
 
-1. [Problemas con conjuntos](https://drive.google.com/file/d/1HrMgcp4jqow1thPTIPgXC8IidnnPggcB/view)
-2. [Problemas con
-lenguajes](https://ivanvladimir.github.io/lfya_ejercicios/01_problemas_lenguajes.html)
-3. [Problemas máquinas sin memoria](https://ivanvladimir.github.io/lfya_ejercicios/02_problemas_maquinas_sin_memoria.html)
-4. [Problemas máquinas que están en varios lugares](https://ivanvladimir.github.io/lfya_ejercicios/03_problemas_maquinas_en_varios_lugares.html)
-5. [Gramáticas libres de
-contexto](https://ivanvladimir.github.io/lfya_ejercicios/04_problemas_gramaticas.html)
-6. [Autómata de
-pila](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/06_2_ap_examples.html)
-7. [Autómatas de pila y sus
-límites](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/07_2_ldc_examples.html)
-8. [Autómatas lineales con
-frontera](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/08_2_alf_examples.html)
-9. [Máquinas de
-Turing](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/09_2_mt_examples.html)
-10. [Máquinas de Turing
-Calculadora](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/10_2_mt_calculator.html)
-[Actividad](https://docs.google.com/document/d/1me6MlM9caQ2_RGlBeB1zCYPWLQQf7j_E2apqMy13y1w/pub)
+| Semana | Títutlo |
+|-----|------|
+| 01 | [Ejecicios con lenguajes](https://ivanvladimir.gitlab.io/presentaciones/courses/lfya/01_problemas_con_lenguajes.html) |
+| 02 | [Ejercicios con máquinas sin memoria](https://ivanvladimir.gitlab.io/presentaciones/courses/lfya/02_problemas_maquinas_sin_memoria.html) |
+| 03 | [Ejercicios con máquinas que están en varios lugares](https://ivanvladimir.gitlab.io/presentaciones/courses/lfya/03_problemas_maquinas_en_varios_lugares.html) |
+| 04 | [Ejercicios con gramáticas libres de contexto](https://ivanvladimir.gitlab.io/presentaciones/courses/lfya/04_problemas_gramaticas.html) |
+| 05 | [Ejercicios con Autómatas de pila](https://ivanvladimir.gitlab.io/presentaciones/courses/lfya/05_problemas_automatas_de_pila.html) |
+| 06 | [Ejercicios con Automatas de pila y sus límites](https://ivanvladimir.gitlab.io/presentaciones/courses/lfya/06_problemas_automatas_de_pila_limites.html) |
+| 07 | [Ejercicios con Automatas de doble pila](https://ivanvladimir.gitlab.io/presentaciones/courses/lfya/07_problemas_automatas_de_doble_pila.html) |
+| 08 | [Ejercicios con Máquinas de Turing](https://ivanvladimir.gitlab.io/presentaciones/courses/lfya/08_problemas_maquinas_de_turing.html) |
+| 09 | [Ejercicio de Máquina de Turing calculadora](https://ivanvladimir.gitlab.io/presentaciones/courses/lfya/09_problemas_maquina_calculadora.html) |
+| 10 | [Revisión de ejercicios](https://ivanvladimir.gitlab.io/presentaciones/courses/lfya/09_problemas_revision.html) |
 
 * * *
 
