@@ -13,9 +13,9 @@ Esta es la página para el curso de Lenguajes Formales y Autómatas, por el mome
 
 * [Programa de estudio (2023, pp 171)](https://www.ingenieria.unam.mx/programas_academicos/images/licenciatura/Computacion/2023/asignaturas_computacion_2023.pdf)
 * [El calendario de la
-    clases](https://docs.google.com/document/d/e/2PACX-1vTG8UQPOfoE4TVxdp7SGB7M0ONNApIfPaYH9viGXEgAfjNVIDEyAzLMtzgajOEp3UnqlNDqYq_Iyv6-/pub)
+    clases](https://ivanvladimir.gitlab.io/presentaciones/courses/lfya/org/calendar27i.html)
 * [Presentación del
-    curso]()
+    curso](https://ivanvladimir.gitlab.io/presentaciones/courses/lfya/org/curso27i.html)
 * [Bibliografía](https://docs.google.com/document/d/e/2PACX-1vT4VCQhN2XyPNx3GhwFt1CZ9Do-mv5DVV0E_uf8Joaq0B-6-Vy4how-c3gnrMkDMrxAox0tDNlKYu7-/pub)
 * [Notas/libro del curso](https://ivanvladimir.gitlab.io/lfya_book/)
 

@@ -1,4 +1,19 @@
     -   name:
+            en: "Ayuuk-Spanish parallel corpus"
+            es: "Corpus paralelo Ayuuk español"
+        type: corpus
+        codename:
+            es: Ayuuk-español
+            en: Ayuuk-spanish
+        link: "https://gitlab.com/l52mas/ayuuk-spanish"
+        license:
+            name: Creative Commons
+            link: "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+        description:
+            en: Parallel corpus Ayuuk/Mixe del Istmo and Spanish.
+            es: Corpus paralelo entre el Ayuuk/Mixel del Istmo y español
+ 
+    -   name:
             es: "Transcripción y grabaciones de Wikipedia Grabada"
             en: "Wikipedia Spanish Speech and Transcripts"
         type: corpus
