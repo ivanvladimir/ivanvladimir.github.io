@@ -8,7 +8,7 @@
                     }
         }">
 
-    <h1 class="subtitle is-3 has-text-centered"> {{ .Params.title }} </h1>
+    <h1 class="subtitle is-3 h1-pill"> {{ .Params.title }} </h1>
 
     <div class="field" style="max-width: 24rem;">
         <div class="control has-icons-left">
@@ -30,6 +30,7 @@
 	<div class="mt-5">
 	{{ $s.Set "year" "" }}
 	{{ $first := true }}
+	{{ $index := 0 }}
 	{{ range sort ($s.Get "pub_year") "year" "desc"}}
 			{{ if (ne ($s.Get "year") .year)}}
 				{{ if not $first }}</div>{{ end }}
@@ -38,7 +39,8 @@
 				{{ $s.Set "year" .year }}
 				{{ $first = false }}
 			{{ end}}
-		<div x-show="show_item($el)" class="has-text-black mb-5">{{ partial "publication.html" (dict "pub" . "type" ._type) }}</div>
+		{{ $index = add $index 1 }}
+		<div x-show="show_item($el)" class="has-text-black mb-5">{{ partial "publication.html" (dict "pub" . "type" ._type "index" $index) }}</div>
 	{{ end }}
 	{{ if not $first }}</div>{{ end }}
 	</div>

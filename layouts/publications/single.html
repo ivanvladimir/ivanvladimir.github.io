@@ -8,7 +8,7 @@
                     }
         }">
 
-    <h1 class="subtitle is-3 has-text-centered"> {{ .Params.title }} </h1>
+    <h1 class="subtitle is-3 h1-pill"> {{ .Params.title }} </h1>
 
     <div class="field" style="max-width: 24rem;">
         <div class="control has-icons-left">
@@ -17,6 +17,8 @@
         </div>
     </div>
 
+	{{ $s := newScratch }}
+	{{ $s.Set "index" 0 }}
 	<div class="mt-5">
 	{{ range $k, $v := hugo.Data.publications }}
 		{{ $type := "" }}
@@ -27,7 +29,7 @@
 		{{ end }}
 		<div x-show="show_item($el)">
 			<h2 class="subtitle is-3 has-text-centered mt-6"> {{ i18n $type }} </h2>
-			{{ partial "publications.html" (dict "list" $list "type" $type) }}
+			{{ partial "publications.html" (dict "list" $list "type" $type "s" $s) }}
 		</div>
 	{{ end }}
 	</div>

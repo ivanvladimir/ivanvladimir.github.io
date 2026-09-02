@@ -1,0 +1,42 @@
+{{- $pub := .pub -}}
+{{- $type := .type -}}
+{{- $entrytype := "misc" -}}
+{{- if in (slice "congress" "workshop") $type }}{{ $entrytype = "inproceedings" }}
+{{- else if in (slice "journal" "journal_jcr") $type }}{{ $entrytype = "article" }}
+{{- else if in (slice "chapter" "ln") $type }}{{ $entrytype = "incollection" }}
+{{- else if eq $type "tech" }}{{ $entrytype = "techreport" }}
+{{- end -}}
+{{- $s := newScratch -}}
+{{- range $pub.links -}}
+  {{- range $k, $v := . -}}
+    {{- if eq $k "doi" }}{{ $s.Set "doi" $v }}{{ end -}}
+    {{- if eq $k "link" }}{{ $s.Set "url" $v }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- if reflect.IsMap $pub.info -}}
+  {{- with $pub.info.DOI }}{{ if not ($s.Get "doi") }}{{ $s.Set "doi" . }}{{ end }}{{ end -}}
+{{- end -}}
+@{{ $entrytype }}{ {{- $pub.bibtex_label -}},
+  title     = {{"{"}}{{ $pub.title }}{{"}"}},
+  author    = {{"{"}}{{ delimit $pub.authors " and " }}{{"}"}},
+{{- if eq $entrytype "article" }}
+  journal   = {{"{"}}{{ $pub.book.title }}{{"}"}},
+{{- else if eq $entrytype "techreport" }}
+  institution = {{"{"}}{{ $pub.book.title }}{{"}"}},
+{{- else }}
+  booktitle = {{"{"}}{{ $pub.book.title }}{{"}"}},
+{{- end }}
+{{- with (or $pub.vol $pub.volume) }}
+  volume    = {{"{"}}{{ . }}{{"}"}},
+{{- end }}
+{{- with $pub.pages }}
+  pages     = {{"{"}}{{ . }}{{"}"}},
+{{- end }}
+  year      = {{"{"}}{{ printf "%v" $pub.year }}{{"}"}},
+{{- with ($s.Get "doi") }}
+  doi       = {{"{"}}{{ . }}{{"}"}},
+{{- end }}
+{{- with ($s.Get "url") }}
+  url       = {{"{"}}{{ . }}{{"}"}},
+{{- end }}
+}

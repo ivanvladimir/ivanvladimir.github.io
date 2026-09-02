@@ -1,7 +1,8 @@
 {{- $pub := .pub -}}
 {{- $type := .type -}}
+{{- $index := .index -}}
 <div class="box" x-data="{ open: false, copied: false }">
-	<p class="title is-5 is-spaced mb-2">{{ $pub.title }}</p>
+	<p class="title is-5 is-spaced mb-2">{{ with $index }}<span class="tag is-rounded is-link mr-2">{{ . }}</span>{{ end }}{{ $pub.title }}</p>
 	<p class="subtitle is-6 has-text-grey-dark mb-2">
 		{{ partial "authors.html" (dict "authors" $pub.authors "size" (sub (len $pub.authors) 2)) }}
 	</p>

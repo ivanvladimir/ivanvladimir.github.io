@@ -1,0 +1,35 @@
+{{ define "main" }}
+
+<h1 class="title is-2 has-text-centered mt-5"> {{ .Title }} </h1>
+
+{{ with .Content }}
+<section class="section">
+    <div class="container content">
+    {{ . }}
+    </div>
+</section>
+{{ end }}
+
+{{ $truncate := default true .Site.Params.truncate }}
+{{ range .Paginator.Pages }}
+
+{{ if (ne .Page.Params.no_index true) }}
+
+<section class="section">
+    <div class="container">
+
+    {{ if $truncate }}
+        {{ .Render "summary" }}
+    {{ else }}
+        {{ .Render "content" }}
+    {{ end }}
+	</div>
+</section>
+
+{{ end }}
+
+{{ end }}
+
+{{ partial "paginator" . }}
+
+{{ end }}
