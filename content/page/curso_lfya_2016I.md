@@ -24,8 +24,7 @@ Información general:
 
 <a id="sessions"></a>
 
-Sesiones
-========
+## Sesiones
 
 1. [Introducción](http://www.slideshare.net/IvanVladimirMezaRuiz/qu-es-computacin)
 2. [De lenguajes y 
@@ -58,8 +57,7 @@ Recapitulación](http://www.slideshare.net/IvanVladimirMezaRuiz/recapitulacin-57
 
 <a id="practicas"></a>
 
-Sesiones prácticas
-==================
+## Sesiones prácticas
 
 1. [Python para 
 programadores](http://www.slideshare.net/IvanVladimirMezaRuiz/python-para-programadores-57685101)
@@ -91,7 +89,7 @@ problemas](http://www.slideshare.net/IvanVladimirMezaRuiz/revisin-de-problemas)
 <a id="revision"></a>
 
 
-# Revisión uno
+## Revisión uno
 
 * [Problemas de revisión 
 uno](http://www.slideshare.net/IvanVladimirMezaRuiz/revisin-uno)
@@ -102,7 +100,7 @@ Lecturas recomendadas:
 * Documentación de [expresiones 
 regulares](https://docs.python.org/2/library/re.html) para python
 
-# Revisión dos
+## Revisión dos
 
 * [Problemas de revisión 
 dos](http://www.slideshare.net/IvanVladimirMezaRuiz/revisin-dos)
@@ -114,7 +112,7 @@ dos](http://www.slideshare.net/IvanVladimirMezaRuiz/revisin-dos)
 java](http://docs.oracle.com/javase/specs/jls/se7/html/jls-18.html)
 * [La sintaxis de python](https://docs.python.org/3/reference/grammar.html) 
 
-# Revisión tres
+## Revisión tres
 
 * [Problemas de revisión 
 tres](http://www.slideshare.net/IvanVladimirMezaRuiz/revisin-tres)
@@ -126,8 +124,7 @@ tres](http://www.slideshare.net/IvanVladimirMezaRuiz/revisin-tres)
 
 <a id="software"></a>
 
-Recursos
-==================
+## Recursos
 
 1. [Jerarquía de Chomsky extendidas hechas por el 
 curso](http://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2016-i)
@@ -141,8 +138,7 @@ curso](http://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2016-
 
 <a id="biblio"></a>
 
-Bibliografía
-=============
+## Bibliografía
 
 * CASES MUÑOZ, Rafael y Márquez Villodre, Lluís [Lenguajes, gramáticas y 
 autómatas](https://books.google.com.mx/books?id=tN79PIzTEHYC). México 
@@ -176,10 +172,9 @@ Addison-Wesley, 1998
 
 <a id="resources"></a>
 
-Recursos externos
-=================
+## Recursos externos
 
-#### Otros cursos similares en español
+##### Otros cursos similares en español
 
 * [Materia: Autómatas y Lenguajes Formales, material Dr. Francisco Hernández, 
 FC/UNAM)](http://lya.fciencias.unam.mx/fhq/Cursos/ALF)

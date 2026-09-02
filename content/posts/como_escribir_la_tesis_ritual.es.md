@@ -24,8 +24,7 @@ ideas.
 {{< figure src="/~ivanvladimir/images/cat_ritual.jpg" >}}
 
 
-Errores comunes
----------------
+### Errores comunes
 
 Antes de hablar de las sugerencias es bueno mencionar las estrategias que 
 harán dolorosa la escritura:
@@ -59,8 +58,7 @@ importante de la tesis es la investigación, ésta es la que tiene que ser
 perfecta y exhaustiva, la tesis es solo un documento en extenso de la 
 investigación.
 
-Rituales
---------
+### Rituales
 
 Mi recomendación para adquirir la disciplina de escribir es crear un ritual al 
 rededor del proceso. El propósito de este ritual debe indicarnos que en esa 

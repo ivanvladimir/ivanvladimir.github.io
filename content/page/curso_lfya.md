@@ -9,7 +9,7 @@ language: es
 
 Esta es la página para el curso de Lenguajes Formales y Autómatas, por el momento está página está en constante actualización.
 
-# Información general
+## Información general
 
 * [Programa de estudio (2023, pp 171)](https://www.ingenieria.unam.mx/programas_academicos/images/licenciatura/Computacion/2023/asignaturas_computacion_2023.pdf)
 * [El calendario de la
@@ -30,8 +30,7 @@ Adicionalmente recomiendo la lectura de estos documentos:
 * * *
 <a id="forms"></a>
 
-Solicitudes
-===========
+## Solicitudes
 
 <a class="button is-primary is-outlined" href="https://forms.gle/4fxD7CzdkZBymd8q9">Reposición de inasistencia</a>
 
@@ -39,8 +38,7 @@ Solicitudes
 
 <a id="sessions"></a>
 
-Sesiones
-========
+## Sesiones
 
 | Semana | Tema     | Presentaciones | Notas   | Vídeos  | Notebook |
 |--------|:---------|:--------------:|:-------:|:-------:|:--------:|
@@ -60,8 +58,7 @@ Sesiones
 
 <a id="practicas"></a>
 
-Sesiones de ejercicios
-======================
+## Sesiones de ejercicios
 
 | Semana | Títutlo |
 |-----|------|
@@ -80,21 +77,20 @@ Sesiones de ejercicios
 
 <a id="revisiones"></a>
 
-Revisiones
-==========
+## Revisiones
 
-## Revisión 1
+### Revisión 1
 
 * [Batería de
     preguntas]()
 * [Rúbrica]()
 
-## Revisión 2
+### Revisión 2
 
 * [Batería de preguntas]()
 * [Rúbrica]()
 
-## Revisión 3
+### Revisión 3
 
 * [Batería de preguntas]()
 * [Rúbrica]()
@@ -103,14 +99,12 @@ Revisiones
 
 <a id="revision"></a>
 
-Hilos de twitter
-================
+## Hilos de twitter
 
 1. [Motivación](https://twitter.com/ivanvladimir/status/1488036310514237443?s=20&t=6nK1kR8QVqZt-hVx8LUdfQ)
 2. [Qué hacen las máquinas computacionales](https://twitter.com/ivanvladimir/status/1493528264345804802?s=20&t=kzItbE5Dl7H_74YwVB62gA)
 
-Recursos externos
-=================
+## Recursos externos
 
 1. [Jerarquía de Chomsky extendidas hechas por el curso
 2019-II](https://speakerdeck.com/ivanvladimir/jerarquias-de-chomsky-2020-i)
@@ -141,8 +135,7 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 
 <a id="previous"></a>
 
-Cursos anteriores
-=================
+## Cursos anteriores
 
 * <a href='{{< ref "curso_lfya_2026II" >}}'>2026-II</a>
 * <a href='{{< ref "curso_lfya_2026I" >}}'>2026-I</a>

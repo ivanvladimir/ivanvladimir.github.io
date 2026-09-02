@@ -10,8 +10,7 @@ summary:
     Definition of service robots, interaction, tasks and skills.  We also 
     review the sensors and actuors in Golem.
 
-Robots de servicio
-==================
+## Robots de servicio
 
 Golem-II+ es un robot de servicio, este tipo de robots son objeto de estudio en 
 el área de robótica con el objetivo de crear los mayordomos del futuro. En un 
@@ -43,8 +42,7 @@ es que en el mismo robot sea capaz de ejecutar todas las tareas, pero no
 esperamos en un principio, que mientras hace una tarea el robot pueda 
 cambiarse a otra, o hacer algo nuevo. 
 
-El robot Golem
-==============
+## El robot Golem
 
 Un eje central que el Grupo Golem propone para alcanzar el objetivo de 
 robots de servicio es el análisis de la interacción que necesita hacer el 
@@ -80,8 +78,7 @@ robótica que sería su "esqueleto" y "cuerpo". Esta estructura le ayuda a
 sostener los diferentes dispositivos y trasmitir su personalidad a sus 
 usuarios.
 
-Habilidades
-===========
+## Habilidades
 
 Adicionalmente, a los dispositivos y estructura el robot tiene un "cerebro" que 
 consisten de dos computadoras. Es en estas computadoras donde programamos 
@@ -99,8 +96,7 @@ Algunos ejemplos de habilidades que puede realizar el robot son:
 <li>Seguir a una persona</li>
 </ul>
 
-Campos de estudio
-=================
+## Campos de estudio
 
 Las habilidades son muy importantes para el robot, hacerlas bien es una 
 constante de investigación en el campo de la robótica, y forman algunos de 
@@ -122,8 +118,7 @@ Como pueden imaginarse existe convergencia entre los campos, es difícil
 imaginar estudiar la manipulación de objetos sin que se usen el 
 conocimiento de visión computacional.
 
-Tareas
-======
+## Tareas
 
 Generalmente las habilidades son monolíticas en su objetivo, por ejemplo, 
 tomar un objeto es un problema muy complejo, pero un robot que únicamente 

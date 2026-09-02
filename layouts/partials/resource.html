@@ -1,18 +1,25 @@
-<li>
-<strong>{{index .context.codename .lang}}</strong><br/>
-<a href="{{.context.link}}">{{index .context.name .lang}}</a><br/>
-{{index .context.description .lang}}</br>
-<a href="{{.context.license.link}}">{{.context.license.name}}</a><br/>
-{{ if .context.extra_links }}
-{{ range .context.extra_links }}
-<ul>
-{{ range $k,$val := . }}
-<li>
-<a href="{{$val}}">{{$k}}</a><br/>
-</li>
-{{ end }}
-</ul>
-{{ end }}
-{{ end }}
-</li>
-<p></p>
+<div class="mb-5">
+	<div class="box">
+		<p class="title is-5 is-spaced mb-2">{{ index .context.codename .lang }}</p>
+		<p class="subtitle is-6 has-text-grey-dark mb-2">
+			{{ with .context.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ index $.context.name $.lang }}</a>{{ else }}{{ index .context.name .lang }}{{ end }}
+		</p>
+		<p class="mb-3">{{ index .context.description .lang }}</p>
+		<div class="buttons are-small">
+			{{ if .context.license }}
+			<a class="button is-light" href="{{ .context.license.link }}" target="_blank" rel="noopener">
+				<span class="icon is-small"><i class="fas fa-balance-scale"></i></span>
+				<span>{{ .context.license.name }}</span>
+			</a>
+			{{ end }}
+			{{ range .context.extra_links }}
+			{{ range $k, $val := . }}
+			<a class="button is-light" href="{{ $val }}" target="_blank" rel="noopener">
+				<span class="icon is-small"><i class="fas fa-external-link-alt"></i></span>
+				<span>{{ humanize $k }}</span>
+			</a>
+			{{ end }}
+			{{ end }}
+		</div>
+	</div>
+</div>

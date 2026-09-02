@@ -23,8 +23,7 @@ leer un artículo científico, mucha de mi experiencia se centra en computación
 y en particular en aprendizaje automático, así que este texto se centra en 
 estas áreas.
 
-¿Qué es un artículo científico?
--------------------------------
+### ¿Qué es un artículo científico?
 
 Un artículo es un escrito que argumenta que partiendo de cierto conocimiento y 
 tomando en cuenta la evidencia que se enumera en el artículo se puede llegar 
@@ -56,8 +55,7 @@ la calidad de la argumentación, evidencia; si las conclusiones son razonables;
 si es nuevo conocimiento; o si el tema que trata corresponde con la comunidad a 
 la que se dirige. 
 
-Partes de un artículo
-=====================
+## Partes de un artículo
 
 Con el paso del tiempo la estructura de un artículo se ha consolidado. Hoy en 
 día existen partes muy comunes entre artículos con fines muy específicos. A 
@@ -96,8 +94,7 @@ Aunque los artículos generalmente siguen los patrones que la comunidad a la que
 se dirige el trabajo identifica como adecuadas. 
 
 
-¿Dónde encuentro un artículo científico?
-========================================
+## ¿Dónde encuentro un artículo científico?
 
 Afortunadamente a través del internet se pueden tener acceso a un gran número 
 de artículos. Existen tres fuentes principales: los publicistas, los autores y 
@@ -139,8 +136,7 @@ Por supuesto también existen árticulos impresios (cada vez menos), y pudes ir 
 una bilioteca especializada para tener acceso a estos. Por ejemplo, la 
 [biblioteca del IIMAS](http://www.iimas.unam.mx/biblio/).
 
-¿Cómo leo un artículo científico?
-=================================
+## ¿Cómo leo un artículo científico?
 
 Leer un artículo es una habilidad y depende del objetivo que buscas. Si el 
 artículo que quieres leer es fundamental para alguna actividad: escribir un 
@@ -150,15 +146,13 @@ que leer otros trabajos relacionados. Si solo buscas obtener una idea muy
 probablemente con el tiempo y entre más artículos leas en el área, podrás 
 hacerlo de forma concisa. A continuación, nos concentraremos en el primer caso. 
 
-Mínimo tres pasadas
-------------------
+### Mínimo tres pasadas
 
 Una estrategia común es darle al artículo tres pasadas (esto nunca ha 
 funcionado conmigo, generalmente necesito de más de tres pasadas, por eso lo de 
 mínimo).
 
-Primera pasada
---------------
+### Primera pasada
 
 La primera pasada es una a ojo de pájaro, muy "rápida". Se recomienda leer las 
 secciones generales: el título, el resumen, la introducción, identificar las 
@@ -168,8 +162,7 @@ trabajo se basa, qué estructura usa para argumentar su caso y qué conclusiones
 y contribuciones presentan.
 
 
-Segunda pasada
---------------
+### Segunda pasada
 
 En esta pasada procedemos a leer las secciones donde se presenta el trabajo de 
 manera específica. En esta pasada se recomienda brincarse las ecuaciones y 
@@ -182,22 +175,19 @@ proponen, cuales son los elementos de esta metodología, qué experimentos usan,
 qué resultados obtienen, debemos identificar la liga entre los 
 experimentos-resultados y las conclusiones que presentan.
 
-Tercera pasada
---------------
+### Tercera pasada
 
 En esta pasada nos podemos a enfocar a entender los detalles, fórmulas y 
 gráficas. También podemos ser más críticos y poner a prueba el hilo de la 
 argumentación.
 
-Siguientes pasadas
-------------------
+### Siguientes pasadas
 
 Continuar leyéndolo, a lo mejor enfocándose en ciertas secciones; hasta que 
 estemos satisfechos con lo que sabemos del artículo. 
 
 
-Sugerencias
------------
+### Sugerencias
 
 Los artículos muchas veces son repetitivos, en la introducción presentan el 
 objetivo, en la metodología se explica como se va alcanzar dicho objetivo, en 
@@ -216,8 +206,7 @@ Algunas estrategias adicionales que podrían ayudar a entender el artículo son:
 - Escribir una opinión sobre el artículo
 
 
-Problemas comunes al leer un artículo
--------------------------------------
+### Problemas comunes al leer un artículo
 
 Una de las limitantes que tenemos para acceder al conocimiento expuesto en los 
 artículos es el idioma. Irónicamente, la lengua 
@@ -237,8 +226,7 @@ otros trabajos, y confiar en el sentido común mientras llenamos todos los
 agujeros.
 
 
-Identificando otros artículos
------------------------------
+### Identificando otros artículos
 
 Un aspecto importante al leer un artículo es identificar otros trabajos 
 relacionados. La mayoría de las veces el trabajo relacionado viene listado en 
@@ -259,8 +247,7 @@ Otra forma de localizar material relacionado, es ir a la páginas personales de
 los autores y a sus  publicaciones y tratar de identificar si hay una serie de 
 publicaciones relacionadas con el tema.
 
-Palabras finales
-----------------
+### Palabras finales
 
 Por supuesto el éxito de leer un artículo científico no depende de seguir esta 
 estrategia al pie de la letra, sino de concentrarse en la tarea módulo el 

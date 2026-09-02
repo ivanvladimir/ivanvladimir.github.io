@@ -19,8 +19,7 @@ automática, el análisis de sentimientos, etc.
 
 
 
-Instalación de NLTK
-===================
+## Instalación de NLTK
 
 [NLTK](http://www.nltk.org/) es una librería de PLN para python. Para el 
 correcto funcionamiento además instalaremos 
@@ -33,8 +32,7 @@ distribución [Ubuntu](www.ubuntu.com):
 	sudo sudo pip install -U nltk
 ```
 
-Datos
-=====
+## Datos
 
 Para comenzar a trabajar el lenguaje necesitamos un conjunto de datos. Para 
 esto utilizaremos datos del proyecto [Gutenberg](https://www.gutenberg.org) que 
@@ -48,8 +46,7 @@ pueden usar la siguiente instrucción:
 	wget http://www.gutenberg.org/cache/epub/2000/pg2000.txt
 ```
 
-Importando las librerias
-========================
+## Importando las librerias
 
 Para importar la librería solo hay que hacer:
 
@@ -59,8 +56,7 @@ Para importar la librería solo hay que hacer:
 	from nltk import word_tokenize
 ```
 
-Leyendo los datos
-=================
+## Leyendo los datos
 
 Para leer los datos utilizamos instrucciones normales de python:
 
@@ -76,8 +72,7 @@ imprime el tipo de archivo, y finalmente la última imprime la cuenta de
 caracteres en todo el archivo.
 
 
-Extrayendo tokens
-=================
+## Extrayendo tokens
 
 Tokens son la nomenclatura que le damos a las palabras presentes en el texto.  
 Usamos _token_ en lugar de palabra porque lo que obtenemos es algo más técnico.  
@@ -110,8 +105,7 @@ Se abrirá una ventana, hay que escoger la opción de _Models_ y la de _punkt_ y
 oprimier el botón _download_ que instalará el paquete deseado. Hay que cerrar 
 _python_ y volver a intentarlo.
 
-Creación de objeto texto
-========================
+## Creación de objeto texto
 
 El objeto _Text_ provee una interfaz para el acceso de varias funciones de 
 texto. 
@@ -128,8 +122,7 @@ error, hay que ejecutar _download_, en esta ocasión se escoje la opción de
 _corpus_  y el recurso de _stopwords_.
 
 
-Estadísticas básicas
-====================
+## Estadísticas básicas
 
 Es hora de obtener algunas estadísticas básicas:
 
@@ -155,8 +148,7 @@ palabra, para lo cual se crea otro objeto de tipo _FreqDist_ que contiene
 cuantas veces ocurren las longitudes de las palabras, que finalmente se 
 tabulan.
 
-Colocaciones
-============
+## Colocaciones
 
 Colocaciones son secuencias de palabras que ocurren comúnmente en el texto.  
 Para calcularlas ejecutar la siguiente instrucciones:
@@ -165,8 +157,7 @@ Para calcularlas ejecutar la siguiente instrucciones:
 	print text.collocations() 
 ```
 
-N-gramas
-========
+## N-gramas
 
 Continuando con el tema de secuencias de palabras, n-gramas son secuencias de n 
 palabras siendo las más comunes:

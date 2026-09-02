@@ -11,7 +11,7 @@ license: ccbysa
 Esta es la página para el curso de Lenguajes Formales y Autómatas, por el 
 momento está página está en constante actualización.
 
-# Información general
+## Información general
 
 * El programa oficial [aquí](http://www.ingenieria.unam.mx/paginas/Carreras/planes2010/Computacion/06/lenguajes_formales_y_automatas.pdf).  
 * El calendario de la clase [aquí](https://docs.google.com/document/d/1FIWD2TVwfj3d5VlcZO2GcOiysNnh7Arzs3zvfGGiUZw/pub)
@@ -23,8 +23,7 @@ momento está página está en constante actualización.
 
 <a id="sessions"></a>
 
-Sesiones
-========
+## Sesiones
 
 1. [Las máquinas que computan](http://www.slideshare.net/IvanVladimirMezaRuiz/las-mquinas-que-computan)
 2. [De lenguajes y 
@@ -57,8 +56,7 @@ Recapitulación](http://www.slideshare.net/IvanVladimirMezaRuiz/recapitulacin-64
 
 <a id="practicas"></a>
 
-Sesiones prácticas
-==================
+## Sesiones prácticas
 
 1. [Problemas con 
 conjuntos](http://www.slideshare.net/IvanVladimirMezaRuiz/problemas-con-conjuntos-64046207)
@@ -89,8 +87,7 @@ problemas](http://www.slideshare.net/IvanVladimirMezaRuiz/revisin-de-problemas-6
 
 <a id="biblio"></a>
 
-Bibliografía
-=============
+## Bibliografía
 
 * CASES MUÑOZ, Rafael y Márquez Villodre, Lluís [Lenguajes, gramáticas y 
 autómatas](https://books.google.com.mx/books?id=tN79PIzTEHYC). México 
@@ -124,7 +121,7 @@ Addison-Wesley, 1998
 
 <a id="revision"></a>
 
-# Revisión uno
+## Revisión uno
 
 * [Problemas de revisión 
 uno](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/revision_uno.html)
@@ -135,7 +132,7 @@ Lecturas recomendadas:
 * Documentación de [expresiones 
 regulares](https://docs.python.org/2/library/re.html) para python
 
-# Revisión dos
+## Revisión dos
 
 * [Problemas de revisión 
 dos](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/revision_dos.html)
@@ -148,7 +145,7 @@ Apoyarse en algún material de la [bibliografía](biblio)
 java](http://docs.oracle.com/javase/specs/jls/se7/html/jls-18.html)
 * [La sintaxis de python](https://docs.python.org/3/reference/grammar.html) 
 
-# Revisión tres
+## Revisión tres
 
 * [Problemas de revisión 
 tres](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/revision_tres.html)
@@ -160,8 +157,7 @@ Apoyarse en el material de la [bibliografía](#biblio)
 
 <a id="resources"></a>
 
-Recursos externos
-=================
+## Recursos externos
 
 1. [Jerarquía de Chomsky extendidas hechas por el 
 curso 2016-II](http://www.slideshare.net/IvanVladimirMezaRuiz/jerarquias-de-chomsky-2016ii)
@@ -177,15 +173,13 @@ curso 2016-I](http://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsk
 
 <a id="previous"></a>
 
-Cursos anteriores
-=================
+## Cursos anteriores
 
 * <a onclick="my.toPage('curso_lfya_2016I')">2016-I</a>
 
 <a id="courses"></a>
 
-Otros cursos
-=================
+## Otros cursos
 
 Otros cursos similares en español
 

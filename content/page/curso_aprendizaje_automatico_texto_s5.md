@@ -18,7 +18,7 @@ representa una clase. A continuación se presentan los principales componentes
 para lograr esto usando una metodología de [aprendizaje 
 automático](https://es.wikipedia.org/wiki/Aprendizaje_autom%C3%A1tico).
 
-## Datos
+### Datos
 
 Para la metodología de aprendizaje automático necesitamos un conjunto de 
 ejemplos de como lucen textos para cierta obra y como lucen textos de otras 
@@ -84,7 +84,7 @@ archivos verán que viene el texto y al final viene un número, todos los
 segmentos que comparten el mismo número pertenecen a la misma obra.
 
 
-## Instalacón de scikit-learn
+### Instalacón de scikit-learn
 
 [skelarn](http://scikit-learn.org/) es una librería de _python_ que nos 
 permitirá crear los modelos de aprendizaje. Para instalarla sólo hay que 
@@ -94,7 +94,7 @@ ejecutar lo siguiente:
     pip install -U scikit-learn
 ```
 
-## Representación de los ejemplos
+### Representación de los ejemplos
 
 Hay diferentes alternativas para poder manipular los segmentos de texto de 
 forma computacional. Una muy común es la representación _vectorial_ en dónde 
@@ -123,7 +123,7 @@ _cruel_. Cada uno de los vectores representa uno de los texto, y en formato de
 vector nuestros algoritmos basados en propiedades matemáticas pueden lucir y 
 hacer su magia.
 
-### Vectores de prueba
+#### Vectores de prueba
 
 Un objetivo que queremos hacer con sistemas basados en aprendizaje automático 
 es que lo que modelen lo hagan para situaciones reales. Por ejemplo si tenemos 
@@ -148,7 +148,7 @@ Se generarían los siguientes vectores respectivamente:
 * $[0,0,0,0]$
 
 
-### Vectores de texto en _sklearn_
+#### Vectores de texto en _sklearn_
 
 _sklean_ pone a nuestra disposición una clase que transforma una lista de 
 textos 
@@ -169,7 +169,7 @@ dimensiones basadas en los datos de entrenamiento. Finalmente, la cuarta línea
 usando las dimensiones encontradas en la línea anterior crea los nuevos 
 vectores para prueba.
 
-## Modelo SVM
+### Modelo SVM
 
 En nuestro primer modelo vamos usar una técnica llamada _support vector 
 machine_. Afortunadamente _sklearn_ nos provee una clase para este algoritmo de 
@@ -199,7 +199,7 @@ src="https://www.youtube.com/embed/_nu_vY_UAnU" frameborder="0"
 allowfullscreen></iframe>
 </center>
 
-## Evaluación
+### Evaluación
 
 La línea final nos presenta una evaluación de que tan bueno es nuestro sistema 
 pero no da mucha información. Para tener un reporte más completo podemos usar 
@@ -227,7 +227,7 @@ _Recall_ nos dice cuantas fueron correctas dado las que teníamos que decir
 correctas. Y _f1-score_ es una mezcla geométrica de ambos valores.
 
 
-## Todo junto
+### Todo junto
 
 Todo el flujo antes descrito se puede observar 
 [aquí](https://raw.githubusercontent.com/ivanvladimir/cursoML/master/sesion5_text/train_test.py).  

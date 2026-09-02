@@ -15,7 +15,7 @@ información del archivo es exactamente eso, una secuencia de números que
 capturan la forma de la onda. Sin embargo existen muchas configuraciones que 
 hacen posible que una señal de audio se guarde en archivo.
 
-## Frecuencia de muestreo
+### Frecuencia de muestreo
 
 Para guardar la forma de la señal debemos guardar dónde va ésta cada 
 determinado tiempo. El micrófono tiene un elemento mécanico que es sensible a 
@@ -36,7 +36,7 @@ una frecuencia de muestreo $X$ solo puede capturar hasta la mitad de
 frecuencias, es decir $X/2$ todas las demas frecuencias son invisibles. Es 
 como si fuera un filtro.
 
-## Bits/Cuantización
+### Bits/Cuantización
 
 Una vez que sabemos cuantas muestras tomar por segundo queda por definir como 
 codificar la amplitud de la onda. El propósito es transformar la amplitud en 
@@ -48,7 +48,7 @@ tendremos 32,767, y si usamos 32-bits, 2,147,483,647. De tal forma que entre
 más bits tenemos una mejor resolución. Lo que queda es definir que amplitud 
 corresponde a que valor, a esto se le denomina cuantización.
 
-## Canales
+### Canales
 
 En sistemas modernos de audio es posible enviar más de una señal de audio, que 
 usualemente se le conoce como canal. En particular aprovecamos esto para 
@@ -56,7 +56,7 @@ modelar audio estero, en donde un canal enviamos la información que va la
 bocina izquierda, y en otra a la bocina derecha. Sistemas más complejos de 
 audio usan hasta 5 o 7 canales, y tratan de hacer el sonido más inmersivo.
 
-## Compresión
+### Compresión
 
 La información anterior genera una gran candidad de información, por ejemplo 
 grabando una cancioón de 3 minutos: grabados a 44100 muestras por segunto, 
@@ -75,7 +75,7 @@ perdida hacen un trabajo similar al formato .zip que cuando descomprimimos el
 archivo nuestra información no está modificada.
 
 
-## Audio en python
+### Audio en python
 
 Python tiene varias librerías y herramientas para trabajar con
 audio[<sup>1</sup>](#footnotes). En este caso nos enfocaremos a 
@@ -88,7 +88,7 @@ que sólamente tendremos números en la lista es posible usar numpy que es más
 eficiente cuando se trata sólamente de números.
 
 
-## Instalación en linux
+### Instalación en linux
 
 Requisitos:
 
@@ -121,7 +121,7 @@ forma:
 ```
 
 
-## Instalación en windows (cortesía de Esaú)
+### Instalación en windows (cortesía de Esaú)
 
 1. Descargar la librería libsndfile, archivo ejecutable para versión de 32 o 64 bits.
 
@@ -143,7 +143,7 @@ forma:
 
 6. Teclear: pip install scikits.audiolab‑0.11.0‑cp27‑none‑win_amd64.whl
 
-## Ejemplo
+### Ejemplo
 
 Para el siguiente ejemplo se necesita un archivo de audio con más de un
 segundo de duración, sino tienes uno a la mano puedes bajar uno de nuestro canal de
@@ -174,6 +174,7 @@ para terminar basta con cerrar la imagen. Un ejemplo de imagen a esperar
 es:
 
 <img class='center' 
+alt="Espectograma de un segundo de audio"
 src='http://turing.iimas.unam.mx/~ivanvladimir/images/audio_en_python_fig1.png'
 title="Espectograma de un segundo de audio"/>
 </a>

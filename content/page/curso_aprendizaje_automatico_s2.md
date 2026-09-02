@@ -27,16 +27,14 @@ Con estos resultados, lleva ganado siete de diez volados.
 ¿Si quisiéramos imitar la decisión qué el toma qué podríamos hacer?
 
 
-Planteamiento
-=============
+## Planteamiento
 
 El problema es dada una moneda sospechosa, como determinar que elegir la 
 siguiente vez que se lanza la moneda. Nuestros ejemplos en este caso son los 
 volados que hasta ahora se han lanzado.
 
 
-Primera aproximación: probabilidades
-====================================
+## Primera aproximación: probabilidades
 
 Una primera y muy válida opción es modelar la moneda como un evento 
 probabilístico. De esta forma si podemos determinar la probabilidad de las 
@@ -64,8 +62,7 @@ De esta forma predecimos que de cada diez volados, siete serán soles, por lo
 tanto lo que tenemos que hacer es siempre apostar _sol_, como lo hace nuestro 
 personaje sospechoso.
 
-Segunda aproximación: Perceptrón promedio
-=========================================
+## Segunda aproximación: Perceptrón promedio
 
 Otra opción, es usar una técnica más sofisticada. En este caso utilizaremos el 
 perceptrón promedio (Averaged perceptron). En el corazón de este algoritmo 
@@ -159,8 +156,7 @@ algunos resultados variando estos valores y el modelo que produce:
 * Iteraciones 100, castigo 0.50, $P(x=sol)=0.6975 $
 
 
-Algo está mal
-=============
+## Algo está mal
 
 Una vez con nuestro análisis, nos acercamos al personaje misterioso y 
 sospechoso. Le decimos que apostamos con él, pero nosotros escogemos _sol_. El 
@@ -177,8 +173,7 @@ hubiéramos visto 100 volados:
 $ P(x=sol)=0.82$
 
 
-Material extra
-==============
+## Material extra
 
 * El uso de AVP para calcular el modelo de una moneda es demasiado exagerado, 
 AVP ha sido utilizado en múltiples problemas con miles de variables con mucho 

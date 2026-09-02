@@ -17,8 +17,7 @@ muy parecidas pero son fundamentalmente diferentes, por lo que hay que estar
 seguros que queremos instalar. 
 
 
-En Ubuntu (Linux)
-=================
+## En Ubuntu (Linux)
 
 Python generalmente viene pre-instalado y lo único que hay que hacer es 
 echarlo andar, con el comando _python_
@@ -36,14 +35,12 @@ Para echar andar la versión 3 solo basta ejecutar el comando _python3_
     Type "help", "copyright", "credits" or "license" for more information.
 ```
 
-En Windows
-==========
+## En Windows
 
 Hay dos formas de instalar python en Windows: instalar la distribución 
 estándar o una distribución que incluya librerías complementarias. 
 
-Estándar
---------
+### Estándar
 
 Ir a la página de distribuciones de python y escoger la mejor opción
 
@@ -52,8 +49,7 @@ windows](https://www.python.org/download/releases/2.7.7/)
 * [Versiones 3.3 para 
 windows](https://www.python.org/downloads/release/python-341/)
 
-Distribuciones con librerías complementarias
---------------------------------------------
+### Distribuciones con librerías complementarias
 
 Para Windows existen varias distribuciones en estas condiciones, una que 
 recomendamos por la paquetería científica es: 
@@ -74,8 +70,7 @@ ejecutar _python_
 ```
 
 
-Otras implementaciones de Python
-================================
+## Otras implementaciones de Python
 
 Las instrucciones anteriores se tratan de la versión principal de python 
 programada en "C", también conocida como CPython. También existen muchas  
@@ -86,8 +81,7 @@ alternativas, de las más famosas:
 * [pyjs](http://pyjs.org/) compilador de Python a Javascript
 * [IronPython](http://ironpython.net/) implementación de Python para .NET
 
-Editores para python
-====================
+## Editores para python
 
 En _linux_ existen varios editores pre-instalados:
 
@@ -112,8 +106,7 @@ tienen sus versiones para windows. Hay que notar que son muy diferetnes a los
 editores de texto y hay que tener cuidado.
 
 
-Material extra
-==============
+## Material extra
 
 Ahora que ya tienes instalado Python, puedes continuar aprendiendo sobre él
 

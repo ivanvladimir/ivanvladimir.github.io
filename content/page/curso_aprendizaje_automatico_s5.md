@@ -39,8 +39,7 @@ dos fotos de sillas donde lo único que varia es el color estamos hablando que
 ya son notablemente diferentes entre ellas y en este ordenamiento están 
 separadas por millones de otras imágenes.
 
-Extracción de características
------------------------------
+### Extracción de características
 
 Una alternativa para resolver este problema exponencial es extraer 
 características. Básicamente consiste en transformar la imagen en algo que 
@@ -65,8 +64,7 @@ En muchos aspectos extraer características es parecido a comprimir
 información, en el sentido que queremos conservar la información importante 
 para reconstruir la información original.
 
-Histogram of Oriented Gradients
-===============================
+## Histogram of Oriented Gradients
 
 Los Histogramas de Orientaciones de Gradientes (HOG) son una forma de 
 transformar una imagen a componentes "básicos" que representen a la imagen 
@@ -83,8 +81,7 @@ se incluye la continuidad propia de la imagen, por lo que en lugar se brinca
 de 8 en 8 en la imagen. En una imagen de 48x48, estaremos dividiendo la imagen 
 en 6x6 celdas intercaladas entre ellas.
 
-La receta
----------
+### La receta
 
 Los gradientes miden el cambio relativo entre dos puntos. Si nos posicionamos 
 en un pixel, podemos medir el cambio entre el pixel de la izquierda y el de la 
@@ -141,8 +138,7 @@ imagen:
 skimage](http://scikit-image.org/docs/dev/auto_examples/plot_hog.html)
 
 
-HOG en OpenCV
--------------
+### HOG en OpenCV
 
 Afortunadamente para nosotros OpenCV incluye una interfaz para calcular el 
 descriptor HOG de una imagen. El código asociado para esto es el siguiente:
@@ -195,8 +191,7 @@ características del descriptor
 Finalmente, la segunda línea calcula el descriptor por imagen. 
 
 
-Material extra
-==============
+## Material extra
 
 * [HOG en 
 wikipedia](http://en.wikipedia.org/wiki/Histogram_of_oriented_gradients)

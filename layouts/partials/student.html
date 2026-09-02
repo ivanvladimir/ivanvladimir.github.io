@@ -1,3 +1,13 @@
-<li x-show="show_item($el)">
-	<strong>{{.context.name}}</strong> {{i18n "from"}} <a href="{{.context.school.link}}">{{.context.school.name}}</a>. {{i18n "working" }}: {{(index .context.topic .lang)}}; {{i18n "during" }} {{.context.year}}. {{if .context.now}}<strong>{{i18n "now"}}{{.context.now}}</strong>{{end}} {{if .context.previous}}{{i18n "previous"}}: {{.context.previous}}{{end}}  
-</li>
+<div x-show="show_item($el)" class="mb-5">
+	<div class="box">
+		<p class="title is-5 is-spaced mb-2">
+			<span class="tag is-rounded is-link mr-2">{{ .index }}</span>{{ .context.name }}
+			<span class="has-text-weight-normal has-text-grey-dark is-size-6">{{ i18n "from" }} {{ with .context.school.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $.context.school.name }}</a>{{ else }}{{ .context.school.name }}{{ end }}</span>
+		</p>
+		<p class="mb-2">
+			{{ i18n "working" }}: {{ index .context.topic .lang }}; {{ i18n "during" }} {{ .context.year }}.
+		</p>
+		{{ if .context.now }}<p class="mb-1"><strong>{{ i18n "now" }} {{ .context.now }}</strong></p>{{ end }}
+		{{ if .context.previous }}<p class="has-text-grey">{{ i18n "previous" }}: {{ .context.previous }}</p>{{ end }}
+	</div>
+</div>

@@ -22,14 +22,14 @@ _support vector machine_) y Bosques aleatorios (RF, _Random Forest_).
 
 
 
-## Instalacón de scikit-learn
+### Instalacón de scikit-learn
 
 Si ya tienen instalado _pip_ es muy fácil:
 
     #!bash
     pip install -U scikit-learn
 
-## Datos para audio
+### Datos para audio
 
 El objetivo de clasificación es crear un modelo basado en la representación de 
 un fenómeno de forma vectorial (es decir como un vector) y su clase 
@@ -48,7 +48,7 @@ ejemplo: desviación estándar, cuartiles, etc. Podemos pensar que usando esta
 estrategia estamos *describiendo* estadísticamente  a todos nuestros valores.  
 Por el momento vamos a seguir esta estrategia, aunque sencilla es muy popular. 
 
-## Cargando datos de un archivo CSV
+### Cargando datos de un archivo CSV
 
 Los archivos CSV (comma separeted value) son archivos de texto que podemos 
 usar para guardar nuestros ejemplos. Una forma de interpretar estos archivos 
@@ -80,7 +80,7 @@ del ave, y en total estos datos cuentan con $236$ dimensiones correspondientes
 a diferentes estadísticas de las MFCCs de segmentos de cantos de audio. Además 
 se calculó la primera y segunda derivada de estos valores. 
 
-## Separando en datos de entrenamiento y prueba
+### Separando en datos de entrenamiento y prueba
 
 Para poder aprender un modelo, necesitamos seguir la metodología presentada al 
 principio. No la vamos a poder seguir al pie de la letra en este ejercicio, 
@@ -112,7 +112,7 @@ para entrenar (_train_), y otra para probar (_test_). Las versiones de _train_
 tienen la mitad de los datos originales, mientras que test la otra mitad.
 
 
-## Visualizando los datos
+### Visualizando los datos
 
 Como la dimensión de nuestros datos es muy alta, es muy difícil lograr una 
 visualización de como están las clases. Sin embargo, podemos hacer un truco de 
@@ -136,7 +136,7 @@ sobre los _features_ en _train_. La quinta línea dibuja esos el resultado.
 Si hacen ejecutan notarán que los datos no están bien separados y al contrario 
 están algo encimados, esto hace a nuestro problema bastante difícil. 
 
-## Primer modelo: SVM
+### Primer modelo: SVM
 
 En nuestro primer modelo vamos usar una técnica llamada _support vector 
 machine_. Los pasos a seguir son los siguientes:
@@ -159,7 +159,7 @@ El siguiente código hace estos pasos:
 La función _score_, nos da la métrica de  _accuracy_ que son los aciertos que 
 tenemos.
 
-## Segundo modelo: RF
+### Segundo modelo: RF
 
 En este modelo vamos a usar la técnica llamada _random forest_. Y los pasos 
 son muy parecidos como se muestra en el código
@@ -174,7 +174,7 @@ son muy parecidos como se muestra en el código
 Como se pueden dar cuenta, los dos códigos se parecen mucho entre ellos. Pero 
 hay una diferencia en el desempeño.
 
-## Más evaluaciones
+### Más evaluaciones
 
 Además de la función _score_ _scipy learn_ contiene el módulo con varias 
 funciones métricas. El siguiente código imprime un reporte basado en las 
@@ -197,7 +197,7 @@ La matriz de confusión que imprime nos dice como se clasificaron las clases,
 idealmente nos debería dar una matriz diagonal, es decir únicamente con 
 valores en la diagonal y ceros en el resto de la matriz. 
 
-## Como mejorar los modelos
+### Como mejorar los modelos
 
 En nuestra metodología una opción es proporcionar más datos, pero antes de 
 hacer eso podemos jugar con los parámetros de los dos métodos. Para saber los 
@@ -212,7 +212,7 @@ del algoritmo.
 
 --
 
-# Material extra
+## Material extra
 
 * [Machine Learning with Scikit 
 Learn (part 1)](https://www.youtube.com/watch?v=80fZrVMurPM)

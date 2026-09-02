@@ -25,8 +25,7 @@ más importante nos entrega una estructura `numpy` directamente!
 A continuación describimos alguna información sobre la documentación, la
 instalación y un ejemplo de uso que encontramos útil.
 
-Documentación
--------------
+### Documentación
 
 En un principio estaba algo confundido sobre que era [Audiolab][AudioLab]. 
 
@@ -39,8 +38,7 @@ En un principio estaba algo confundido sobre que era [Audiolab][AudioLab].
 * [Audiolab][AudioLab] tiene una minipágina en el sitio de [Cournapeau][Audiolab2]
 * La librería la pueden [descargar aquí][download]
 
-Instalación
------------
+### Instalación
 
 Requisitos:
 
@@ -71,8 +69,7 @@ forma:
     sudo python setup.py install
 ```
 
-Ejemplo
--------
+### Ejemplo
 
 Para el siguiente ejemplo se necesita un archivo de audio con más de un
 segundo de duración, sino tienes uno a la mano puedes bajar uno de nuestro canal de
@@ -104,6 +101,7 @@ para terminar basta con cerrar la imagen. Un ejemplo de imagen a esperar
 es:
 
 <img class='center' 
+alt="Espectograma de un segundo de audio"
 src='http://turing.iimas.unam.mx/~ivanvladimir/json/images/audio_en_python_fig1.png' 
 title="Espectograma de un segundo de audio"/>
 </a>

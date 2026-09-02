@@ -22,7 +22,7 @@ En esta sesión mostraremos como construir un chatbot para Facebook, pero en
 realidad los  conceptos son similares a otras plataformas.
  
 
-## El modelo
+### El modelo
 
 La mayoría de las plataformas tiene un ecosistema establecido en dónde el _look_ y la experiencia del usuario está bien definida. Esto complica la situación porque si quieren permitir que terceros como nosotros desarrollemos chatbots para su plataforma tienen que encontrar un mecanismo para darnos acceso y permitir ejecutar nuestro código con el de ellos. El modelo preferido es el de servicios (webhooks). Este modelo tiene tres elementos:
 
@@ -35,14 +35,14 @@ La mayoría de las plataformas tiene un ecosistema establecido en dónde el _loo
   dialoga con la plataforma.
  
 
-## Chatbot en flask
+### Chatbot en flask
 
 El chatbot lo podemos desarrollar con la misma tecnología que usamos en nuestro 
 chatbot anterior [Flask](http://flask.pocoo.org/). A diferencia del chatbot 
 anterior ahora nuestro código no tiene que generar la vista _html_ y por lo 
 tanto la lógica del programa es más directa. 
 
-### La lógica del chatbot es la siguiente
+#### La lógica del chatbot es la siguiente
 
 Hay tres tareas que queremos que resuelva nuestro chatbot:
 
@@ -109,7 +109,7 @@ Como podemos ver prepara una estructura de tipo _json_ y manda el menaje a una d
 
 A este mecanismo de ligar un servicio de plataforma con nuestro código lo conocemos como _webhook_. Las llamadas que puede atender nuestro servidor se le conoce como _webhook_.
 
-### Ejecutando nuestro _webhook_
+#### Ejecutando nuestro _webhook_
 
 Un problema como desarrollador es que al estar probando ejecutamos nuestro código en nuestra computadora personal, y Facebook necesita acceder a nuestro _webhook_ con una URL pública. Para lograr hacer visible a nuestro servicio tenemos tres opciones:
 
@@ -148,7 +148,7 @@ python app.py
 Permitirá acceder nuestro chat desde la dirección URL para todo el internet.
 
 
-## Alta en Facebook
+### Alta en Facebook
 
 Antes de poder correr nuestro chatbot tenemos que registrarlo en Facebook. El chatbot está asociado a una página de Facebook:
 
@@ -162,13 +162,13 @@ Antes de poder correr nuestro chatbot tenemos que registrarlo en Facebook. El ch
 7. También nos pedirá el URL de nuestro _webhook_ que para nosotros será la dirección que nos regresa _ngrok_ o la dirección final en la que vivirá nuestro chatbot.
 8. Si el proceso de verificación pasa (para esto nuestro chatbot necesita estár levantado y funcionando), entonces podemos ir a nuestro página de facebook y buscar el ícono del messenger y comenzar a chatear.
 
-### Problemas comunes
+#### Problemas comunes
 
 * Nuestro chatbot no está corriendo, ejecutarlo
 * La URL de nuestro webhook cambio, hay que entrar modificar el webhook
 * No hay respuesta, nuestro código de AIML está fallando
 
-## Links interesantes
+### Links interesantes
 
 Existen varios tutoriales para hacer el chatbot. Además también existen más opciones de comunicación entre la plataforma Facebook y chatbot.
 

@@ -1,10 +1,36 @@
-{{if (eq .type "presential")}}
-<li>
-	{{ (index .context.role .lang) }} {{i18n "of" }} <em><a href="{{if .context.link}}{{.baseurl}}/page/{{.context.link | lower}}{{else}}{{.context.link_external}}{{end}}">{{(index .context.class .lang)}}</a></em>, {{i18n "in"}} <a href="{{.context.school.link}}">{{(index .context.school.name .lang)}}</a>, {{.context.year}}.
-</li>
-{{end}}
-{{if (eq .type "online")}}
-<li>
-	{{ (index .context.role .lang) }} {{i18n "of" }} <em><a href="{{if .context.link}}{{.baseurl}}/page/{{.context.link | lower}}{{else}}{{.context.link_external}}{{end}}">{{(index .context.class .lang)}}</a></em>, {{.context.year}}.
-</li>
-{{end}}
+{{ $href := "" }}
+{{ if and .context.link (ne .context.link "#") }}
+	{{ if hasPrefix .context.link "http" }}
+		{{ $href = .context.link }}
+	{{ else }}
+		{{ $href = printf "%s/page/%s" .baseurl (.context.link | lower) }}
+	{{ end }}
+{{ else if and .context.link_external (ne .context.link_external "#") }}
+	{{ $href = .context.link_external }}
+{{ end }}
+
+{{ if eq .type "presential" }}
+<div class="mb-5">
+	<div class="box">
+		<p class="title is-5 is-spaced mb-2">
+			{{ with $href }}<a href="{{ . }}" target="_blank" rel="noopener">{{ index $.context.class $.lang }}</a>{{ else }}{{ index $.context.class $.lang }}{{ end }}
+		</p>
+		<p class="subtitle is-6 has-text-grey-dark mb-2">
+			{{ index $.context.role $.lang }} {{ i18n "in" }} <a href="{{ $.context.school.link }}" target="_blank" rel="noopener">{{ index $.context.school.name $.lang }}</a>
+		</p>
+		<p>{{ $.context.year }}</p>
+	</div>
+</div>
+{{ end }}
+
+{{ if eq .type "online" }}
+<div class="mb-5">
+	<div class="box">
+		<p class="title is-5 is-spaced mb-2">
+			{{ with $href }}<a href="{{ . }}" target="_blank" rel="noopener">{{ index $.context.class $.lang }}</a>{{ else }}{{ index $.context.class $.lang }}{{ end }}
+		</p>
+		<p class="subtitle is-6 has-text-grey-dark mb-2">{{ index $.context.role $.lang }}</p>
+		<p>{{ $.context.year }}</p>
+	</div>
+</div>
+{{ end }}

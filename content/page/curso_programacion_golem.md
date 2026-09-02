@@ -21,8 +21,7 @@ interacción, situaciones, expectativas y acciones.
 <a id="sessions"></a>
 
 
-Sesión uno
-----------
+### Sesión uno
 
 Revisamos los conceptos de robot de servicio, sensores y actuadores y 
 algunas de las tareas que podemos programar con Golem-II+.
@@ -36,8 +35,7 @@ href="http://golem.iimas.unam.mx/history.php?lang=es&sec=home">Historia
 del Grupo Golem</a></li>
 </ul>
 
-Sesión dos
-----------
+### Sesión dos
 
 Revisamos la Arquitectura Cognitiva Orientada a la Interacción (IOCA, por 
 sus siglas en inglés).
@@ -51,8 +49,7 @@ href="http://golem.iimas.unam.mx/ioca.php?lang=es&sec=home">Descripción de
 IOCA</a></li>
 </ul>
 
-Sesión tres
------------
+### Sesión tres
 
 En esta sesión se revisa la relación entre el ciclo de interpretacción y 
 el ciclo reactivo. Se presenta el concepto de Sistema Autónomo.
@@ -66,8 +63,7 @@ sobre Golem</a></li>
 </ul>
 
 
-Sesión cuatro
--------------
+### Sesión cuatro
 
 En esta sesión se presentan los conceptos de Situación, Expectativa y 
 Acción. Además de que se hace una análisis de una tarea en estos términos.
@@ -81,8 +77,7 @@ sobre tarea <strong>Follow me</strong> (leer capítulo 2 y 3, Tesis de
 Arturo Rodríguez)</a></li>
 </ul>
 
-Sesión cinco
-------------
+### Sesión cinco
 
 Programamos el primer modelo de interacción en SitLog. Primero vemos la 
 representación gráfica de este modelo y después el código de cada una de 
@@ -101,8 +96,7 @@ Rodríguez)</a></li>
 
 </ul>
 
-Sesión seis
------------
+### Sesión seis
 
 Mejoramos nuestro modelo de interacción en SitLog usando predicados para 
 las expectativas, acciones y situaciones.
@@ -118,8 +112,7 @@ href="http://golem.iimas.unam.mx/pubs/universum_tech.pdf">El juego adivina
 la carta  (leer capítulo 3)</a></li>
 </ul>
 
-Sesión siete
-------------
+### Sesión siete
 
 Reorganizamos nuestro modelo de interacción separando el submodelo de 
 busqueda del modelo principal en SitLog.
@@ -138,8 +131,7 @@ href="http://golem.iimas.unam.mx/pubs/universum_tech.pdf">El juego adivina
 la carta  (leer capítulo 3)</a></li>
 </ul>
 
-Sesión ocho
-------------
+### Sesión ocho
 
 Vemos como utilizar funciones para hacer modelos de diálogos dinámicos, es 
 decir en los cuales las expectativas, acciones o situaciones siguientes 
@@ -167,20 +159,17 @@ href="https://github.com/ivanvladimir/SitLogExamples/blob/master/class/cuarto/us
 
 <center>
 
-Material Extra
-==============
+## Material Extra
 
 </center>
 
-Slides extra
-------------
+### Slides extra
 
 * [Habilidades y 
 comportamientos](http://turing.iimas.unam.mx/~ivanvladimir/static/slides/curso_programacion_golem/extra_sesion.pdf)
 
 
-Slides curso anterior
----------------------
+### Slides curso anterior
 
 * [Filosofía: IOCA y modelos de 
 diálogo](http://turing.iimas.unam.mx/~ivanvladimir/static/slides/curso_programacion_golem/s1.pdf)
@@ -193,8 +182,7 @@ Ambiente](http://turing.iimas.unam.mx/~ivanvladimir/static/slides/curso_programa
 * [Proyectos 
 DCC](http://turing.iimas.unam.mx/~ivanvladimir/static/slides/curso_programacion_golem/s5.pdf)
 
-Referencias a lecturas
-----------------------
+### Referencias a lecturas
 
 * Arturo Rodríguez: [*Implementación de la Prueba Follow Me del concusro 
 RoboCup at Home utilizando modelos de diálogo y una Arquitectura 
@@ -220,8 +208,7 @@ Golem](http://golem.iimas.unam.mx/publications.php?lang=es&sec=publications&orde
 
 <center>
 
-Cursos impartidos
-=================
+## Cursos impartidos
 
 </center>
 

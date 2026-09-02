@@ -10,7 +10,7 @@ license= "ccbysa"
 
 Esta es la página para el curso de Reconocimiento de patrones y aprendizaje automático.
 
-# Información general
+## Información general
 
 * [Programa de la asignatura (2013)](http://www.fciencias.unam.mx/asignaturas/773.pdf)
 * [El calendario de la
@@ -23,8 +23,7 @@ curso](https://docs.google.com/presentation/d/13VN2Sel_WCupJVyu6mpGvJ3opI_zXxiZU
 
 <a id="sessions"></a>
 
-Sesiones
-========
+## Sesiones
 
 
 * * *
@@ -46,8 +45,7 @@ Sesiones
 
 
 
-Sesiones ejercicios
-==================
+## Sesiones ejercicios
 
 1. [Semana uno](https://paper.dropbox.com/doc/Ejercicios-semana-1-OX76jTMfFkfeLZWIBIZYJ)
 2. [Semana dos](https://paper.dropbox.com/doc/Ejercicios-semana-2-UIEFiZVZIE2kUlOEkYyzu)
@@ -59,8 +57,7 @@ Sesiones ejercicios
 <a id="laboratorio"></a>
 
 
-Sesiones laboratorio
-====================
+## Sesiones laboratorio
 
 
 1. [Semana uno](https://paper.dropbox.com/doc/Laboratorio-semana-uno-Ei08kQzjGYysOFS6AqmfG)
@@ -71,8 +68,7 @@ Sesiones laboratorio
 
 <a id="biblio"></a>
 
-Bibliografía
-=============
+## Bibliografía
 
 * Alpaydin, Ethem, Introduction to Machine Learning, 2a Ed., The MIT Press, 2010.
 * Bishop, Christopher M., Pattern Recognition and Machine Learning, Springer, 2007.
@@ -87,8 +83,7 @@ Más extensa:
 
 <a id="revision"></a>
 
-Recursos externos
-=================
+## Recursos externos
 
 1. [Links interesantes en el tema](http://ivanvladimir.tumblr.com/tagged/aa)
 
@@ -97,6 +92,5 @@ Recursos externos
 
 <a id="previous"></a>
 
-Cursos anteriores
-=================
+## Cursos anteriores
 

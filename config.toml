@@ -1,7 +1,8 @@
 baseURL = "https://turing.iimas.unam.mx/~ivanvladimir"
 title = "Ivan Vladimir Meza Ruiz"
-languageCode = "en-us"
+locale = "en-us"
 staticDir = ['static']
+enableRobotsTXT = true
 
 # Pagination
 pagination.pagerSize = 7
@@ -36,7 +37,8 @@ footnote= true
   changeFreq = 'monthly'
 
 [languages.en]
-  languageName = "English"
+  label = "English"
+  locale = "en-US"
 
   [[languages.en.menu.main]]
     url = "/en/posts/"
@@ -80,7 +82,8 @@ footnote= true
     weight = 8
 
 [languages.es]
-  languageName = "Español"
+  label = "Español"
+  locale = "es-MX"
 
   [[languages.es.menu.main]]
     url = "/posts/"
@@ -132,6 +135,10 @@ footnote= true
 
   # Default author
   author = "Ivan Vladimir Meza Ruiz"
+
+  # Fallback meta description and social-share image, used when a page doesn't set its own
+  description = "Ivan Vladimir Meza Ruiz, investigador en el IIMAS/UNAM. Aprendizaje automático, inteligencia artificial y procesamiento del lenguaje natural."
+  images = ["cover.jpg"]
 
   # Date format (default: Jan 2, 2006)
   date_format = "2 Jan 2006"

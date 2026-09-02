@@ -12,7 +12,7 @@ license: ccbysa
 Esta es la página para el curso de Lenguajes Formales y Autómatas, por el
 momento está página está en constante actualización.
 
-# Información general
+## Información general
 
 * [Programa de estudio (2010)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/06/lenguajes_formales_y_automatas.pdf)
 * [El calendario de la
@@ -26,8 +26,7 @@ curso](https://docs.google.com/presentation/d/17IgxB8YCHNQJcLqhEx67wt_j0XptFDzEa
 
 <a id="sessions"></a>
 
-Sesiones
-========
+## Sesiones
 
 1. [Introducción](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/intro.html)
 2. [De lenguajes y
@@ -60,8 +59,7 @@ Recapitulación](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/recapit.h
 
 <a id="practicas"></a>
 
-Sesiones prácticas
-==================
+## Sesiones prácticas
 
 1. [Problemas con
 conjuntos](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/problems_sets.html)
@@ -92,8 +90,7 @@ problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/np_p_examples.h
 
 <a id="revisiones"></a>
 
-Revisiones
-==========
+## Revisiones
 
 1. [Revisión uno](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/revision_uno.html)
 [Rúbrica](https://docs.google.com/document/d/e/2PACX-1vQ0bnO-UXo1bznQKK109s_UsaGhuMDooBlCLQGJ_tDfn_NguROJmGtGucPMa_JLcRdkTXwoH6cVlLIP/pub)
@@ -111,8 +108,7 @@ Revisiones
 
 <a id="biblio"></a>
 
-Bibliografía
-=============
+## Bibliografía
 
 * CASES MUÑOZ, Rafael y Márquez Villodre, Lluís [Lenguajes, gramáticas y
 autómatas](https://books.google.com.mx/books?id=tN79PIzTEHYC). México
@@ -152,8 +148,7 @@ Más extensa:
 
 <a id="revision"></a>
 
-Recursos externos
-=================
+## Recursos externos
 
 1. [Jerarquía de Chomsky extendidas hechas por el curso
 2017-II](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2017-ii)
@@ -175,8 +170,7 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 
 <a id="previous"></a>
 
-Cursos anteriores
-=================
+## Cursos anteriores
 
 * <a onclick="my.toPage('curso_lfya_2017II')">2017-II</a>
 * <a onclick="my.toPage('curso_lfya_2016II')">2016-II</a>

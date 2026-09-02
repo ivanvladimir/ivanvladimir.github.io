@@ -26,7 +26,7 @@ realmente lo que se codifica ahí es el volumen de ésta. En el dominio de la
 frecuencia empezamos a ver una secuencia de patrones con respecto a las 
 frecuencias pero todavía es muy variable. 
 
-## Extracción de características
+### Extracción de características
 
 Una alternativa para resolver este problema con respecto a la alta 
 variabilidadconsiste en transformar la señal en algo que incluya únicamente 
@@ -34,14 +34,14 @@ las partes relevantes. En particular en audio una de estas formas de extraer
 características es a través de la fransformación de MFCC. Antes de proceder 
 con está, hablaremos un poco más de la librería de Numpy.
 
-## Operaciones con Numpy
+### Operaciones con Numpy
 
 Numpy es una librería para el manejo de operaciones matemáticas. Contiene 
 muchas funciones matemáticas que operan sobre los arreglos/matrices de numpy 
 de forma eficiente. A continuación revisaremos algunas caracteristicas que nos 
 serán de utilidad.
 
-### Shape
+#### Shape
 
 _shape_ nos regresa la forma de nuestro arreglo, y para llamarlo sólo tenemos 
 que hacer llamar la instrucción como se muestra a continuación:
@@ -66,7 +66,7 @@ muestras, nos regresa esa cantidad, equivale a que si le pidieramos el primer
 segundo de audio. El $2$ nos dice que tiene dos columnas, una por canal. 
 
 
-### Slicing
+#### Slicing
 
 Slicing (acceso a través de indices) nos permiten extraer segmentos de 
 nuestros datos de forma eficiente. Se parece mucho a acceder elementos de una 
@@ -101,7 +101,7 @@ que muestreamos a una cantidad específica (SR):
 $M = T\times SR$
 
 
-### Transpuesta
+#### Transpuesta
 
 Muchas veces el formato en el que vienen nuestros datos no son los adecuados, 
 y quisieramos que los renglones fueran columnas y las columnas fueran 
@@ -115,7 +115,7 @@ tranformación por nosotros.
 En este caso ahora nuestra información para nuestro archivo de audio tiene 
 $44100$ columnas ($1$ segundo de información) y dos $renglones$ (dos canales).
 
-### Funciones matemáticas
+#### Funciones matemáticas
 
 _numpy_ y las librerias de _scipy_ tienen múltiples funciones matemáticas que 
 nos ayudan a extraer para ver la variedad aquí hay unos links:
@@ -129,7 +129,7 @@ financieras](http://docs.scipy.org/doc/numpy/reference/routines.financial.html)
 * [Algebra 
 lineal](http://docs.scipy.org/doc/numpy/reference/routines.linalg.h)
 
-## Receta para extraer MFCCs
+### Receta para extraer MFCCs
 
 Los MFFCs comprimen la señal en frecuencia, por lo que el primer paso es 
 extraer el espectrograma, después se pasa el espectrograma por unos filtros 
@@ -152,7 +152,7 @@ filtros Mel.
 13 coeficientes MFCCs
 
 
-## Paso 0
+### Paso 0
 
 Antes de comenzar vamos a graficar la señal del primer canal de un audio 
 estereo. Si la señal de audio tiene solo un canal, la linea de 
@@ -170,7 +170,7 @@ _data=data[:,0]_ se elimina:
     plt.show()
 
 
-## Paso 1
+### Paso 1
 
 Como habíamos establecido dado que nuestra señal de audio no es periódica no 
 es posible calcular sus componentes en frecuencia para toda ella. Por lo que 
@@ -210,7 +210,7 @@ de manera continua con diferentes colores.
 Como pueden observar ambas ventanas se sobre imponen y de hecho comparten 
 valores entre sí, del 512 al 1024.
 
-## Paso 2
+### Paso 2
 
 La ventana Hamming nos ayuda ha hacer *smooth* la información en la ventana de 
 la señal original, esto ayudará a filtrar frecuencias espurias que aparecen 
@@ -228,7 +228,7 @@ ventana Hamming:
     f.show()
 
 
-# Paso 3 y 4 
+## Paso 3 y 4 
     
 La transformada discreta de Fourier es la operación que nos permite calcular 
 los componentes en el dominio de la frecuencia.
@@ -254,7 +254,7 @@ imaginaría y se normaliza por el tamaño de la ventana. En particular se
 pide que la frecuencias se alojen en 512 recipientes/bins, pudimos elegir algo 
 más granular pero 512 es común en aplicaciones.
 
-## Paso 5 y 6
+### Paso 5 y 6
 
 Un filtro Mel es un filtro triangular que ayuda a obtener información de 
 una banda de frecuencia.  Estas bandas están basadas en la percepción del 
@@ -274,7 +274,7 @@ Copienlo en su directorio para que puedan importarlo como se muestra en el
 código.
 
 <img class='center' 
-
+alt="Energía en 26 bandas de frecuencias"
 src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig5.png' title="Energía en 26 bandas de frecuencias"/>
 
 Como se puede apreciar un filtro MEL se concentra en las frecuencias bajas 
@@ -298,7 +298,7 @@ Adelante se muestra el efecto de este proceso en una ventana de la señal.
 
 
 
-## Paso 7
+### Paso 7
 ----------------------------
 
 De hecho es la escala  *log* del la energía de los coeficientes MEL lo que 
@@ -324,14 +324,14 @@ coeficiente Mel con los MFFCs para esa ventana :
     f.show()
 
 
-## Paso 8
+### Paso 8
 
 Finalmente extraemos los valores de 1 a 13 del paso anterior. 
 
     #!python
     mfcc=mlog[1:13]
 
-## Poniendo todo junto
+### Poniendo todo junto
 
 El código anterior se ejecuta para una sola ventana, para hacerlo sobre todas 
 las ventanas podemos usar el siguiente código:
@@ -339,7 +339,7 @@ las ventanas podemos usar el siguiente código:
 
 
 
-## Notas finales
+### Notas finales
 
 De esta forma es posible calcular los MFCCs para una señal. En resumen el 
 procedimiento fue: por ventana, identificar la energía para los 

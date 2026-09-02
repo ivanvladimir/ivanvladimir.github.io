@@ -18,8 +18,7 @@ Sin embargo, todo lo anterior funciona hasta este momento para imágenes que
 tengan un tamaño definido, el de 48x48. Ahora vemos como podemos aplicar 
 nuestro modelo a cualquier imagen.
 
-OpenCV al rescate
-=================
+## OpenCV al rescate
 
 La implementación de OpenCV viene equipada con un detector que hace el trabajo 
 de buscar la cara en cualquier imagen. Para lograr esto, usa la siguiente 
@@ -116,8 +115,7 @@ las regiones contenidas en otras (Líneas 45-50)
 * Mostramos la imagen (Líneas 54)
 
 
-Adecuando el modelo
-===================
+## Adecuando el modelo
 
 Un problema técnico por el momento, es que el modelo que crea la 
 implementación de SVM en OpenCV no corresponde al  formato que espera la 
@@ -173,8 +171,7 @@ esperados:
             print line
 
 
-Entrenamiento duro
-==================
+## Entrenamiento duro
 
 Nuestro sistema funciona de manera adecuada, sin embargo, podemos aumentar su 
 desempeño si le enseñamos a aprender de sus errores. Esta estrategia se llama 

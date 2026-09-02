@@ -18,8 +18,7 @@ lenguaje de programación [Python](https://www.python.org/).
 * * *
 
 
-¿Qué es el aprendizaje automático?
-----------------------------------
+### ¿Qué es el aprendizaje automático?
 
 Introducción al aprendizaje automático
 
@@ -28,8 +27,7 @@ Material:
 <li><a href='{{< relref "curso_aprendizaje_automatico_audio_s2" >}}'>Notas</a></li>
 </ul>
 
-Echando volados
----------------
+### Echando volados
 
 Echar volados es una actividad con riesgos ¿Podemos decidir que apostar dada 
 una moneda sospechosa?
@@ -40,8 +38,7 @@ Material:
 </ul>
 
 
-Python para programadores
--------------------------
+### Python para programadores
 
 Explicamos los conceptos básicos de la programación de Python para 
 programadores
@@ -52,8 +49,7 @@ Material:
 </ul>
 
 
-Procesamiento de Lenguaje Natural
----------------------------------
+### Procesamiento de Lenguaje Natural
 
 Explicamos aspectos básicos del Procesamiento del Lenguaje Natural
 
@@ -62,8 +58,7 @@ Material:
 <li><a href='{{< relref "curso_aprendizaje_automatico_texto_s4" >}}'>Notas</a></li>
 </ul>
 
-Clasificación de textos
------------------------
+### Clasificación de textos
 
 Explicamos como realizar clasificación de textos basada en aprendizaje automático.
 
@@ -73,8 +68,7 @@ Material:
 </ul>
 
 
-API de Twitter
------------------------
+### API de Twitter
 
 Explicamos la API de Twitter y como minar datos con ella
 
@@ -84,8 +78,7 @@ Material:
 </ul>
 
 
-Participantes
-=============
+## Participantes
 
 <ul>
 <li><a onclick="my.toPage('curso_aprendizaje_automatico_g2016')">Estancia de verano 2016</a></li>
@@ -93,15 +86,13 @@ Participantes
 
 * * *
 
-Material Extra
-==============
+## Material Extra
 
 * Jasso, G.: [Identificación de ironía en textos cortos](http://oreon.dgbiblio.unam.mx/F/FAX315NEPT88ECC5QBVG15YR51G23A66TKG3TTUX85UKA3K4QL-43738?func=full-set-set&set_number=013249&set_entry=000001&format=999) Facultad de Ingeniría -- UNAM, 2015.
 * Jasso, G. and Meza, I.: [Character and Word Baselines Systems for Irony Detection in Spanish Short Texts](http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/download/5285/3079) Procesamiento de Lenguaje Natural, Vol. 56, pp. 41-48, 2016.
 * Jasso, G., Hernández, F., Mora, A. Meza, I.:[Verificación de ironía en textos cortos](https://docs.google.com/document/d/10Eca97myF5XdUbT-GMMXztYJFEPcZKr1UW5PqWEHXyU/pub). Reporte técnico, RTTL. pp. 4. 2016.
 
-Cursos previamente impartidos
-=============================
+## Cursos previamente impartidos
 
 <ul>
 <li><a onclick="my.toPage('curso_aprendizaje_automatico_g2015')">Estancia de verano 2015: detección de género</a></li>
@@ -113,8 +104,7 @@ Cursos previamente impartidos
 
 <center>
 
-Agradecimientos
-===============
+## Agradecimientos
 
 </center>
 

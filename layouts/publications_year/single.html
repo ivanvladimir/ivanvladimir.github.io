@@ -1,35 +1,48 @@
 {{ define "main" }}
 	    <div class="content">
-        <div class="content is-medium" 
+        <div class="content is-medium"
             x-data="{
                 search: '',
                     show_item(el) {
-                        return this.search === '' || el.textContent.includes(this.search)
+                        return this.search === '' || el.textContent.toLowerCase().includes(this.search.toLowerCase())
                     }
         }">
 
-    <input class="input" type="text" placeholder='{{ i18n "placeholder"  }}' x-model="search">
+    <h1 class="subtitle is-3 has-text-centered"> {{ .Params.title }} </h1>
 
-	{{ .Scratch.Add "pub_year" (slice)}}
-	{{ range $k, $v := $.Site.Data.publications }}
+    <div class="field" style="max-width: 24rem;">
+        <div class="control has-icons-left">
+            <input class="input" type="text" placeholder='{{ i18n "placeholder"  }}' x-model="search">
+            <span class="icon is-left"><i class="fas fa-search"></i></span>
+        </div>
+    </div>
+
+	{{ $s := newScratch }}
+	{{ $s.Set "pub_year" (slice) }}
+	{{ range $k, $v := hugo.Data.publications }}
 		{{ range $type, $info := $v }}
-			{{ $.Scratch.Add "pub_year" $info }}
+			{{ range $info }}
+				{{ $s.Add "pub_year" (slice (merge . (dict "_type" $type))) }}
+			{{ end }}
 		{{ end }}
 	{{ end }}
 
-	<ol>
-	{{ .Scratch.Set "year" (index ($.Scratch.Get "pub_year" ) 1).year }}
-	<!--- <h4 class="subtitle is-3 has-text-centered"> {{ .Scratch.Get "year" }} </h4>
-     --->
-	{{ range sort ($.Scratch.Get "pub_year") "year" "desc"}}
-			{{ if (ne ($.Scratch.Get "year") .year)}}
-				<h4 class="subtitle is-3 has-text-centered"> {{ .year }} </h4>
-				{{ $.Scratch.Set "year" .year }}
+	<div class="mt-5">
+	{{ $s.Set "year" "" }}
+	{{ $first := true }}
+	{{ range sort ($s.Get "pub_year") "year" "desc"}}
+			{{ if (ne ($s.Get "year") .year)}}
+				{{ if not $first }}</div>{{ end }}
+				<div x-show="show_item($el)">
+				<h2 class="subtitle is-3 has-text-centered mt-6"> {{ .year }} </h2>
+				{{ $s.Set "year" .year }}
+				{{ $first = false }}
 			{{ end}}
-		<li x-show="show_item($el)" class="has-text-black">{{partial "publication.html" . }}</li> 
+		<div x-show="show_item($el)" class="has-text-black mb-5">{{ partial "publication.html" (dict "pub" . "type" ._type) }}</div>
 	{{ end }}
-	</ol>
+	{{ if not $first }}</div>{{ end }}
+	</div>
 
-
+	</div>
 	</div>
 {{ end }}

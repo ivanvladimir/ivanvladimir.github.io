@@ -21,8 +21,7 @@ rostros](http://youtu.be/l4Rn38_vrLQ)
 * [Clasificación de géneros musicales]()
 
 
-Conceptos básicos
-=================
+## Conceptos básicos
 
 Hay varios elementos que considerar en un sistema de aprendizaje automático.
 Uno esencial es la *técnica* que se usará para abordar el problema. Existen 
@@ -108,8 +107,7 @@ En resumen estos son los conceptos básicos que revisamos:
 * Parámetros de la arquitectura
 * Parámetros del algoritmo
 
-¿Cómo sabemos que tenemos un buen modelo?
-=========================================
+## ¿Cómo sabemos que tenemos un buen modelo?
 
 El aprendizaje automático ha tenido un gran éxito en parte debido a la 
 estricta metodología asociada al campo. En particular, el objetivo en 
@@ -132,14 +130,12 @@ de prueba
 El desempeño con los ejemplos de prueba representa el desempeño que el sistema 
 tendrá con ejemplos reales.
 
-Tipos de técnicas
-=================
+## Tipos de técnicas
 
 Hay varias formas de clasificar a las técnicas aprendizaje automático 
 dependiendo de varios factores, aquí algunos comunes:
 
-Dada la naturaleza del problema
--------------------------------
+### Dada la naturaleza del problema
 
 A grandes rasgos existen cuatro tipos de problemas:
 
@@ -157,8 +153,7 @@ consiste en construir una predicción de una secuencia de decisiones, por
 ejemplo: la transcripción de una oración, en donde cada palabra es una 
 decisión, y la oración final depende de éstas.
 
-Dada la naturaleza de la técnica
---------------------------------
+### Dada la naturaleza de la técnica
 
 Como les comentaba existen muchas técnicas, algunas muy comunes son:
 
@@ -173,8 +168,7 @@ refuerzo](http://en.wikipedia.org/wiki/Reinforcement_learning)
 
 [Etcetera!](http://en.wikipedia.org/wiki/Machine_learning#Approaches)
 
-Dado el campo
--------------
+### Dado el campo
 
 El aprendizaje automático ha revolucionado algunos campos de la computación y 
 hoy en día algunas técnicas se asocian directamente a ciertas actividades:
@@ -189,8 +183,7 @@ natural](https://es.wikipedia.org/wiki/Procesamiento_de_lenguajes_naturales)
 * [Búsqueda y recuperación de 
 información](https://es.wikipedia.org/wiki/B%C3%BAsqueda_y_recuperaci%C3%B3n_de_informaci%C3%B3n)
 
-Dado el tipo de ejemplos que usan
----------------------------------
+### Dado el tipo de ejemplos que usan
 
 * _Supervisado_ cuando los ejemplos de los que se aprenden consisten del 
 del una instancia del problema y de la decisión que el sistema tiene que 
@@ -202,8 +195,7 @@ supervisados y muchos sin supervisión
 
 Actualmente técnicas _sin supervisión_ son de gran interés en la comunidad. 
 
-El futuro
-=========
+## El futuro
 
 En el presente el aprendizaje automático se aplica a problemas muy ambiciosos:
 
@@ -225,7 +217,7 @@ Uno de los grandes retos en los que estamos interesados es que los sistemas
 aprendan de una experiencia más similar a la nuestra, en particular sistemas 
 robóticos.
 
-## Material extra
+### Material extra
 
 * [Video](http://youtu.be/2D26y1LLVWo")
 

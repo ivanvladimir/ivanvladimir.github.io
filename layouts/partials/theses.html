@@ -1,5 +1,14 @@
-<li x-show="show_item($el)">
-	<strong>{{.context.name}}</strong> {{i18n "from"}} <a href="{{.context.school.link}}">{{.context.school.name}}</a>. {{i18n "obtain" }} {{index .context.degree .lang}} {{i18n "with_thesis"}} <a href="{{.context.link}}" target="_blank">{{index .context.topic .lang}}</a>, {{.context.year}}.
- {{if .context.supervisor}} {{i18n "cosupervised"}} <strong>{{.context.supervisor}}</strong>. {{end}}
- {{if .context.now}}<br/><strong>{{i18n "now"}}</strong> {{.context.now | markdownify}}.{{end}} {{if .context.previous}}<br/>{{i18n "previous"}}: {{.context.previous | markdownify}}.{{end}}  
-</li>
+<div x-show="show_item($el)" class="mb-5">
+	<div class="box">
+		<p class="title is-5 is-spaced mb-2"><span class="tag is-rounded is-link mr-2">{{ .index }}</span>{{ .context.name }}</p>
+		<p class="subtitle is-6 has-text-grey-dark mb-2">
+			{{ i18n "from" }} {{ with .context.school.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $.context.school.name }}</a>{{ else }}{{ .context.school.name }}{{ end }}
+		</p>
+		<p class="mb-2">
+			{{ i18n "obtain" }} {{ index .context.degree .lang }} {{ i18n "with_thesis" }} {{ with .context.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ index $.context.topic $.lang }}</a>{{ else }}{{ index .context.topic .lang }}{{ end }}, {{ .context.year }}.
+			{{ if .context.supervisor }} {{ i18n "cosupervised" }} <strong>{{ .context.supervisor }}</strong>.{{ end }}
+		</p>
+		{{ if .context.now }}<p class="mb-1"><strong>{{ i18n "now" }}</strong> {{ .context.now | markdownify }}.</p>{{ end }}
+		{{ if .context.previous }}<p class="has-text-grey">{{ i18n "previous" }}: {{ .context.previous | markdownify }}.</p>{{ end }}
+	</div>
+</div>

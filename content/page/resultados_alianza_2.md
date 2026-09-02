@@ -8,26 +8,26 @@ no_index: true
 <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/echarts.min.js"></script>
 
 
-### Histogramas de edades por ronda
+#### Histogramas de edades por ronda
 
 <center>
 <div id="1b9a76dc2f564cd587b19d77a30edea8" class="chart-container" style="width:900px; height:500px; "></div>
 </center>
 
-### Porcentaje de géneros por ronda
+#### Porcentaje de géneros por ronda
 
 <center>
     <div id="7603b59a7ef84b83b14893ac0f827c5e" class="chart-container" style="width:900px; height:500px; "></div>
 </center>    
 
-### Frecuencias de palabras por ronda
+#### Frecuencias de palabras por ronda
 
 
 <center>
     <div id="9a4e357a6d9a4f84a0a2ed6eb8cabb25" class="chart-container" style="width:900px; height:500px; "></div>
 </center>  
 
-### Longitued de textos por ronda
+#### Longitued de textos por ronda
 
 <center>
     <div id="47b6088092b145edab3287be89011590" class="chart-container" style="width:900px; height:500px; "></div>
@@ -38,7 +38,7 @@ no_index: true
     <div id="be8e4af1258243389be9c8adc7f13a26" class="chart-container" style="width:900px; height:500px; "></div>
 </center>
 
-### Frecuencia de puntuación por ronda
+#### Frecuencia de puntuación por ronda
 
 <certer>
     <div id="7e48ccd9184041c5b7fb2af9b1130db6" class="chart-container" style="width:900px; height:500px; "></div>
@@ -49,7 +49,7 @@ no_index: true
 </center>
 
 
-### Frecuencia de puntuaciones por documento y ronda
+#### Frecuencia de puntuaciones por documento y ronda
 
 <center>
     <div id="1bc29c36953840acb4d1c7685a0fa024" class="chart-container" style="width:900px; height:500px; "></div>
@@ -59,7 +59,7 @@ no_index: true
     <div id="9c00d692adea4cb790a223dab56fea98" class="chart-container" style="width:900px; height:500px; "></div>
 </center> 
 
-### Porcentaje de puntuaciones por grupo y ronda
+#### Porcentaje de puntuaciones por grupo y ronda
 
 
 <center>
@@ -103,7 +103,7 @@ no_index: true
 </center>
 
 
-### Mapa de transcición entre elementos de argumentación
+#### Mapa de transcición entre elementos de argumentación
 
 <center>
     <div id="de0ad10c095f45e39f7f8a17251807fb" class="chart-container" style="width:900px; height:500px; "></div>
@@ -113,7 +113,7 @@ no_index: true
     <div id="d673bf86375d41e8b9e555f87d21c534" class="chart-container" style="width:900px; height:500px; "></div>
 </center>
 
-### Mapa de transcición entre elementos de argumentación por nivel
+#### Mapa de transcición entre elementos de argumentación por nivel
 
 <center>
     <div id="2af680ce213d43a5ad39bb6ad762fdf9" class="chart-container" style="width:900px; height:500px; "></div>
@@ -123,7 +123,7 @@ no_index: true
     <div id="ee3039d569834c90873fe65aa7d4bb8b" class="chart-container" style="width:900px; height:500px; "></div>
 </center>
 
-### Flujo entre elementos de argumentación por elemento
+#### Flujo entre elementos de argumentación por elemento
 
 <center>
     <div id="3b0dba8c5bc84e27b801d1dadf06a4a3" class="chart-container" style="width:900px; height:500px; "></div>
@@ -133,7 +133,7 @@ no_index: true
     <div id="4db6631bb5024fbb8ae59b6005ac987a" class="chart-container" style="width:900px; height:500px; "></div>
 </center>
 
-### Grafo de transición entre elementos de argumentación
+#### Grafo de transición entre elementos de argumentación
 
 <center>
     <div id="beb7619aa1ea4443aed052c6f3b9dfe9" class="chart-container" style="width:900px; height:500px; "></div>
@@ -144,10 +144,10 @@ no_index: true
 </center>
 
 
-### FLujo entre elementos ronda 1 
+#### FLujo entre elementos ronda 1 
 
 
-#### Grado 1
+##### Grado 1
 
 <center>
     <div id="cd1bf653622c45fc847171073ee6be20" class="chart-container" style="width:900px; height:500px; "></div>
@@ -159,7 +159,7 @@ no_index: true
 </center>
 
 
-#### Grado 2
+##### Grado 2
 
 <center>
     <div id="ab17170c9dcf4b46a736c364c6f5447e" class="chart-container" style="width:900px; height:500px; "></div>
@@ -170,7 +170,7 @@ no_index: true
 </center>
 
 
-#### Grado 3
+##### Grado 3
 
 <center>
     <div id="4b0b361d19a54618ba6fc7ac91d75c6b" class="chart-container" style="width:900px; height:500px; "></div>
@@ -181,10 +181,10 @@ no_index: true
 </center>
 
 
-### FLujo entre elementos ronda 2
+#### FLujo entre elementos ronda 2
 
 
-#### Grado 1
+##### Grado 1
 
 <center>
     <div id="5bb21b043ae94b5c8c8f2df9dd19b8cd" class="chart-container" style="width:900px; height:500px; "></div>
@@ -195,7 +195,7 @@ no_index: true
 </center>
 
 
-#### Grado 2
+##### Grado 2
 
 <center>
     <div id="16e37df26f2d48cdb5ff69d3d30cd5dd" class="chart-container" style="width:900px; height:500px; "></div>
@@ -206,7 +206,7 @@ no_index: true
 </center>
 
 
-#### Grado 3
+##### Grado 3
 
 <center>
     <div id="e97dd8933a0f4a7785299271313f5d7a" class="chart-container" style="width:900px; height:500px; "></div>
@@ -217,7 +217,7 @@ no_index: true
 </center>
 
 
-#### Grado 6
+##### Grado 6
 
 <center>
     <div id="77f16744cb8646aa8709540181fbe547" class="chart-container" style="width:900px; height:500px; "></div>

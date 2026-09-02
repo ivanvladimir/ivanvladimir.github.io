@@ -21,8 +21,7 @@ estar en la mejor disposición de abandonarlas.
 {{< figure src="/~ivanvladimir/images/dancing.jpg" >}}
 
 
-Llevar una bitácora
--------------------
+### Llevar una bitácora
 
 Registrar el avance de tu investigación muy recomendable. En está puedes 
 registrar experimentos y resultados o ideas que te surgen durante la 
@@ -33,8 +32,7 @@ ser utilizadas en tu tesis después. Tanto para la bitácora o blog puedes usar
 las plataformas actuales de la web y así exponer tus ideas a un público 
 general y con suerte así recibir retroalimentación sobre tu trabajo.
 
-Dar pláticas
-------------
+### Dar pláticas
 
 Conforme avances en tu investigación puedes exponer tu investigación en forma 
 de plática tu investigación y tus ideas. Hacerlo ante un público permitirá que 
@@ -44,8 +42,7 @@ sección de preguntas y respuestas puedes identificar que no estás explicando
 bien, o pueden surgir nuevas ideas tanto de investigación o de como presentar 
 tu trabajo.
 
-Escribir un artículo
---------------------
+### Escribir un artículo
 
 Existen diversos foros que podrían beneficiarse de una versión resumida de tu 
 investigación. Dependiendo de la naturaliza podrías escribir un artículo de 
@@ -55,8 +52,7 @@ de arte con tu trabajo podrías publicar en un foro especializado un artículo
 científico. En particular esta actividad conviene que la lleves a cabo con tu 
 supervisor que debe tener experiencia en este ámbito.
 
-Platicar de tu tema
--------------------
+### Platicar de tu tema
 
 Esta no es una actividad que ponga en riesgo la escritura de tu tesis como las 
 anteriores, a menos que sea lo único que hagas :-) Pero yo recomiendo que 

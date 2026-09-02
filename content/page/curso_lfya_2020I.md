@@ -10,14 +10,14 @@ language: es
 Esta es la página para el curso de Lenguajes Formales y Autómatas, por el
 momento está página está en constante actualización.
 
-# Información general
+## Información general
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
 * [El calendario de la clases](https://docs.google.com/document/d/1F7xbg3jr3Deia6HHgwqFGHnSnM5RmNDrPk_RAd56lQQ/edit?usp=sharing)
 * [Presentación del curso](https://docs.google.com/presentation/d/1sP2PoDpZwbi3mJSt663eOELyaCOwxNPFeqYm7hYnNLg/edit?usp=sharing)
 * [Bibliografía](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
 
-## Ayudante de clase
+### Ayudante de clase
 
 * Alejandro M. Hérnandez
 
@@ -26,8 +26,7 @@ momento está página está en constante actualización.
 
 <a id="sessions"></a>
 
-Sesiones
-========
+## Sesiones
 
 1. [Introducción](https://docs.google.com/presentation/d/1YRmLJBYDbYMhOYeI-kskZnkneFsQeCu_VysOrQOp_yc/edit?usp=sharing)
 2. [Breve introducción a la teoría de conjuntos](https://drive.google.com/file/d/1h8p0yPRFOdNv0355aD4-zyvoO3BTaCxp/view)
@@ -56,8 +55,7 @@ Recapitulación](https://docs.google.com/presentation/d/1gsCdlgHemzynpYY7bkAVTbE
 
 <a id="practicas"></a>
 
-Sesiones prácticas
-==================
+## Sesiones prácticas
 
 1. [Problemas con conjuntos](https://drive.google.com/file/d/1HrMgcp4jqow1thPTIPgXC8IidnnPggcB/view)
 2. [Problemas con
@@ -85,20 +83,19 @@ Calculadora](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/10_2_mt_calcu
 
 <a id="revisiones"></a>
 
-Revisiones
-==========
+## Revisiones
 
-## Revisión 1
+### Revisión 1
 
 * [Batería de ejercicios](https://paper.dropbox.com/doc/Serie-1-LFYA-2020-IBateria-de-preguntas--Ajktp~eR1bqcAGlKTDNvYXZfAQ-DMKQeDfx33DlovjGfdLhC)
 * [Rúbrica por secciones](https://paper.dropbox.com/doc/Serie-1-LFYA-2020-I-Rubrica--Ajh6JlmeTJNQ_JksifR_0w0tAQ-VDRr53wbq0OB8hiJa5Umu)
 
-## Revisión 2
+### Revisión 2
 
 * [Batería de ejercicios](https://paper.dropbox.com/doc/Serie-2-LFYA-2020-IBateria-de-preguntas--AmkVKdI83oV5_kkOcmhfe7ibAQ-2TsMcgaDBNv7HjXDzeSf7)
 * [Rúbrica por secciones](https://paper.dropbox.com/doc/Serie-2-LFYA-2020-I-Rubrica--AmmotYWo2cXYkV~QpHmkWmQlAQ-YYLUwff1ujAebkbYQjKz8)
 
-## Revisión 3
+### Revisión 3
 
 * [Batería de ejercicios](https://paper.dropbox.com/doc/Serie-3-LFYA-2020-IBateria-de-preguntas--AoGLVFrZSOw4cHY71nMilp_FAQ-hnBreQ7RASpRANazivizR)
 * [Rúbrica por secciones](https://paper.dropbox.com/doc/Serie-3-LFYA-2020-I-Rubrica--AoE48VIOPIG9WKCF1Sn~XEAyAQ-isdoXMqrD1coYjqYNgbNt)
@@ -107,8 +104,7 @@ Revisiones
 
 <a id="biblio"></a>
 
-Bibliografía
-=============
+## Bibliografía
 
 * CASES MUÑOZ, Rafael y Márquez Villodre, Lluís [Lenguajes, gramáticas y
 autómatas](https://books.google.com.mx/books?id=tN79PIzTEHYC). México
@@ -148,8 +144,7 @@ Más extensa:
 
 <a id="revision"></a>
 
-Recursos externos
-=================
+## Recursos externos
 
 1. [Jerarquía de Chomsky extendidas hechas por el curso
 2019-II](https://speakerdeck.com/ivanvladimir/jerarquias-de-chomsky-2019-ii)
@@ -179,8 +174,7 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 
 <a id="previous"></a>
 
-Cursos anteriores
-=================
+## Cursos anteriores
 
 * <a href='{{< relref "curso_lfya_2019I" >}}'>2019-I</a>
 * <a href='{{< relref "curso_lfya_2018II" >}}'>2018-II</a>

@@ -18,6 +18,11 @@ crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 src="https://cdnjs.cloudflare.com/ajax/libs/tablesort/5.2.1/sorts/tablesort.number.min.js"
 crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
+<br/>
+Hace menos de dos años publiqué <a href='{{< ref "convocatorias_maestrias_ia" >}}'> una lista de maestrías públicas en las que se puede estudiar Inteligencia Artificial (IA)</a>, dado que el ecosistema ha cambiado mucho, he decidido ampliar la lista y agregar un par de respuestas a preguntas comunes que me han hecho.
+
+<!--more-->
+
 <details>
   <summary>Índice</summary>
   <ul>
@@ -28,10 +33,7 @@ crossorigin="anonymous" referrerpolicy="no-referrer"></script>
   </ul>
 </details>
 
-<br/>
-Hace menos de dos años publiqué <a href='{{< ref "convocatorias_maestrias_ia" >}}'> una lista de maestrías públicas en las que se puede estudiar Inteligencia Artificial (IA)</a>, dado que el ecosistema ha cambiado mucho, he decidido ampliar la lista y agregar un par de respuestas a preguntas comunes que me han hecho.
-
-### ¿Por qué estudiar una maestría en Inteligencia Artificial?
+#### ¿Por qué estudiar una maestría en Inteligencia Artificial?
 
 El por qué estudiar una maestría es una decisión muy personal, algunas de las razones que he escuchado a través de los años son: el deseo de especializarse para acercarse y/o profundizar en el campo de estudio, para mejorar las perspectivas laborales, por querer continuar o regresar a ser estudiante, para participar en la práctica o investigación de técnicas y metodologías del campo, etc. Desafortunadamente, el estudio de una maestría no está garantizado ya que uno depende de circunstancias externas como: ser aceptado/da en un posgrado o tener el apoyo para pasar de un año a dos siendo estudiante de nuevo; también hay otras circunstancias personales como si uno trabaja, la disposición a abandonar ese estilo de vida para ser estudiante de nuevo, o tener acceso a otras vías de especialización como son diplomados o certificaciones. 
 
@@ -39,7 +41,7 @@ Por otro lado en los últimos años la IA se ha vuelto un campo de estudio muy i
 
 En el caso específico de una maestría de IA uno será expuesto a conocimiento fundamental (establecido) y del estado del arte (más reciente) que conforman a la Inteligencia Artificial con el fin de adentrarse, practicar o establecer conocimiento de algunos de los elementos de la IA. Estas dinámicas se logran en un esquema de enseñanza escolarizada formal (ej. clases, calificaciones, proyecto final, etc.). Entonces, uno debe estudiar una maestría de IA si ha identificado alguna razón para estudiar una maestría, si está interesado/da en el emocionante campo de la IA, y quiere y puede tener la experiencia escolarizada formal. 
 
-### ¿Cuál es la mejor maestría para estudiar Inteligencia Artificial en México?
+#### ¿Cuál es la mejor maestría para estudiar Inteligencia Artificial en México?
 
 En realidad no existe una mejor, de hecho veremos que muchas no son de IA sino de Ciencias Computacionales, entonce más bien hay que poner atención a un conjunto de factores que se aunan con aspectos personales de cada estudiante para generar una experiencia positiva. Algunos de los factores relevantes que he visto son:
 
@@ -51,7 +53,7 @@ En realidad no existe una mejor, de hecho veremos que muchas no son de IA sino d
 * **Tema de proyecto terminal** No solo es necesario hacer un _match_ entre el tema y la tutora o turor, sino también es importante, y en realidad mucho más importante la relación entre el tema y estudiante. Al final de la experiencia, el tema del trabajo terminal será un diferenciador de la especialización alcanzada, por lo que el tema debe escogerse para satisfacer la curiosidad de este y uno debe tener la certeza que ante las barreras que se enfrenten se podrá voltear a ver el tema y decidir continuar trabajando.  
 * **Tiempo efectivo para realizar proyecto final** De los puntos anteriores queda claro que el tiempo de esfuerzo dedicado a la maestría es muy importante. De este esfuerzo, es deseable que se le dedique al proyecto terminal una buena cantidad. Diferentes posgrados determinan diferentes estrategias y calendarios para la realización del proyecto. Entre más tiempo esté destinado al proyecto esto repercute en un mejor proyecto, que potencialmente desemboca en una experiencia más completa que permite la publicación de resultados robustos, presentación de dichos resultados a diferentes audiencias y lo más seguro que sea un trabajo del cual se esté muy orgulloso. 
 
-### ¿Cómo estudiar una maestría en IA si vienes de una carrera alterna?
+#### ¿Cómo estudiar una maestría en IA si vienes de una carrera alterna?
 
 En los últimos años una pregunta recurrente es como estudiar una maestría en IA si uno no tiene antecedentes de los campos conocidos como STEM (ciencia, tecnología, ingeniería y matemáticas). Esto en realidad es una desventaja mayor ya que los programas en México no están preparados para lograr una transición sistematizada, los programas requieren que uno provenga de campos afines, lo cual evidentemente es una lástima y en el caso del estudio y práctica de la IA una oportunidad perdida. Ante esta circunstancia algunas opciones que hemos identificado son:
 
@@ -61,7 +63,7 @@ En los últimos años una pregunta recurrente es como estudiar una maestría en 
 
 Dejo <a href="https://ivanvladimir.notion.site/Lista-de-recursos-8695b4dfdffc46dbb6c4f3f2ed7e51c9">esta lista con algunos de los recursos que hemos recolectado</a> en <a href="https://l52mas.gitlab.io/">el laboratorio que coordino</a> para comenzar de forma autodidacta.
 
-### Lista de maestrías en IA en México
+#### Lista de maestrías en IA en México
                                                                                                                                                                                                                                                              
 <div class="notification is-warning is-size-7" target="_blank">
 Estaré actualizando la información periódicamente; si ves un error o quieres agregar información puedes escribirme <a href="mailto:ivanvladimir+maestria@gmail.com" target="_blank">aquí.</a>
@@ -394,7 +396,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
 </table>
 
 
-#### Pies de página
+##### Pies de página
 
 [^1]: Establezco que la decisión es "autónoma" así con comillas porque es sólo la decisión que se toma de forma autónoma. Estos sistemas no tienen autonomía, ni determinación, ni agencialidad (todavía); estos sistemas necesitan que las condiciones necesarias para tomar la decisión se establezcan (generalmente, tener datos de entrada) y partir de ahí lanzar el proceso de inferencia para generar la decisión (salida).
 [^2]: [AlphaFold Protein Structure Database](https://alphafold.ebi.ac.uk/)

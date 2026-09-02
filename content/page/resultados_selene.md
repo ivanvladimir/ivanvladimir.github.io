@@ -7,65 +7,65 @@ no_index: true
 
 <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/echarts.min.js"></script>
 
-## Vizualizaciones
+### Vizualizaciones
 
-### [001] Grados por tipo de escuela
+#### [001] Grados por tipo de escuela
 
 <div id="7a2c7e75361f4fb4bce254f2d8792706" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [002] Grados por tipo de texto
+#### [002] Grados por tipo de texto
 
 <div id="432c97016e0541d396f4c0a80fa4b26e" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [003] Cuentas de palabras por tipo de escuela
+#### [003] Cuentas de palabras por tipo de escuela
 
 <div id="ebe0324d6c1a452395be8ad12d09428a" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [004] Cuentas de palabras por grado
+#### [004] Cuentas de palabras por grado
 
 <div id="6d5ca70331e44bb0bf75477fa8578acd" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [005] Cuentas de palabras por tipo de texto
+#### [005] Cuentas de palabras por tipo de texto
 
 <div id="829f6bae80a749679f54485339a1a98f" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [006] Cuentas de palabras por tipo de texto [grado 2]
+#### [006] Cuentas de palabras por tipo de texto [grado 2]
 
 <div id="36f135e9b01d478981496195201e66bb" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [007] Cuentas de palabras por tipo de texto [grado 4]
+#### [007] Cuentas de palabras por tipo de texto [grado 4]
 
 <div id="27aed9c4577f44c9a36e4a7bf307a48f" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [008] Cuentas de palabras por tipo de texto [grado 6]
+#### [008] Cuentas de palabras por tipo de texto [grado 6]
 
 <div id="2308e10d6f904f318b2f74a6c2457520" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [009] Cuentas de palabras por tipo de texto [grado 9]
+#### [009] Cuentas de palabras por tipo de texto [grado 9]
 
 <div id="7b1741ed5972443cbb1be694a4ae3d0a" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [010] Cuentas de palabras por tipo de texto [privadas]
+#### [010] Cuentas de palabras por tipo de texto [privadas]
 
 <div id="2b53788d51484f49b0a042fe6354325e" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [011] Cuentas de palabras por tipo de texto [generales]
+#### [011] Cuentas de palabras por tipo de texto [generales]
 
 <div id="c2fa21a277c34d63958dd907aeeb02be" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [012] Cuentas de palabras por tipo de escuela
+#### [012] Cuentas de palabras por tipo de escuela
 
 <div id="4a0d5cf0f7564b56aca602b1aeba6579" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [013] Longitudes en palabras de los textos por tipo de texto
+#### [013] Longitudes en palabras de los textos por tipo de texto
 
 <div id="bc24901e73ab4d0bae553bee17170c15" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [014] Longitudes en palabras de los textos por grado
+#### [014] Longitudes en palabras de los textos por grado
 
 <div id="84a017cef1b04cf9a16ed4a1ca8fdda4" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [015] Longitudes de textos por grado
+#### [015] Longitudes de textos por grado
 
 <h4>Promedio de longitudes de texto</h4>
 
@@ -105,19 +105,19 @@ no_index: true
 
 
 
-### [016] Longitudes en palabras de los textos por tipo escuela
+#### [016] Longitudes en palabras de los textos por tipo escuela
 
 <div id="e00ae462453444e7bc247ecf905a39cc" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [017] Número de correciones por grado
+#### [017] Número de correciones por grado
 
 <div id="3cfd7b18c47d4c90b1e558ba554c1313" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [018] Porcentajes de correciones por grado por grado
+#### [018] Porcentajes de correciones por grado por grado
 
 <div id="cc30682fa5bc4103ad40baa848896d50" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [019] Porcentaje de una letra en una palabra por grado
+#### [019] Porcentaje de una letra en una palabra por grado
 
 <div id="7f8a3edb77ec4c7fbd8f2f681893009f" class="chart-container" style="width:900px; height:500px; "></div>
 
@@ -128,55 +128,55 @@ no_index: true
   * Total de plabras con un remplazo: 8789.0
 
 
-### [020] Porcentaje de cambio por mayúscula/minúscula primera posición (una corrección) por grado
+#### [020] Porcentaje de cambio por mayúscula/minúscula primera posición (una corrección) por grado
 
 <div id="c3342818d51040bc8382af4c8b23323e" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [021] Porcentaje de cambio por mayúscula/minúscula primera posición (hasta varias correcciones) por grado y tipo
+#### [021] Porcentaje de cambio por mayúscula/minúscula primera posición (hasta varias correcciones) por grado y tipo
 
 <div id="5588117e9312420fb78b29e810fb8074" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [022] Porcentaje de cambio por mayúscula/minúscula primera posición (hasta varias correcciones) por grado
+#### [022] Porcentaje de cambio por mayúscula/minúscula primera posición (hasta varias correcciones) por grado
 
 <div id="55b708ce7b7146119394a96747142f68" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [023] Porcentaje de cambio por mayúscula/minúscula primera posición (hasta varias correcciones) por tipo
+#### [023] Porcentaje de cambio por mayúscula/minúscula primera posición (hasta varias correcciones) por tipo
 
 <div id="dac10f38edaf408bba37d7faf0d8b176" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [024] Autocorrecciones por grado
+#### [024] Autocorrecciones por grado
 
 <div id="5a1cd072769747af9f2df37c6167b741" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [025] Total de autocorrecciones) por grado
+#### [025] Total de autocorrecciones) por grado
 
 <div id="1e4e539ea9424cfdae8a43f1de3d332d" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [026] Autocorrecciones en promedio por texto por grado
+#### [026] Autocorrecciones en promedio por texto por grado
 
 <div id="4d2a11c9ea4f4068affbfd1a3679aa16" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [027] Autocorrecciones por tipo texto
+#### [027] Autocorrecciones por tipo texto
 
 <div id="fb3b347d7a644f03ba8a9db9abfcf99a" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [028] Total de autocorrecciones) por tipo texto
+#### [028] Total de autocorrecciones) por tipo texto
 
 <div id="968da196b8424e2b829345cdabec1e84" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [029] Autocorrecciones en promedio por texto por tipo de texto
+#### [029] Autocorrecciones en promedio por texto por tipo de texto
 
 <div id="5ed769e1ff6941a190ccb6ef5ee9f30c" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [030] Longitudes en palabras de los textos de secundaria por tipo de texto
+#### [030] Longitudes en palabras de los textos de secundaria por tipo de texto
 
 <div id="0c7624e84d0748e9a4814fef55a4c051" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [031] Longitudes en palabras de los textos de secundaria por tipo de escuela
+#### [031] Longitudes en palabras de los textos de secundaria por tipo de escuela
 
 <div id="298cd5dd2b73437db83de9079ec8f519" class="chart-container" style="width:900px; height:500px; "></div>
 
-### [032] Longitudes en palabras de los textos de secundaria por tipo de texto y escuela
+#### [032] Longitudes en palabras de los textos de secundaria por tipo de texto y escuela
 
 <div id="94322e3446b74590a4d8bee2474fed4f" class="chart-container" style="width:900px; height:500px; "></div>
 

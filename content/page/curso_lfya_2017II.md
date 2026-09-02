@@ -12,7 +12,7 @@ license: ccbysa
 Esta es la página para el curso de Lenguajes Formales y Autómatas, por el 
 momento está página está en constante actualización.
 
-# Información general
+## Información general
 
 * [Programa de estudio (2010)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/06/lenguajes_formales_y_automatas.pdf)  
 * [El calendario de la clases](https://docs.google.com/document/d/1Bfv0k1bk8lcOJbNGzQuPP213ZEZIQysLVCKvO29H3qA/edit?usp=sharing)
@@ -24,8 +24,7 @@ momento está página está en constante actualización.
 
 <a id="sessions"></a>
 
-Sesiones
-========
+## Sesiones
 
 1. [Introducción](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/intro.html)
 2. [De lenguajes y 
@@ -58,8 +57,7 @@ Recapitulación](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/recapit.h
 
 <a id="practicas"></a>
 
-Sesiones prácticas
-==================
+## Sesiones prácticas
 
 1. [Problemas con 
 conjuntos](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/problems_sets.html)
@@ -91,8 +89,7 @@ problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/np_p_examples.h
 
 <a id="biblio"></a>
 
-Bibliografía
-=============
+## Bibliografía
 
 * CASES MUÑOZ, Rafael y Márquez Villodre, Lluís [Lenguajes, gramáticas y 
 autómatas](https://books.google.com.mx/books?id=tN79PIzTEHYC). México 
@@ -126,16 +123,16 @@ Addison-Wesley, 1998
 
 <a id="revision"></a>
 
-# Revisión uno
+## Revisión uno
 
 1. [Problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/revision_uno.html)
 
 
-# Revisión dos
+## Revisión dos
 
 1. [Problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/revision_dos.html)
 
-# Revisión tres
+## Revisión tres
 
 1. [Problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/revision_tres.html)
 
@@ -143,8 +140,7 @@ Addison-Wesley, 1998
 
 <a id="resources"></a>
 
-Recursos externos
-=================
+## Recursos externos
 
 1. [Jerarquía de Chomsky extendidas hechas por el 
 curso 2016-II](http://www.slideshare.net/IvanVladimirMezaRuiz/jerarquias-de-chomsky-2016ii)
@@ -163,8 +159,7 @@ curso 2016-I](http://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsk
 
 <a id="previous"></a>
 
-Cursos anteriores
-=================
+## Cursos anteriores
 
 * <a onclick="my.toPage('curso_lfya_2016I')">2016-I</a>
 * <a onclick="my.toPage('curso_lfya_2016II')">2016-II</a>
@@ -172,8 +167,7 @@ Cursos anteriores
 
 <a id="courses"></a>
 
-Otros cursos
-=================
+## Otros cursos
 
 Otros cursos similares en español
 

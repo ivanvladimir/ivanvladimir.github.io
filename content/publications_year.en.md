@@ -1,5 +1,5 @@
 +++
-title= "Publicaciones por año"
+title= "Publications by year"
 date= "2018-06-08"
 type= "publications_year"
 

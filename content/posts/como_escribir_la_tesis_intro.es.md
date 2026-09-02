@@ -27,21 +27,18 @@ tema.
 
 {{< figure src="/~ivanvladimir/images/baby_intro.jpg" >}}
 
-Partes de la introducción
--------------------------
+### Partes de la introducción
 
 A pesar de los aspectos que hacen difícil escribir la introducción ésta
 tienen algunas secciones que restringen, enfocan y facilitan su escritura.
 
-Introducción de la introducción
--------------------------------
+### Introducción de la introducción
 
 Este generalmente son los primeros párrafos y la intensión es ubicar 
 rápidamente al lector en el tema que aborda el trabajo, la solución que 
 exploramos y a dónde pretendemos llegar. 
 
-Motivación
-----------
+### Motivación
 
 Esta sección presenta el por qué trabajar nuestro problema es importante.
 En la motivación se puede especular un poco sobre el impacto que tendrían 
@@ -50,8 +47,7 @@ consecutivamente en el mundo.  La intensión es hacer saber al lector porque
 debemos poner atención al problema y porque la solución que se propone es 
 interesante.
 
-Objetivos
----------
+### Objetivos
 
 Esta sección es muy corta y enumera los objetivos del trabajo. Generalmente, 
 hay un objetivo principal que es el problema que queremos resolver usando 
@@ -61,8 +57,7 @@ especificos*, algunas veces tienen que ver con recolectar información,
 modificar algo para aplicarlo a nuestro problema o demostrar algunos aspectos 
 menores del problema.
 
-Metas
------
+### Metas
 
 Las metas muchas veces están relacionadas con los objetivos específicos, sin 
 embargo existe una diferencia procedural. Las metas representa las etapas que 
@@ -78,8 +73,7 @@ El objetivo específico sería:
 Mientras que el primero está orientado a qué se hace, el segundo esta 
 orientado a qué se obtiene.
 
-Hipótesis
----------
+### Hipótesis
 
 Las hipótesis son raramente puestas de manera explicita en una tesis de 
 computación, pero algunos formatos de tesis lo requiere. Pero dado que ya 
@@ -87,16 +81,14 @@ sabemos el tema, el problema y tenemos una propuesta, hacer una hipótesis es
 muy sencillo. Simplemente reformulamos estos aspectos en términos de una 
 suposición que nuestro problema e evidencia generaran.
 
-Estructura de la tesis
-----------------------
+### Estructura de la tesis
 
 Esta sección literalmente lista de que tratarán los capítulos que compondrán 
 nuestra tesis. Algo común es ligar los elementos hasta este momento 
 presentados y los capítulos donde se abordarán.
 
 
-Estrategia
-----------
+### Estrategia
 
 Mi recomendación para este capítulo es escribirlo en dos pasadas:
 

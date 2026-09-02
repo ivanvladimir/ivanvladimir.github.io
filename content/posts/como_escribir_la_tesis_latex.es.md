@@ -31,8 +31,7 @@ realmente los documentos generados quedan bonitos.
 {{< figure src="/~ivanvladimir/images/philosoraptor.jpg" >}}
 
 
-Archivos fuente
----------------
+### Archivos fuente
 
 Literalmente nuestro documento está contenido en uno o varios archivos fuente 
 como si fuera un programa.  Por usos y costumbres estos documentos tienen la 
@@ -113,8 +112,7 @@ Donde se muestran entre otras cosas:
 * Como hacer referencias a partes del documento.
 * Como incluir: algoritmos, código y fórmulas. 
 
-El editor
----------
+### El editor
 
 Un aspecto que puede facilitar el uso y la programación de tu texto usando 
 Latex es utilizar un editor adecuado. Muchos editores e IDEs de programación 

@@ -11,7 +11,7 @@ license: ccbysa
 Esta es la página para el curso de Lenguajes Formales y Autómatas, por el
 momento está página está en constante actualización.
 
-# Información general
+## Información general
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
 * [El calendario de la clases](https://drive.google.com/open?id=1sFSTDngrcUdK59u-Clww5cOMnbCmCkSrU7t4zl7XmoI)
@@ -23,8 +23,7 @@ momento está página está en constante actualización.
 
 <a id="sessions"></a>
 
-Sesiones
-========
+## Sesiones
 
 1. [Introducción](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/01_1_intro.html)
 2. [De lenguajes y
@@ -57,8 +56,7 @@ Recapitulación](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/13_1_reca
 
 <a id="practicas"></a>
 
-Sesiones prácticas
-==================
+## Sesiones prácticas
 
 1. [Problemas con
 conjuntos](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/02_2_problems_sets.html)
@@ -89,23 +87,22 @@ problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/12_2_np_p_examp
 
 <a id="revisiones"></a>
 
-Revisiones
-==========
+## Revisiones
 
 
 <a id="biblio"></a>
 
-## Revisión 1
+### Revisión 1
 
 * [Problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/2018_revision_uno.html) </br>
 [Rúbrica](https://docs.google.com/document/d/1bKWKzOGyhjNO0RCNpkRben1NeP3Ijix8R7mfgT-BDMg/edit?usp=sharing)
 
-## Revisión 2
+### Revisión 2
 
 * [Problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/2018_revision_dos.html) </br>
 [Rúbrica](https://docs.google.com/document/d/1j-KzDBhUbrz1kNIi8KVpw5AYw1A5SaWFjM1FF1PN9Jw/edit?usp=sharing)
 
-## Revisión 3
+### Revisión 3
 
 * [Problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/2018_revision_tres.html) </br>
 [Rúbrica](https://docs.google.com/document/d/1L3qqs1RpmK3Gy0OkeBh0x1FL1Uo5_gtTespJt2Prlf0/edit?usp=sharing)
@@ -113,8 +110,7 @@ Revisiones
 
 
 
-Bibliografía
-=============
+## Bibliografía
 
 * CASES MUÑOZ, Rafael y Márquez Villodre, Lluís [Lenguajes, gramáticas y
 autómatas](https://books.google.com.mx/books?id=tN79PIzTEHYC). México
@@ -154,8 +150,7 @@ Más extensa:
 
 <a id="revision"></a>
 
-Recursos externos
-=================
+## Recursos externos
 
 1. [Jerarquía de Chomsky extendidas hechas por el curso
 2018-I](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquas-de-chomsky-2018-i)
@@ -179,8 +174,7 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 
 <a id="previous"></a>
 
-Cursos anteriores
-=================
+## Cursos anteriores
 
 * <a onclick="my.toPage('curso_lfya_2018I')">2018-I</a>
 * <a onclick="my.toPage('curso_lfya_2017II')">2017-II</a>

@@ -14,12 +14,13 @@ El método de descenso por gradiente, _gradient descent_ de ahora en adelante,  
 
 Al algoritmo _gradient descent_ se le conoce por varios nombres, sobretodo en  la literatura en inglés (_vanilla gradient descent_, _batch gradient descent_).   A veces se les da el nombre de _steepest descent_, pero este término es más  propio para [aproximación analítica de  integrales](https://en.wikipedia.org/wiki/Method_of_steepest_descent). El algoritmo también tiene una versión [gemela bizarra](http://superman.wikia.com/wiki/Bizarro) que en lugar de buscar por un  mínimo busca el punto máximo de una función.
 
-## La función a optimizar
+### La función a optimizar
 
 Encontrar _EL PUNTO_ mínimo de una función a veces puede ser fácil:
 
 <center>
 <img width="360px" class='center' 
+alt="Función con un único punto mínimo, en forma de parábola"
 src="http://turing.iimas.unam.mx/~ivanvladimir/slides/misc/img/parabola.svg"/>
 <br/>
 <small>Tomado de wikipedia</small>
@@ -28,6 +29,7 @@ src="http://turing.iimas.unam.mx/~ivanvladimir/slides/misc/img/parabola.svg"/>
 O a veces puede ser difícil:
 <center>
 <img width="360px" class='center' 
+alt="Función con un punto de silla, difícil de optimizar"
 src="http://turing.iimas.unam.mx/~ivanvladimir/slides/misc/img/saddle.svg"/>
 <br/>
 <small>Tomado de wikiepdia</small>
@@ -42,11 +44,11 @@ La opciones para encontrar el punto mínimo de las funciones son:
 
 En el primer método requiere de que nuestra función tenga una forma cerrada para la cual se pueda calcular su derivada.  El segundo y tercer método son iterativos, en el sentido de que comienza en una solución y trata de identificar una serie de mejores soluciones. En los métodos numéricos se usa información local a nuestra posición, mientras en los métodos aproximativos se puede hacer uso de información "global". En este _post_ nos enfocaremos al método numérico de _gradient descent_.
 
-## El método naïve
+### El método naïve
 
 Imaginemos que nosotros mismos estamos en una montaña y nuestra visibilidad es nula, no podemos ver más allá de un 1cm de distancia, y queremos llegar a un punto seguro localizado en la parte más baja de la montaña. Un forma de lograrlo sería dar un paso en cada una las cuatro orientaciones (este, oeste, norte y sur) y escoger aquella en la que bajemos más para dar un paso en esa dirección, y continuar así hasta encontrar un punto en dónde al checar todas las direcciones las alturas sean más altos que nuestro punto actual o de plano ya no bajemos tanto.  Este método naïve es una variante de [_hill climbing_](https://en.wikipedia.org/wiki/Hill_climbing) de los cursos de inteligencia artificial. Desafortunadamente este método tiene varias desventajas como avanzar en una sola orientación y que el paso que damos siempre es del mismo tamaño (1cm en este ejemplo).
 
-## La dirección de mayor descenso
+### La dirección de mayor descenso
 
 Otra desventaja del método naïve es que tenemos que dar cuatro pasos (cuatro operaciones) para averiguar en que orientación se baja más. Si sólo tuviéramos una forma de saber la dirección hacia dónde crece/decrece una función.... 
 
@@ -54,7 +56,7 @@ __¡Un minuto lo tenemos!__  La primera [derivada](https://es.wikipedia.org/wiki
 
 En comparación con el método naïve donde damos cuatro pasos para averiguar la dirección, con la pendiente  tenemos la información necesaria para calcular la dirección de mayor descenso.
 
-### Gradiente
+#### Gradiente
 
 El gradiente es la generalización vectorial de la derivada, es un vector de tantas dimensiones como la función y cada dimensión contiene la derivada parcial en dicha dimensión:
 
@@ -62,7 +64,7 @@ $$\nabla f=\left[\frac{\partial f}{\partial x_1}, \frac{\partial f}{\partial x_2
 
 El gradiente $\nabla f_x$ es el vector que contiene la información de cuanto crece la función en un punto especifico $x$ por cada dimensión de nuestra furnción de forma independiente. 
 
-### ¿De que tamaño dar el paso?
+#### ¿De que tamaño dar el paso?
 
 Hasta ahora sabemos en que dirección avanzar para descender, pero no cuánto descender. Una estrategia sería si la función crece "mucho" descender mucho, y si crece "poco" descender poco. Es decir dar el paso en forma proporcional al gradiente. Para poder controlar la proporción del paso utilizaremos un parámetro $k$ de tal forma que el paso a dar se cuantifica:
 
@@ -71,7 +73,7 @@ $$-k\nabla$$
 $k$ es un parámetro de _tunning_ del método _gradient descent_ al que llamamos: _learning rate_.
 
 
-### Calculando a dónde llegamos
+#### Calculando a dónde llegamos
 
 Dada una posición $x$ podemos avanzar a una nueva posición $\hat{x}$ que  dependerá del paso que demos, tamaño y dirección:
 
@@ -83,17 +85,18 @@ Para cada nueva posición podemos medir la diferencia entre $\hat{x}$ y $x$ si e
 En la siguiente figura podemos observar el recorrido iterativo de las nuevas posiciones. En un principio cada paso es más agresivo porque el gradiente es mayor, y conforme nos acercamos al punto mínimo los pasos son más pequeños.
 <center>
 <img width="360px" class='center' 
+alt="Recorrido iterativo del descenso de gradiente hacia el punto mínimo"
 src="http://turing.iimas.unam.mx/~ivanvladimir/slides/misc/img/3dgrad.svg"/>
 <br/>
 <small>Tomado de wikipedia</small>
 </center>
 
 
-### ¿EL PUNTO MÍNIMO?
+#### ¿EL PUNTO MÍNIMO?
 
 Aunque avancemos en dirección contraria al gradiente esta estrategia no nos garantiza que lleguemos al punto más mínimo, y en algunas ocasiones nos conducirá a mínimos locales. Estos son regiones que parecen mínimos por la configuración alrededor a ellos, pero no son el mínimo global. Otra región de la función todavía podría estar en una zona más baja.
 
-## Gradient descent en Machine Learning supervisada
+### Gradient descent en Machine Learning supervisada
 
 Un escenario común en aprendizaje automático es el supervisado, en donde se busca aprender una función que tome como entradas un conjunto de valores y que produzca cierta señal. Por ejemplo: predecir si una imagen es de una cara o no, o si un audio pertenece a cierto género, o si un _tweet_ es irónico o no. Para lograr esto en un esquema supervisado tenemos varios ejemplos de como lucen casos en los que la imagen es una cara, el audio es cha-cha-cha y el tweet es irónico. También tenemos casos cuando no es el caso.
 
@@ -105,13 +108,13 @@ $$Y=\{y_1,y_2,\ldots,y_N\}$$
 
 A este conjuntos conjuntos se les conoce como ejemplos de *entrenamiento*, y por cada $x$ de entrada se produce una $y$. En el caso más sencillo $x$ puede ser de varias dimensiones y $y$ de una sola. $y$ puede ser numérica (_regresión_) o categorica (_clasificación_), mientras que $x$ de cualquier tipo o una combinación de estas.
 
-### El modelo
+#### El modelo
 
 En aprendizaje automático buscamos establecer  una relación entre las variables de entradas y la de salida.  La forma de establecer dicha relación es a través de un modelo.  El modelo define como se relacionan las variables de entrada para producir la salida. Por ejemplo,  en el caso las entradas y salidas fueran uni-dimesional (una dimensión),  ambas podrían generar un espacio bi-dimensional que podríamos definir a través del modelo de una línea del tipo: $y=mx+b$ (_regresión lineal_). 
 
 Los modelos dependen  de parámetros,  en este ejemplo $m$ y $b$,  que podemos modificar para hacer que el modelo se aproxime de la mejor forma a la salida. A estos dos parámetros  los representamos usando la notación $\theta$,  de tal forma que  buscamos encontrar  $f\_{\theta} (X) \approx Y$. Es decir que la funcion $f$ con los parámetros $\theta$ de tal forma que para todos los valores $X$ de entrada aproxime a los valores de salida $Y$ correspondientes. 
 
-### Función de costo _J_
+#### Función de costo _J_
 
 A nuestro modelo le podemos asignar diferentes valores a sus parámetros, algunos de estos harán que $f_{\theta} (X) $ aproximen mejor a $Y$.  Para medir que tan bien nuestros parámetros definen a nuestra salida podemos definir una función de costo $J(\theta)$ que mida la diferencia entre las salidas originales y las salidas producidas por el modelo. Existen varias opciones para $J$ dos de las más comunes:
 
@@ -121,7 +124,7 @@ $$ \frac{1}{N} \sum\_{i=1}^N( f\_{\theta} (x\_i)- y_i)^2$$
 * Mean absolute error *MAE*
 $$ \frac{1}{N} \sum\_{i=1}^N\|f\_{\theta} (x\_i)- y_i \|$$
 
-##  _Gradient descent_ para minimizar _J_				
+###  _Gradient descent_ para minimizar _J_				
 
 En aprendizaje automático usamos _gradient descent_ para encontrar los parámetros de nuestro modelo que mejor definen nuestro conjunto de entrenamiento. La forma de lograr eso es minimizar la función de costo $J$ de la siguiente forma:
 
@@ -139,7 +142,7 @@ En dónde $\hat\theta$ es una nueva posición para los parámetros que se acerca
 * Lo único que queda por calcular es el gradiente $\nabla J(\theta) $
 
 
-### El algoritmo
+#### El algoritmo
 
 Con todo lo anterior podemos definir el siguiente algoritmo:
 
@@ -154,7 +157,7 @@ Con todo lo anterior podemos definir el siguiente algoritmo:
 ```
 
 
-## Ejemplo: regresión lineal para $y=mx+b$
+### Ejemplo: regresión lineal para $y=mx+b$
 
 Regresando al caso que $X$ y $Y$  son uni-dimensional y numéricas, y escogemos un modelo $y=mx+b$ con parámetros $\theta=(m,b)$. Lo que tenemos que hacer es calcular es el gradiente para estos parámetros. Primero escogemos nuestra función de costo, que para el ejemplo será MSE. Esto produce la siguiente expresión:
 
@@ -166,7 +169,7 @@ Para lo cual necesitamos calcular:
 $$\nabla \theta = \nabla (m,b) =(m', b') = \left(\frac{\partial }{\partial m} J(\theta), \frac{\partial}{\partial b} J(\theta)\right)$$
 
 
-### Derivada $m$
+#### Derivada $m$
 
 Para el parámetro $m$ tenemos:
 
@@ -188,7 +191,7 @@ Y por lo que:
 
 $$= \frac{2}{N} \sum (f\_{\theta} (x\_i) - y\_i)  x_i $$
 
-### Derivada $b$
+#### Derivada $b$
 
 Para el parámetro $b$ tenemos:
 
@@ -204,7 +207,7 @@ Y por lo que:
 $$= \frac{2}{N} \sum (f\_{\theta} (x\_i) - y\_i) $$
 
 
-### Parámetros a través de _gradient descent_
+#### Parámetros a través de _gradient descent_
 
 Con el gradiente $(m',b')$ podemos calcular los siguientes parámetros de $(\hat m, \hat b) de la siguiente forma:
 
@@ -217,7 +220,7 @@ $$
 $$
                     
 
-# Resúmen
+## Resúmen
 
 * _Gradient descent_ nos permite localizar un mínimo en una función de forma iterativa
 * Iteramos entre un valor actual y una posición
@@ -226,7 +229,7 @@ $$
 * En este caso iteraremos entre nuevas posiciones para los parámetros $\theta$ de nuestro modelo
 
 
-# Links de interés
+## Links de interés
 
 * [CNN for Visual Recognition](http://cs231n.github.io/optimization-1/)
 * [An overview of gradient descent optimization algorithms](http://sebastianruder.com/optimizing-gradient-descent/)

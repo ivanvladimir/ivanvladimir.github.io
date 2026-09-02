@@ -20,8 +20,7 @@ lenguaje de programación [Python](https://www.python.org/).
 
 <a id="sessions"></a>
 
-Ondas y sonidos
----------------
+### Ondas y sonidos
 
 Introducción al fenómeno del sonido y ondas
 
@@ -32,8 +31,7 @@ Material:
 
 
 
-¿Qué es el aprendizaje automático?
-----------------------------------
+### ¿Qué es el aprendizaje automático?
 
 Introducción al aprendizaje automático
 
@@ -42,8 +40,7 @@ Material:
 <li><a href='{{< relref "curso_aprendizaje_automatico_audio_s2" >}}'>Notas</a></li>
 </ul>
 
-Echando volados
----------------
+### Echando volados
 
 Echar volados es una actividad con riesgos ¿Podemos decidir que apostar dada 
 una moneda sospechosa?
@@ -54,8 +51,7 @@ Material:
 </ul>
 
 
-Python para programadores
--------------------------
+### Python para programadores
 
 Explicamos los conceptos básicos de la programación de Python para 
 programadores
@@ -66,8 +62,7 @@ Material:
 </ul>
 
 
-Archivos de audio
------------------
+### Archivos de audio
 
 Explicamos como abrir archivos de audio
 
@@ -76,8 +71,7 @@ Material:
 <li><a href='{{< relref "curso_aprendizaje_automatico_audio_s5" >}}'>Notas</a></li>
 </ul>
 
-Representación de un archivo de audio
--------------------------------------
+### Representación de un archivo de audio
 
 Explicamos la alternativa de MFCC para representar audio
 
@@ -87,8 +81,7 @@ Material:
 </ul>
 
 
-Aprendizaje automático con sciklit-learn
-----------------------------------------
+### Aprendizaje automático con sciklit-learn
 
 Explicamos el proceso para crear modelos usando scikit-learn
 
@@ -103,8 +96,7 @@ Material:
 
 <center>
 
-Material Extra
-==============
+## Material Extra
 
 </center>
 
@@ -115,8 +107,7 @@ Material Extra
 <center>
 
 
-Cursos impartidos
-=================
+## Cursos impartidos
 
 </center>
 
@@ -131,8 +122,7 @@ Cursos impartidos
 
 <center>
 
-Agradecimientos
-===============
+## Agradecimientos
 
 </center>
 

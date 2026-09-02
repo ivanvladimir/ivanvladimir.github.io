@@ -2,18 +2,17 @@
 	<div class="content">
 	<div class="content is-medium">
 
-	<p></p>
-	<h4 class="subtitle is-3 has-text-centered"> {{ .Params.title }} </h4>
+	<h1 class="subtitle is-3 has-text-centered"> {{ .Params.title }} </h1>
 
-	<ol>
+	<div class="mt-5">
 	{{.Scratch.Set "lang" .Lang}}
 	{{.Scratch.Set "baseurl" .Site.BaseURL}}
-	{{ range .Site.Data.resources}}
+	{{ range hugo.Data.resources}}
 		{{if (eq .type $.Params.filter) }}
 			{{partial "resource.html" (dict "context" . "lang" ($.Scratch.Get  "lang") "baseurl" ($.Scratch.Get "baseurl") "type" "presential") }}
 		{{end}}
 	{{ end }}
-	<p></p>
+	</div>
 
 	</div>
 	</div>

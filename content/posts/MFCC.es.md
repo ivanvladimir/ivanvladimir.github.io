@@ -36,8 +36,7 @@ esto es necesaria la librería *audioprocessing* que estamos desarrollando
 en el [Grupo Golem](http://golem.iimas.unam.mx) y que está disponible en 
 [Audio Golem](http://golem.iimas.unam.mx/git?p=golemaudio.git;a=summary). 
 
-El dominio de la frecuencia
----------------------------
+### El dominio de la frecuencia
 
 Como su nombre lo sugiere la frecuencia tiene que ver con periodicidad, en 
 este caso, periodicidad matemática. En términos matemáticos toda función 
@@ -68,8 +67,7 @@ información en formato de barras por grupos de frecuencias, es más nos
 dejan jugar con los límites de estas frecuencias para ecualizar el audio, 
 pero, por el momento no vamos a hablar de ecualización. 
 
-El algoritmo
-------------
+### El algoritmo
 
 Los MFCCs van a representar a elementos en el dominio de la frecuencia, 
 nada más que vamos a utilizar alguna de nuestra intuición fonética para 
@@ -115,6 +113,7 @@ Este código guarda los primeros 10 segundos de la grabación en la variable
 <hr/>
 <center>
 <img class='center' 
+alt="Señal de audio en el tiempo (10 segundos)"
 src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig1.png'>
 </center>
 
@@ -123,8 +122,7 @@ grabación (en este caso el *sample rate* de la grabación es de 16000
 muestras por segundo). 
 
 
-Ventaneo
---------
+### Ventaneo
 
 Como habíamos establecido dado que nuestra señal de audio no es periódica 
 no es posible calcular sus componentes en frecuencia para toda ella. Por 
@@ -161,14 +159,13 @@ grabación de manera continua con diferentes colores.
 ```
 
 <center>
-<img src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig1.png'/>
+<img alt="Dos ventanas continuas superpuestas de la señal de audio" src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig1.png'/>
 </center>
 
 Como pueden observar ambas ventanas se sobre imponen y de hecho comparten 
 valores entre sí, del 160 al 400.
 
-Hamming
--------
+### Hamming
 
 La ventana Hamming nos ayuda ha hacer *smooth* la información en la 
 ventana de la señal original, esto ayudará a filtrar frecuencias espurias 
@@ -187,12 +184,12 @@ pasarla por la ventana Hamming:
 ```
 
 <center>
-<img src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig3.png'
-title="Grabación de audio en amplitud"/>
+<img alt="Ventana Hamming, un segmento de la señal y la señal tras aplicar la ventana Hamming"
+src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig3.png'
+title="Ventana Hamming, un segmento de la señal y la señal tras aplicar la ventana Hamming"/>
 </center>
 
-Transformada Discreta de Fourier
---------------------------------
+### Transformada Discreta de Fourier
 
 La transformada discreta de Fourier es la operación que nos permite 
 calcular los componentes en el dominio de la frecuencia.
@@ -220,8 +217,8 @@ resulta en la figura:
 
 <hr/>
 <center>
-<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig4.png'
-title="Grabación de audio en amplitud"/>
+<img class='center' alt="Periodograma de una ventana de la señal" src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig4.png'
+title="Periodograma de una ventana de la señal"/>
 </center>
 
 Vemos que esta particular ventana tiene componentes alrededor de los 
@@ -233,8 +230,8 @@ las ventanas en nuestra señal y la graficamos con respecto al tiempo se
 obtiene la siguiente figura:
 
 <center>
-<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig42.png'
-title="Grabación de audio en amplitud"/>
+<img class='center' alt="Periodogramas de todas las ventanas de la señal a través del tiempo" src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig42.png'
+title="Periodogramas de todas las ventanas de la señal a través del tiempo"/>
 </center>
 
 Lo que vemos es que altas frecuencias no hay mucha información, pero sí a 
@@ -243,8 +240,7 @@ ahora con 257,000 valores. Es decir, el número de valores aumento de
 160,000 para los diez segundos, por lo que vamos a necesitar filtrar 
 algunos de estos valores.
 
-Filtros Mel
------------
+### Filtros Mel
 
 Un filtro Mel es un filtro triangular que ayuda a obtener información de 
 una banda de frecuencia.  Estas bandas están basadas en la percepción del 
@@ -261,8 +257,8 @@ de frecuencias:
 
 <hr/>
 <center>
-<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig5.png'
-title="Grabación de audio en amplitud"/>
+<img class='center' alt="Bandas de los filtros Mel" src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig5.png'
+title="Bandas de los filtros Mel"/>
 </center>
 
 Como se puede apreciar un filtro MEL se concentra en las frecuencias bajas 
@@ -286,8 +282,8 @@ Adelante se muestra el efecto de este proceso en una ventana de la señal.
 ```
 
 <center>
-<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig6.png'
-title="Energía en 26 bandas de frecuencias"/>
+<img class='center' alt="Periodograma, energía tras el filtro Mel y escala logarítmica para una ventana" src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig6.png'
+title="Periodograma, energía tras el filtro Mel y escala logarítmica para una ventana"/>
 </center>
 
 
@@ -295,8 +291,8 @@ Podemos hacer este cáculo para todos los periodogramas de nuestra señal,
 lo que nos da la siguiente figura:
 
 <center>
-<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig62.png'
-title="Energía en 26 bandas de frecuencias"/>
+<img class='center' alt="Energía en 26 bandas de frecuencias Mel para toda la señal" src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig62.png'
+title="Energía en 26 bandas de frecuencias Mel para toda la señal"/>
 </center>
 
 
@@ -306,12 +302,11 @@ periodograma y de los coeficientes Mel.
 
 <hr/>
 <center>
-<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig63.png'
-itle="Energía en 26 bandas de frecuencias"/>
+<img class='center' alt="Comparación del periodograma y los coeficientes Mel para el primer segundo de audio" src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig63.png'
+title="Comparación del periodograma y los coeficientes Mel para el primer segundo de audio"/>
 </center>
 
-Transformada coseno discreta
-----------------------------
+### Transformada coseno discreta
 
 De hecho es la escala  *log* del la energía de los coeficientes MEL lo que 
 convierte a esta señal en un coeficiente *cepstral*.  El prefijo "*ceps*" 
@@ -336,7 +331,7 @@ escala log de los coeficiente Mel con los MFFCs para esa ventana :
 ```
 
 <center>
-<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig7.png'
+<img class='center' alt="Comparación de la escala log de los coeficientes Mel con las MFCCs para una ventana" src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig7.png'
 title="MFCCs para una ventana de audio"/>
 </center>
 
@@ -344,13 +339,12 @@ Finalmente, podemos calcular las MFCCs para todas las ventanas de audio,
 el resultado es el siguiente para el primer segundo de la grabación:
 
 <center>
-<img class='center'  src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig72.png'
+<img class='center' alt="MFCCs para el primer segundo de audio" src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig72.png'
 title="MFCCs para el primer segundo de audio"/>
 </center>
 
 
-Notas finales
--------------
+### Notas finales
 
 De esta forma es posible calcular los MFCCs para una señal. En resumen el 
 procedimiento fue: por ventana, identificar la energía para los 

@@ -1,5 +1,4 @@
-{{ range . }}
-	<li x-show="show_item($el)" class="has-text-black">{{partial "publication.html" . }}</li>
+{{ $type := .type }}
+{{ range .list }}
+	<div x-show="show_item($el)" class="has-text-black mb-5">{{ partial "publication.html" (dict "pub" . "type" $type) }}</div>
 {{ end }}
-
-

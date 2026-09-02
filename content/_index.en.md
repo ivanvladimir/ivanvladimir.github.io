@@ -3,32 +3,28 @@ title: Research
 date: 2018-06-08
 ---
 
-I'm a researcher at [IIMAS](http://www.iimas.unam.mx)/[UNAM](http://www.unam.mx) 
+I'm a researcher at [IIMAS](http://www.iimas.unam.mx)/[UNAM](http://www.unam.mx)
 working in the [Department of Computer Science](http://turing.iimas.unam.mx).
 
-My main interest is the intersection between (human) language and computing, I 
-focus on [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning), 
-[Artificial Intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence) 
-and [Natural Language 
+My main interest is the intersection between (human) language and computing.
+I focus on [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning),
+[Artificial Intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence)
+and [Natural Language
 Processing](https://en.wikipedia.org/wiki/Natural_language_processing).
 
 Recently I have been working on the following topics:
 
-* Deep learning for language, speech and sound
-* Machine Translation for indigenous languages
-* Topic mining and discovery
-* Narrative generation
-* Computational linguistic forensics
+* 🤖 Artificial Intelligence
+* ✨ Generative AI
+* ⚖️ AI ethics and regulation
+* 🎧 Deep learning for language, speech and sound
+* 🌎 Machine translation for indigenous languages
+* 🔍 Topic mining and discovery
+* 📖 Narrative generation
+* 🕵️ Computational linguistic forensics
 
-I coordinate the [Laboratorio L52+](https://l52mas.gitlab.io/).
+I coordinate the [L52+ Lab](https://l52mas.gitlab.io/).
 
-I teach Formal [Languages and
-Automat](https://turing.iimas.unam.mx/~ivanvladimir/page/curso_lfya/).
-course at <a href="https://www.ingenieria.unam.mx/">School of Engineering</a>
+I also teach [Formal Languages and Automata]({{< relref path="/page/curso_lfya" lang="es" >}}) at the [School of Engineering](https://www.ingenieria.unam.mx/), UNAM.
 
-
-
-This is my contact information:
-
-* Telephone: +52 55 5622-3573
-* e-mail: ivanvladimir@turing.iimas.unam.mx
+You can find my contact information [here]({{< relref "contact" >}}).

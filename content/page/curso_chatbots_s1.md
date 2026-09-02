@@ -96,7 +96,7 @@ El hacer que un sistema computacional, es decir un programa, que sea capaz de pl
 
 Incorporar estos conocimientos en un sistema computacional son en si otros retos que hacen el problema de programar un _chatbot_ muy interesante.
 
-### Elementos del chatbot y otros conceptos
+#### Elementos del chatbot y otros conceptos
 
 Durante el funcionamiento de un _chatbot_ existen los siguientes elementos:
 
@@ -114,7 +114,7 @@ Durante el funcionamiento de un _chatbot_ existen los siguientes elementos:
 * _Interpretación_ es el proceso que realizar el _chatbot_ para entender qué dijo el usuario.
 * _Generación_ es el proceso que realiza el _chatbot_ para generar su respuesta. 
 
-### Metodologías de inteligencia
+#### Metodologías de inteligencia
 
 La función de la inteligencia del _chatbot_ es construir una interacción a la intervención del usuario durante la conversación. Para lograr esto hay diferentes metodologías posibles:
 
@@ -143,7 +143,7 @@ _Dado como representan el contexto_
 - Estados: Una forma natural es representar el contexto a través de un estado, podemos pensarlo como un momento durante la conversación, dado lo que haga el usuario o el _chatbot_ se desplazará a otro estado (ver [Sitlog: a programming language for service robot tasks](http://golem.iimas.unam.mx/pubs/SitLog-sobretiro.pdf)).
 - Estado de información: En este caso el contexto se representa como un conjunto de variables y los valores de las variables determinan el contexto (ver [The information state approach to dialogue management](http://people.ict.usc.edu/~traum/Papers/traumlarsson.pdf)). 
 
-### Naturaleza de la interacción
+#### Naturaleza de la interacción
 
 De lo que podría hablar un humano con un _chatbot_ es de dimensiones infinitas. Lograr imitar las capacidades comunicativas y de inteligencia de un humano raya en lo imposible, y aunque existen investigación alrededor de esto, en este momento nos encontramos muy lejos de lograrlo. Con esto en mente, cómo es posible programar un _chatbot_ qué converse con el humano.  Para lograrlo controlamos varios aspectos de la interacción:
 
@@ -152,7 +152,7 @@ De lo que podría hablar un humano con un _chatbot_ es de dimensiones infinitas.
 3. El control de la conversación lo tiene el _chatbot_ esto es para no permitir que el usuario cambie la conversación hacia un tema del cual el _chatbot_ no sabe. Esto se logra a través de qué el _chatbot_ haga las preguntas. Sin embargo, esta estrategia hay que saberla aplicar ya que hecha con exceso se siente como un _chatbot_ mandón o un _chatbot_ inseguro. 
 
 
-## Chatbots notables
+### Chatbots notables
 
 * [ELIZA, 1966](https://en.wikipedia.org/wiki/ELIZA) fue uno de los primeros _chatbos_. El dominio del chatbot era una sesión psicológica con un paciente, su forma de interactuar, que consistía en mantener hablando al usuario hizo posible su implementación aún cuando su entendimiento era muy limitado. Para un demo visitar [esta página](http://www.masswerk.at/elizabot/).
 * [SHRDLU, 1970](https://en.wikipedia.org/wiki/SHRDLU) sistema que permitía manejar objetos en mundo de bloques. Para demos visitar [esta página](http://hci.stanford.edu/~winograd/shrdlu/)

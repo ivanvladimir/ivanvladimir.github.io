@@ -1,10 +1,17 @@
-<li>
-<strong>{{index .context.codename .lang}}</strong>, {{.context.years}}<br/>
-{{index .context.name .lang}}<br/>
-{{if .context.agency}}{{i18n "supported"}} <a href="{{.context.agency.link}}">{{.context.agency.name}}</a>. {{if .context.agency.id}} <em>(id. {{.context.agency.id}})</em>. {{end}}{{end}}
-{{if .context.group }}{{i18n "in_collaboration"}}:<ul>{{range .context.group}}<li>{{.name | markdownify}}</li>{{end}}</ul>{{end}}
-{{if .context.role }}<br/>{{index .context.role .lang |markdownify}}.{{end}}
-</li>
-<p></p>
-
-
+<div class="mb-5">
+	<div class="box">
+		<p class="title is-5 is-spaced mb-2">{{ index .context.codename .lang }}</p>
+		<p class="subtitle is-6 has-text-grey-dark mb-2">{{ .context.years }}</p>
+		<p class="mb-2">{{ index .context.name .lang }}</p>
+		{{ if .context.agency }}
+		<p class="mb-2">{{ i18n "supported" }} {{ with .context.agency.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $.context.agency.name }}</a>{{ else }}{{ .context.agency.name }}{{ end }}{{ if .context.agency.id }} <em>(id. {{ .context.agency.id }})</em>{{ end }}.</p>
+		{{ end }}
+		{{ if .context.group }}
+		<p class="mb-1">{{ i18n "in_collaboration" }}:</p>
+		<div class="tags mb-2">
+			{{ range .context.group }}<span class="tag">{{ .name | markdownify }}</span>{{ end }}
+		</div>
+		{{ end }}
+		{{ if .context.role }}<p>{{ index .context.role .lang | markdownify }}.</p>{{ end }}
+	</div>
+</div>

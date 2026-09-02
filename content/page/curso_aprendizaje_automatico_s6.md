@@ -49,8 +49,7 @@ del otro mundo. Por supuesto, el algoritmo escala para cuando tenemos más que
 dos dimensiones como en nuestro problema de detectar objetos en donde un 
 descriptor HOG tine 900 dimensiones para imágenes de 48x48.
 
-Más allá de las líneas
-----------------------
+### Más allá de las líneas
 
 Cuando nuestro problema se puede separar usando líneas, decimos que es 
 linealmente separable. Pero no todos los problemas lo son. En esos casos, SVM 
@@ -59,6 +58,7 @@ sí sea separable:
 
 <hr/>
 <img 
+alt="Problema no linealmente separable en dos dimensiones, separable en 3 dimensiones"
 src='http://www.eric-kim.net/eric-kim-net/posts/1/imgs/data_2d_to_3d.png'/>
 <info>
 Problema no linealmente separable en dos dimensiones, separable en 3 
@@ -78,8 +78,7 @@ ejemplos. Algunos'kernels' comunes son:
 function](http://en.wikipedia.org/wiki/Radial_basis_function_kernel)
 
 
-SVM y OpenCV
-============
+## SVM y OpenCV
 
 OpenCV incluye una implementación de SVM. Lo que necesitamos pasarle son 
 ejemplos positivos y ejemplos negativos.
@@ -107,8 +106,7 @@ Una vez que tenemos el modelo aprendido, podemos usarlo para predecir.
     svm.predict(nuevo_ejemplo)
 
 
-SVM para caras
-==============
+## SVM para caras
 
 Entonces para que la máquina SVM aprenda a diferenciar caras de no caras, lo 
 que le tenemos que pasar son ejemplos de estas (positivos) y ejemplos de no 
@@ -130,8 +128,7 @@ caras siguiendo esta estrategía:
 HOG](https://github.com/ivanvladimir/cursoML/blob/master/sesion6/train_features.py)
 
 
-Material extra
-==============
+## Material extra
 
 * [Everything you wanted to Know about the Kernel Trick (But Were Too Afraird 
 to Ask)](http://www.eric-kim.net/eric-kim-net/posts/1/kernel_trick.html)

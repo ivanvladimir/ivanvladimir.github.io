@@ -12,8 +12,7 @@ bonita. Además tiene una gran cantidad de recursos que lo han convertido en
 uno de los lenguajes de programación predilecto entre programadores. A 
 continuación presentaremos algunas de sus características esenciales.
 
-Tipos
-=====
+## Tipos
 
 Python cuenta con los tipos básicos comunes en otros lenguajes: booleanos, 
 enteros, flotantes y cadenas:
@@ -54,8 +53,7 @@ comunes son: listas, tuplas y diccionarios.
 * [Más sobre tipos](https://docs.python.org/2.7/library/stdtypes.html)
 
 
-Listas
-------
+### Listas
 
 Las listas son una estructura "mutable", esto quiere decir que pueden cambiar 
 durante la ejecución del código. Para hacer esto tienen asociadas a ellas 
@@ -98,8 +96,7 @@ cualquier tipo.
 * [Más sobre 
 listas](https://docs.python.org/2/tutorial/datastructures.html#more-on-lists)
 
-Tuplas
-------
+### Tuplas
 
 Las tuplas a diferencias de las listas son inmutables. Una vez definidos no es 
 posible cambiar sus valores o su contenido. Las tuplas también tienen una 
@@ -119,8 +116,7 @@ interfaz de acceso similares a las listas.
 tuplas](https://docs.python.org/2/tutorial/datastructures.html#tuples-and-sequences)
 
 
-Diccionarios
-------------
+### Diccionarios
 
 Los diccionarios son una estructura que permite el acceso  de un valor a 
 través de una llave. Por lo anterior, para construirlos les tenemos que pasar 
@@ -146,8 +142,7 @@ podemos hacer cosas como las siguientes:
 * [Más sobre 
 diccionarios](https://docs.python.org/2/tutorial/datastructures.html#dictionaries)
 
-Programas en Python
-===================
+## Programas en Python
 
 Un programa en Python es una secuencia de instrucciones en un archivo de 
 texto; y generalmente nos gusta ponerles la extensión _.py_ para 
@@ -189,14 +184,12 @@ respecto a la identación:
 * [Más sobre programas en 
 Python](https://docs.python.org/2.7/tutorial/interpreter.html)
 
-Control
-=======
+## Control
 
 Hay tres formas de control muy usadas en programas de Python: _if_, _for_ y 
 _while_.
 
-_if_
------
+### _if_
 
 _Ifs_ en python son muy directos, es la palabra reservada _if_ seguida una 
 expresión que se evalué a un valor de verdad:
@@ -233,8 +226,7 @@ _if_ y la palabra reservada _elif_
 * [Más sobre 
 _ifs_](http://anh.cs.luc.edu/python/hands-on/3.1/handsonHtml/ifstatements.html)
 
-_for_
-------
+### _for_
 
 Una opción para hacer repeticiones de código es usar  _for_. El _for_ itera 
 sobre una lista o objeto _iterable_ y extrae los valores para usarlo en el 
@@ -291,8 +283,7 @@ es que se crea una lista temporal para lograr la iteración (función _items_).
 * [Más sobre 
 _fors_](https://docs.python.org/2/tutorial/controlflow.html#for-statements)
 
-_while_
--------
+### _while_
 
 Los _whiles_ son muy similares a otros lenguajes:
 
@@ -324,8 +315,7 @@ Y también podemos hacer ciclos infinitos:
 ```
 
 
-Módulos
-=======
+## Módulos
 
 Gran parte del éxito de Python es que viene con pilas incluidas... éstas son 
 una cantidad de módulos que podemos incorporar en nuestro código.
@@ -366,8 +356,7 @@ También podemos renombrar el módulo usando el modificador _as_:
 * [Más sobre como usar 
 módulos](https://docs.python.org/2/tutorial/modules.html#standard-modules)
 
-Funciones
-=========
+## Funciones
 
 Por supuesto, algo que esperamos que un lenguaje de programación pueda hacer, 
 es dejarnos definir nuestras propias funciones:
@@ -414,8 +403,7 @@ Una vez definidas las funciones podemos llamarlas en nuestro código:
 * [Más sobre 
 funciones](https://docs.python.org/2/tutorial/controlflow.html#defining-functions)
 
-Módulos propios
-===============
+## Módulos propios
 
 Un módulo en Python en realidad es un programa en Python. Haciendo _import_ de 
 éste programa podemos tener acceso a las funciones definidas en el código.  
@@ -440,13 +428,11 @@ llamado __mimodulo_ podemos hacer lo siguiente:
 
 * [Más sobre módulos](https://docs.python.org/2/tutorial/modules.html)
 
-Archivos de texto
-=================
+## Archivos de texto
 
 Procesar archivos en Python es extremadamente fácil. 
 
-Para escritura
---------------
+### Para escritura
 
 Primero se abre el archivo con la opción de escritura _w_, y luego usando la 
 instrucción _print_, podemos redireccionar la impresión de la pantalla al 
@@ -460,8 +446,7 @@ archivo.  Una vez finalizado cerramos el archivo.
 ```
 
 
-Para lectura
-------------
+### Para lectura
 
 Para lectura es un procedimiento similar:
 
@@ -499,8 +484,7 @@ Este es un ejemplo donde se procesa aún más la variable _linea_:
 * [Más sobre 
 archivos](https://docs.python.org/2/tutorial/inputoutput.html#reading-and-writing-files)
 
-Más sobre listas
-================
+## Más sobre listas
 
 Un patrón de programación muy utilizado, es utilizar una estructura para 
 construir otra estructura _paralela_. Python hace esto explícito a través del 
@@ -528,8 +512,7 @@ clausula _if_:
 * [Más sobre 
 listas](https://docs.python.org/2/tutorial/datastructures.html#list-comprehensions)
 
-Templates para cadenas
-======================
+## Templates para cadenas
 
 Muy parecido al "printf" de _C_, Python permite usar _templates_ para valores 
 en una cadena. La cadena usa indices para saber el orden de impresión de los 
@@ -566,8 +549,7 @@ elementos:
 * [Más sobre formatear 
 cadenas](https://docs.python.org/2/tutorial/datastructures.html#list-comprehensions)
 
-Funciones extra
-===============
+## Funciones extra
 
 Una característica muy relevante de Python es que permite definir parámetros 
 opcionales en las funciones:
@@ -593,8 +575,7 @@ La siguientes llamadas son válidas aunque parecieran incompletas:
 * [Más sobre definición de 
 funciones](https://docs.python.org/2/tutorial/controlflow.html#more-on-defining-functions)
 
-Uso argumentos de línea
-=======================
+## Uso argumentos de línea
 
 Aunque hoy estamos acostumbrados a utilizar interfaces gráficas para 
 interactuar con nuestros programas, interactuar con la línea de comandos es 
@@ -638,8 +619,7 @@ desde línea de comando
 * [Más sobre argumentos de línea de 
 comandos](https://docs.python.org/2/tutorial/controlflow.html#more-on-defining-functions)
 
-Trabajando con errores
-======================
+## Trabajando con errores
 
 Python tiene un sistema de excepciones que genera un mensaje de error cada vez 
 que se produce uno, pero que además para la ejecución normal de nuestro 
@@ -685,8 +665,7 @@ creamos el índice faltante inicializado a uno.
 
 * [Más sobre excepciones](https://docs.python.org/2/tutorial/errors.html)
 
-Material extra
-==============
+## Material extra
 
 * [Video](https://www.youtube.com/watch?v=D-1p4KIvHOg)
 * [Documentación oficial](https://docs.python.org/2/contents.html)

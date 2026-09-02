@@ -21,8 +21,7 @@ servicios como [GitHub](www.github.com) ha hecho de programar y compartir algo
 universal. En este tutorial vamos a ver como usar _git_ en conjunto como 
 _GitHub_
 
-Instalando _Git_ en Linux
-=========================
+## Instalando _Git_ en Linux
 
 Solo hay que ejecutar
 
@@ -32,12 +31,10 @@ Solo hay que ejecutar
 
 Y listo! 
 
-Instalando _Git_ en windows
-==========================
+## Instalando _Git_ en windows
 
 
-Versión original _git_
-----------------------
+### Versión original _git_
 
 Uno puede instalar  _git__ bajándola de este link:
 
@@ -52,8 +49,7 @@ diferentes versiones gráficas para mejorar la experiencia:
 
 * [GUIs para _Git_](http://git-scm.com/download/win)
 
-Usando _Git_ con _GitHub_
-==========
+## Usando _Git_ con _GitHub_
 
 El ciclo normal de _git_ para trabajar con un proyecto establecido en _GitHub_ 
 es:
@@ -65,8 +61,7 @@ es:
 * Compartir dichas modificaciones (_push_)
 
 
-Clonar un proyecto
-------------------
+### Clonar un proyecto
 
 Para clonar un proyecto y por lo tanto tener su código fuente (más toda la 
 historia de versiones) solo falta ejecutar el siguiente comando:
@@ -94,8 +89,7 @@ link:
 
 * [Proyectos en GitHub](https://github.com/explore)
 
-Hacer modificaciones
---------------------
+### Hacer modificaciones
 
 Uno puede modificar el código como uno desee. Para estar atento de las 
 modificaciones que uno ha hecho, uno puede ejecutar el siguiente comando:
@@ -114,8 +108,7 @@ ejecutar el siguiente comando:
 Esto agregará el archivo que refiere _path_ y empezará a seguirlo para 
 mantener el historial de cambios en ellos.
 
-Empacar modificaciones
-----------------------
+### Empacar modificaciones
 
 Una vez que tiene al código en un estado con el que uno está contento, éste se 
 puede empacar con el siguiente comando:
@@ -134,8 +127,7 @@ empacar automáticamente todos los archivos recientemente modificados.
 ```
 
 
-Actualizar nuestro proyecto
----------------------------
+### Actualizar nuestro proyecto
 
 Mientras nosotros hacemos cambios puede haber una nueva versión de los 
 archivos hecha por algún colaborador.  Para actualizar nuestro proyecto ante 
@@ -148,8 +140,7 @@ estas nuevas versiones podemos ejecutar el siguiente comando:
 Esto actualizará nuestro proyecto de la dirección que clonamos.
 
 
-Compartir nuestra modificaciones
---------------------------------
+### Compartir nuestra modificaciones
 
 Hasta ahora las modificaciones que nosotros hemos hecho al código son locales, 
 pero si necesitamos compartirla con alguien más podemos actualizar el código 
@@ -163,8 +154,7 @@ Nada más hay que tener en cuenta que uno tiene que tener las credenciales
 adecuadas para que sea esto posible. En _github_ esto significa tener una 
 cuenta y ser _contribuidor_.
 
-Independizando el código en GitHub
-----------------------------------
+### Independizando el código en GitHub
 
 Si uno no quiere pasar por el código original o simplemente quiere tener 
 independencia creativa en el proyecto. Uno puede hacer un _fork_ del código.  
@@ -173,8 +163,7 @@ responsabilidad.  En _github_ esto consiste en oprimir el ícono de _fork_ en
 el sitio del proyecto que queremos. Después de esto podemos clonar el proyecto 
 con la dirección asociada a nuestro usuario, y listo!
 
-Creando nuestro propio proyecto
--------------------------------
+### Creando nuestro propio proyecto
 
 Por supuesto, uno no tiene que partir de un proyecto, y puede comenzar de uno 
 vacío. Para crear un archivo y asociarlo a _GitHub_ uno puede usar la opción 
@@ -194,8 +183,7 @@ opciones:
     git push -u origin master
 ```
 
-Material extra
-==============
+## Material extra
 
 * [Documentación GitHub](https://help.github.com/)
 * [Guía para 

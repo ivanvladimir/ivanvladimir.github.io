@@ -17,7 +17,7 @@ Aunque últimamente no tan populares  los _chatbot_ basados en reglas tuvieron u
 * _semática_: se fija en el significado de lo dicho por el usuario. Por ejemplo, en un chatbot que recibe ordenes, para poder ejecutar el comando: _envíá correo a compras_, el chatbot tiene que entender que el comando es _envia-correo_ y qué el destinatario es el correo del departamento de compras
 * _discursiva_: este patrón pone atención al flujo de la conversación. Por ejemplo, en un chatbot para comprar boletos de avión si alguien mencionó que no le gustaba vuelos en la mañana, entonces el chatbot tiene que recordar ese aspecto.
 
-## El lenguaje [AIML](https://en.wikipedia.org/wiki/AIML)
+### El lenguaje [AIML](https://en.wikipedia.org/wiki/AIML)
 
 AIML es un lenguaje de _marcado_ (markup language) que se especializa en la definición de reglas para chatbots basado en [XML](https://en.wikipedia.org/wiki/XML). Uno puede escribir reglas en los tres niveles , aunque su fortaleza recae en el nivel _superficial_ de patrones.
 
@@ -34,7 +34,7 @@ Un archivo _aiml_ luce de la siguiente forma:
 
 El archivo comienza con la estructura _aiml_ en donde se especifica la versión de _AIML_ y en encoding del archivo. Después viene una estructura de _category_ que define los patrones, en este caso solo hay uno que está definida por el patrón (_pattern_) `HOLA` y la plantilla de respuesta _template_ que nos indica que cada vez que el usuario diga _hola_ la responderá con la frase `HOLA USUARIO`. En este caso esta categoría se trata de una regla del nivel superficial ya que sólo se fija en la palabra _hola_.
 
-### Comodín _*_
+#### Comodín _*_
 
 La definición del patrón puede ser más flexible a través del uso del signos `*` que lo podemos pensar que significa cualquier secuencia de letras. 
 
@@ -50,7 +50,7 @@ La definición del patrón puede ser más flexible a través del uso del signos 
 
 Este patrón está pensado para cuando el usuario dice _una fresa es una fruta_ en este caso el chatbot contestará haciendo la pregunta _¿cuando una fresa no puede ser una fruta?_. A este nivel esta funcionalidad nos permite manipular de una manera muy sencilla tratar el significado del turno del usuario.
 
-### Variabilidad en la respuesta
+#### Variabilidad en la respuesta
 
 Muchas veces queremos dar la opción que nuestro chatbot responda de múltiples formas, no que siempre de la misma respuesta. Para lograr eso AIML da la opción de `RANDOM` para definir la plantilla de la siguiente forma:
 
@@ -69,7 +69,7 @@ Muchas veces queremos dar la opción que nuestro chatbot responda de múltiples 
 
 Esta opción nos permite manipular la estrategia de inteligencia para que el sistema no sea muy repetitivo.
 
-### Asignar y recuperar valores
+#### Asignar y recuperar valores
 
 Un mecanismo que nos proporciona AIML para lidiar con aspectos discursivos es la opción de asignar y recuperar valores a variables. Esto lo logramos a través de las etiquetas `SET` y `GET`.
 
@@ -111,12 +111,12 @@ Sin embargo, a veces no deseamos notificar al usuario que estmaos guardando la v
    </category> 
 ```
 
-### Links relevantes
+#### Links relevantes
 
 * [Tutorial](https://www.tutorialspoint.com/aiml/index.htm)
 * [Ejemploa](http://program-n.sourceforge.net/tutorials/Learning.html)
 
-## Un chat básico
+### Un chat básico
 
 Nuestro primer _chatbot_ estará basado en el siguiente proyecto:
 

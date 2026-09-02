@@ -66,7 +66,7 @@ estado y agenda su viaje. Y preguntarle si necesita otro vuelo para comenzar de
 nuevo.
 
 
-## Análisis de la información
+### Análisis de la información
 
 Una parte fundamental del esquema guiado por la información, es poder 
 identificar la información del turno del usuario. Esta tarea tiene que ver con 
@@ -100,7 +100,7 @@ poder identificar lo que el usuario quiere decir:
   definir patrones de búsqueda, y si la expresión regular hace un _match_ con lo 
   dicho por el usuario es posible recuperar la información.
 
-## Expresiones regulares en python
+### Expresiones regulares en python
 
 Python tiene una librería para expresiones regulares denominada _re_. Invocarla 
 es muy fácil:
@@ -147,7 +147,7 @@ tercer ejemplo muestra el efecto de usar _search_ ahí no es necesario que la
 correspondencia sea total, pero parcial. Al igual que el ejemplo anterior 
 podemos encontrar en el grupo el segmento que nos interesa. 
 
-### Ligas importantes de expresiones regulares
+#### Ligas importantes de expresiones regulares
 
 * [Notación y funciones python 2.7](https://docs.python.org/2/library/re.html)
 * [Notación y funciones python 3+](https://docs.python.org/3/library/re.html)
@@ -157,7 +157,7 @@ podemos encontrar en el grupo el segmento que nos interesa.
   regulares](https://relopezbriega.github.io/blog/2015/07/19/expresiones-regulares-con-python/)
 
 
-## Parseando fechas
+### Parseando fechas
 
 Además de las expresiones regulares_ python_ posee una librería para convertir 
 expresiones de tiempo en lenguaje natural en objetos de fecha y hora nativos de 
@@ -189,7 +189,7 @@ dt.strftime('%Y-%m-%d')
 dt.strftime('%H:%M:%S')
 ```
 
-### Ligas importantes de _dateparser_
+#### Ligas importantes de _dateparser_
 
 * [Documentación](https://dateparser.readthedocs.io/en/latest/)
 

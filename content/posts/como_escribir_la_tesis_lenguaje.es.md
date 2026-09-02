@@ -23,8 +23,7 @@ naturaleza ésto lo puedas usar a tu favor e impregnarla de un sabor más
 creativo a tu tesis. A continuación algunos sugerencias para alcanzar el 
 estilo de lenguaje formal que es la base para la tesis.
 
-Corrector de ortografía
------------------------
+### Corrector de ortografía
 
 Tener prendido el corrector de ortografía es fundamental, aunque estos no son 
 totalmente infalibles si ayudan a limpiar muchos de los errores comunes, 
@@ -33,8 +32,7 @@ permitirán que te enfoques a errores mayor complejidad. Así que siempre ten
 prendido el corrector de ortografía... por favor! 
 
 
-Oraciones cortas
-----------------
+### Oraciones cortas
 
 El español es muy generoso y podemos construir con el oraciones largas que son 
 de lo más naturales en nuestra comunicación diaria, tanto en lenguaje escrito 
@@ -67,8 +65,7 @@ medio renglón, también requiere de atención. Es totalmente válido si despué
 de prestarle atención y de evaluar su re-escritura estás cómodo con ella, 
 dejarla en el texto.
 
-Lenguaje sencillo
------------------
+### Lenguaje sencillo
 
 Dependiendo de los hábitos de lectura de cada quien recurre a patrones o 
 frases que uno a leído con frecuencia; otras veces estos provienen de lo que 
@@ -79,8 +76,7 @@ las ideas básicas de nuestro tema y no del uso de estos patrones. Por lo que
 conviene identificarlos y valorar su necesidad. 
 
 
-Adjetivos y adverbios
----------------------
+### Adjetivos y adverbios
 
 En el español de México también es común usar adjetivos para matizar nuestras 
 expresiones. Es como si escribiéramos en dos dimensiones una con el contenido 
@@ -91,8 +87,7 @@ existe la necesidad de matizar el resultado podemos recurrir al detalle: *luz
 de color verde subido" o la descripción *En particular la tonalidad del verde 
 fue intenso*. 
 
-Párrafos
---------
+### Párrafos
 
 Los párrafos los usamos para aglomerar un conjunto de ideas coherentes.
 Nosotros como escritores decidimos cuanto alargar nuestro párrafo. Ser dónde 
@@ -100,8 +95,7 @@ parar un párrafo también es una habilidad a aprender. Párrafos que se
 extiendan cercano a una página o de una sola oración requieren atención y 
 revisión.
 
-Repetición
-----------
+### Repetición
 
 Algo común durante la escritura es recurrir a repetir una serie de palabras en 
 un párrafo, párrafos continuos o una sección completa.  Sino es el tema 
@@ -109,8 +103,7 @@ central de nuestro texto muy probablemente podemos re-escribir estas palabras
 o la idea del párrafo para evitar la repetición. El uso de diccionarios de 
 sinónimos o antónimos puede ser útil para agilizar la re-escritura.
 
-Secciones
----------
+### Secciones
 
 Las secciones nos ayudan a organizar nuestro contenido en unidades 
 argumentativas y lógicas. Las secciones tienen un título que especifican de 
@@ -121,8 +114,7 @@ otra de otra sección.  Sin embargo, recordemos que el texto es plano y
 consecutivo y una subsección puede hacer referencia al contenido de una 
 anterior. 
 
-Entradas y salidas
-------------------
+### Entradas y salidas
 
 Un formato de escritura de tesis que facilita la lectura es incluir entradas y 
 salidas. Estos son párrafos al inició o final de capítulos o secciones 
@@ -138,8 +130,7 @@ estos párrafos puede parecer repetitivo porque sobre-explica la estructura de
 la tesis, sin embargo generalmente se aprecian ya que ayuda a una lectura 
 dirigida.
 
-El proceso de escritura
-------------------------
+### El proceso de escritura
 
 Durante este texto hemos hablado de algunos aspectos a los que hay que ponerle 
 atención durante la escritura de la tesis. Sin embargo, mientras escribimos es 

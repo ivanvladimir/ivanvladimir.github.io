@@ -1,5 +1,5 @@
 +++
-title= "Publicaciones"
+title= "Publications"
 date= "2018-06-08"
 type= "publications"
 

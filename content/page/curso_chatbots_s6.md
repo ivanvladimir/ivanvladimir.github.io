@@ -64,7 +64,7 @@ o
 [rostros](http://turing.iimas.unam.mx/~ivanvladimir/page/curso_aprendizaje_automatico_s7)
 
 
-## Todo es un vector 
+### Todo es un vector 
 
 Para que los modelos de aprendizaje automático puedan funcionar es necesario 
 convertir la entrada a un vector. Por ejemplo, en nuestro chatbot tenemos que 
@@ -102,7 +102,7 @@ hay varias opciones:
   dejar que el entrenamiento identifique los valores más adecuados para 
   representar esas palabras. 
 
-## Modelos para chatbot
+### Modelos para chatbot
 
 De una conversación hay varios aspectos que podemos modelar a través de 
 aprendizaje automático:
@@ -162,7 +162,7 @@ naranjas -> type_orange
 ¿quiero un kilo de naranjas? muy bien hemos agregado un kilo de -> naranjas
 ```
 
-## Deep learning y RNN
+### Deep learning y RNN
 
 Deep learning es la metodología que nos va a permitir generar el modelo 
 predictivo para generar respuestas automáticamente. Deep learning es una 
@@ -186,7 +186,7 @@ por el usuario, lo codifica y otra RNN toma eso y lo decodifica produciendo la
 respuesta. Desafortunadamente en esta estrategía no tenemos control en lo que va 
 a producir el chatbot y generalmente produce basura.
 
-## Links de interés
+### Links de interés
 
 * Para ver un ejemplo de este modelo revisar [este 
   código](https://github.com/ivanvladimir/rnn_chatbot)

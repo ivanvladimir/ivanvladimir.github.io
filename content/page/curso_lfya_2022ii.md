@@ -9,7 +9,7 @@ language: es
 
 Esta es la página para el curso de Lenguajes Formales y Autómatas, por el momento está página está en constante actualización.
 
-# Información general
+## Información general
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
 * [El calendario de la
@@ -30,8 +30,7 @@ Adicionalmente recomiendo la lectura de estos documentos:
 * * * 
 <a id="forms"></a>
 
-Solicitudes
-===========
+## Solicitudes
 
 <a class="button is-primary is-outlined" href="https://forms.gle/4fxD7CzdkZBymd8q9">Reposición de inasistencia</a>
 
@@ -39,8 +38,7 @@ Solicitudes
 
 <a id="sessions"></a>
 
-Sesiones
-========
+## Sesiones
 | Semana | Tema     | Presentaciones | Notas   | Vídeos  | Notebook |
 |--------|:---------|:--------------:|:-------:|:-------:|:--------:|
 | 1  | Introducción | [🖥️](https://docs.google.com/presentation/d/1YRmLJBYDbYMhOYeI-kskZnkneFsQeCu_VysOrQOp_yc/edit?usp=sharing) | [🗒️](https://ivanvladimir.gitlab.io/lfya_book/docs/00intro/) | [📺](https://www.youtube.com/watch?v=vxQGicbsdFQ) | |
@@ -60,8 +58,7 @@ Sesiones
 
 <a id="practicas"></a>
 
-Sesiones prácticas
-==================
+## Sesiones prácticas
 
 1. [Problemas con conjuntos](https://drive.google.com/file/d/1HrMgcp4jqow1thPTIPgXC8IidnnPggcB/view)
 2. [Problemas con
@@ -89,20 +86,19 @@ Calculadora](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/10_2_mt_calcu
 
 <a id="revisiones"></a>
 
-Revisiones
-==========
+## Revisiones
 
-## Revisión 1
+### Revisión 1
 
 * [Batería de preguntas](https://paper.dropbox.com/doc/Revision-1-Bateria-de-ejercicios--BcdxlsgjpI_26BLt0Dt59IoAAQ-jJDbOPK3kvsiRDpzlXVUO)
 * [Rúbrica](https://paper.dropbox.com/doc/Revision-1-Rubrica--Bce5vq5l~5BXxVVxAnJHWoD_AQ-ZgUez2H2k07P8MtZPZh2X)
 
-## Revisión 2
+### Revisión 2
 
 * [Batería de preguntas](https://paper.dropbox.com/doc/Serie-2-LFYA-2022-IIBateria-de-preguntas--BfFlWNmNgtdg3JCDNtviGpVIAQ-ScYJUIgE6nnqYHRH0BW20)
 * [Rúbrica](https://paper.dropbox.com/doc/Revision-2-Rubrica--BfEvoalsb8t~l4jfyxseGn7_AQ-8pv4IyLQ7YWczO3K1vAIM)
 
-## Revisión 3
+### Revisión 3
 
 * [Batería de
     preguntas](https://paper.dropbox.com/doc/Serie-3-LFYA-2022-IBateria-de-preguntas--BhXB6tgHAjVLk~pEMgv9DiWmAQ-eZ6Ut1NNI9DsSKl9XXXDW)
@@ -114,15 +110,13 @@ Revisiones
 
 <a id="revision"></a>
 
-Hilos de twitter
-================
+## Hilos de twitter
 
 1. [Motivación](https://twitter.com/ivanvladimir/status/1488036310514237443?s=20&t=6nK1kR8QVqZt-hVx8LUdfQ)
 2. [Qué hacen las máquinas computacionales](https://twitter.com/ivanvladimir/status/1493528264345804802?s=20&t=kzItbE5Dl7H_74YwVB62gA)
 
 
-Recursos externos
-=================
+## Recursos externos
 
 1. [Jerarquía de Chomsky extendidas hechas por el curso
 2019-II](https://speakerdeck.com/ivanvladimir/jerarquias-de-chomsky-2020-i)
@@ -154,8 +148,7 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 
 <a id="previous"></a>
 
-Cursos anteriores
-=================
+## Cursos anteriores
 
 * <a href='{{< ref "page/curso_lfya_2022I" >}}'>2022-I</a>
 * <a href='{{< ref "page/curso_lfya_2021II" >}}'>2021-II</a>

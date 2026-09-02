@@ -18,8 +18,7 @@ toolkit de herramientas para el procesamiento del lenguaje natural basada en
 modelos estadístico. Actualmente es muy interesante para nosotros porque poseé 
 herramientas para el español.
 
-Requerimientos
-==============
+## Requerimientos
 
 Requiere del JDK versión _1.8_. Para verificar si tienen esta versión 
 ejecutar:
@@ -34,8 +33,7 @@ ejecutar:
 Si la respuesta no coincide con la versión  _1.8_ sigue las instrucciones 
 [aquí](http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa/)
 
-Instalación
-===========
+## Instalación
 
 Primero bajar el archivo con el código fuente de 
 [aquí](http://nlp.stanford.edu/software/stanford-corenlp-full-2014-10-31.zip) 
@@ -55,8 +53,7 @@ _corenlp_:
 * Modelos para el 
 [parser](http://nlp.stanford.edu/software/stanford-srparser-2014-10-23-models.jar) 
 
-Pruebas con español
-===================
+## Pruebas con español
 
 Primero crear un archivo con frases en español, por ejemplo: _test.txt_.
 
@@ -109,8 +106,7 @@ en español y te debe regresar el análisis sintáctico:
               (FW prueba)))
 ```
 
-Material Extra
-==============
+## Material Extra
 
 * [Artículo describiendo el 
 sistema](http://nlp.stanford.edu/pubs/StanfordCoreNlp2014.pdf)

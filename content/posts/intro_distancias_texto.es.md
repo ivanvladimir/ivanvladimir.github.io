@@ -43,8 +43,7 @@ Neptuno.  Resulta que esa intuición de que dos puntos están cercanos o
 lejanos los podemos calcular de distintas formas, sobretodo cuando los 
 puntos en cuestión son representados en vectores.
 
-Vectores
---------
+### Vectores
 
 De manera muy laxa nos podemos imaginar a un vector como una 
 representación de un conjunto de cajas que solo pueden contener un cierto 
@@ -77,8 +76,7 @@ los separa, entre más cercanos, más se parecen; entre más lejanos, menos se
 parecen.
 
 
-Representación vectorial de texto
----------------------------------
+### Representación vectorial de texto
 
 Para representar a un texto como un vector vamos a contar ciertas 
 particularidades del texto, esas particularidades etiquetan a las "cajas" de 
@@ -120,8 +118,7 @@ estás opciones, por lo pronto vamos a enfocarnos la forma de comparar dos
 vectores, que en nuestro caso se traduce a comparar dos textos.
 
 
-Distancias
-----------
+### Distancias
 
 Una distancia representa de manera numérica la cercanía o lejanía de dos 
 puntos. En nuestro caso, esos "puntos" estarán representados por los vectores 
@@ -484,8 +481,7 @@ Para calcular esta distancia entre los documentos oprime el botón:
 
 <div id="ochai-result"></div>
 
-Ejemplo
--------
+### Ejemplo
 
 Como ejemplo, tomé las versiones 
 [2](http://www.gnu.org/licenses/gpl-2.0.txt) y 

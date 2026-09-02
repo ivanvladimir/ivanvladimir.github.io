@@ -20,8 +20,7 @@ disponibles hoy en día, no debe ser el caso, ya que tener respaldos
 automáticos y guardar versiones de forma automática no es nada difícil, y te 
 puede salvar de un susto mayor. 
 
-Respaldos
----------
+### Respaldos
 
 Dependiendo de la plataforma que utilices puedes pedir que se respalde tu 
 información de forma automática 
@@ -37,8 +36,7 @@ proceso muy fácil.  Algunas alternativas son:
 * [OneDrive](https://onedrive.live.com/about/)
 * [Box](https://www.box.com/drive)
 
-Versiones
----------
+### Versiones
 
 Además de tener una copia de respaldo de tu tesis, es esencial tener el 
 historial de versiones de esta. Ya que muchas veces hacemos cambios en ella 
@@ -58,8 +56,7 @@ documentos. Esta opción funciona muy bien si está escrita en algún _markup
 language_ o en [LaTeX]({{< ref "/posts/como_escribir_la_tesis_latex" >}}) 
 donde los cambios son muy locales en nuestros archivos _fuente_.
 
-Resumen
--------
+### Resumen
 
 ¡Siempre, pero siempre, respalda y ten acceso a versiones anteriores de tu 
 tesis!

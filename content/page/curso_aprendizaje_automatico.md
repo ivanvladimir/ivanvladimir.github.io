@@ -21,8 +21,7 @@ lenguaje de programación [Python](https://www.python.org/).
 
 <a id="sessions"></a>
 
-¿Qué es el aprendizaje automático?
-----------------------------------
+### ¿Qué es el aprendizaje automático?
 
 Introducción al aprendizaje automático
 
@@ -32,8 +31,7 @@ Material:
 <li><a onclick="my.toPage('curso_aprendizaje_automatico_s1')">Notas</a></li>
 </ul>
 
-Echando volados
----------------
+### Echando volados
 
 Echar volados es una actividad con riesgos ¿Podemos decidir que apostar dada 
 una moneda sospechosa?
@@ -45,8 +43,7 @@ Material:
 </ul>
 
 
-Python para programadores
--------------------------
+### Python para programadores
 
 Explicamos los conceptos básicos de la programación de Python para 
 programadores
@@ -58,8 +55,7 @@ Material:
 </ul>
 
 
-Operaciones básicas con OpenCV en Python
-----------------------------------------
+### Operaciones básicas con OpenCV en Python
 
 Se muestran algunos ejemplos básicos con OpenCV en python
 
@@ -69,8 +65,7 @@ Material:
 <li><a onclick="my.toPage('curso_aprendizaje_automatico_s4')">Notas</a></li>
 </ul>
 
-Representaciones de características para reconocimiento de objetos
-------------------------------------------------------------------
+### Representaciones de características para reconocimiento de objetos
 
 Transformando las imágenes a representaciones
 
@@ -80,8 +75,7 @@ Material:
 <li><a onclick="my.toPage('curso_aprendizaje_automatico_s5')">Notas</a></li>
 </ul>
 
-Máquinas de soporte vectorial
------------------------------
+### Máquinas de soporte vectorial
 
 Esta es una introducción a una de las técnicas más robustas y básicas de 
 aprendizaje automático.
@@ -93,8 +87,7 @@ Material:
 </ul>
 
 
-Poniendo todo junto
--------------------
+### Poniendo todo junto
 
 Es hora de poner todo junto
 
@@ -109,8 +102,7 @@ Material:
 
 <center>
 
-Material Extra
-==============
+## Material Extra
 
 </center>
 
@@ -121,8 +113,7 @@ Material Extra
 <center>
 
 
-Cursos impartidos
-=================
+## Cursos impartidos
 
 </center>
 
@@ -142,8 +133,7 @@ Cursos impartidos
 
 <center>
 
-Agradecimientos
-===============
+## Agradecimientos
 
 </center>
 

@@ -23,7 +23,7 @@ nuestro ecosistema como:
 Pero además tiene la propiedad que es el medio por el cual se trasmite el 
 *sonido*. 
 
-## Velocidad del sonido
+### Velocidad del sonido
 
 La experiencia diaria de los sonidos es muy natural a nosotros, día con día 
 escuchamos diferentes sonidos, sin embargo es un fenómeno elusivo cuando 
@@ -38,7 +38,7 @@ velocidad de $12.4$ $m/s$ estamos una dimensión de velocidades diferente. Es
 por esta velocidad que es el método preferido por nuestras madres cuando nos 
 piden arreglar nuestro cuarto ;-)
 
-## ¿Qué es el sonido?
+### ¿Qué es el sonido?
 
 El sonido son cambios en la presión atmosférica que viajan a través del aire.  
 Estos cambios viajan como ondas, se puede decir que el sonido es la onda, la 
@@ -46,6 +46,7 @@ onda sonora.
 
 <center>
 <img class='center' 
+alt="Onda senoidal"
 src='http://turing.iimas.unam.mx/~ivanvladimir/images/sine_wave.gif' 
 title="Onda 
 senoidal"/>
@@ -60,6 +61,7 @@ libre se genera un patrón de onda que se le conoce como onda longitudinal:
 
 <center>
 <img class='center' 
+alt="Onda longitudinal"
 src='http://turing.iimas.unam.mx/~ivanvladimir/images/lonwav.gif'
 title="Onda 
 longitudinal"/>
@@ -69,7 +71,7 @@ href="http://hyperphysics.phy-astr.gsu.edu/hbase/sound/tralon.html#c1">Sound
 waves in air</a></p>
 </center>
 
-## La onda idea
+### La onda idea
 
 Describir al sonido como una onda trae muchas ventajas. En particular si la 
 definimos como una *onda ideal* podemos tomar ventaja de su caracterización 
@@ -112,7 +114,7 @@ por segundo.
 *Nota* La frecuencia se mide en _hertz_ ($hz$) que representan 
 representaciones por segundo.
 
-## Ejemplos de sonidos *puros*
+### Ejemplos de sonidos *puros*
 
 La siguiente tabla contiene ejemplos de sonidos *puros* es decir sonidos que 
 en su comportamiento siguen la forma de una onda ideal (solo les falta ser 
@@ -241,7 +243,7 @@ src='http://turing.iimas.unam.mx/~ivanvladimir/js/toneGenerator.js'></script>
 </script>
 
 
-## No todo es la onda
+### No todo es la onda
 
 Aunque la onda ideal nos sirve para caracterizar propiedades del sonido, en 
 realidad los sonidos a nuestro alrededor no son ondas perfectas, sino más bien 
@@ -251,6 +253,7 @@ presión, que produce un ave al cantar
 
 <center>
 <img class='center' 
+alt="Variaciones de presión del canto de un ave"
 src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig1.png'/>
 </center>
 
@@ -263,6 +266,7 @@ con las negra:
 
 <center>
 <img class='center' 
+alt="Composición de una onda a partir de la suma de dos ondas simples"
 src='http://turing.iimas.unam.mx/~ivanvladimir/images/sum_waves.png' title="Onda 
 senoidal"/>
 </center>
@@ -279,7 +283,7 @@ suprimir. Si ponemos dos ondas de la misma frecuencia y la desfasamos de tal
 forma que las amplitudes de ambas se contraponen, la frecuencia de estas dos 
 componentes desaparece, ya que ambas ondas se cancelan. 
 
-## La licuadora inversa
+### La licuadora inversa
 
 La propiedad de tener varias ondas ideales y sumarlas para obtener otra más 
 compleja es interesante, pero en su forma natural el sonido ya viene con una 
@@ -289,6 +293,7 @@ le metemos nuestro licuado y nos regresa los ingredientes.
 
 <center>
 <img class='center' 
+alt="Analogía de una licuadora inversa separando los componentes de una mezcla"
 src='http://turing.iimas.unam.mx/~ivanvladimir/images/reversemixer.gif' 
 title="Onda senoidal"/>
 </center>
@@ -299,7 +304,7 @@ exactamente esto, se le conoce como la transformada de Fourier. Esta operación
 hace exactamente el análisis de una onda compuesta y nos da las ondas base.  
 Sin embargo presupone que la onda compuesta es también infinita.
 
-## Espectrograma
+### Espectrograma
 
 La trasformada de Fourier no resuelve nuestro problema porque presupone que la 
 señal es infinita. Sin embargo, no significa que no podamos usarlo para 
@@ -319,11 +324,12 @@ siguiente es el espectrograma para la imagen del canto de ave
 
 <center>
 <img class='center' 
+alt="Espectrograma del canto de un ave"
 src='http://turing.iimas.unam.mx/~ivanvladimir/images/spectrogram_bird.png' 
 title="Onda senoidal"/>
 </center>
 
-## Material extra
+### Material extra
 
 * [Slides](http://turing.iimas.unam.mx/~ivanvladimir/slides/aprendizaje_automatico_sonido/waves.html#/)
 

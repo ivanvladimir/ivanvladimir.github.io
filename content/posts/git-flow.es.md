@@ -15,8 +15,7 @@ que estandarizan dichas sugerencias y facilitan sus funciones. En este caso
 revisamos el _workflow_ de desarrolladores que contribuyen con _features_ al 
 proyecto.
 
-Instalación
-===========
+## Instalación
 
 Una de las herramienta populares es: _git-flow_ para instalarla en Ubuntu, se 
 hace lo siguiente:
@@ -30,8 +29,7 @@ Para otras versiones de [linux](https://github.com/nvie/gitflow/wiki/Linux),
 [winddows](https://github.com/nvie/gitflow/wiki/Windows).
 
 
-Branches
-========
+## Branches
 
 Git-flow propone utilizar los siguientes _branches_
 
@@ -39,14 +37,12 @@ Git-flow propone utilizar los siguientes _branches_
 * _develop_ contiene todo la historia de desarrollo
 * _feature-*_ son branches temporales para creación de _features_
 
-Ejemplo: authorprof
-===================
+## Ejemplo: authorprof
 
 El siguiente ejemplo muestra como un desarrollador de _features_ puede 
 contribuir a un proyecto que use la propuesta de _Git-flow_.
 
-Clonar el código
-----------------
+### Clonar el código
 
 En este caso el código radica de manera central en 
 [github](http://github.com), pero lo necesitamos en nuestra máquina para 
@@ -63,8 +59,7 @@ darle la vuelta con _forks_ y _pull-requests_o poniendo una plataforma
 independiente para nuestro repositorio.
 
 
-Inicializar código
------------------
+### Inicializar código
 
 Para crear los _brach_ que propone _Git-flow_ podemos hacer lo siguiente en el 
 directorio de nuestro proyecto (_authorprof_):
@@ -77,8 +72,7 @@ Y contestar las preguntas a nuestras preferencias. Muy probablemente _master_
 y _develop_ ya estén incluidas en el repositorio.
 
 
-Comenzar un _feature_
-----------------------
+### Comenzar un _feature_
 
 Con nuestra copia y en el _branch_ de desarrollo, podemos comenzar a trabajar 
 en nuestro _feature_, con la siguiente instrucción:
@@ -87,8 +81,7 @@ en nuestro _feature_, con la siguiente instrucción:
     git flow feature start NOMBREFEATURE
 ```
 
-Codificar mi tarea
-------------------
+### Codificar mi tarea
 
 En este momento podemos a trabajar en nuestra tarea con toda confianza y 
 libertad. Podemos hacer las operaciones normales de ir programando nuestro 
@@ -111,8 +104,7 @@ la siguiente instrucción:
 
 Esta es la etapa en la que estaremos la mayor parte del tiempo.
 
-Compartir mi tarea
-------------------
+### Compartir mi tarea
 
 Una vez terminada con mi tarea, podemos compartir nuestro código, para que sea 
 integrado a la _branch_ de _develop_:
@@ -122,15 +114,13 @@ integrado a la _branch_ de _develop_:
 ```
 
 
-Mas allá
-========
+## Mas allá
 
 Lo anterior es el ciclo del desarrollador, además existe el ciclo del 
 encargado de hacer _releases_ y de arreglar _bugs_ (hotfixes). 
 
 
-Material Extra
-==============
+## Material Extra
 
 * [Filosofía de 
 Git-flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)

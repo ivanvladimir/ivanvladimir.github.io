@@ -1,28 +1,29 @@
 {{ define "main" }}
 	<div class="content">
-    <div class="content">
-        <div class="content is-medium" 
+        <div class="content is-medium"
             x-data="{
                 search: '',
                     show_item(el) {
-                        return this.search === '' || el.textContent.includes(this.search)
+                        return this.search === '' || el.textContent.toLowerCase().includes(this.search.toLowerCase())
                     }
         }">
 
-    <input class="input" type="text" placeholder='{{ i18n "placeholder"  }}' x-model="search">
+    <h1 class="subtitle is-3 has-text-centered"> {{ .Params.title }} </h1>
 
+    <div class="field" style="max-width: 24rem;">
+        <div class="control has-icons-left">
+            <input class="input" type="text" placeholder='{{ i18n "placeholder"  }}' x-model="search">
+            <span class="icon is-left"><i class="fas fa-search"></i></span>
+        </div>
+    </div>
 
-	<p></p>
-	<h4 class="subtitle is-3 has-text-centered"> {{ .Params.title }} </h4>
-
-	<ol>
+	<div class="mt-5">
 	{{.Scratch.Set "lang" .Lang}}
 	{{.Scratch.Set "baseurl" .Site.BaseURL}}
-	{{ range .Site.Data.students.theses}}
-		{{partial "theses.html" (dict "context" . "lang" ($.Scratch.Get  "lang") "baseurl" ($.Scratch.Get "baseurl")) }}
+	{{ range $index, $context := hugo.Data.students.theses}}
+		{{partial "theses.html" (dict "context" $context "index" (add $index 1) "lang" ($.Scratch.Get  "lang") "baseurl" ($.Scratch.Get "baseurl")) }}
 	{{ end }}
-
-	<p></p>
+	</div>
 
 	</div>
 	</div>

@@ -52,7 +52,7 @@ href="https://twitter.com/ivanvladimir/status/755597426233188352">July 20,
 2016</a></blockquote>
 </center>
 
-## API de twitter
+### API de twitter
 
 [Twitter](https://twitter.com) pone a disposición una 
 [API](https://dev.twitter.com/rest/public) que permite acceder a sus datos de 
@@ -85,7 +85,7 @@ La documentación de la API se puede leer
 [aquí](https://dev.twitter.com/rest/public)
 
 
-### Restricciones de la API
+#### Restricciones de la API
 
 La API pone restricciones de qué hacer con la información recuperada a través 
 de ella y de cuanta información se puede acceder. Información precisa sobre 
@@ -99,7 +99,7 @@ desarrollos
 * [Contrato de uso](https://dev.twitter.com/es/overview/terms/agreement)
 
 
-### Tokens de identificación
+#### Tokens de identificación
 
 Para tener acceso a las funciones de la API y para llevar un control de acceso 
 a nuestras aplicaciones Twitter requiere de tokens de acceso, estos son unos 
@@ -127,7 +127,7 @@ tokens_. Igualmente son dos _tokens_ de nuestra identidad:
 * __Access Token_
 * _Access Token Secret_
 
-## La API desde _python_
+### La API desde _python_
 
 Existen varias opciones para acceder a Twitter desde _python_ esto es deseable 
 para crear procesos automáticos como: colectores de información, bots, 
@@ -136,7 +136,7 @@ analizadores, etc. Una opción muy estable es la librería
 [github](https://github.com/tweepy/tweepy), 
 [documentación](http://tweepy.readthedocs.io/en/v3.5.0/) )
 
-### Instalaciónde _tweepy_
+#### Instalaciónde _tweepy_
 
 Para instalar la librería sólo falta hacer:
 
@@ -148,7 +148,7 @@ Para versiones anteriores a las 2.7.9 de _python_ muy probablemente habrá que
 seguir la siguientes 
 [instrucciones](http://stackoverflow.com/questions/29099404/ssl-insecureplatform-error-when-using-requests-package)
 
-### Streaming
+#### Streaming
 
 Una forma de acceder a los datos de _twitter_ es conectarse al 
 [_stream_](https://dev.twitter.com/streaming/overview). En un _stream_ se puede 
@@ -234,7 +234,7 @@ Notar que hay que crear un archivo _config.py_ con las variables adecuadas.Para 
 ```
 
 
-### Búsqueda
+#### Búsqueda
 
 Búsqueda a diferencia de _streaming_ no nos da los _tuist_ en "tiempo real" 
 sino los pasados. Otra diferencia, es que nos entrega páginas de estos 
@@ -262,7 +262,7 @@ El código completo lo pueden localizar [aquí](https://github.com/ivanvladimir/
 ```
 
 
-# Ligas de interés
+## Ligas de interés
 
 * [Las mejores prácticas de uso de twitter desde 
 tweepy](http://www.nirg.net/using-tweepy.html)

@@ -19,8 +19,7 @@ más que mil palabras* :-)
 {{< figure src="/~ivanvladimir/images/neil_figs.jpeg" >}}
 
 
-Referencias
------------
+### Referencias
 
 Todos estos elementos comparten la propiedad que podemos hacer referencias de 
 ellos desde nuestro texto. De hecho a estos elementos se suman las secciones y 
@@ -52,8 +51,7 @@ estos elementos y lo hace tomando decisiones en términos estéticos. El único
 elemento que elude este estilo y generalmente va intercalado con nuestro texto 
 es el de las fórmulas.
 
-Citas
------
+### Citas
 
 Adicional al contenido extra dentro de nuestra tesis  podemos hacer referencia 
 a trabajos externos como artículos, otras tesis, libros, etc. A esta situación 
@@ -68,8 +66,7 @@ son nuestras y cuales no. Las citas que se hagan para criticar de forma
 positiva y negativa alguno trabajo también tienen que basarse en la honradez 
 de que sabemos de lo que hablamos y conocemos el trabajo criticado.
 
-Estilos
--------
+### Estilos
 
 Para hacer una cita hacemos una marca que permita identificar el trabajo 
 citado en el texto (por ejemplo un número o los apellidos del autor).  Al 

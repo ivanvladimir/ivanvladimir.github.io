@@ -20,6 +20,12 @@ Para ver una actualización sobre el estado de las iniciativas ver esta presenta
 
 
 
+#### Caminando sin avanzar
+
+En los últimos años México ha estado "caminando" hacía una regulación de la Inteligencia Artificial. A nivel internacional hay varios marcos regulatorios que ya están vigentes por ejemplo: [Unión Europea](https://artificialintelligenceact.eu/) o [China](https://cset.georgetown.edu/publication/ethical-norms-for-new-generation-artificial-intelligence-released/) (y [más por venir](https://cset.georgetown.edu/publication/china-ai-law-draft/)), y otros que están por definirse [Estados Unidos](https://www.federalregister.gov/documents/2023/11/01/2023-24283/safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence)[^1]. En México todavía no existe un marco regulatorio pero es sorprendente que desde el 2020 han habido 58 iniciativas legislativas que mencionan el término "Inteligencia Artificial", lo que no sorprende es que ninguna de las iniciativas haya pasado al siguiente nivel (todas están en estado "pendiente"). A continuación se ilustra el número de iniciativas sometidas ante el sistema legislativo de México.
+
+<!--more-->
+
 <details>
   <summary><strong>Índice</strong></summary>
 
@@ -34,10 +40,6 @@ Para ver una actualización sobre el estado de las iniciativas ver esta presenta
 
 </details>
 
-### Caminando sin avanzar
-
-En los últimos años México ha estado "caminando" hacía una regulación de la Inteligencia Artificial. A nivel internacional hay varios marcos regulatorios que ya están vigentes por ejemplo: [Unión Europea](https://artificialintelligenceact.eu/) o [China](https://cset.georgetown.edu/publication/ethical-norms-for-new-generation-artificial-intelligence-released/) (y [más por venir](https://cset.georgetown.edu/publication/china-ai-law-draft/)), y otros que están por definirse [Estados Unidos](https://www.federalregister.gov/documents/2023/11/01/2023-24283/safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence)[^1]. En México todavía no existe un marco regulatorio pero es sorprendente que desde el 2020 han habido 58 iniciativas legislativas que mencionan el término "Inteligencia Artificial", lo que no sorprende es que ninguna de las iniciativas haya pasado al siguiente nivel (todas están en estado "pendiente"). A continuación se ilustra el número de iniciativas sometidas ante el sistema legislativo de México.
-
 <center>
 <div id="9ab87aaed3c34db090d6baab4cf87986" class="chart-container" style="width:900px; height:500px; "></div>
 </center>
@@ -50,7 +52,7 @@ Como vemos la cantidad de iniciativas han aumentado desde el 2023, especulamos q
   Dip. Carlos Iván Ayala Bobadilla, Morena, 8/2020
 
 La primera iniciativa se dio en el contexto del inicio de la pandemia de COVID-19, y buscaba promover proyectos de investigación orientados a la Salud usando IA. Para esto proponía una coordinación entre la [Secretaría de Salud](https://www.gob.mx/salud) y el [Conacyt](https://conahcyt.mx/) (ahora Conahcyt). La segunda proponía la creación de una universidad especializada en TI, en donde se esperaba que ésta tuviera incidencia en la promoción de la IA. 
-### Partidos e IA
+#### Partidos e IA
 
 Diferentes partidos han propuesto diferentes iniciativas, la siguiente figura ilustra la cantidad de iniciativas dado los partidos y en donde se presentaron: Cámara de Diputados, Cámara de Senadores o ante la Comisión permanente. 
 
@@ -60,7 +62,7 @@ Diferentes partidos han propuesto diferentes iniciativas, la siguiente figura il
 
 Como vemos el partido Morena ha presentado más iniciativas que los otros partidos donde la IA ha sido mencionada. También se observa que algunas de estas iniciativas se presentan ante [Comisión Permanente](https://es.wikipedia.org/wiki/Comisi%C3%B3n_Permanente_(M%C3%A9xico)) que es el organismo del Congreso que se encarga de las tareas cuando la Cámara de Diputados y Senadores se encuentra en receso. Volvemos a recalcar que ninguna de estas iniciativas ha pasado a formalizarse y se encuentran pendientes.
 
-### IA y la legislación
+#### IA y la legislación
 
 Las iniciativas presentadas tienen diversion alcances con respecto a la legislación que buscan afectar. A continuación se presenta una gráfica que ilustra ésto [^2].
 
@@ -70,7 +72,7 @@ Las iniciativas presentadas tienen diversion alcances con respecto a la legislac
 
 Como se observa, varias de las iniciativas estaban dirigidas al Código Penal Federal (18 iniciativas). La mayoría de estás iniciativas buscan tipificar como delito la creación de contenidos digitales donde la identidad de una persona es utilizada sin su consentimiento o conocimiento, y en situaciones donde no aplique las exclusiones permitidas como el [uso justo](https://es.wikipedia.org/wiki/Uso_justo) -- a esto se le ha llamado _Deep fakes_. Las iniciativas toman diferentes posiciones, la mayoría está enfocadas a la creación _deep fakes_ de contenido explícito, otras más generales a cualquier tipo de contenido; unas se enfocan a imágenes, otras a audio,  videos o las tres modalidades a la vez. Un par de iniciativas buscan tipificar el uso de herramientas basadas en IA en el contexto de ataques cybernéticos. 
 
-### Iniciativas constitucionales
+#### Iniciativas constitucionales
 
 Algo interesante a notar, es que hay tres iniciativas que proponen reformar artículos de la [Constitución Política de los Estados Unidos Mexicanos](https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf). De aprobarse, el concepto de Inteligencia Artificial quedaría plasmado en este máximo documento ☺️. 
 
@@ -91,7 +93,7 @@ Estas tres propuestas de reforma proponen modificar el artículo 73 que lista ex
 
 Las dos primeras propuestas coinciden hasta en la fracción (XVII), también se puede apreciar que había una carrera para proponer la reforma,  las dos ocurrieron en un lapso de quince días. La tercera propone adicionar una nueva fracción. Sin embargo, las tres coinciden que hay que facultar al congreso para dictar/expedir leyes en materia de la Inteligencia Artificial.  
 
-### Leyes para la IA
+#### Leyes para la IA
 
 Aún cuando en la constitución no se establece la facultad explicita de dictar/expedir leyes relacionadas a IA, ya existen cuatro propuestas de ley que buscan regular a la Inteligencia Artificial:
 1. [Que expide la Ley para la Regulación Ética de la Inteligencia Artificial y la Robótica.](http://sil.gobernacion.gob.mx/Librerias/pp_ContenidoAsuntos.php?SID=da50379055d2759108e785b11976eaf9&Clave=4572130)</br>
@@ -105,7 +107,7 @@ Aún cuando en la constitución no se establece la facultad explicita de dictar/
 
 La **primer iniciativa** de ley propone la creación de un "El Consejo Mexicano de Ética para la Inteligencia Artificial y la Robótica" que será quien le dará seguimiento al desarrollo ético de la IA, e interesantimente la Robótica. Esta propuesta no establece una "línea dura" o le da "diente" a este organismo, sus obligaciones son más de recopilar información y definir normas. La **segunda iniciativa** es más dura con prohibir ciertos usos de las técnicas de IA: manipulación del comportamiento de personas, discriminación, monitoreo biométrico y alteración de contenido digital.  Sin embargo, en un giro inesperado delega la responsabilidad de dar seguimiento a estos casos al [Instituto Nacional del Derecho de Autor](https://indautor.gob.mx/). La **tercera iniciativa** propone la creación de la "Agencia Mexicana para el Desarrollo Inteligencia Artificial" que nos recuerda un poco al mecanísmo utilizado con la [Agencia Espacial Mexicana](https://www.diputados.gob.mx/LeyesBiblio/pdf/LAEM.pdf). La iniciativa propone darle potestad a la agencia de definir la "Estrategia Nacional sobre Inteligencia Artificial", de implementar la "Política Nacional de Inteligencia Artificial en México", de promover el desarrollo, de desarrollar la capacidad científico-tecnológica, de aprobar el Código de Ética, entre otras que lista. Esta iniciativa se siente más organizacional y también **sin diente**, una alternativa pudo haber sido proponer algo similar al [Instituto Federal de Telecomunicaciones](https://www.ift.org.mx/) (IFT). Finalmente, la **cuarta iniciativa** va en este sentido, sin embargo en lugar de proponer una nueva institución delega la labor al IFT. En este documento se propone una división de aplicaciones de riesgo _inaceptable_, _alto_ o _bajo_. En inaceptable están casos como: alterar comportamiento en personas, explotar vulnerabilidades, evaluar o clasificar personas, identificación biométrica en espacios públicos y _deep fakes_; en alto riesgo lista y exenta algunas situaciones que podrían considerarse inaceptable, por ejemplo: "La evaluación de las personas para acceder a prestaciones, servicios y programas sociales" ya que técnicamente podría verse como una clasificación de personas, pero al ser clasificada como riesgo _alto_ da la oportunidad de que se creen dichos sistemas.     
 
-### Leyes y conceptualizaciones de IA
+#### Leyes y conceptualizaciones de IA
 
 Un reto al que se enfrentan estas iniciativas, en particular las iniciativas de Ley, es a especificar que es Inteligencia Artificial dentro del marco de ley (generalmente esto se hace en un artículo de definiciones). Aquí tres definiciones propuestas por las iniciativas de leyes explicadas en la [sección anterior](#leyes-para-la-ia) (una iniciativa no especifica estas definiciones) y para comparar pongo la del [EU Artificial Intelligence Act](https://artificialintelligenceact.eu/es/)
 
@@ -117,7 +119,7 @@ Un reto al que se enfrentan estas iniciativas, en particular las iniciativas de 
 | [4](http://sil.gobernacion.gob.mx/Archivos/Documentos/2024/04/asun_4729480_20240402_1712079223.pdf) | Sistemas de Inteligencia Artificial: aquellos que implican el uso y aprovechamiento de las tecnologías de la información para crear programas informáticos capaces de ejecutar cálculos, operaciones, investigaciones o razonamientos comparables a las que realiza la mente humana.                                                                                                                                    |
 | [EU AI Act](https://artificialintelligenceact.eu/es/article/3/)                                     | "sistema de IA": un sistema basado en máquinas que está diseñado para funcionar con diversos niveles de autonomía y que puede mostrar capacidad de adaptación tras su despliegue, y que, para objetivos explícitos o implícitos, infiere, a partir de la entrada que recibe, cómo generar salidas tales como predicciones, contenidos, recomendaciones o decisiones que pueden influir en entornos físicos o virtuales; |
 
-### Opiniones personales
+#### Opiniones personales
 
 Aquí una lista de opiniones personales que tengo con respecto a la regularización de IA en México:
 * Como experto/practicante de la IA, me parece muy interesante como legisladoras/res y sus equipos están hablando de IA, creo que es toda esta "conversación" es reflejo del potencial y futuro del campo científico, y del impacto social que tendrá el uso y aplicación de la tecnologías resultantes.
@@ -125,7 +127,7 @@ Aquí una lista de opiniones personales que tengo con respecto a la regularizaci
 * A mi gusto, todavía falta una combinación que de a la legislación "diente" regulatorio y que no la delegue a una institución ya establecida, es decir que se crea una institución especifica para IA que pueda establecer sanciones, a la [Oficina Europea de IA](https://digital-strategy.ec.europa.eu/es/policies/ai-office).
 * También desde mi gusto, falta una visión de soberanía de la IA. Mi lectura es que en las iniciativas se acepta que la IA le sucede a la sociedad Mexicana digital -- hay un argumento para decir que ese será nuestro rol, de consumidores. Sin embargo, yo creo que todavía hay un escenario en donde podemos Mexicanizar a la IA. Esto es importante ya que dadas las peculiaridades de esta tecnología no sólo está en juego una soberanía tecnológica (la cual no tenemos en México), pero además en otros ámbitos, por lo pronto soberanía: lingüística, creativa, estratégica, de valores y una lista muy larga de capacidades humanas que poco a poco están pasando a ser posibles para las computadoras.  
 
-#### Lista de iniciativas analizadas
+##### Lista de iniciativas analizadas
 
 Aquí la lista de iniciativas que se utilizó como fuente de este análisis, obtenidas a través del [Sistema de Información Legislativa](http://sil.gobernacion.gob.mx/):
 
@@ -307,7 +309,7 @@ Aquí la lista de iniciativas que se utilizó como fuente de este análisis, obt
 
 </small>
 
-### Notas al pie
+#### Notas al pie
 ---
 [^1]: Para obtener más información sobre otras naciones pueden visitar este [sitio](https://www.whitecase.com/insight-our-thinking/ai-watch-global-regulatory-tracker).
 [^2]: La legislación fue extraída automáticamente usando un sistema general de razonamiento/conversación (sistema LLM). Tomar con un grano de sal estas estadísticas.

@@ -10,14 +10,14 @@ language: es
 Esta es la página para el curso de Lenguajes Formales y Autómatas, por el
 momento está página está en constante actualización.
 
-# Información general
+## Información general
 
 * [Programa de estudio (2016, pp 171)](http://www.ingenieria.unam.mx/programas_academicos/licenciatura/Computacion/2016/asignaturas_computacion_2016.pdf)
 * [El calendario de la clases](https://docs.google.com/document/d/17jrz9Xf_vOqjHrQOxAKnMNDVerdS63RIukchlqclM9I/edit?usp=sharing)
 * [Presentación del curso](https://docs.google.com/presentation/d/10GL5_lhkwiHAasKPGpDA52wi9LvC5e_ZxeznfwJ-0Is/edit?usp=sharing)
 * [Bibliografía](https://drive.google.com/open?id=1nDU042vf0BT-kFKrA2D4s8JEuw1JCpxse5HcwTJgsrA)
 
-## Ayudante de clase
+### Ayudante de clase
 
 * Mateo Torres
 
@@ -26,8 +26,7 @@ momento está página está en constante actualización.
 
 <a id="sessions"></a>
 
-Sesiones
-========
+## Sesiones
 
 1. [Introducción](https://docs.google.com/presentation/d/1YRmLJBYDbYMhOYeI-kskZnkneFsQeCu_VysOrQOp_yc/edit?usp=sharing)
 2. [Breve introducción a la teoría de conjuntos](https://drive.google.com/file/d/1h8p0yPRFOdNv0355aD4-zyvoO3BTaCxp/view)
@@ -61,8 +60,7 @@ Recapitulación](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/13_1_reca
 
 <a id="practicas"></a>
 
-Sesiones prácticas
-==================
+## Sesiones prácticas
 
 1. [Problemas con conjuntos](https://drive.google.com/file/d/1HrMgcp4jqow1thPTIPgXC8IidnnPggcB/view)
 2. [Problemas con
@@ -94,22 +92,20 @@ problemas](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/12_2_np_p_examp
 
 <a id="revisiones"></a>
 
-Revisiones
-==========
+## Revisiones
 
 <a id="biblio"></a>
 
-## Revisión 1
+### Revisión 1
 
 * [Batería de ejercicios](http://turing.iimas.unam.mx/~ivanvladimir/slides/lfya/2019ii_revision_uno.html ), aquí la [Rúbrica](https://docs.google.com/document/d/1gyeqoMKuvISjbq_pwKNWG_mMuE__x3lUvwCpDTLIvw4/edit?usp=sharing)
 
-## Revisión 2
+### Revisión 2
 
-## Revisión 3
+### Revisión 3
 
 
-Bibliografía
-=============
+## Bibliografía
 
 * CASES MUÑOZ, Rafael y Márquez Villodre, Lluís [Lenguajes, gramáticas y
 autómatas](https://books.google.com.mx/books?id=tN79PIzTEHYC). México
@@ -149,8 +145,7 @@ Más extensa:
 
 <a id="revision"></a>
 
-Recursos externos
-=================
+## Recursos externos
 
 1. [Jerarquía de Chomsky extendidas hechas por el curso
 2018-II](https://www.slideshare.net/IvanVladimirMezaRuiz/jerarquias-de-chomsky-2018ii)
@@ -176,8 +171,7 @@ autómatas](https://play.google.com/store/search?q=automata&c=apps)
 
 <a id="previous"></a>
 
-Cursos anteriores
-=================
+## Cursos anteriores
 
 * <a href='{{< relref "curso_lfya_2019I" >}}'>2019-I</a>
 * <a href='{{< relref "curso_lfya_2018II" >}}'>2018-II</a>
