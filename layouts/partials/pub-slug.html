@@ -1,0 +1,16 @@
+{{- $pub := .pub -}}
+{{- $type := .type -}}
+{{- $label := $pub.bibtex_label -}}
+{{- $count := 0 -}}
+{{- range hugo.Data.publications -}}
+  {{- range . -}}
+    {{- range . -}}
+      {{- if eq .bibtex_label $label -}}{{- $count = add $count 1 -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $slug := $label -}}
+{{- if gt $count 1 -}}
+  {{- $slug = printf "%s-%s-%s" $label $type (anchorize $pub.title) -}}
+{{- end -}}
+{{- return $slug -}}

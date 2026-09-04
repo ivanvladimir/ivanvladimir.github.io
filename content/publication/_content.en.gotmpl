@@ -1,0 +1,38 @@
+{{/* English counterpart of _content.gotmpl - see that file for details. */}}
+{{ range hugo.Data.publications }}
+  {{ $type := "" }}
+  {{ $list := slice }}
+  {{ range $t, $info := . }}
+    {{ $type = $t }}
+    {{ $list = $info }}
+  {{ end }}
+  {{ range $list }}
+    {{ $pub := . }}
+    {{ $slug := partial "pub-slug.html" (dict "pub" $pub "type" $type) }}
+    {{ $year := $pub.year | default 1900 }}
+    {{ $date := time.AsTime (printf "%v-01-01" $year) }}
+    {{ $authorNames := delimit ($pub.authors | default slice) ", " }}
+    {{ $venue := "" }}
+    {{ with $pub.book }}{{ $venue = .title }}{{ end }}
+    {{ $description := printf "%s. %s. %v." $authorNames $venue $year }}
+
+    {{ $page := dict
+          "path" $slug
+          "title" $pub.title
+          "kind" "page"
+          "date" $date
+          "description" $description
+          "translationKey" $slug
+          "content" (dict "mediaType" "text/markdown" "value" "")
+          "params" (dict
+            "pub" $pub
+            "pub_type" $type
+            "extra_options" (dict
+              "type_pub" (dict "href" "/en/publications/")
+              "year_pub" (dict "href" "/en/publications_year/")
+            )
+          )
+    }}
+    {{ $.AddPage $page }}
+  {{ end }}
+{{ end }}

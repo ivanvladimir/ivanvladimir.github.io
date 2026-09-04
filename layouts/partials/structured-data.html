@@ -1,0 +1,36 @@
+{{ if .IsHome }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ivan Vladimir Meza Ruiz",
+  "url": "{{ .Site.BaseURL }}",
+  "image": "{{ "cover.jpg" | absURL }}",
+  "email": "mailto:ivanvladimir@turing.iimas.unam.mx",
+  "jobTitle": "{{ if eq .Lang "es" }}Investigador{{ else }}Researcher{{ end }}",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "IIMAS, UNAM",
+    "url": "http://www.iimas.unam.mx"
+  },
+  "worksFor": {
+    "@type": "CollegeOrUniversity",
+    "name": "IIMAS, UNAM",
+    "url": "http://www.iimas.unam.mx"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Edinburgh"
+  },
+  "sameAs": [
+    "https://github.com/ivanvladimir",
+    "https://gitlab.com/ivanvladimir",
+    "https://twitter.com/ivanvladimir",
+    "https://www.linkedin.com/in/ivanvladimir",
+    "https://www.youtube.com/user/ivanvladimir",
+    "https://scholar.google.com.mx/citations?hl=en&user=r4oJo3kAAAAJ&view_op=list_works",
+    "https://ivanvladimir.tumblr.com"
+  ]
+}
+</script>
+{{ end }}

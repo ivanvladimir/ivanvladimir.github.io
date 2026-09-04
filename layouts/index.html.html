@@ -1,0 +1,14 @@
+{{ define "main" }}
+	{{ block "body" . }}
+  	<section class="section">
+    	<div class="container">
+		  <h1 class="title is-2 h1-pill">{{ .Title }}</h1>
+		  <div class="content">
+		  <div class="content is-large">
+		  {{ .Content }}
+		  </div>
+		  </div>
+    	</div>
+  	</section>
+	{{ end }}
+{{ end }}

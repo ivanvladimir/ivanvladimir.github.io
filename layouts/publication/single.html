@@ -1,0 +1,45 @@
+{{ define "main" }}
+	{{ $pub := .Params.pub }}
+	{{ $type := .Params.pub_type }}
+
+	<div class="content">
+	<div class="content is-medium">
+
+	<h1 class="title is-3 h1-pill">{{ $pub.title }}</h1>
+
+	<p class="mb-5">
+		<a href="{{ relLangURL "publications/" }}">{{ i18n "type_pub" }}</a>
+		&nbsp;&middot;&nbsp;
+		<a href="{{ relLangURL "publications_year/" }}">{{ i18n "year_pub" }}</a>
+	</p>
+
+	{{ partial "publication.html" (dict "pub" $pub "type" $type "hide_title" true) }}
+
+	{{ $authors := slice }}
+	{{ range $pub.authors }}
+		{{ $authors = $authors | append (dict "@type" "Person" "name" .) }}
+	{{ end }}
+
+	{{ $data := dict
+		"@context" "https://schema.org"
+		"@type" "ScholarlyArticle"
+		"headline" $pub.title
+		"name" $pub.title
+		"author" $authors
+		"url" .Permalink
+		"inLanguage" .Lang
+	}}
+	{{ with $pub.year }}{{ $data = merge $data (dict "datePublished" (printf "%v" .)) }}{{ end }}
+	{{ with $pub.book.title }}{{ $data = merge $data (dict "isPartOf" (dict "@type" "PublicationVolume" "name" .)) }}{{ end }}
+
+	{{ $doi := "" }}
+	{{ range $pub.links }}{{ range $k, $v := . }}{{ if and (eq $k "doi") $v }}{{ $doi = $v }}{{ end }}{{ end }}{{ end }}
+	{{ with $doi }}{{ $data = merge $data (dict "sameAs" .) }}{{ end }}
+
+	<script type="application/ld+json">
+	{{ $data | jsonify (dict "indent" "  ") }}
+	</script>
+
+	</div>
+	</div>
+{{ end }}
