@@ -2,6 +2,7 @@
 title= "Publicaciones"
 date= "2018-06-08"
 type= "publications"
+description= "136 publicaciones de Ivan Vladimir Meza Ruiz sobre procesamiento del lenguaje natural, lenguas indígenas de México, reconocimiento de voz e inteligencia artificial."
 
 [extra_options]
   [extra_options.type_pub]

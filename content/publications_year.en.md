@@ -2,6 +2,7 @@
 title= "Publications by year"
 date= "2018-06-08"
 type= "publications_year"
+description= "Publications by Ivan Vladimir Meza Ruiz listed chronologically from 2003 to 2026, covering NLP, indigenous languages, and speech recognition."
 
 [extra_options]
   [extra_options.type_pub]

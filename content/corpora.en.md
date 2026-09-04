@@ -3,6 +3,7 @@ title= "Corpora"
 date= "2018-06-08"
 type= "resources"
 filter= "corpus"
+description= "Linguistic corpora and datasets released by Ivan Vladimir Meza Ruiz, including indigenous languages of Mexico such as Ayuuk and Wixarika."
 
 [extra_options]
   [extra_options.software]

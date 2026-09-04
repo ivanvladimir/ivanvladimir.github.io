@@ -1,8 +1,12 @@
 {{- $pub := .pub -}}
 {{- $type := .type -}}
 {{- $index := .index -}}
+{{- $hideTitle := .hide_title -}}
+{{- $slug := partial "pub-slug.html" (dict "pub" $pub "type" $type) -}}
 <div class="box" x-data="{ open: false, copied: false }">
-	<p class="title is-5 is-spaced mb-2">{{ with $index }}<span class="tag is-rounded is-link mr-2">{{ . }}</span>{{ end }}{{ $pub.title }}</p>
+	{{ if not $hideTitle }}
+	<h3 class="title is-5 is-spaced mb-2">{{ with $index }}<span class="tag is-rounded is-link mr-2">{{ . }}</span>{{ end }}{{ $pub.title }}</h3>
+	{{ end }}
 	<p class="subtitle is-6 has-text-grey-dark mb-2">
 		{{ partial "authors.html" (dict "authors" $pub.authors "size" (sub (len $pub.authors) 2)) }}
 	</p>
@@ -25,6 +29,10 @@
 			<span class="icon"><i class="fas fa-quote-right"></i></span>
 			<span>BibTeX</span>
 		</button>
+		<a class="button is-light" href="{{ relLangURL (printf "publication/%s/" $slug) }}">
+			<span class="icon"><i class="fas fa-link"></i></span>
+			<span>{{ i18n "permalink" }}</span>
+		</a>
 	</div>
 
 	<div class="modal" :class="{ 'is-active': open }">

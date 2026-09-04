@@ -1,3 +1,27 @@
+{{/* Thin taxonomy pages hurt crawl budget and dilute site authority: a tag
+     shared by only 1-2 posts is near-duplicate content of those posts. Keep
+     the page (users can still land on it via a post's tag link) but tell
+     search engines not to index it. Also covers an empty taxonomy index
+     (e.g. "categories", which nobody uses on this site). */}}
+{{ if eq .Kind "term" }}
+  {{ if lt (len .Pages) 3 }}
+<meta name="robots" content="noindex, follow">
+  {{ end }}
+{{ else if eq .Kind "taxonomy" }}
+  {{ if eq (len .Pages) 0 }}
+<meta name="robots" content="noindex, follow">
+  {{ end }}
+{{ end }}
+
+{{ if .IsTranslated }}
+{{ range .AllTranslations }}
+<link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
+{{ end }}
+{{ range .AllTranslations }}{{ if eq .Language.Lang "es" }}
+<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+{{ end }}{{ end }}
+{{ end }}
+
 <style>
   /* Pill-style page headings for section landing pages (publications, students,
      teaching, projects, resources, info, etc). Excludes the blog (/posts/, /post/),
