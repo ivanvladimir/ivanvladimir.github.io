@@ -10,5 +10,6 @@ description= "Research collaborations by Ivan Vladimir Meza Ruiz with other inst
   href="/en/projects/"
   [extra_options.collaborations]
   href="/en/collaborations/"
+  is-active=true
 +++
 

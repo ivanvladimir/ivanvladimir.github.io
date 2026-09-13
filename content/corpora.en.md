@@ -8,8 +8,10 @@ description= "Linguistic corpora and datasets released by Ivan Vladimir Meza Rui
 [extra_options]
   [extra_options.software]
   href="/en/software/"
+  order=2
   [extra_options.corpora]
   href="/en/corpora/"
   is-active=true
+  order=1
 +++
 

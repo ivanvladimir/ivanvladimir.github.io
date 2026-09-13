@@ -6,15 +6,19 @@ type= "info"
 [extra_options]
   [extra_options.type_pub]
   href="/publications/"
+  order=2
   [extra_options.year_pub]
   href="/publications_year/" 
+  order=1
   [extra_options.scholar]
   href="https://scholar.google.com.mx/citations?hl=en&user=r4oJo3kAAAAJ&view_op=list_works"
+  order=4
   [extra_options.scholar.args]
   target="_blank" 
   [extra_options.theses]
   href="/theses/"
   is-active=true
+  order=3
 +++
 
 * I wrote [Statistical Semantic Processing using Markov Logic](https://www.era.lib.ed.ac.uk/handle/1842/4356) for my PhD degree from [School of Informatics](http://inf.ed.ac.uk/) of [University of Edinburgh](http://ed.ac.uk/), 2009.

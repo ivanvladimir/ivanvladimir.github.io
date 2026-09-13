@@ -8,6 +8,7 @@ description= "20 proyectos de investigación con financiamiento coordinados por 
 [extra_options]
   [extra_options.projects]
   href="/projects/"
+  is-active=true
   [extra_options.collaborations]
   href="/collaborations/"
 +++

@@ -8,8 +8,10 @@ description= "Corpus y conjuntos de datos lingüísticos liberados por Ivan Vlad
 [extra_options]
   [extra_options.software]
   href="/software/"
+  order=2
   [extra_options.corpora]
   href="/corpora/"
   is-active=true
+  order=1
 +++
 

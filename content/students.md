@@ -7,8 +7,10 @@ description= "Estudiantes de licenciatura, maestría y doctorado supervisados po
 [extra_options]
   [extra_options.supervised_theses]
   href="/supervised_theses/"
-  is-active=true
+  order=1
   [extra_options.students]
   href="/students/"
+  is-active=true
+  order=2
 +++
 

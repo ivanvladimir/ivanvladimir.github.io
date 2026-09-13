@@ -10,5 +10,6 @@ description= "Colaboraciones de investigación de Ivan Vladimir Meza Ruiz con ot
   href="/projects/"
   [extra_options.collaborations]
   href="/collaborations/"
+  is-active=true
 +++
 

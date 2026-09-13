@@ -8,6 +8,7 @@ description= "20 funded research projects coordinated by or involving Ivan Vladi
 [extra_options]
   [extra_options.projects]
   href="/en/projects/"
+  is-active=true
   [extra_options.collaborations]
   href="/en/collaborations/"
 +++

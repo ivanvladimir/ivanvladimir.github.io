@@ -8,8 +8,10 @@ description= "Software y herramientas de código abierto desarrolladas por Ivan 
 [extra_options]
   [extra_options.software]
   href="/software/"
+  is-active=true
+  order=2
   [extra_options.corpora]
   href="/corpora/"
-  is-active=true
+  order=1
 +++
 

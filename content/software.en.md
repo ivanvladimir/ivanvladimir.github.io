@@ -8,8 +8,10 @@ description= "Open-source software and tools developed by Ivan Vladimir Meza Rui
 [extra_options]
   [extra_options.software]
   href="/en/software/"
+  is-active=true
+  order=2
   [extra_options.corpora]
   href="/en/corpora/"
-  is-active=true
+  order=1
 +++
 

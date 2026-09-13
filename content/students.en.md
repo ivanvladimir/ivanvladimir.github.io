@@ -7,8 +7,10 @@ description= "Undergraduate, master's, and PhD students supervised by Ivan Vladi
 [extra_options]
   [extra_options.supervised_theses]
   href="/en/supervised_theses/"
-  is-active=true
+  order=1
   [extra_options.students]
   href="/en/students/"
+  is-active=true
+  order=2
 +++
 

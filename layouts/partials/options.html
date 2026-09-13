@@ -2,14 +2,27 @@
 <div class="tabs is-centered is-boxed">
 	<ul>
 	{{ $activeKey := "" }}
+	{{ $hasOrder := false }}
 	{{ range $k, $v := .Params.extra_options }}
 		{{ if index $v "is-active" }}{{ $activeKey = $k }}{{ end }}
+		{{ if index $v "order" }}{{ $hasOrder = true }}{{ end }}
 	{{ end }}
 	{{ $keys := slice }}
 	{{ range $k, $v := .Params.extra_options }}{{ $keys = $keys | append $k }}{{ end }}
 	{{ $ordered := slice }}
-	{{ if $activeKey }}{{ $ordered = $ordered | append $activeKey }}{{ end }}
-	{{ range $keys }}{{ if ne . $activeKey }}{{ $ordered = $ordered | append . }}{{ end }}{{ end }}
+	{{ if $hasOrder }}
+		{{ $entries := slice }}
+		{{ range $keys }}
+			{{ $k := . }}
+			{{ $order := index (index $.Params.extra_options $k) "order" }}
+			{{ if not $order }}{{ $order = 999 }}{{ end }}
+			{{ $entries = $entries | append (dict "key" $k "order" $order) }}
+		{{ end }}
+		{{ range (sort $entries "order") }}{{ $ordered = $ordered | append .key }}{{ end }}
+	{{ else }}
+		{{ if $activeKey }}{{ $ordered = $ordered | append $activeKey }}{{ end }}
+		{{ range $keys }}{{ if ne . $activeKey }}{{ $ordered = $ordered | append . }}{{ end }}{{ end }}
+	{{ end }}
 	{{ range $ordered }}
 		{{ $k := . }}
 		{{ $v := index $.Params.extra_options $k }}
