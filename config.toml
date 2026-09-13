@@ -71,7 +71,7 @@ footnote= true
     weight = 4
 
   [[languages.en.menu.main]]
-    url = "/en/students/"
+    url = "/en/supervised_theses/"
     name = "Students"
     weight = 3
 
@@ -86,7 +86,7 @@ footnote= true
     weight = 6
 
   [[languages.en.menu.main]]
-    url = "/en/software/"
+    url = "/en/corpora/"
     name = "Resources"
     weight = 7
 
@@ -111,7 +111,7 @@ footnote= true
     weight = 2
 
   [[languages.es.menu.main]]
-    url = "/students/"
+    url = "/supervised_theses/"
     name = "Estudiantes"
     weight = 3
 
@@ -131,7 +131,7 @@ footnote= true
     weight = 6
 
   [[languages.es.menu.main]]
-    url = "/software/"
+    url = "/corpora/"
     name = "Recursos"
     weight = 7
 

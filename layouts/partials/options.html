@@ -1,0 +1,42 @@
+{{ if $.Params.extra_options }}
+<div class="tabs is-centered is-boxed">
+	<ul>
+	{{ $activeKey := "" }}
+	{{ range $k, $v := .Params.extra_options }}
+		{{ if index $v "is-active" }}{{ $activeKey = $k }}{{ end }}
+	{{ end }}
+	{{ $keys := slice }}
+	{{ range $k, $v := .Params.extra_options }}{{ $keys = $keys | append $k }}{{ end }}
+	{{ $ordered := slice }}
+	{{ if $activeKey }}{{ $ordered = $ordered | append $activeKey }}{{ end }}
+	{{ range $keys }}{{ if ne . $activeKey }}{{ $ordered = $ordered | append . }}{{ end }}{{ end }}
+	{{ range $ordered }}
+		{{ $k := . }}
+		{{ $v := index $.Params.extra_options $k }}
+		{{ $isActive := index $v "is-active" }}
+		{{ $isExternal := hasPrefix $v.href "http" }}
+		{{ $icon := "" }}
+		{{ if eq $k "type_pub" }}{{ $icon = "fa-list" }}
+		{{ else if eq $k "year_pub" }}{{ $icon = "fa-calendar-alt" }}
+		{{ else if eq $k "scholar" }}{{ $icon = "fa-graduation-cap" }}
+		{{ else if eq $k "theses" }}{{ $icon = "fa-book" }}
+		{{ else if eq $k "students" }}{{ $icon = "fa-user-graduate" }}
+		{{ else if eq $k "supervised_theses" }}{{ $icon = "fa-chalkboard-teacher" }}
+		{{ else if eq $k "projects" }}{{ $icon = "fa-project-diagram" }}
+		{{ else if eq $k "collaborations" }}{{ $icon = "fa-handshake" }}
+		{{ else if eq $k "software" }}{{ $icon = "fa-code" }}
+		{{ else if eq $k "corpora" }}{{ $icon = "fa-database" }}
+		{{ end }}
+		<li{{ if $isActive }} class="is-active"{{ end }}>
+			<a href="{{ if $isExternal }}{{ $v.href }}{{ else }}{{ strings.TrimPrefix "/" $v.href | relURL }}{{ end }}"
+				{{ range $ak, $av := $v.args }}{{ $ak }}="{{ $av }}" {{ end }}
+				{{ if and $isExternal (not (index $v.args "target")) }}target="_blank" rel="noopener"{{ end }}>
+				{{ if $icon }}<span class="icon is-small"><i class="fas {{ $icon }}"></i></span>{{ end }}
+				<span>{{ i18n $k }}</span>
+				{{ if $isExternal }}<span class="icon is-small"><i class="fas fa-external-link-alt"></i></span>{{ end }}
+			</a>
+		</li>
+	{{ end }}
+	</ul>
+</div>
+{{ end }}

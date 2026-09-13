@@ -7,6 +7,7 @@ description= "44 undergraduate, master's, and PhD theses supervised by Ivan Vlad
 [extra_options]
   [extra_options.supervised_theses]
   href="/en/supervised_theses/"
+  is-active=true
   [extra_options.students]
   href="/en/students/"
 +++

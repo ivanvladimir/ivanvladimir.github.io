@@ -10,5 +10,6 @@ description= "Linguistic corpora and datasets released by Ivan Vladimir Meza Rui
   href="/en/software/"
   [extra_options.corpora]
   href="/en/corpora/"
+  is-active=true
 +++
 

@@ -10,5 +10,6 @@ description= "Corpus y conjuntos de datos lingüísticos liberados por Ivan Vlad
   href="/software/"
   [extra_options.corpora]
   href="/corpora/"
+  is-active=true
 +++
 
