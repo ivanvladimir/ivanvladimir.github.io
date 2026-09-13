@@ -1,5 +1,6 @@
 ---
 title: "La introducción"
+title_en: "The Introduction"
 title_small: "Tesis: Introducción"
 date: 2014-08-21
 edited: 2014-09-19

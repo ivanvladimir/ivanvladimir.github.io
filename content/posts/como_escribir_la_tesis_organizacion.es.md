@@ -1,5 +1,6 @@
 ---
 title: "Las partes de la tesis"
+title_en: "The Parts of the Thesis"
 title_small: "Tesis: Organización"
 date: 2014-08-20
 edited: 2014-09-19

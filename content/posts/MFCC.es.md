@@ -1,5 +1,6 @@
 ---
 title: MFCCs
+title_en: "MFCCs"
 date: 2013-03-28
 publish: True
 tags: [audio, python, numpy]

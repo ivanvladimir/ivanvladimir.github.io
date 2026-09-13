@@ -1,5 +1,6 @@
 ---
 title: "Libros sobre Inteligencia Artificial"
+title_en: "Books on Artificial Intelligence"
 date: 2020-06-29
 publish: True
 tags: [deep, machine-learning, deep-learning, inteligencia-artificial]

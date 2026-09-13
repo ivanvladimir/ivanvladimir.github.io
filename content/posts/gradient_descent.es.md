@@ -1,5 +1,6 @@
 ---
 title: "Descenso por gradiente (Gradient descent)"
+title_en: "Gradient Descent"
 title_small: "Gradient descent"
 date: 2016-11-21
 publish: True

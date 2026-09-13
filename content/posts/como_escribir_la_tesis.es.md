@@ -1,5 +1,6 @@
 ---
 title: "Como escribir una tesis... (en computación)"
+title_en: "How to Write a Thesis... (in Computer Science)"
 title_small: "Tesis: Presentación"
 date: 2014-08-16
 publish: True

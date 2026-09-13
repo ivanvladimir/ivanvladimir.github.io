@@ -1,5 +1,6 @@
 ---
 title: "Figuras, tablas, algoritmos, código, fórmulas y citas en la tesis"
+title_en: "Figures, Tables, Algorithms, Code, Formulas and Citations in the Thesis"
 title_small: "Tesis: Figuras... y citas"
 date: 2014-08-23
 edited: 2014-09-19

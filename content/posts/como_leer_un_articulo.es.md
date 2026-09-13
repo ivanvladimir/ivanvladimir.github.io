@@ -1,5 +1,6 @@
 ---
 title: "Como leer un artículo científico... (en computación... en aprendizaje automático :-)"
+title_en: "How to Read a Scientific Paper... (in Computer Science... in Machine Learning :-)"
 title_small: "Como leer un artículo"
 date: 2014-03-22
 publish: True

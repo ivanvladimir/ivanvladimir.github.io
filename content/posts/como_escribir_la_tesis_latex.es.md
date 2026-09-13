@@ -1,5 +1,6 @@
 ---
 title: "LaTeX or not LaTeX"
+title_en: "LaTeX or Not LaTeX"
 title_small: "Tesis: LaTeX"
 date: 2014-08-19
 edited: 2014-09-19

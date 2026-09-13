@@ -1,5 +1,6 @@
 ---
 title: "git-flow para contribuir features"
+title_en: "git-flow for Contributing Features"
 date: 2015-01-27
 publish: True
 tags: [git-flow, herramientas, github]

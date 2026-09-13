@@ -1,5 +1,6 @@
 ---
 title: El camino hacía una regulación de la IA en México
+title_en: "The Path Toward AI Regulation in Mexico"
 date: 2024-07-07
 publish: true
 tags:

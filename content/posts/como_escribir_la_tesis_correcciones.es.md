@@ -1,5 +1,6 @@
 ---
 title: "Las correcciones del supervisor"
+title_en: "The Supervisor's Corrections"
 title_small: "Tesis: Correcciones"
 date: 2014-08-26
 publish: True

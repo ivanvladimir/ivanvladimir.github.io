@@ -1,5 +1,6 @@
 ---
 title: 'GPT-3: La supernova del modelado del lenguaje'
+title_en: "GPT-3: The Supernova of Language Modeling"
 date: 2023-02-19
 publish: True
 tags: [chatpgt, reinforcement learning, nlp, pln]

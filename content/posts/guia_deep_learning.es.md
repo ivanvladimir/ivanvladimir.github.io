@@ -1,5 +1,6 @@
 ---
 title: "Aprendizaje profundo por tu cuenta"
+title_en: "Deep Learning on Your Own"
 date: 2018-01-12
 publish: True
 tags: [deep, machine-learning, deep-learning]

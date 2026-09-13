@@ -1,5 +1,6 @@
 ---
 title: "¿Dónde quedo mi tesis, dude?"
+title_en: "Where Did My Thesis Go, Dude?"
 title_small: "Tesis: Respaldos"
 date: 2014-08-17
 edited: 2014-09-19

@@ -3,5 +3,5 @@ title: Blog
 date: 2018-06-08
 ---
 
-Unfortunately, my blog is only in Spanish. If you're interested, you can follow it
-[here](/~ivanvladimir/posts).
+My blog is only written in Spanish. Below are the post titles in English;
+clicking one opens a Google Translate version of the original Spanish post.

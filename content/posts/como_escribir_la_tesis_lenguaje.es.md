@@ -1,5 +1,6 @@
 ---
 title: "El lenguaje a usar en la tesis"
+title_en: "The Language to Use in the Thesis"
 title_small: "Tesis: Lenguaje"
 date: 2014-08-22
 edited: 2014-09-19

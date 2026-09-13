@@ -1,5 +1,6 @@
 ---
 title: "Maestrías para estudiar Inteligencia Artificial (2)"
+title_en: "Master's Programs to Study Artificial Intelligence (2)"
 date: 2025-12-08
 publish: True
 tags: [maestria, posgrduate, artificial intelligence, inteligencia artificial]

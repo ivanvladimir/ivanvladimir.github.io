@@ -1,5 +1,6 @@
 ---
 title: "Actividades extra a la escritura de la tesis"
+title_en: "Extra Activities Beyond Writing the Thesis"
 title_small: "Tesis: Extra"
 date: 2014-08-30
 publish: True

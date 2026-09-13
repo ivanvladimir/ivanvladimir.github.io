@@ -1,5 +1,6 @@
 ---
 title: "Toolkit de Stanford CoreNLP"
+title_en: "Stanford CoreNLP Toolkit"
 date: 2015-01-25
 publish: True
 tags: [nlp, corenlp, java]

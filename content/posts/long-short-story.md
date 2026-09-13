@@ -1,5 +1,6 @@
 ---
 title: 'La corta-historia de la larga-historia de sistemas de reconocimiento de voz para el Español de México'
+title_en: "The Short-History of the Long-History of Speech Recognition Systems for Mexican Spanish"
 date: 2023-04-01
 publish: True
 tags: [speech recognition,asr,speech corpus, reconocimiento de voz]

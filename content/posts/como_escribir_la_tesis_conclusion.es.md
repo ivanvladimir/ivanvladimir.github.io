@@ -1,5 +1,6 @@
 ---
 title: "La conlusión en la tesis"
+title_en: "The Thesis Conclusion"
 title_small: "Tesis: Conclusion"
 date: 2014-08-27
 publish: True

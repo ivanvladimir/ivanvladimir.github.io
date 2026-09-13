@@ -1,5 +1,6 @@
 ---
 title: 'Red de "influencias" en tesis'
+title_en: "Network of \"Influences\" in Theses"
 date: 2023-01-17
 publish: True
 tags: [plagarism, graph network]

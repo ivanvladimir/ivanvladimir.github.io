@@ -1,5 +1,6 @@
 ---
 title: "Maestrías en instituciones públicas para estudiar Inteligencia Artificial"
+title_en: "Master's Programs at Public Institutions to Study Artificial Intelligence"
 date: 2024-02-01
 publish: True
 tags: [maestria, posgrduate, artificial intelligence, inteligencia artificial]

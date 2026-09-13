@@ -1,5 +1,6 @@
 ---
 title: "Git y GitHub básico"
+title_en: "Git and GitHub Basics"
 date: 2014-06-30
 publish: True
 tags: [git, github]

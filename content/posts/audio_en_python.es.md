@@ -1,5 +1,6 @@
 ---
 title: "Audiolab: Audio en Python"
+title_en: "Audiolab: Audio in Python"
 date: 2013-03-25
 publish: True
 tags: [audio, python, numpy]

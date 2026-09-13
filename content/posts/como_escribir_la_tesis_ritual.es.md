@@ -1,5 +1,6 @@
 ---
 title: "El ritual de escribir la tesis"
+title_en: "The Ritual of Writing the Thesis"
 title_small: "Tesis: Ritual"
 date: 2014-08-24
 publish: True

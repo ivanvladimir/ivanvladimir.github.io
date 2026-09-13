@@ -1,5 +1,6 @@
 ---
 title: "Instalando Python"
+title_en: "Installing Python"
 date: 2014-06-20
 edited: 2015-06-25
 publish: True

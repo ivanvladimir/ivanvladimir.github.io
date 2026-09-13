@@ -1,5 +1,6 @@
 ---
 title: "¿La voz de Frida Kahlo?"
+title_en: "Frida Kahlo's Voice?"
 date: 2025-10-13
 publish: True
 tags: [forensic, speech, voz, forense, frida, kahlo]

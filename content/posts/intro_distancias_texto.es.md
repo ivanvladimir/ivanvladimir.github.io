@@ -1,5 +1,6 @@
 ---
 title: "Distancias en texto"
+title_en: "Text Distances"
 date: 2013-09-11
 publish: True
 tags: [distances, metrics, python, nlp]
