@@ -10,5 +10,6 @@ description= "Software y herramientas de código abierto desarrolladas por Ivan 
   href="/software/"
   [extra_options.corpora]
   href="/corpora/"
+  is-active=true
 +++
 

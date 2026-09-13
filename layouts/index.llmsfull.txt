@@ -1,0 +1,99 @@
+{{- $lang := .Lang -}}
+{{- $isEn := eq $lang "en" -}}
+{{- $pPub := .Site.GetPage "/publications" -}}
+{{- $pTheses := .Site.GetPage "/theses" -}}
+{{- $pSoftware := .Site.GetPage "/software" -}}
+{{- $pCorpora := .Site.GetPage "/corpora" -}}
+{{- $pProjects := .Site.GetPage "/projects" -}}
+{{- $pCollab := .Site.GetPage "/collaborations" -}}
+{{- $pTeaching := .Site.GetPage "/teaching" -}}
+{{- $pStudents := .Site.GetPage "/students" -}}
+{{- $pSupTheses := .Site.GetPage "/supervised_theses" -}}
+{{- $pContact := .Site.GetPage "/contact" -}}
+# {{ .Site.Params.author }}
+
+> {{ if $isEn }}Full site content for LLMs: research overview, publications, software, corpora, projects, teaching and students of Ivan Vladimir Meza Ruiz.{{ else }}Contenido completo del sitio para LLMs: investigación, publicaciones, software, corpus, proyectos, docencia y estudiantes de Ivan Vladimir Meza Ruiz.{{ end }}
+
+## {{ if $isEn }}About{{ else }}Acerca de{{ end }}
+
+{{ ( .Site.Home.RawContent | replaceRE `\{\{<[^>]*>\}\}` "" ) | replaceRE `\[([^\]]+)\]\(\)` "$1" }}
+
+## {{ if $isEn }}Publications{{ else }}Publicaciones{{ end }}
+
+{{ range hugo.Data.publications }}
+  {{- range $type, $list := . }}
+### {{ i18n $type }} ({{ len $list }})
+
+    {{- range $list }}
+- **{{ .title }}**. {{ delimit .authors ", " }}. {{ with .book }}{{ if .link }}[{{ .title }}]({{ .link }}){{ else }}{{ .title }}{{ end }}{{ end }}{{ with .pages }}, pp. {{ . }}{{ end }}. {{ .year }}.{{ range .links }}{{ range $k, $v := . }}{{ if $v }} [{{ $k }}]({{ $v }}){{ end }}{{ end }}{{ end }}
+    {{- end }}
+
+  {{- end }}
+{{- end }}
+
+## {{ if $isEn }}Own theses{{ else }}Tesis propias{{ end }}
+
+{{ $pTheses.RawContent }}
+
+## Software
+
+{{ range hugo.Data.resources }}
+  {{- if eq .type "software" }}
+- **{{ index .name $lang }}** ({{ index .codename $lang }}){{ with .link }} — [{{ if $isEn }}link{{ else }}enlace{{ end }}]({{ . }}){{ end }}: {{ index .description $lang }}{{ with .license }} [{{ .name }}]({{ .link }}){{ end }}
+  {{- end }}
+{{- end }}
+
+## {{ if $isEn }}Corpora{{ else }}Corpus{{ end }}
+
+{{ range hugo.Data.resources }}
+  {{- if eq .type "corpus" }}
+- **{{ index .name $lang }}** ({{ index .codename $lang }}){{ with .link }} — [{{ if $isEn }}link{{ else }}enlace{{ end }}]({{ . }}){{ end }}: {{ index .description $lang }}{{ with .license }} [{{ .name }}]({{ .link }}){{ end }}
+  {{- end }}
+{{- end }}
+
+## {{ if $isEn }}Funded projects{{ else }}Proyectos con financiamiento{{ end }}
+
+{{ range hugo.Data.projects }}
+  {{- if eq .type "oficial" }}
+- **{{ index .codename $lang }}** ({{ .years }}): {{ index .name $lang }}. {{ if $isEn }}Role{{ else }}Rol{{ end }}: {{ index .role $lang }}.{{ with .agency }}{{ $agency := . }} {{ if $isEn }}Funded by{{ else }}Con apoyo de{{ end }} {{ with $agency.link }}[{{ $agency.name }}]({{ . }}){{ else }}{{ $agency.name }}{{ end }}{{ with $agency.id }} (id. {{ . }}){{ end }}.{{ end }}
+  {{- end }}
+{{- end }}
+
+## {{ if $isEn }}Collaborations{{ else }}Colaboraciones{{ end }}
+
+{{ range hugo.Data.projects }}
+  {{- if eq .type "collaboration" }}
+- **{{ index .codename $lang }}** ({{ .years }}): {{ index .name $lang }}. {{ if $isEn }}Role{{ else }}Rol{{ end }}: {{ index .role $lang }}.{{ with .agency }}{{ $agency := . }} {{ if $isEn }}Funded by{{ else }}Con apoyo de{{ end }} {{ with $agency.link }}[{{ $agency.name }}]({{ . }}){{ else }}{{ $agency.name }}{{ end }}{{ with $agency.id }} (id. {{ . }}){{ end }}.{{ end }}
+  {{- end }}
+{{- end }}
+
+## {{ if $isEn }}Teaching{{ else }}Docencia{{ end }}
+
+{{ range hugo.Data.courses }}
+  {{- $school := .school }}
+- **{{ index .class $lang }}** — {{ index .role $lang }}, {{ with $school }}{{ with .link }}[{{ index $school.name $lang }}]({{ . }}){{ else }}{{ index .name $lang }}{{ end }}{{ end }} ({{ .year }})
+{{- end }}
+
+## {{ if $isEn }}Students{{ else }}Estudiantes{{ end }}
+
+{{ if $isEn }}{{ len hugo.Data.students.formal }} current/former formally supervised students and {{ len hugo.Data.students.informal }} informally supervised collaborators. See [Students]({{ $pStudents.Permalink }}) for the full list.{{ else }}{{ len hugo.Data.students.formal }} estudiantes supervisados formalmente y {{ len hugo.Data.students.informal }} colaboradores supervisados informalmente, actuales y anteriores. Ver [Estudiantes]({{ $pStudents.Permalink }}) para la lista completa.{{ end }}
+
+## {{ if $isEn }}Supervised theses{{ else }}Trabajos de titulación{{ end }} ({{ len hugo.Data.students.theses }})
+
+{{ range hugo.Data.students.theses }}
+  {{- $school := .school }}
+  {{- $topic := .topic }}
+- **{{ .name }}** — {{ index .degree $lang }}, {{ with $school }}{{ with .link }}[{{ $school.name }}]({{ . }}){{ else }}{{ .name }}{{ end }}{{ end }}, {{ .year }}: {{ with .link }}[{{ index $topic $lang }}]({{ . }}){{ else }}{{ index $topic $lang }}{{ end }}
+{{- end }}
+
+## Blog
+
+{{ range (where site.RegularPages "Section" "posts") }}
+{{- if .Params.publish }}
+- **{{ .Title }}** ({{ .Date.Format "2006-01-02" }}): {{ .Permalink }}
+{{- end }}
+{{- end }}
+
+## {{ if $isEn }}Contact{{ else }}Contacto{{ end }}
+
+{{ $pContact.RawContent }}

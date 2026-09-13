@@ -36,6 +36,21 @@ footnote= true
 [sitemap]
   changeFreq = 'monthly'
 
+[outputFormats.llms]
+  baseName = "llms"
+  isPlainText = true
+  isHTML = false
+  mediaType = "text/plain"
+
+[outputFormats.llmsfull]
+  baseName = "llms-full"
+  isPlainText = true
+  isHTML = false
+  mediaType = "text/plain"
+
+[outputs]
+  home = ["HTML", "RSS", "llms", "llmsfull"]
+
 [languages.en]
   label = "English"
   locale = "en-US"

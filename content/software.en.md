@@ -10,5 +10,6 @@ description= "Open-source software and tools developed by Ivan Vladimir Meza Rui
   href="/en/software/"
   [extra_options.corpora]
   href="/en/corpora/"
+  is-active=true
 +++
 

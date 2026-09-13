@@ -1,0 +1,73 @@
+{{- $lang := .Lang -}}
+{{- $isEn := eq $lang "en" -}}
+{{- $pubCount := 0 -}}
+{{- range hugo.Data.publications }}{{ range . }}{{ range . }}{{ $pubCount = add $pubCount 1 }}{{ end }}{{ end }}{{ end -}}
+{{- $swCount := 0 -}}
+{{- $corpusCount := 0 -}}
+{{- range hugo.Data.resources -}}
+  {{- if eq .type "software" }}{{ $swCount = add $swCount 1 }}{{ end -}}
+  {{- if eq .type "corpus" }}{{ $corpusCount = add $corpusCount 1 }}{{ end -}}
+{{- end -}}
+{{- $projCount := 0 -}}
+{{- $collabCount := 0 -}}
+{{- range hugo.Data.projects -}}
+  {{- if eq .type "oficial" }}{{ $projCount = add $projCount 1 }}{{ end -}}
+  {{- if eq .type "collaboration" }}{{ $collabCount = add $collabCount 1 }}{{ end -}}
+{{- end -}}
+{{- $courseCount := len hugo.Data.courses -}}
+{{- $thesesCount := len hugo.Data.students.theses -}}
+{{- $postCount := len (where .Site.RegularPages "Section" "posts") -}}
+{{- $pPub := .Site.GetPage "/publications" -}}
+{{- $pPubYear := .Site.GetPage "/publications_year" -}}
+{{- $pTheses := .Site.GetPage "/theses" -}}
+{{- $pSoftware := .Site.GetPage "/software" -}}
+{{- $pCorpora := .Site.GetPage "/corpora" -}}
+{{- $pProjects := .Site.GetPage "/projects" -}}
+{{- $pCollab := .Site.GetPage "/collaborations" -}}
+{{- $pTeaching := .Site.GetPage "/teaching" -}}
+{{- $pStudents := .Site.GetPage "/students" -}}
+{{- $pSupTheses := .Site.GetPage "/supervised_theses" -}}
+{{- $pPosts := .Site.GetPage "/posts" -}}
+{{- $pContact := .Site.GetPage "/contact" -}}
+# {{ .Site.Params.author }}
+
+> {{ if $isEn }}Researcher at IIMAS/UNAM working on machine learning, artificial intelligence and natural language processing.{{ else }}Investigador en el IIMAS/UNAM que trabaja en aprendizaje automático, inteligencia artificial y procesamiento del lenguaje natural.{{ end }}
+
+{{ if $isEn }}Ivan Vladimir Meza Ruiz is a researcher in the Department of Computer Science at IIMAS/UNAM and coordinator of the L52+ Lab. Current research topics include generative AI, AI ethics and regulation, deep learning for language/speech/sound, machine translation for Mexican indigenous languages, topic discovery, narrative generation and computational forensic linguistics.{{ else }}Ivan Vladimir Meza Ruiz es investigador del Departamento de Ciencias de la Computación en el IIMAS/UNAM y coordinador del Laboratorio L52+. Sus temas actuales incluyen IA generativa, ética de la IA y su regulación, deep learning para lenguaje/voz/sonido, traducción de lenguas indígenas de México, descubrimiento de tópicos, generación narrativa y lingüística forense computacional.{{ end }}
+
+## {{ if $isEn }}Research{{ else }}Investigación{{ end }}
+- [{{ if $isEn }}Research overview & topics{{ else }}Resumen de investigación y temas{{ end }}]({{ .Permalink }}): {{ if $isEn }}home page with current research interests and lab{{ else }}página principal con los intereses de investigación actuales y el laboratorio{{ end }}
+
+## {{ if $isEn }}Publications{{ else }}Publicaciones{{ end }} ({{ $pubCount }})
+- [{{ if $isEn }}By type{{ else }}Por tipo{{ end }}]({{ $pPub.Permalink }}): {{ $pubCount }} {{ if $isEn }}peer-reviewed papers, book chapters and reports on NLP, speech, indigenous languages and AI{{ else }}artículos arbitrados, capítulos de libro y reportes sobre PLN, voz, lenguas indígenas e IA{{ end }}
+- [{{ if $isEn }}By year{{ else }}Por año{{ end }}]({{ $pPubYear.Permalink }})
+- [Theses]({{ $pTheses.Permalink }}): {{ if $isEn }}the author's own PhD, MSc and BSc theses{{ else }}las tesis propias de doctorado, maestría y licenciatura{{ end }}
+
+## {{ if $isEn }}Software & Data{{ else }}Software y Datos{{ end }}
+- [Software]({{ $pSoftware.Permalink }}): {{ $swCount }} {{ if $isEn }}open-source tools for NLP, audio and robotics{{ else }}herramientas de código abierto para PLN, audio y robótica{{ end }}
+- [{{ if $isEn }}Corpora{{ else }}Corpus{{ end }}]({{ $pCorpora.Permalink }}): {{ $corpusCount }} {{ if $isEn }}released datasets, including Mexican indigenous languages such as Ayuuk and Wixárika{{ else }}conjuntos de datos liberados, incluyendo lenguas indígenas de México como ayuuk y wixárika{{ end }}
+
+## {{ if $isEn }}Projects & Collaborations{{ else }}Proyectos y Colaboraciones{{ end }}
+- [{{ if $isEn }}Funded projects{{ else }}Proyectos con financiamiento{{ end }}]({{ $pProjects.Permalink }}): {{ $projCount }} {{ if $isEn }}research projects{{ else }}proyectos de investigación{{ end }}
+- [{{ if $isEn }}Collaborations{{ else }}Colaboraciones{{ end }}]({{ $pCollab.Permalink }}): {{ $collabCount }} {{ if $isEn }}collaborations with other institutions and labs{{ else }}colaboraciones con otras instituciones y laboratorios{{ end }}
+
+## {{ if $isEn }}Teaching{{ else }}Docencia{{ end }}
+- [{{ if $isEn }}Courses{{ else }}Cursos{{ end }}]({{ $pTeaching.Permalink }}): {{ $courseCount }} {{ if $isEn }}courses taught at UNAM (formal languages & automata, machine learning, NLP, chatbots){{ else }}cursos impartidos en la UNAM (lenguajes formales y autómatas, aprendizaje automático, PLN, chatbots){{ end }}
+
+## {{ if $isEn }}Students{{ else }}Estudiantes{{ end }}
+- [{{ if $isEn }}Students{{ else }}Estudiantes{{ end }}]({{ $pStudents.Permalink }}): {{ if $isEn }}current and former students supervised{{ else }}estudiantes actuales y pasados supervisados{{ end }}
+- [{{ if $isEn }}Supervised theses{{ else }}Trabajos de titulación{{ end }}]({{ $pSupTheses.Permalink }}): {{ $thesesCount }} {{ if $isEn }}undergraduate, master's and PhD theses supervised{{ else }}tesis de licenciatura, maestría y doctorado supervisadas{{ end }}
+
+## Blog
+- [{{ if $isEn }}Posts{{ else }}Publicaciones del blog{{ end }}]({{ $pPosts.Permalink }}): {{ $postCount }} {{ if $isEn }}posts{{ else }}entradas{{ end }}
+
+## {{ if $isEn }}Contact{{ else }}Contacto{{ end }}
+- [{{ if $isEn }}Contact info{{ else }}Información de contacto{{ end }}]({{ $pContact.Permalink }})
+
+## Optional
+- [Google Scholar](https://scholar.google.com.mx/citations?hl=en&user=r4oJo3kAAAAJ&view_op=list_works)
+- [GitHub](https://github.com/ivanvladimir)
+- [GitLab](https://gitlab.com/ivanvladimir)
+- [LinkedIn](http://www.linkedin.com/in/ivanvladimir)
+- [L52+ Lab](https://l52mas.gitlab.io/)
+{{ with .OutputFormats.Get "llmsfull" }}- {{ if $isEn }}Full site content{{ else }}Contenido completo del sitio{{ end }}: [llms-full.txt]({{ .Permalink }}){{ end }}
