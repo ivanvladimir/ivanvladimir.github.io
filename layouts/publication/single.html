@@ -37,7 +37,7 @@
 	{{ with $doi }}{{ $data = merge $data (dict "sameAs" .) }}{{ end }}
 
 	<script type="application/ld+json">
-	{{ $data | jsonify (dict "indent" "  ") }}
+	{{ $data | jsonify (dict "indent" "  ") | safeJS }}
 	</script>
 
 	</div>

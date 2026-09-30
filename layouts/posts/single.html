@@ -61,7 +61,7 @@
 	{{ with .Params.tags }}{{ $data = merge $data (dict "keywords" (delimit . ", ")) }}{{ end }}
 
 	<script type="application/ld+json">
-	{{ $data | jsonify (dict "indent" "  ") }}
+	{{ $data | jsonify (dict "indent" "  ") | safeJS }}
 	</script>
 
 	</div>
