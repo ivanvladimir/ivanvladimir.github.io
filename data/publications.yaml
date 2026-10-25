@@ -1738,6 +1738,21 @@
                 ISBN: "978-190-430-386-2"
 
     - workshop:
+        -   bibtex_label: reyes-meza-2026-dllm
+            title: "Exploring Diffusion Language Models for Review Generation on REST-MEX 2026"
+            book:
+                title: " Proceedings of the Iberian Languages Evaluation Forum (IberLEF 2026) co-located with the Conference of the Spanish Society for Natural Language Processing (SEPLN 2026)"
+                link: "https://ceur-ws.org/Vol-4273/"
+            authors:
+                - "Reyes-Hernández Iván"
+                - Ivan Meza
+            year: 2026
+            pages: "7"
+            links: !!omap
+                - pdf: "https://ceur-ws.org/Vol-4273/RestMex2026_paper4.pdf"
+            info:
+                ISSN: "1613-0073"
+
         -   bibtex_label: barriga-martinez-etal-2026-mapudungun
             title: "Mapudungun-Spanish Speech Translation: A Low-Resource End-to-End System for the IWSLT 2026 Shared Task"
             book:
