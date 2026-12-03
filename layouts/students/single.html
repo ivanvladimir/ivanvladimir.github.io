@@ -18,10 +18,8 @@
     </div>
 
 	<div class="mt-5">
-	{{.Scratch.Set "lang" .Lang}}
-	{{.Scratch.Set "baseurl" .Site.BaseURL}}
 	{{ range $index, $context := hugo.Data.students.formal}}
-		{{partial "student.html" (dict "context" $context "index" (add $index 1) "lang" ($.Scratch.Get  "lang") "baseurl" ($.Scratch.Get "baseurl") "type" "presential") }}
+		{{partial "student.html" (dict "context" $context "index" (add $index 1) "lang" $.Lang) }}
 	{{ end }}
 	</div>
 

@@ -11,9 +11,6 @@ pagination.paginatePath = "page"
 # Theme to use
 theme = "hugo-bulma"
 
-# Google analytics
-googleAnalytics = "G-PZZ0XY53MJ"
-
 # Disqus
 disqusShortname = "ivanvladimir"
 
@@ -89,7 +86,6 @@ footnote= true
     url = "/en/corpora/"
     name = "Resources"
     weight = 7
-
 
   [[languages.en.menu.main]]
     url = "/en/contact/"

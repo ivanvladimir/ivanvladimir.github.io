@@ -7,11 +7,10 @@
 	<h2 class="subtitle is-3 has-text-centered mt-6"> {{ i18n "presential" }} </h2>
 
 	<div class="mt-5">
-	{{.Scratch.Set "lang" .Lang}}
-	{{.Scratch.Set "baseurl" (strings.TrimRight "/" .Site.BaseURL)}}
+	{{ $baseurl := strings.TrimRight "/" .Site.BaseURL }}
 	{{ range hugo.Data.courses}}
 		{{if (eq .type "normal")}}
-			{{ partial "course.html" (dict "context" . "lang" ($.Scratch.Get  "lang") "baseurl" ($.Scratch.Get "baseurl") "type" "presential") }}
+			{{ partial "course.html" (dict "context" . "lang" $.Lang "baseurl" $baseurl "type" "presential") }}
 		{{end}}
 	{{ end }}
 	</div>
@@ -21,7 +20,7 @@
 	<div class="mt-5">
 	{{ range hugo.Data.courses}}
 		{{if (eq .type "material")}}
-			{{ partial "course.html" (dict "context" . "lang" ($.Scratch.Get  "lang") "baseurl" ($.Scratch.Get "baseurl") "type" "online") }}
+			{{ partial "course.html" (dict "context" . "lang" $.Lang "baseurl" $baseurl "type" "online") }}
 		{{end}}
 	{{ end }}
 	</div>

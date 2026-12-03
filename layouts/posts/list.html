@@ -16,7 +16,7 @@
 {{ range hugo.Sites }}
     {{ if eq .Language.Lang "es" }}
         {{ range (where .RegularPages "Section" "posts").ByDate.Reverse }}
-            {{ if and .Params.publish .Params.title_en }}
+            {{ if .Params.title_en }}
                 {{ $esPosts = $esPosts | append . }}
             {{ end }}
         {{ end }}

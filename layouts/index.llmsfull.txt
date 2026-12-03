@@ -89,9 +89,7 @@
 ## Blog
 
 {{ range (where site.RegularPages "Section" "posts") }}
-{{- if .Params.publish }}
 - **{{ .Title }}** ({{ .Date.Format "2006-01-02" }}): {{ .Permalink }}
-{{- end }}
 {{- end }}
 
 ## {{ if $isEn }}Contact{{ else }}Contacto{{ end }}
