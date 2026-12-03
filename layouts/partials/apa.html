@@ -1,0 +1,23 @@
+{{- /* APA 7 reference. Same type mapping as bibtex.html. */ -}}
+{{- $pub := .pub -}}
+{{- $type := .type -}}
+{{- $ids := partial "pub-ids.html" $pub -}}
+{{- $n := len $pub.authors -}}
+{{- $authors := slice -}}
+{{- range $i, $a := $pub.authors -}}
+  {{- $name := trim (partial "author.html" $a) " \n" -}}
+  {{- if and (gt $n 1) (eq $i (sub $n 1)) }}{{ $name = printf "& %s" $name }}{{ end -}}
+  {{- $authors = $authors | append $name -}}
+{{- end -}}
+{{- $title := trim $pub.title " " -}}
+{{- $pages := replaceRE `-+` "–" (printf "%v" (or $pub.pages "")) -}}
+{{- $vol := or $pub.vol $pub.volume -}}
+{{ delimit $authors ", " }} ({{ $pub.year }}). {{ $title }}{{ if and (ne $type "theses") (not (findRE `[.?!]$` $title)) }}.{{ end }}
+{{- with $pub.book.title }}
+  {{- if eq $type "theses" }} [{{ i18n (printf "thesis_%s" $pub.degree) }}, {{ . }}].
+  {{- else if in (slice "journal" "journal_jcr") $type }} <em>{{ . }}</em>{{ with $vol }}, <em>{{ . }}</em>{{ end }}{{ with $pages }}, {{ . }}{{ end }}.
+  {{- else if in (slice "congress" "workshop" "chapter" "ln") $type }} In <em>{{ . }}</em>{{ with $pages }} (pp. {{ . }}){{ end }}.
+  {{- else }} <em>{{ . }}</em>.
+  {{- end }}
+{{- end }}
+{{- with $ids.doi }} https://doi.org/{{ . }}{{ else }}{{ with $ids.url }} {{ . }}{{ end }}{{ end -}}

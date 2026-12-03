@@ -3,7 +3,9 @@
      the page (users can still land on it via a post's tag link) but tell
      search engines not to index it. Also covers an empty taxonomy index
      (e.g. "categories", which nobody uses on this site). */}}
-{{ if eq .Kind "term" }}
+{{ if eq .Kind "404" }}
+<meta name="robots" content="noindex">
+{{ else if eq .Kind "term" }}
   {{ if lt (len .Pages) 3 }}
 <meta name="robots" content="noindex, follow">
   {{ end }}
@@ -22,24 +24,224 @@
 {{ end }}{{ end }}
 {{ end }}
 
+<script>if (navigator.share) document.documentElement.classList.add('can-share');</script>
 <style>
-  /* Pill-style page headings for section landing pages (publications, students,
-     teaching, projects, resources, info, etc). Excludes the blog (/posts/, /post/),
-     which keeps its default left-aligned title. */
-  h1.h1-pill {
-    display: table;
-    margin: 0 0 1.5rem auto;
-    padding: 0.15em 0.85em;
-    border-radius: 9999px;
-    background-color: #3273dc;
-    color: #fff;
-    font-size: 0.75rem !important;
-    font-weight: 600 !important;
-    line-height: 1.4 !important;
+  [x-cloak] { display: none !important; }
+  .can-share .share-fallback { display: none !important; }
+
+  /* Skip link: hidden until focused by keyboard. */
+  .skip-link { position: absolute; left: 0.5rem; top: -3rem; z-index: 50; padding: 0.5rem 1rem;
+    background: #fff; color: #485fc7; border: 2px solid #485fc7; border-radius: 4px; }
+  .skip-link:focus { top: 0.5rem; }
+
+  /* Banner: the same full-width image on every page. */
+  .hero .cover { display: block; width: 100%; height: auto; }
+  /* One centered reading axis for home, the blog index and posts:
+     42rem with text at 1–1.125rem (about 65 characters). */
+  .page-column { max-width: 42rem; margin-left: auto; margin-right: auto; }
+
+  /* Home: name and role; newest posts beside the bio.
+     The blog carries the page, so post titles outrank the bio text. */
+  .home-intro { margin-bottom: 2.5rem; }
+  .home-intro .title { text-wrap: balance; }
+  .home-body { font-size: 1.125rem; line-height: 1.6; text-wrap: pretty; }
+  .home-latest-note { font-size: 0.875rem; margin-bottom: 1rem; }
+  .home-latest-list li + li { margin-top: 1.5rem; }
+  .home-latest-title { font-size: 1.25rem; font-weight: 600; line-height: 1.3; text-wrap: balance; }
+  .home-latest-list p { margin-top: 0.25rem; font-size: 1rem; line-height: 1.5; }
+  .home-latest-more { margin-top: 1.75rem; }
+  .home-latest { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #ededed; }
+  @media screen and (max-width: 768px) {
+    .home-body { font-size: 1.0625rem; }
+    .home-latest-title { font-size: 1.125rem; }
+  }
+  /* Small desktops: nine menu items plus the language link must fit in one row. */
+  @media screen and (min-width: 1024px) and (max-width: 1215px) {
+    .navbar-item, .navbar-link { padding-left: 0.5rem; padding-right: 0.5rem; font-size: 0.9375rem; }
+    .navbar > .container .navbar-brand { margin-left: 0; }
+    .navbar > .container .navbar-menu { margin-right: 0; }
+  }
+  .footer-latest li + li { margin-top: 0.35rem; }
+  .footer { padding-bottom: 3rem; }
+  .footer-profiles { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin-top: 0.5rem; }
+  .footer-profiles a { display: inline-flex; align-items: center; padding: 0.25rem 0; }
+  .footer-meta { margin-top: 2.5rem; font-size: 0.875rem; }
+  .footer-meta a { display: inline-block; padding: 0.5rem 0; }
+
+  /* Post header, series box and end-of-post lists. */
+  .post-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.5rem; margin-top: -0.75rem; }
+  .post-series { max-width: 65ch; border: 1px solid #ededed; border-radius: 6px; padding: 0.5rem 0.875rem; }
+  .post-series summary { cursor: pointer; }
+  .post-links { list-style: disc; margin-left: 1.25rem; }
+  .post-links li + li { margin-top: 0.35rem; }
+
+  /* Blog index: one column at reading measure, items separated by space, not boxes. */
+  .post-list .post-item + .post-item { margin-top: 2.5rem; }
+  .post-excerpt { line-height: 1.6; max-width: 65ch; margin-bottom: 0.25rem; }
+  .post-series-index ul { list-style: disc; margin-left: 1.25rem; }
+
+  /* Blog post reading type. Body stays the system sans (DESIGN.md); prose and notices are
+     capped at a readable measure, aligned to the same left edge; only tables break out to full width.
+     Nothing in a post may widen the page on a phone. */
+  .post-title { text-wrap: balance; max-width: 30ch; }
+  .post-body { text-wrap: pretty; overflow-wrap: break-word; }
+  .post-body > * { max-width: 100%; }
+  .post-body > p, .post-body > ul, .post-body > ol, .post-body > blockquote,
+  .post-body > dl, .post-body > details, .post-body > h2, .post-body > h3,
+  .post-body > h4, .post-body > h5, .post-body > h6, .post-body > .footnotes,
+  .post-body > .notification, .post-body > figure, .post-body > center {
+    max-width: 65ch;
+  }
+  .post-body pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .post-body h2, .post-body h3, .post-body h4, .post-body h5 {
+    text-wrap: balance;
+    line-height: 1.25;
+    margin-top: 1.6em;
+    margin-bottom: 0.6em;
+  }
+  .post-body h2 { font-size: 1.2em; }
+  .post-body h3 { font-size: 1.1em; }
+  .post-body h4 { font-size: 1em; }
+  .post-body h5 { font-size: 1em; }
+  .post-body iframe { max-width: 100%; }
+  .post-body figure { margin-left: 0; margin-right: 0; }
+  .post-body figure img { height: auto; }
+  .post-body figcaption, .post-body .embed-source { font-size: 0.75em; color: #4a4a4a; margin-top: 0.5em; }
+  /* Small tables (up to 3 columns) stay at the reading measure; wide data tables may use the full width. */
+  .post-body > table:not(:has(tr > :nth-child(4))) { max-width: 65ch; }
+  /* Wide data tables (4+ columns) break out of the column on desktop, centered on the same axis. */
+  @media screen and (min-width: 1024px) {
+    .post-body > table:has(tr > :nth-child(4)),
+    .post-body > .table-filter + table {
+      width: min(calc(100vw - 6rem), 76rem); max-width: none;
+      margin-left: calc(50% - min(calc(50vw - 3rem), 38rem));
+    }
+  }
+  /* Shaded boxes written in post HTML (prompts, answers) get breathing room. */
+  .post-body > [class*="has-background-"] { padding: 0.6em 0.9em; border-radius: 6px; max-width: 65ch; }
+  .post-body > [class*="has-background-"] + [class*="has-background-"] { margin-top: 0.75em; }
+  .post-links li, .footer-latest li { text-wrap: pretty; }
+  .nowrap { white-space: nowrap; }
+  /* Same body size as the home page (.home-body). */
+  .content.is-large.post-body, .content.is-medium { font-size: 1.125rem; line-height: 1.6; }
+  @media screen and (max-width: 768px) {
+    .content.is-large.post-body, .content.is-medium { font-size: 1.0625rem; }
   }
 
-  h1.h1-pill a,
-  h1.h1-pill a:hover {
-    color: #fff;
+  /* Heading anchors: visible on hover or keyboard focus, so a section can be linked. */
+  .heading-anchor { margin-left: 0.35em; color: #b5b5b5; text-decoration: none; opacity: 0; }
+  :is(h2, h3, h4):hover > .heading-anchor, .heading-anchor:focus { opacity: 1; }
+  .heading-anchor:focus-visible { outline: 2px solid #485fc7; outline-offset: 2px; }
+
+  /* Charts (pyecharts): fill the column instead of a fixed 900px; a caption under each. */
+  .post-body .post-chart .chart-container { width: 100% !important; height: 500px !important; }
+  @media screen and (max-width: 768px) {
+    .post-body .post-chart .chart-container { height: 380px !important; }
+  }
+
+  /* Notices inside posts: Bulma's solid colors put white text on light fills (2.2:1 on green);
+     use the light variants with dark text instead. */
+  .post-body .notification.is-success { background-color: #effaf5; color: #257953; }
+  .post-body .notification.is-danger { background-color: #feecf0; color: #cc0f35; }
+  .post-body .notification.is-warning { background-color: #fffaeb; color: #946c00; }
+  .post-body .notification.is-info { background-color: #eff5fb; color: #296fa8; }
+  .post-body .notification.is-primary { background-color: #ebfffc; color: #00947e; }
+  .post-body .notification.is-link { background-color: #eff1fa; color: #3850b7; }
+  .post-body .notification a:not(.button) { color: inherit; text-decoration: underline; }
+  /* Same for solid highlight helpers in post HTML (Bulma marks these !important). */
+  .post-body .has-background-success { background-color: #effaf5 !important; color: #257953 !important; }
+  .post-body .has-background-danger { background-color: #feecf0 !important; color: #cc0f35 !important; }
+  .post-body .has-background-warning { background-color: #fffaeb !important; color: #946c00 !important; }
+  .post-body .has-background-info { background-color: #eff5fb !important; color: #296fa8 !important; }
+
+  /* Table of contents and footnotes. */
+  .post-toc { max-width: 55rem; border: 1px solid #ededed; border-radius: 6px; padding: 0.5rem 0.875rem; }
+  .post-toc summary { cursor: pointer; }
+  .post-toc nav ul { list-style: disc; margin: 0.5rem 0 0.25rem 1.25rem; }
+  .post-toc nav ul ul { list-style: circle; margin-top: 0.25rem; }
+  .post-toc nav li + li { margin-top: 0.25rem; }
+  .post-body .footnotes { font-size: 0.8em; color: #4a4a4a; }
+
+  /* End of post: two clear blocks (share, keep reading) at body size, then the license line. */
+  .post-end-heading { font-size: 1.25rem; font-weight: 600; color: #363636; margin-bottom: 0.75rem; }
+  .post-share-buttons .button, .post-share-more .button { min-height: 2.75rem; }
+  .post-share-more summary { cursor: pointer; display: inline-block; padding: 0.5rem 0; color: #485fc7; }
+  .post-nav-label { font-size: 0.875rem; color: #4a4a4a; margin-bottom: 0.25rem; }
+  .post-nav-link { font-size: 1.125rem; font-weight: 600; }
+  .post-series-nav { max-width: 65ch; border: 1px solid #ededed; border-radius: 6px; padding: 0.75rem 0.875rem; }
+  .post-series-nav .button { min-height: 2.75rem; }
+  .post-license { font-size: 0.875rem; margin-top: 3rem; }
+  .post-tags .tags { margin-bottom: 0; }
+  .post-tags .tag { text-decoration: none; }
+  .post-comments .help, .post-comments p { font-size: 0.875rem; }
+
+  /* Post tables: sticky header, visible sort cue (tablesort sets aria-sort),
+     filter box above long tables, stacked cards on phones. */
+  .post-body .table-filter { max-width: 28rem; font-size: 1rem; }
+  .post-body .table-filter input::placeholder { color: #6b6b6b; opacity: 1; }
+  .post-body table .is-constant { display: none; }
+  .post-body table thead th { position: sticky; top: 0; background: #fff; z-index: 1; }
+  .post-body table th[role="columnheader"] { cursor: pointer; white-space: nowrap; }
+  .post-body table th[role="columnheader"]:focus-visible { outline: 2px solid #485fc7; outline-offset: -2px; }
+  .post-body table th[role="columnheader"]::after {
+    content: ""; display: inline-block; margin-left: 0.4em; vertical-align: middle;
+    border: 0.3em solid transparent; border-top-color: #7a7a7a; margin-top: 0.3em;
+  }
+  .post-body table th[aria-sort="ascending"]::after { border-top-color: transparent; border-bottom-color: #485fc7; margin-top: -0.3em; }
+  .post-body table th[aria-sort="descending"]::after { border-top-color: #485fc7; }
+  @media screen and (max-width: 768px) {
+    .post-body table:not(.is-cards) { display: block; overflow-x: auto; }
+    .post-body table.is-cards thead { display: none; }
+    .post-body table.is-cards, .post-body table.is-cards tbody,
+    .post-body table.is-cards tr, .post-body table.is-cards td { display: block; width: 100%; }
+    .post-body table.is-cards tr {
+      display: grid; grid-template-columns: 1fr 1fr; column-gap: 1rem;
+      border: 1px solid #dbdbdb; border-radius: 6px;
+      padding: 0.75rem 1rem; margin-bottom: 1rem;
+    }
+    .post-body table.is-cards td:first-child,
+    .post-body table.is-cards.has-subtitle td:nth-child(2) { grid-column: 1 / -1; }
+    .post-body table.is-cards tr[hidden] { display: none; }
+    .post-body table.is-cards td { border: 0; padding: 0.2rem 0; }
+    .post-body table.is-cards td::before {
+      content: attr(data-label); display: block;
+      font-size: 0.75rem; font-weight: 600; color: #4a4a4a; text-transform: none;
+    }
+    .post-body table.is-cards td:first-child { font-size: 1.15em; font-weight: 600; padding-bottom: 0.4rem; }
+    .post-body table.is-cards td:first-child::before, .post-body table.is-cards td:empty,
+    .post-body table.is-cards td.is-repeat { display: none; }
+    .post-body table.is-cards.has-subtitle td:nth-child(2) { color: #4a4a4a; padding-top: 0; padding-bottom: 0.5rem; }
+    .post-body table.is-cards.has-subtitle td:nth-child(2)::before { display: none; }
+  }
+
+  /* Publications: index of types or years above the search. */
+  .content .pub-index ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; margin: 0 0 1.25rem; padding: 0; font-size: 1rem; }
+  .content .pub-index li { margin: 0; }
+  .content .pub-index a { display: inline-block; padding: 0.25rem 0; }
+  .content h2[id] { scroll-margin-top: 1rem; }
+  @media screen and (max-width: 768px) {
+    .box .buttons.are-small .button { height: 2.75rem; font-size: 1rem; }
+  }
+
+
+  /* Data sections (Estudiantes, Cursos, Proyectos, Recursos): heading named like the
+     menu item, count line, then tabs; cards at reading measure. */
+  .section-head { margin-bottom: 1.5rem; }
+  .section-head .title { margin-bottom: 0.5rem; }
+  .section-count { color: #4a4a4a; font-size: 1.25rem; }
+  .data-list .box > * { max-width: 65ch; text-wrap: pretty; }
+  .data-list .box .title,
+  .data-list .box .subtitle { line-height: 1.35; }
+  .data-list .thesis-title { font-weight: 600; line-height: 1.4; }
+  .data-list h2 { scroll-margin-top: 1rem; }
+  .content ul.student-list { list-style: none; margin: 0; padding: 0; max-width: 70ch; }
+  .content ul.student-list li { margin: 0; padding: 0.75rem 0; border-top: 1px solid #ededed; }
+  .data-list .input::placeholder { color: #6b6b6b; }
+  /* The sr-only text after the external icon steals Bulma's .icon:last-child margin. */
+  .tabs a span:not(.icon) + .icon { margin-left: 0.5em; }
+  /* Tabs scroll sideways on phones: fade the right edge so the cut-off tab reads as more. */
+  @media screen and (max-width: 768px) {
+    .tabs { mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); }
+    .tabs ul { padding-right: 2.5rem; }
   }
 </style>

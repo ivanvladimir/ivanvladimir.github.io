@@ -1,25 +1,23 @@
-<div class="mb-5">
-	<div class="box">
-		<p class="title is-5 is-spaced mb-2">{{ index .context.codename .lang }}</p>
-		<p class="subtitle is-6 has-text-grey-dark mb-2">
-			{{ with .context.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ index $.context.name $.lang }}</a>{{ else }}{{ index .context.name .lang }}{{ end }}
-		</p>
-		<p class="mb-3">{{ index .context.description .lang }}</p>
-		<div class="buttons are-small">
-			{{ if .context.license }}
-			<a class="button is-light" href="{{ .context.license.link }}" target="_blank" rel="noopener">
-				<span class="icon is-small"><i class="fas fa-balance-scale"></i></span>
-				<span>{{ .context.license.name }}</span>
-			</a>
-			{{ end }}
-			{{ range .context.extra_links }}
-			{{ range $k, $val := . }}
-			<a class="button is-light" href="{{ $val }}" target="_blank" rel="noopener">
-				<span class="icon is-small"><i class="fas fa-external-link-alt"></i></span>
-				<span>{{ humanize $k }}</span>
-			</a>
-			{{ end }}
-			{{ end }}
-		</div>
+{{- $c := .context -}}
+<div class="box mb-4">
+	<p class="title is-5 is-spaced mb-2">{{ index $c.name .lang }}</p>
+	{{ with $c.languages }}<p class="subtitle is-6 has-text-grey-dark mb-2">{{ i18n "languages" }}: {{ index . $.lang }}</p>{{ end }}
+	<p class="mb-3">{{ index $c.description .lang }}</p>
+	<div class="buttons are-small mb-0">
+		{{ with $c.link }}
+		<a class="button is-link is-light" href="{{ . }}" target="_blank" rel="noopener">
+			<span class="icon is-small"><i class="fas fa-code-branch" aria-hidden="true"></i></span>
+			<span>{{ i18n "repository" }}</span>
+		</a>
+		{{ end }}
+		{{ range $c.extra_links }}{{ range $k, $val := . }}
+		<a class="button is-light" href="{{ $val }}" target="_blank" rel="noopener">
+			<span class="icon is-small"><i class="fas fa-external-link-alt" aria-hidden="true"></i></span>
+			<span>{{ humanize $k }}</span>
+		</a>
+		{{ end }}{{ end }}
 	</div>
+	{{ with $c.license }}
+	<p class="is-size-6 has-text-grey-dark mt-3 mb-0">{{ i18n "license" }}: {{ with .link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $c.license.name }}</a>{{ else }}{{ .name }}{{ end }}</p>
+	{{ end }}
 </div>

@@ -1,11 +1,12 @@
 ---
+series: [tesis]
 title: "La conlusión en la tesis"
 title_en: "The Thesis Conclusion"
 title_small: "Tesis: Conclusion"
 date: 2014-08-27
 publish: True
-tags: [computing, thesis, methodology, metodologia]
-author: Ivan V. Meza
+tags: [computación, tesis, metodología]
+author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
 cover: cover_tesis.jpg
@@ -15,7 +16,7 @@ cover: cover_tesis.jpg
 de los capítulos más importantes de tu escrito, en realidad no es muy difícil 
 de escribirlas.
 
-{{< figure src="/~ivanvladimir/images/keep-calm-and-backup-the-files.png" >}}
+{{< figure src="images/keep-calm-and-backup-the-files.png" alt="Cartel rojo: «Keep calm and backup the files»." >}}
 
 El capítulo se divide en dos partes. En la primera describes de manera concisa 
 los resultados que alcanzaste, nada más que en lugar de verlos de forma 

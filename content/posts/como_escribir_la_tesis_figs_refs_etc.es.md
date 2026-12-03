@@ -1,12 +1,13 @@
 ---
+series: [tesis]
 title: "Figuras, tablas, algoritmos, código, fórmulas y citas en la tesis"
 title_en: "Figures, Tables, Algorithms, Code, Formulas and Citations in the Thesis"
 title_small: "Tesis: Figuras... y citas"
 date: 2014-08-23
 edited: 2014-09-19
 publish: True
-tags: [computing, thesis, methodology, metodologia]
-author: Ivan V. Meza
+tags: [computación, tesis, metodología]
+author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
 cover: cover_tesis.jpg
@@ -17,10 +18,10 @@ figuras, tablas, algoritmos, código y fórmulas. Ya que todos conocemos el
 dicho: *una figura o una tabla o un algoritmo o un código o un fórmula dice 
 más que mil palabras* :-) 
 
-{{< figure src="/~ivanvladimir/images/neil_figs.jpeg" >}}
+{{< figure src="images/neil_figs.jpeg" alt="Meme de Neil deGrasse Tyson con las manos en alto: «Ay sí, uso figuras y tablas»." >}}
 
 
-### Referencias
+## Referencias
 
 Todos estos elementos comparten la propiedad que podemos hacer referencias de 
 ellos desde nuestro texto. De hecho a estos elementos se suman las secciones y 
@@ -52,7 +53,7 @@ estos elementos y lo hace tomando decisiones en términos estéticos. El único
 elemento que elude este estilo y generalmente va intercalado con nuestro texto 
 es el de las fórmulas.
 
-### Citas
+## Citas
 
 Adicional al contenido extra dentro de nuestra tesis  podemos hacer referencia 
 a trabajos externos como artículos, otras tesis, libros, etc. A esta situación 
@@ -67,7 +68,7 @@ son nuestras y cuales no. Las citas que se hagan para criticar de forma
 positiva y negativa alguno trabajo también tienen que basarse en la honradez 
 de que sabemos de lo que hablamos y conocemos el trabajo criticado.
 
-### Estilos
+## Estilos
 
 Para hacer una cita hacemos una marca que permita identificar el trabajo 
 citado en el texto (por ejemplo un número o los apellidos del autor).  Al 

@@ -1,30 +1,21 @@
+{{ define "options" }}{{ "" }}{{ end }}{{/* non-empty so it replaces the baseof block; tabs render in section-head */}}
 {{ define "main" }}
-	<div class="content">
-        <div class="content is-medium"
-            x-data="{
-                search: '',
-                    show_item(el) {
-                        return this.search === '' || el.textContent.toLowerCase().includes(this.search.toLowerCase())
-                    }
-        }">
+	{{ $theses := hugo.Data.students.theses }}
+	{{ $ms := slice }}{{ $bsc := slice }}
+	{{ range $theses }}{{ if hasPrefix .degree.en "MsC" }}{{ $ms = $ms | append . }}{{ else }}{{ $bsc = $bsc | append . }}{{ end }}{{ end }}
+	{{ $count := replace (replace (replace (i18n "count_theses") "%d" (len $theses)) "%m" (len $ms)) "%l" (len $bsc) }}
+	{{ partial "section-head.html" (dict "page" . "count" $count) }}
 
-    <h1 class="subtitle is-3 h1-pill"> {{ .Params.title }} </h1>
+	<div class="content data-list" x-data="pubSearch">
+	{{ partial "pub-search.html" (dict "label" (i18n "list_search_label") "placeholder" (i18n "placeholder") "count" (i18n "list_count") "none" (i18n "list_none")) }}
 
-    <div class="field" style="max-width: 24rem;">
-        <div class="control has-icons-left">
-            <input class="input" type="text" placeholder='{{ i18n "placeholder"  }}' x-model="search">
-            <span class="icon is-left"><i class="fas fa-search"></i></span>
-        </div>
-    </div>
-
-	<div class="mt-5">
-	{{.Scratch.Set "lang" .Lang}}
-	{{.Scratch.Set "baseurl" .Site.BaseURL}}
-	{{ range $index, $context := hugo.Data.students.theses}}
-		{{partial "theses.html" (dict "context" $context "index" (add $index 1) "lang" ($.Scratch.Get  "lang") "baseurl" ($.Scratch.Get "baseurl")) }}
+	{{ range slice (dict "id" "maestria" "label" (i18n "level_ms") "list" $ms) (dict "id" "licenciatura" "label" (i18n "level_bsc") "list" $bsc) }}
+	{{ if .list }}
+	<div x-show="any($el)">
+		<h2 id="{{ .id }}" class="subtitle is-4 mt-6">{{ .label }} <span class="has-text-grey-dark">({{ len .list }})</span></h2>
+		{{ range .list }}{{ partial "theses.html" (dict "context" . "lang" $.Lang) }}{{ end }}
+	</div>
 	{{ end }}
-	</div>
-
-	</div>
+	{{ end }}
 	</div>
 {{ end }}

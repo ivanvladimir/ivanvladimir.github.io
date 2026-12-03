@@ -1,11 +1,12 @@
 ---
+series: [tesis]
 title: "LaTeX or not LaTeX"
 title_en: "LaTeX or Not LaTeX"
 title_small: "Tesis: LaTeX"
 date: 2014-08-19
 edited: 2014-09-19
 publish: True
-tags: [computing, thesis, methodology, metodologia]
+tags: [computación, tesis, metodología]
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
@@ -29,10 +30,10 @@ HTML, Markdown, XML, etc.  En particular Latex es muy popular entre la gente
 de computo para crear documentos, no solo porque es programático sino porque 
 realmente los documentos generados quedan bonitos.
 
-{{< figure src="/~ivanvladimir/images/philosoraptor.jpg" >}}
+{{< figure src="images/philosoraptor.jpg" alt="Meme del filosoraptor: «Si tengo que escribir mi tesis, ¿debería usar LaTeX o no?»." >}}
 
 
-### Archivos fuente
+## Archivos fuente
 
 Literalmente nuestro documento está contenido en uno o varios archivos fuente 
 como si fuera un programa.  Por usos y costumbres estos documentos tienen la 
@@ -113,7 +114,7 @@ Donde se muestran entre otras cosas:
 * Como hacer referencias a partes del documento.
 * Como incluir: algoritmos, código y fórmulas. 
 
-### El editor
+## El editor
 
 Un aspecto que puede facilitar el uso y la programación de tu texto usando 
 Latex es utilizar un editor adecuado. Muchos editores e IDEs de programación 

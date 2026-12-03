@@ -1,0 +1,43 @@
+{{- /* "What next". Inside a series, a box of buttons for the neighbouring parts and the whole series;
+       then, for every post, the older and newer posts by date.
+       Hugo: .NextInSection is the newer post, .PrevInSection the older one (date-desc sort). */ -}}
+{{- with .GetTerms "series" }}{{ with index . 0 }}
+	{{- $series := . -}}
+	{{- $pages := .Pages.ByDate -}}
+	{{- $prev := false }}{{ $next := false }}{{ $n := 0 -}}
+	{{- range $i, $p := $pages }}{{ if eq $p $ }}
+		{{- $n = add $i 1 -}}
+		{{- if gt $i 0 }}{{ $prev = index $pages (sub $i 1) }}{{ end -}}
+		{{- if lt (add $i 1) (len $pages) }}{{ $next = index $pages (add $i 1) }}{{ end -}}
+	{{- end }}{{ end }}
+<nav class="post-series-nav mb-5" aria-label="{{ $series.Title }}">
+	<p class="post-nav-label">{{ $series.Title }} · {{ replace (replace (i18n "series_part") "%d" (string $n)) "%t" (string (len $pages)) }}</p>
+	<div class="buttons mb-0">
+		{{- with $prev }}
+		<a class="button is-light" href="{{ .RelPermalink }}" title="{{ .Title | plainify }}"><span class="icon"><i class="fas fa-arrow-left" aria-hidden="true"></i></span><span>{{ i18n "series_prev" }}</span></a>
+		{{- end }}
+		{{- with $next }}
+		<a class="button is-light" href="{{ .RelPermalink }}" title="{{ .Title | plainify }}"><span>{{ i18n "series_next" }}</span><span class="icon"><i class="fas fa-arrow-right" aria-hidden="true"></i></span></a>
+		{{- end }}
+		<a class="button is-light is-link" href="{{ $series.RelPermalink }}"><span class="icon"><i class="fas fa-list-ol" aria-hidden="true"></i></span><span>{{ i18n "series_all" }}</span></a>
+	</div>
+</nav>
+{{- end }}{{ end -}}
+{{- $older := .PrevInSection -}}
+{{- $newer := .NextInSection -}}
+{{- if or $older $newer }}
+<nav class="columns post-nav" aria-label="{{ i18n "post_older" }} / {{ i18n "post_newer" }}">
+	<div class="column">
+		{{- with $older }}
+		<p class="post-nav-label"><span class="icon is-small"><i class="fas fa-arrow-left" aria-hidden="true"></i></span> {{ i18n "post_older" }}</p>
+		<a class="post-nav-link" href="{{ .RelPermalink }}" rel="prev">{{ .Title | markdownify }}</a>
+		{{- end }}
+	</div>
+	<div class="column has-text-right-tablet">
+		{{- with $newer }}
+		<p class="post-nav-label">{{ i18n "post_newer" }} <span class="icon is-small"><i class="fas fa-arrow-right" aria-hidden="true"></i></span></p>
+		<a class="post-nav-link" href="{{ .RelPermalink }}" rel="next">{{ .Title | markdownify }}</a>
+		{{- end }}
+	</div>
+</nav>
+{{- end }}

@@ -16,15 +16,15 @@
 
 -   type: oficial
     codename:
-        es: "Alianza - Escritura "
-        en: "Alianza - Escritura"
+        es: "Alianza · Escritura"
+        en: "Alianza · Escritura"
     name:
         es: "Inteligencia artificial para la detección de los errores más comunes en la escritura de estudiantes de iniciación
 universitaria"
-        en: "Artificial Inteligence for detection for common errors during writing in iniciation university students"
+        en: "Artificial intelligence for detecting common writing errors of first-year university students"
     role:
-        es: Colaborador (coordinado por Dr. Tamara Alcántara)
-        en: Colaborator (coordinated bhr PhD. Tamara Alcántara)
+        es: Colaborador (coordinado por la Dra. Tamara Alcántara)
+        en: Collaborator (coordinated by Dr. Tamara Alcántara)
     agency:
         link: "https://alianza.unam.mx/"
         name: "Alianza UNAM"
@@ -39,10 +39,10 @@ universitaria"
         es: "Traducción voz a voz"
         en: "Translation speech to speech"
     role:
-        es: Responsable Técnico
+        es: Responsable técnico
         en: Coordinator
     agency:
-        name: "Plataforma de Aprendizaje Profundo para Tecnogías del Lenguaje, INAOE"
+        name: "Plataforma de Aprendizaje Profundo para Tecnologías del Lenguaje, INAOE"
         id: "PAPTL 2022-05"
     years : 2022-2023
 
@@ -52,13 +52,13 @@ universitaria"
         en: "Co-designing technology with indigenous interpreters"
     name:
         es: "Agente conversacional para el apoyo al ejercicio digno de la interpretación en lenguas indígenas en el ámbito legal"
-        en: "Conversation agent to support the dignification of indegenous languages interpreters in the legal field labor"
+        en: "Conversation agent to support the dignification of indigenous languages interpreters in the legal field labor"
     role:
         es: Co-líder, junto con Dra. Sofía Trejo
         en: Co-leader, with Dra. Sofía Trejo
     agency:
-        link: "Plataforma de Aprendizaje Profundo para Tecnogías del Lenguaje, INAOE"
-        name: "Plataforma de Aprendizaje Profundo para Tecnogías del Lenguaje, INAOE"
+        link: "Plataforma de Aprendizaje Profundo para Tecnologías del Lenguaje, INAOE"
+        name: "Plataforma de Aprendizaje Profundo para Tecnologías del Lenguaje, INAOE"
         id: "PAPTL 2022-05"
     years : 2022-2023
 
@@ -71,11 +71,11 @@ universitaria"
         es: "Experimentos con voz, traducción y clasificación de textos"
         en: "Experimentation with speech, translation and clasification of text"
     role:
-        es: Responsable Técnico
+        es: Responsable técnico
         en: Coordinator
     agency:
-        link: "Plataforma de Aprendizaje Profundo para Tecnogías del Lenguaje, INAOE"
-        name: "Plataforma de Aprendizaje Profundo para Tecnogías del Lenguaje, INAOE"
+        link: "Plataforma de Aprendizaje Profundo para Tecnologías del Lenguaje, INAOE"
+        name: "Plataforma de Aprendizaje Profundo para Tecnologías del Lenguaje, INAOE"
         id: "PAPTL 01-008"
     years : 2020-2022
 
@@ -87,8 +87,8 @@ universitaria"
         es: "Traducción automática para lenguas indígenas de México"
         en: "Machine Translation for Indigenous Languages of Mexico"
     role:
-        es: Responsable Técnico
-        en: Responsable Técnico
+        es: Responsable técnico
+        en: Responsable técnico
     agency:
         link: "https://dgapa.unam.mx/index.php/impulso-a-la-investigacion/papiit"
         name: "PAPIIT-UNAM: Programa de Apoyo a Proyectos de Investigación e Innovación Tecnológica UNAM"
@@ -103,8 +103,8 @@ universitaria"
         es: "Diseño de un programa de estudios para la capacitación en programación y habilidades en tecnologías de información y comunicación para la escuela de código dentro de PILARES de la Ciudad de México"
         en: "Design of a curriculum for training in programming and information and communication technology skills for the code school within PILARES of Mexico City "
     role:
-        es: Responsable Técnico
-        en: Responsable Técnico
+        es: Responsable técnico
+        en: Responsable técnico
     agency:
         link: "https://www.sectei.cdmx.gob.mx/"
         name: "Secretaría de Educación, Ciencia, Tecnología e Innovación"
@@ -119,8 +119,8 @@ universitaria"
         es: "Diseño de un programa de estudios para la capacitación en programación y habilidades en tecnologías de información y comunicación para la escuela de código dentro de PILARES de la Ciudad de México"
         en: "Design of study programs for training and skills in programming in information and communication technologies for the code school within PILARES of Mexico City"
     role:
-        es: Responsable Técnico
-        en: Responsable Técnico
+        es: Responsable técnico
+        en: Responsable técnico
     agency:
         link: "https://www.sectei.cdmx.gob.mx/"
         name: "SECTEI/284/2019"
@@ -135,7 +135,7 @@ universitaria"
         en: "Definition of linguistic parameters for the classificatio of a speech dataset for forensic identification"
     role:
         es: Experto en ML (Coordinadora, Dra. Fernanda López)
-        en: ML expert (Cordinator, Dr. Fernanda López)
+        en: ML expert (Coordinator, Dr. Fernanda López)
     agency: 
         name: "PAPIIT-UNAM"
         id: "IA401517 "
@@ -151,7 +151,7 @@ universitaria"
         en: "Sensor Network for the characterizacion of human gait"
     role:
         es: Experto en ML (Coordinador, Dr. Eddy Sánchez, ITSM)
-        en: ML expert (Cordinator, Dr. Eddy Sanchez, ITSM)
+        en: ML expert (Coordinator, Dr. Eddy Sanchez, ITSM)
     agency: 
         name: "CONACYT Beca mixta Fabiola Monrraga"
     years : 2017-2018
@@ -165,8 +165,8 @@ universitaria"
         es: "Extracción de información semántica de la web para la detección de movilidad profesional en las diásporas del conocimiento"
         en: "Semantic Information extraction from the web for the detection of diaspora of knowledge movility"
     role:
-        es: Colaborator (Coordinador, Dr. Luis Pineda)
-        en: Colaborator (Cordinator, Dr. Luis Pineda)
+        es: Colaborador (Coordinador, Dr. Luis Pineda)
+        en: Collaborator (Coordinator, Dr. Luis Pineda)
     agency: 
         name: "SEP-CONACYT-ANUIES-ECOS NORD"
         id: "279082"
@@ -181,8 +181,8 @@ universitaria"
         es: "Constructivismo jurídico complejo: cognición, complejidad y derecho"
         en: "Legal complex constructivism: cognition, complexity and law"
     role:
-        es: Colaborator (Coordinador, Dr. Enrique Cáceres)
-        en: Colaborator (Cordinator, Dr. Enrique Cáceres)
+        es: Colaborador (Coordinador, Dr. Enrique Cáceres)
+        en: Collaborator (Coordinator, Dr. Enrique Cáceres)
     agency: 
         name: CONACYT Fronteras de la Ciencia
         link: "http://conacyt.gob.mx/index.php/sni/convocatorias-conacyt/convocatorias-de-investigacion-en-fronteras-de-la-ciencia"
@@ -198,7 +198,7 @@ universitaria"
         en: "Verification of irnony in short texts"
     role:
         es: Coordinador
-        en: Cordinator
+        en: Coordinator
     agency: 
         name: Red de Temática en Tecnologías del Lenguaje
         link: "http://ltl.inaoep.mx/RedTTL/index.html"
@@ -213,7 +213,7 @@ universitaria"
         en: "Machine reading for narrative generation of spatial experiences in service robots (PIRAT-AUF)"
     role:
         es: Generación de textos (Coordinador, Dr. Luis Pineda)
-        en: Text generation (Cordinator, Dr. Luis Pineda)
+        en: Text generation (Coordinator, Dr. Luis Pineda)
     agency: 
         name: AUF Bureau Ameriques
         link: "https://www.auf.org/bureau/bureau-ameriques/"
@@ -245,7 +245,7 @@ universitaria"
         en: "Golem-III: A robot guide for the Universum museum (PICCO12-024)"
     role:
         es: Encargado de los módulos de lingüística computacional (Coordinador, Dr. Luis Pineda)
-        en: In charge of computational linguistic modules (Cordinator, Dr. Luis Pineda)
+        en: In charge of computational linguistic modules (Coordinator, Dr. Luis Pineda)
     agency: 
         name: SECITI (prev. ICYTDF)
         link: "http://www.icyt.df.gob.mx/"
@@ -261,7 +261,7 @@ universitaria"
         en: Object recognition and manipulation module for Golem (IN107513) 
     role:
         es: Encargado de los módulos de lingüística computacional (Coordinador, Dr. Luis Pineda)
-        en: Responsable of computational linguistic modules (Cordinator, Dr. Luis Pineda)
+        en: Responsable of computational linguistic modules (Coordinator, Dr. Luis Pineda)
     agency: 
         name: PAPIIT-UNAM
         link: "http://dgapa.unam.mx/html/papiit/papit.html"
@@ -277,7 +277,7 @@ universitaria"
         en: "The Golem-II robot: A situated conversational assistant with spoken language and computer vision (81965)"
     role:
         es: Encargado de los módulos de lingüística computacional (Coordinador, Dr. Luis Pineda)
-        en: Responsable of computational linguistic modules (Cordinator, Dr. Luis Pineda)
+        en: Responsable of computational linguistic modules (Coordinator, Dr. Luis Pineda)
     agency: 
         name: CONACyT
         link: "http://www.conacyt.mx/"
@@ -293,7 +293,7 @@ universitaria"
         en: Development of a stochastic models for semantic processing in the Golem Robot with a minimum labelled corpus (IN115710-3) 
     role:
         es: Encargado de los módulos de lingüística computacional (Coordinador, Dr. Luis Pineda)
-        en: Responsable of computational linguistic modules (Cordinator, Dr. Luis Pineda)
+        en: Responsable of computational linguistic modules (Coordinator, Dr. Luis Pineda)
     agency: 
         name: PAPIIT-UNAM
         link: "http://dgapa.unam.mx/html/papiit/papit.html"
@@ -309,7 +309,7 @@ universitaria"
         en: "Golem-Universum: Guess the card"
     role:
         es: Encargado de los módulos de lingüística computacional (Coordinador, Dr. Luis Pineda)
-        en: Responsable of computational linguistic modules (Cordinator, Dr. Luis Pineda)
+        en: Responsable of computational linguistic modules (Coordinator, Dr. Luis Pineda)
     extra_html:
         es: 'en colaboración con el <a href="http://www.universum.unam.mx/">museo Universum</a>'
         en: 'in colaboration with the <a href="http://www.universum.unam.mx/">Universum museum</a>'

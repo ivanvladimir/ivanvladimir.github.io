@@ -1,14 +1,16 @@
+{{ define "title" }}{{ site.Title }} · {{ i18n "home_role" }}{{ end }}
 {{ define "main" }}
 	{{ block "body" . }}
-  	<section class="section">
-    	<div class="container">
-		  <h1 class="title is-2 h1-pill">{{ .Title }}</h1>
-		  <div class="content">
-		  <div class="content is-large">
-		  {{ .Content }}
-		  </div>
-		  </div>
-    	</div>
-  	</section>
+	{{- /* Home: one centered column (same axis as the blog index and posts): name and field, bio, newest posts. */ -}}
+	<div class="page-column">
+		<header class="home-intro">
+			<h1 class="title is-1 is-size-2-mobile">{{ site.Title }}</h1>
+			<p class="subtitle is-4 is-size-5-mobile has-text-grey-dark">{{ i18n "home_role" }}</p>
+		</header>
+		<div class="content home-body">
+		{{ .Content }}
+		</div>
+		{{ partial "home-latest.html" . }}
+	</div>
 	{{ end }}
 {{ end }}

@@ -1,0 +1,65 @@
+{{- /* Site override of the theme header: real burger button, current section,
+       direct language link that keeps the reader on the post, same full banner on every page. */ -}}
+{{- $here := .RelPermalink -}}
+{{- $home := site.Home.RelPermalink -}}
+<header id="top">
+<nav class="navbar is-dark" aria-label="{{ i18n "menu" }}">
+ <div class="container is-widescreen">
+  <div class="navbar-brand">
+    <a class="navbar-item" href="{{ $home }}"{{ if .IsHome }} aria-current="page"{{ end }}>Ivan Vladimir Meza Ruiz</a>
+    <button type="button" class="navbar-burger" aria-label="{{ i18n "menu" }}" aria-expanded="false" aria-controls="navbarMain" data-target="navbarMain">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <div id="navbarMain" class="navbar-menu">
+    <div class="navbar-start">
+        {{- range site.Menus.main }}
+        {{- $u := .URL }}{{/* menu URLs already carry the base path and language */}}
+        {{- $on := or (eq $here $u) (and (ne $u $home) (hasPrefix $here $u)) }}
+        {{- /* Sibling-tab pages (e.g. /students/ under Estudiantes) light up the item a tab points to. */}}
+        {{- range $.Params.extra_options }}{{ if eq (strings.TrimPrefix "/" .href | relURL) $u }}{{ $on = true }}{{ end }}{{ end }}
+        {{- $ext := hasPrefix .URL "http" }}
+        <a class="navbar-item{{ if $on }} is-active{{ end }}" href="{{ .URL }}"{{ if $on }} aria-current="page"{{ end }}{{ if $ext }} rel="noopener"{{ end }}>{{ .Name }}{{ if $ext }}<span class="icon is-small ml-1"><i class="fas fa-external-link-alt" aria-hidden="true"></i></span><span class="is-sr-only"> ({{ i18n "external_site" }})</span>{{ end }}</a>
+        {{- end }}
+    </div>
+
+    <div class="navbar-end">
+      {{- /* Only two languages: a direct link instead of a hover dropdown. */}}
+      {{- if .IsTranslated }}
+        {{- range .Translations }}
+      <a class="navbar-item" href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" lang="{{ .Lang }}">{{ .Language.Label }}</a>
+        {{- end }}
+      {{- else }}
+        {{- $p := . }}
+        {{- range site.Home.Translations }}
+          {{- if and (eq .Lang "en") $p.IsPage $p.Params.title_en }}
+      <a class="navbar-item" href="{{ printf "https://translate.google.com/translate?sl=es&tl=en&u=%s" $p.Permalink }}" lang="en" rel="noopener">{{ .Language.Label }} ({{ i18n "machine_translation" }})</a>
+          {{- else }}
+      <a class="navbar-item" href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" lang="{{ .Lang }}">{{ .Language.Label }}</a>
+          {{- end }}
+        {{- end }}
+      {{- end }}
+    </div>
+  </div>
+ </div>
+</nav>
+
+<section class="hero">
+  <img class="cover" src="{{ "cover.jpg" | relURL }}" alt="" width="2000" height="482">
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.navbar-burger').forEach(function (el) {
+    el.addEventListener('click', function () {
+      var open = el.classList.toggle('is-active');
+      document.getElementById(el.dataset.target).classList.toggle('is-active', open);
+      el.setAttribute('aria-expanded', open);
+    });
+  });
+});
+</script>
+</header>

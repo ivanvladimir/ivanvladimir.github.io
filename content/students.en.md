@@ -2,7 +2,8 @@
 title= "Students"
 date= "2018-06-08"
 type= "students"
-description= "Undergraduate, master's, and PhD students supervised by Ivan Vladimir Meza Ruiz at IIMAS/UNAM, working on artificial intelligence and natural language processing."
+heading= "Students"
+description= "Undergraduate and master's students supervised by Ivan Vladimir Meza Ruiz at IIMAS/UNAM, working on artificial intelligence and natural language processing."
 
 [extra_options]
   [extra_options.supervised_theses]

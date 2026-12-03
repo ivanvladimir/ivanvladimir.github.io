@@ -1,0 +1,9 @@
+{{- with .Params.tags }}
+<nav class="post-tags mt-5" aria-label="{{ i18n "tags" }}">
+	<ul class="tags">
+		{{- range . }}
+		<li><a class="tag is-light is-medium" href="{{ printf "tags/%s/" (. | urlize) | relLangURL }}">{{ . }}</a></li>
+		{{- end }}
+	</ul>
+</nav>
+{{- end }}

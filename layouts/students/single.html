@@ -1,30 +1,25 @@
+{{ define "options" }}{{ "" }}{{ end }}{{/* non-empty so it replaces the baseof block; tabs render in section-head */}}
 {{ define "main" }}
-	<div class="content">
-        <div class="content is-medium"
-            x-data="{
-                search: '',
-                    show_item(el) {
-                        return this.search === '' || el.textContent.toLowerCase().includes(this.search.toLowerCase())
-                    }
-        }">
+	{{ $all := hugo.Data.students.formal }}
+	{{ partial "section-head.html" (dict "page" . "count" (replace (i18n "count_students") "%d" (len $all))) }}
+	{{- /* Years in the data can read "2019/2020"; group by the first year. */ -}}
+	{{ $years := slice }}
+	{{ range $all }}{{ $years = $years | append (substr (string .year) 0 4) }}{{ end }}
+	{{ $years = sort (uniq $years) "value" "desc" }}
 
-    <h1 class="subtitle is-3 h1-pill"> {{ i18n "students" }} </h1>
+	<div class="content data-list" x-data="pubSearch">
+	<nav class="pub-index" aria-label='{{ i18n "years_index" }}' x-show="!search">
+	<ul>{{ range $years }}<li><a href="#y{{ . }}">{{ . }}</a></li>{{ end }}</ul>
+	</nav>
+	{{ partial "pub-search.html" (dict "label" (i18n "list_search_label") "placeholder" (i18n "placeholder") "count" (i18n "list_count") "none" (i18n "list_none")) }}
 
-    <div class="field" style="max-width: 24rem;">
-        <div class="control has-icons-left">
-            <input class="input" type="text" placeholder='{{ i18n "placeholder"  }}' x-model="search">
-            <span class="icon is-left"><i class="fas fa-search"></i></span>
-        </div>
-    </div>
-
-	<div class="mt-5">
-	{{.Scratch.Set "lang" .Lang}}
-	{{.Scratch.Set "baseurl" .Site.BaseURL}}
-	{{ range $index, $context := hugo.Data.students.formal}}
-		{{partial "student.html" (dict "context" $context "index" (add $index 1) "lang" ($.Scratch.Get  "lang") "baseurl" ($.Scratch.Get "baseurl") "type" "presential") }}
+	{{ range $y := $years }}
+	<div x-show="any($el)">
+		<h2 id="y{{ $y }}" class="subtitle is-4 mt-6">{{ $y }}</h2>
+		<ul class="student-list">
+		{{ range $all }}{{ if eq (substr (string .year) 0 4) $y }}{{ partial "student.html" (dict "context" . "lang" $.Lang) }}{{ end }}{{ end }}
+		</ul>
+	</div>
 	{{ end }}
-	</div>
-
-	</div>
 	</div>
 {{ end }}

@@ -1,0 +1,7 @@
+{{- /* Index item: plain-text excerpt so scripts, notices and headings from the post never leak into the list. */ -}}
+<article class="post-item">
+	<h2 class="title is-4 is-size-5-mobile mb-2"><a class="has-text-dark" href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a></h2>
+	<p class="is-size-6 has-text-grey-dark mb-2">{{ partial "post-date" . }}</p>
+	<p class="post-excerpt">{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | htmlUnescape | truncate 240 }}{{ end }}</p>
+	<a class="is-size-6" href="{{ .RelPermalink }}" aria-label="{{ i18n "readMore" }}: {{ .Title | plainify }}">{{ i18n "readMore" }}</a>
+</article>

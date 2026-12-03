@@ -1,0 +1,76 @@
+{{- /* Progressive enhancement for tables inside a post:
+       - every table with 3+ headers becomes stacked cards on phones (labels from <th>);
+         an "Institución" second column becomes the card subtitle, and a cell that repeats
+         the one before it is hidden in the card;
+       - one accent-insensitive filter (and row count) above the first long table filters all long tables;
+       - sortable headers (tablesort sets role="columnheader") work with Enter/Space;
+       - a column with the same value in every row is hidden (it carries no information);
+       - repeated link texts ("Convocatoria") get an accessible name with the row's first cell.
+       Without JS, phones fall back to a horizontally scrolling table (CSS). */ -}}
+{{- if strings.Contains .Content "<table" }}
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var t = {{ dict "placeholder" (i18n "table_filter") "count" (i18n "table_count") "none" (i18n "table_none") "hint" (i18n "table_hint") | jsonify | safeJS }};
+  var fold = function (s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
+  var all = [], first = null;
+  document.querySelectorAll('.post-body table').forEach(function (table) {
+    var heads = Array.prototype.map.call(table.querySelectorAll('thead th'), function (th) { return th.textContent.trim(); });
+    table.querySelectorAll('th[role="columnheader"]').forEach(function (th) {
+      th.tabIndex = 0;
+      th.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); th.click(); } });
+    });
+    if (heads.length < 3) return;
+    table.classList.add('is-cards');
+    if (/instituci/i.test(heads[1] || '')) table.classList.add('has-subtitle');
+    var rows = Array.prototype.slice.call(table.querySelectorAll('tbody tr'));
+    if (rows.length >= 5) heads.forEach(function (h, i) {
+      var vals = rows.map(function (tr) { return tr.children[i] ? tr.children[i].textContent.trim() : ''; });
+      if (vals[0] && vals.every(function (v) { return v === vals[0]; })) {
+        table.querySelectorAll('tr').forEach(function (tr) { if (tr.children[i]) tr.children[i].classList.add('is-constant'); });
+      }
+    });
+    var linkCount = {};
+    table.querySelectorAll('tbody a').forEach(function (a) { var k = a.textContent.trim(); linkCount[k] = (linkCount[k] || 0) + 1; });
+    rows.forEach(function (tr) {
+      var name = tr.children[0] ? tr.children[0].textContent.trim() : '';
+      tr.querySelectorAll('a').forEach(function (a) {
+        var k = a.textContent.trim();
+        if (name && linkCount[k] > 2 && !a.hasAttribute('aria-label')) a.setAttribute('aria-label', k + ': ' + name);
+      });
+    });
+    rows.forEach(function (tr) {
+      var prev = null;
+      Array.prototype.forEach.call(tr.children, function (td, i) {
+        if (heads[i]) td.setAttribute('data-label', heads[i]);
+        var txt = td.textContent.trim();
+        if (prev !== null && txt && txt === prev) td.classList.add('is-repeat');
+        prev = txt;
+      });
+    });
+    if (rows.length < 15) return;
+    if (!first) first = table;
+    rows.forEach(function (tr) { all.push({ tr: tr, key: fold(tr.textContent) }); });
+  });
+  if (!first) return;
+  var box = document.createElement('div');
+  box.className = 'table-filter field';
+  box.innerHTML = '<p class="help is-size-6 mb-2"></p>' +
+    '<label class="label is-sr-only" for="table-filter"></label>' +
+    '<div class="control has-icons-left"><input class="input" type="search" id="table-filter" autocomplete="off">' +
+    '<span class="icon is-left"><i class="fas fa-search" aria-hidden="true"></i></span></div>' +
+    '<p class="help" aria-live="polite"></p>';
+  var input = box.querySelector('input'), helps = box.querySelectorAll('.help');
+  helps[0].textContent = t.hint;
+  input.placeholder = t.placeholder;
+  box.querySelector('label').textContent = t.placeholder;
+  var update = function () {
+    var q = fold(input.value.trim()), shown = 0;
+    all.forEach(function (r) { var hit = !q || r.key.indexOf(q) !== -1; r.tr.hidden = !hit; if (hit) shown++; });
+    helps[1].textContent = shown ? t.count.replace('%d', shown).replace('%t', all.length) : t.none.replace('%s', input.value.trim());
+  };
+  input.addEventListener('input', update);
+  first.parentNode.insertBefore(box, first);
+  update();
+});
+</script>
+{{- end }}

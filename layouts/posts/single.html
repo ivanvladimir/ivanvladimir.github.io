@@ -1,51 +1,70 @@
 {{ define "main" }}
-	<section class="section">
-    	<div class="container">
+	<article class="page-column">
 
-	<h1 class="title is-2">
-		<a class="text-dark" href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>
-	</h1>
+	<h1 class="title is-1 is-size-3-mobile post-title">{{ .Title | markdownify }}</h1>
 
-<nav class="level">
-  <!-- Left side -->
-    <div class="level-left">
-	    <div class="level-item">
-{{ partial "post-date" . }}
-		</div>
+	<p class="post-meta is-size-6 has-text-grey-dark">
+		{{ partial "post-date" . }}
+		<span aria-hidden="true">·</span>
+		{{- /* Phones: system share sheet. Desktop: copy the link in place. No JS: jump to the share block. */}}
+		<a href="#compartir" data-title="{{ .Title | plainify | htmlUnescape }}" data-url="{{ .Permalink }}" x-data="{ copied: false }"
+			@click="if (navigator.share) { $event.preventDefault(); navigator.share({ title: $el.dataset.title, url: $el.dataset.url }).catch(() => {}) }
+				else if (navigator.clipboard) { $event.preventDefault(); navigator.clipboard.writeText($el.dataset.url).then(() => { copied = true; setTimeout(() => copied = false, 1500) }) }">
+			<span class="icon is-small"><i class="fas fa-share-alt" aria-hidden="true"></i></span>
+			<span x-text="copied ? '{{ i18n "copied" }}' : '{{ i18n "share" }}'">{{ i18n "share" }}</span>
+			<span class="is-sr-only" aria-live="polite" x-text="copied ? '{{ i18n "copied" }}' : ''"></span></a>
+		{{- if and (eq .Lang "es") (not .IsTranslated) .Params.title_en }}
+		<span aria-hidden="true">·</span>
+		<a lang="en" href="{{ printf "https://translate.google.com/translate?sl=es&tl=en&u=%s" .Permalink }}" rel="noopener">{{ i18n "read_in_english" }}</a>
+		{{- end }}
+	</p>
+
+	{{ partial "post-series.html" . }}
+
+	{{- /* Table of contents for long posts (4+ section headings), built from the real headings. */}}
+	{{- if ge (len .Fragments.HeadingsMap) 4 }}
+	<details class="post-toc mt-4">
+		<summary class="is-size-6">{{ i18n "toc" }}</summary>
+		{{ .TableOfContents }}
+	</details>
+	{{- end }}
+
+	<hr class="post-rule">
+	<div class="content is-large post-body">
+	{{ .Content }}
 	</div>
-    <div class="level-right">
-	    <div class="level-item">
-
 
 	{{ partial "post-tags" . }}
-    {{ partial "post-categories" . }}
-		</div>
-	</div>
-</nav>
 
-	<p></p>
-    <hr>
-		  <div class="content">
-		  <div class="content is-large">
-		  {{ .Content }}
-		  </div>
-		  </div>
-        {{ if .IsTranslated }}
-      <h4>{{ i18n "translations" }}</h4>
-      <ul>
-        {{ range .Translations }}
-        <li>
-          <a href="{{ .RelPermalink }}">{{ .Lang }}: {{ .Title }}</a>
-        </li>
-        {{ end }}
-      </ul>
-    {{ end }}
+	{{ if .IsTranslated }}
+	<h2 class="has-text-weight-semibold has-text-grey-dark mt-5 mb-2">{{ i18n "translations" }}</h2>
+	<ul class="post-links">
+		{{ range .Translations }}
+		<li><a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" lang="{{ .Lang }}">{{ .Title }}</a> <span class="has-text-grey-dark">({{ .Language.Label }})</span></li>
+		{{ end }}
+	</ul>
+	{{ end }}
 
-    {{ partial "related" . }}
+	{{ partial "post-tables.html" . }}
+	{{- if strings.Contains .Content "chart-container" }}
+	<script>
+	window.addEventListener('resize', function () {
+	  document.querySelectorAll('.post-body .chart-container').forEach(function (el) {
+	    var c = window.echarts && echarts.getInstanceByDom(el); if (c) c.resize();
+	  });
+	});
+	</script>
+	{{- end }}
+	{{ partial "post-share.html" . }}
 
+	<section class="post-next mt-6" aria-labelledby="sigue-leyendo">
+		<h2 id="sigue-leyendo" class="post-end-heading">{{ i18n "keep_reading" }}</h2>
+		{{ partial "post-end.html" . }}
+		{{ partial "related" . }}
+	</section>
 
- 	<br/>
-    {{ template "_internal/disqus.html" . }}
+	{{ partial "post-license.html" . }}
+	{{ partial "post-comments.html" . }}
 
 	{{ $data := dict
 		"@context" "https://schema.org"
@@ -64,6 +83,5 @@
 	{{ $data | jsonify (dict "indent" "  ") | safeJS }}
 	</script>
 
-	</div>
-  	</section>
+	</article>
 {{ end }}

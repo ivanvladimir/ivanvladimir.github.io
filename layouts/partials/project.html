@@ -1,17 +1,12 @@
-<div class="mb-5">
-	<div class="box">
-		<p class="title is-5 is-spaced mb-2">{{ index .context.codename .lang }}</p>
-		<p class="subtitle is-6 has-text-grey-dark mb-2">{{ .context.years }}</p>
-		<p class="mb-2">{{ index .context.name .lang }}</p>
-		{{ if .context.agency }}
-		<p class="mb-2">{{ i18n "supported" }} {{ with .context.agency.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $.context.agency.name }}</a>{{ else }}{{ .context.agency.name }}{{ end }}{{ if .context.agency.id }} <em>(id. {{ .context.agency.id }})</em>{{ end }}.</p>
-		{{ end }}
-		{{ if .context.group }}
-		<p class="mb-1">{{ i18n "in_collaboration" }}:</p>
-		<div class="tags mb-2">
-			{{ range .context.group }}<span class="tag">{{ .name | markdownify }}</span>{{ end }}
-		</div>
-		{{ end }}
-		{{ if .context.role }}<p>{{ index .context.role .lang | markdownify }}.</p>{{ end }}
-	</div>
+{{- $c := .context -}}
+<div class="box mb-4">
+	<p class="title is-5 is-spaced mb-2">{{ index $c.name .lang }}</p>
+	<p class="subtitle is-6 has-text-grey-dark mb-2">{{ $c.years }}{{ with $c.role }} · {{ index . $.lang | markdownify }}{{ end }}</p>
+	{{ with $c.agency }}
+	<p class="mb-2">{{ i18n "supported" }} {{ if hasPrefix .link "http" }}<a href="{{ .link }}" target="_blank" rel="noopener">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}{{ with .id }} <span class="has-text-grey-dark">({{ . }})</span>{{ end }}.</p>
+	{{ end }}
+	{{ with $c.group }}
+	<p class="mb-1">{{ i18n "in_collaboration" }}:</p>
+	<div class="tags mb-0">{{ range . }}<span class="tag">{{ .name | markdownify }}</span>{{ end }}</div>
+	{{ end }}
 </div>

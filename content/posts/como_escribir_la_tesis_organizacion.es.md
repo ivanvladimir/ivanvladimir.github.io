@@ -1,12 +1,13 @@
 ---
+series: [tesis]
 title: "Las partes de la tesis"
 title_en: "The Parts of the Thesis"
 title_small: "Tesis: Organización"
 date: 2014-08-20
 edited: 2014-09-19
 publish: True
-tags: [computing, thesis, methodology, metodologia]
-author: Ivan V. Meza
+tags: [computación, tesis, metodología]
+author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
 cover: cover_tesis.jpg
@@ -24,9 +25,9 @@ tesis en este campo:
 * Conclusiones
 * Apéndices
 
-{{< figure src="/~ivanvladimir/images/tesis_flow.jpg" >}}
+{{< figure src="images/tesis_flow.jpg" alt="Meme del «hombre más interesante del mundo»: «I don't always write a thesis, but when I do it flows»." >}}
 
-### Introducción
+## Introducción
 
 Esta parte generalmente es capítulo inicial y en el que se presenta al trabajo 
 en términos de qué se trata, qué problema se resuelve, la motivación de 
@@ -43,7 +44,7 @@ validez de nuestro trabajo será presentada en el resto de los capítulos
 posteriores.
 
 
-### Trabajo anterior
+## Trabajo anterior
 
 Esta parte generalmente es el segundo capítulo y en él se presenta un resumen 
 del trabajo relacionado a nuestra tesis. No tenemos que hablar de todo el 
@@ -58,7 +59,7 @@ Adicionalmente, deseamos que quede claro donde quedará ubicado nuestro trabajo
 en comparación al resto.  En este capítulo se tiene que ser muy honesto pero 
 crítico sobre lo que proponen los otros trabajos. 
 
-### Metodología
+## Metodología
 
 Esta parte en realidad pueden ser uno o más capítulos. Si nuestro trabajo se 
 basa en alguna metodología establecida, agregamos un capítulo que hable a 
@@ -78,7 +79,7 @@ los puntos de decisión que tomamos son razonables y bajo nuestras suposiciones
 son adecuados. Por ende este capítulo es más argumentativo y riguroso. Podemos 
 seguir una estrategia didáctica, o describir nuestra posición de forma formal.
 
-### Corpus
+## Corpus
 
 Si tu tesis es en aprendizaje automático, muy probablemente uses una base de 
 datos, corpus o colección para demostrar tu metodología. Para describir esta 
@@ -90,7 +91,7 @@ estilo reporte, hay que describir el recurso y por qué es adecuado para tu
 trabajo.  Estadísticas sobre el recurso ayudan a dar una imagen más completa 
 sobre éste.
 
-### Experimentos
+## Experimentos
 
 Este parte es muy importante, primero hay que describir en general los 
 experimentos a realizar y porque son adecuados para tu trabajo, sobretodo 
@@ -111,7 +112,7 @@ solución propuesta.
 En trabajos muy extensos es posible separar este capítulo en dos: experimentos 
 y resultados; o aún más si hay una evolución de los experimentos.
 
-### Conclusiones
+## Conclusiones
 
 Está es la última parte de la tesis, y se presenta como un capítulo que 
 recapitula los puntos más importante de la tesis. Retoma los puntos descritos 
@@ -125,7 +126,7 @@ trabajo futuro (para más detalle revisa [este
 post]({{< ref "/posts/como_escribir_la_tesis_conclusion" >}}).
 
 
-### Apéndices
+## Apéndices
 
 Aspectos muy específicos de nuestro trabajo pueden incluirse como apéndices.
 Estos representa detalle que contribuye a la validez de nuestros argumentos, 
@@ -137,7 +138,7 @@ Algunos aspectos comunes que se incluyen como apéndices son:
 * Figuras o esquemas muy detallados como mapas
 
 
-### Partes extras
+## Partes extras
 
 Además de las partes anteriores es común incluir:
 
@@ -150,7 +151,7 @@ aspectos formales.
 * Un resumen corto de la tesis
 
 
-### Longitud de la tesis
+## Longitud de la tesis
 
 Una tesis generalmente está arriba de 50 cuartillas en su totalidad, en 
 cómputo las tesis son algo extensas llegando hasta más de cien hojas. La 

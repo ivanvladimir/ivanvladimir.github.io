@@ -1,0 +1,16 @@
+{{- /* "Part n of m" with the whole series in order; collapsed so it never pushes the post down.
+       The summary holds only text: the series link lives inside the list. */ -}}
+{{- with .GetTerms "series" }}{{ with index . 0 }}
+{{- $series := . -}}
+{{- $pages := .Pages.ByDate -}}
+{{- $n := 0 }}{{ range $i, $p := $pages }}{{ if eq $p $ }}{{ $n = add $i 1 }}{{ end }}{{ end -}}
+<details class="post-series mt-4">
+	<summary class="is-size-6">{{ $series.Title }} · {{ replace (replace (i18n "series_part") "%d" (string $n)) "%t" (string (len $pages)) }}</summary>
+	<ol class="mt-2 ml-5">
+		{{- range $pages }}
+		<li>{{ if eq . $ }}<strong aria-current="page">{{ .Title | markdownify }}</strong>{{ else }}<a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>{{ end }}</li>
+		{{- end }}
+	</ol>
+	<p class="mt-2 mb-1 is-size-6"><a href="{{ $series.RelPermalink }}">{{ i18n "series_all" }} →</a></p>
+</details>
+{{- end }}{{ end -}}

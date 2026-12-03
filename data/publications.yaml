@@ -22,7 +22,7 @@
             info:
                 ISSN: "2522-2686"
                 ISBN: "978-2-493814-49-4"
-                DOI: "https://doi.org/10.63317/4fxzgre27xzj"
+                proceedings_DOI: "https://doi.org/10.63317/4fxzgre27xzj"
 
         -   bibtex_label: dominguez25alternatives
             title: "Alternative Strategies for Feature Engineering in a Mexican Sign Language Recognition"
@@ -63,7 +63,7 @@
             links: !!omap
                 - pdf: "https://www.isca-archive.org/interspeech_2025/mena25_interspeech.pdf"
                 - doi: "https://doi.org/10.21437/Interspeech.2025-1078"
-                - absract: "https://www.isca-archive.org/interspeech_2025/mena25_interspeech.html"
+                - abstract: "https://www.isca-archive.org/interspeech_2025/mena25_interspeech.html"
             pages: "4298-4302"
             info:
                 ISSN: 2958-1796
@@ -172,8 +172,8 @@
                 link: "http://ranlp.org/ranlp2021/"
             authors:
                 - Jessica López
-                - Gaël de Chalendar
-                - Jorge Garcia
+                - "de Chalendar, Gaël"
+                - "García Flores, Jorge"
                 - Thierry Charnois
                 - Ivan Meza
             year: 2021
@@ -193,7 +193,7 @@
                 link: "https://editions-rnti.fr/?procid=100179"
             authors:
                 - Pegah Alizadeh
-                - Jorge Garcia
+                - "García Flores, Jorge"
                 - Ivan Meza
             year: 2020
             links: !!omap
@@ -355,7 +355,7 @@
                 - pdf: "https://aclanthology.org/W09-1213.pdf"
             file: "pubs/2009/W09-1213-conll09.pdf"
             info:
-                ISBN:"978-1-932432-29-9"
+                ISBN: "978-1-932432-29-9"
 
         -   bibtex_label: meza09jointly
             title: Jointly identifying predicates, arguments and senses using Markov Logic
@@ -372,7 +372,7 @@
             year: 2009
             file: "pubs/2009/N09-1018-naacl_hlt09.pdf"
             info:
-                ISBN:"978-1-932432-41-1"
+                ISBN: "978-1-932432-41-1"
 
         -   bibtex_label: riedel08collective
             title: Collective Semantic Role Labelling with Markov Logic
@@ -389,7 +389,7 @@
             year: 2008
             file: "pubs/2008/9379-conll08.pdf"
             info:
-                ISBN:"978-1-905593-48-4"
+                ISBN: "978-1-905593-48-4"
 
         -   bibtex_label: meza08accurate
             title: Accurate Statistical Spoken Language Understanding from Limited Development Resources
@@ -406,9 +406,9 @@
             year: 2008
             file: "pubs/2008/0005021-ICASSP.pdf"
             info:
-                ISBN:"978-1-4244-1483-3"
-                ISSN:"1520-6149"
-                DOI:"10.1109/ICASSP.2008.4518786"
+                ISBN: "978-1-4244-1483-3"
+                ISSN: "1520-6149"
+                DOI: "10.1109/ICASSP.2008.4518786"
 
         -   bibtex_label: riedel06multi
             title: Multilingual Dependency Parsing with Incremental Integer Linear Programming
@@ -426,7 +426,7 @@
             year: 2006
             file: "pubs/2006/CoNLL-2006-Riedel.pdf"
             info:
-                ISBN:"978-1-905593-48-4"
+                ISBN: "978-1-905593-48-4"
 
         -   bibtex_label: pineda05computational
             title: A Computational Model of the Spanish Clitic System
@@ -710,7 +710,7 @@
                 title: "Journal of Intelligent & Fuzzy Systems"
                 link: "https://content.iospress.com/journals/journal-of-intelligent-and-fuzzy-systems/Pre-press/Pre-press"
             authors:
-                - Jorge Garcia
+                - "García Flores, Jorge"
                 - Ivan Meza
                 - Émelie Colin
                 - Claire Gardent
@@ -873,7 +873,7 @@
                 - link: "http://journals.sagepub.com/doi/full/10.5772/56906"
                 - pdf-old: "http://cdn.intechopen.com/pdfs/45781.pdf"
                 - pdf: "http://journals.sagepub.com/doi/pdf/10.5772/56906"
-                - doi: "https://doi.orgs/10.5772/56906"
+                - doi: "https://doi.org/10.5772/56906"
             copy: "pubs/2013/pineda-sitlog.pdf"
             file: "pubs/2013/pineda-sitlog.pdf"
             year: 2013
@@ -1042,7 +1042,7 @@
                 title: "Número Especial de la Revista Aristas: Investigación Básica y Aplicada"
                 link: "http://revistaaristas.tij.uabc.mx/"
             authors:
-                - Lizeth  De  La  Cruz
+                - "De La Cruz, Lizeth"
                 - Juan  Antonio
                 - Ivan Meza
                 - Erika López
@@ -1091,7 +1091,7 @@
             links: !!omap
                 - link: "http://www.elsevier.es/es-revista-journal-applied-research-technology-jart-81-articulo-automatic-speech-recognizers-for-mexican-S166564231730038X"
                 - pdf: "http://www.elsevier.es/en-revista-journal-applied-research-technology-jart-81-pdf-S166564231730038X-S300"
-                - doi: "https://doi.orgs/10.5772/56906"
+                - doi: "https://doi.org/10.5772/56906"
             file: ""
             year: 2017
             info:
@@ -1246,7 +1246,7 @@
             pages: "253-258"
             links: !!omap
                 - pdf: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/2975/1469"
-                - ussue: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/issue/view/110"
+                - issue: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/issue/view/110"
             file: pubs/2005/31_PLN05-35.pdf
             year: 2005
             info:
@@ -1691,7 +1691,7 @@
                 link: "https://link.springer.com/book/10.1007/978-3-031-40403-0"
             authors:
                 - Pegah Alizadeh
-                - Jorge Garcia
+                - "García Flores, Jorge"
                 - Ivan Meza
                 - Sammy Taleb
             pages: "113-128"
@@ -1711,7 +1711,7 @@
             authors:
                 - Ivan Meza
                 - Manuel Mager
-                - Jorge Garcia
+                - "García Flores, Jorge"
             pages: "173-184"
             year: 2021
             info:
@@ -1899,9 +1899,9 @@ for Neural Text Summarization with Transformers"
                 link: "https://www.dl-nlp-egc2021.ml/accueil"
             authors:
                 - Jessica Lopez
-                - Gaël de Chalendar
+                - "de Chalendar, Gaël"
                 - Thierry Charnois
-                - Jorge Garcia
+                - "García Flores, Jorge"
                 - Ivan Meza
             year: 2021
             pages: "13"
@@ -2030,7 +2030,7 @@ for Neural Text Summarization with Transformers"
                 link: "https://sites.google.com/site/ijcai2016wsrobots/program?pli=1"
             authors:
                 - Ivan Meza
-                - Jorge Garcia-Flores
+                - "García Flores, Jorge"
                 - Aldo Gangemi
                 - Luis Pineda
             year: 2016
@@ -2049,7 +2049,7 @@ for Neural Text Summarization with Transformers"
                 - Oscar Lightgow
                 - Ivan Meza
                 - Albert Orozco
-                - Jorge Garcia-Flores
+                - "García Flores, Jorge"
                 - Davide Buscaldi
             year: 2016
             pages: "726-731"
@@ -2143,7 +2143,7 @@ for Neural Text Summarization with Transformers"
                 link: "https://aclweb.org/anthology/S/S15/#2000"
             authors:
                 - Davide Buscaldi
-                - Jorge Garcia Flores
+                - "García Flores, Jorge"
                 - Ivan Meza
                 - Isaac Rodriguez
             year: 2015
@@ -2325,7 +2325,7 @@ for Neural Text Summarization with Transformers"
                 - Hector Murrieta
                 - Ivan Meza
                 - Pegah Alizadeh
-                - Jorge García
+                - "García Flores, Jorge"
             year: 2019
             pages: "3"
             links: !!omap
@@ -2389,7 +2389,7 @@ for Neural Text Summarization with Transformers"
             authors:
                 - Ivan Meza
                 - Manuel Mager
-                - Jorge Flores
+                - "García Flores, Jorge"
                 - Nadi Tomeh
                 - Juan Amador
             year: 2018
@@ -2619,10 +2619,10 @@ for Neural Text Summarization with Transformers"
                 title: Agenda Nacional Mexicana de Inteligencia Artificial
                 link: "https://www.ia2030.mx/"
             authors:
-                - Claudia Del Pozo
+                - "Del Pozo, Claudia"
                 - Sofía Trejo
                 - Rodrigo Ferreira
-                - Ana Martín del Campo
+                - "Martín del Campo, Ana"
                 - Ivan Meza
             year: 2020
             pages: "44-75"
@@ -2735,3 +2735,34 @@ for Neural Text Summarization with Transformers"
                 - draft: "pubs/2003/pineda03gramatica.pdf"
 
 
+    - theses:
+        -   bibtex_label: meza09phd
+            title: "Statistical Semantic Processing using Markov Logic"
+            degree: phd
+            book:
+                title: "School of Informatics, University of Edinburgh"
+            authors:
+                - Ivan Meza
+            year: 2009
+            links: !!omap
+                - link: "https://era.ed.ac.uk/handle/1842/4356"
+        -   bibtex_label: meza05msc
+            title: "Using Dialogue Context to Improve Parsing Performance in Dialogue Systems"
+            degree: msc
+            book:
+                title: "School of Informatics, University of Edinburgh"
+            authors:
+                - Ivan Meza
+            year: 2005
+            links: !!omap
+                - pdf: "https://turing.iimas.unam.mx/~ivanvladimir/pdf/msc_thesis.pdf"
+        -   bibtex_label: meza01bsc
+            title: "El Sistema de Verbos Auxiliares del Español en HPSG"
+            degree: bsc
+            book:
+                title: "Facultad de Ingeniería, Universidad Nacional Autónoma de México"
+            authors:
+                - Ivan Meza
+            year: 2001
+            links: !!omap
+                - link: "https://tesiunamdocumentos.dgb.unam.mx/ppt2002/0301774/Index.html"

@@ -1,0 +1,6 @@
+{{- /* Profile buttons for a page body: the footer's list, minus email (the page gives it in full). */ -}}
+<div class="buttons">
+{{- range partialCached "profiles.html" .Page .Page.Lang }}{{ if not (hasPrefix .url "mailto:") }}
+<a class="button is-light" href="{{ .url }}" target="_blank" rel="{{ .rel | default "noopener" }}"><span class="icon"><i class="{{ .icon }}" aria-hidden="true"></i></span><span>{{ .name }}</span><span class="is-sr-only"> ({{ i18n "new_tab" }})</span></a>
+{{- end }}{{ end }}
+</div>

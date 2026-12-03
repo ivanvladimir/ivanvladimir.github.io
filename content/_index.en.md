@@ -1,5 +1,5 @@
 ---
-title: Research
+title: Ivan Vladimir Meza Ruiz
 date: 2018-06-08
 ---
 
@@ -11,20 +11,12 @@ I focus on [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning),
 [Artificial Intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence)
 and [Natural Language
 Processing](https://en.wikipedia.org/wiki/Natural_language_processing).
-
-Recently I have been working on the following topics:
-
-* 🤖 Artificial Intelligence
-* ✨ Generative AI
-* ⚖️ AI ethics and regulation
-* 🎧 Deep learning for language, speech and sound
-* 🌎 Machine translation for indigenous languages
-* 🔍 Topic mining and discovery
-* 📖 Narrative generation
-* 🕵️ Computational linguistic forensics
+Recently I have been working on AI ethics and regulation, deep learning for
+language, speech and sound, machine translation for Indigenous languages, and
+computational linguistic forensics.
 
 I coordinate the [L52+ Lab](https://l52mas.gitlab.io/).
 
 I also teach [Formal Languages and Automata]({{< relref path="/page/curso_lfya" lang="es" >}}) at the [School of Engineering](https://www.ingenieria.unam.mx/), UNAM.
 
-You can find my contact information [here]({{< relref "contact" >}}).
+Write to me or see my [contact information]({{< relref "contact" >}}).

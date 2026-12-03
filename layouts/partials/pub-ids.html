@@ -1,0 +1,14 @@
+{{- /* DOI and URL of a publication: links.doi beats info.DOI; the doi is returned bare. */ -}}
+{{- $pub := . -}}
+{{- $doi := "" -}}
+{{- $url := "" -}}
+{{- range $pub.links -}}
+  {{- range $k, $v := . -}}
+    {{- if eq $k "doi" }}{{ $doi = $v }}{{ end -}}
+    {{- if eq $k "link" }}{{ $url = $v }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- if and (not $doi) (reflect.IsMap $pub.info) }}{{ with $pub.info.DOI }}{{ $doi = . }}{{ end }}{{ end -}}
+{{- /* Bare identifier (10.xxxx/...): BibTeX styles add the resolver themselves. */ -}}
+{{- $doi = replaceRE `^https?://(dx\.)?doi\.org/` "" (printf "%v" $doi) -}}
+{{- return dict "doi" $doi "url" $url -}}

@@ -1,36 +1,27 @@
-{{ $href := "" }}
-{{ if and .context.link (ne .context.link "#") }}
-	{{ if hasPrefix .context.link "http" }}
-		{{ $href = .context.link }}
-	{{ else }}
-		{{ $href = printf "%s/page/%s" .baseurl (.context.link | lower) }}
+{{- /* .items: every time one course was taught, newest first. */ -}}
+{{- $first := index .items 0 -}}
+{{- $lang := .lang -}}
+{{- $runs := slice -}}
+{{- range .items -}}
+	{{- $href := "" -}}
+	{{- $l := cond (and .link (ne .link "#")) .link .link_external -}}
+	{{- if and $l (ne $l "#") -}}
+		{{- $href = cond (hasPrefix $l "http") $l (printf "page/%s/" (lower $l) | relURL) -}}
+	{{- end -}}
+	{{- $y := replaceRE `^(\d{4})II$` "$1-2" (string .year) | replaceRE `^(\d{4})I$` "$1-1" -}}
+	{{- $runs = $runs | append (dict "href" $href "year" $y) -}}
+{{- end -}}
+{{- $top := index $runs 0 -}}
+<div class="box mb-4">
+	<p class="title is-5 is-spaced mb-2">
+		{{ with $top.href }}<a href="{{ . }}"{{ if hasPrefix . "http" }} target="_blank" rel="noopener"{{ end }}>{{ index $first.class $lang }}</a>{{ else }}{{ index $first.class $lang }}{{ end }}
+	</p>
+	<p class="subtitle is-6 has-text-grey-dark mb-2">
+		{{ index $first.role $lang }}{{ with $first.school }} {{ i18n "in" }} {{ with .link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ index $first.school.name $lang }}</a>{{ else }}{{ index .name $lang }}{{ end }}{{ end }}{{ if eq (len $runs) 1 }} · {{ $top.year }}{{ end }}
+	</p>
+	{{ if gt (len $runs) 1 }}
+	<p class="course-runs mb-0"><span class="has-text-grey-dark">{{ i18n "semesters" }}:</span>
+		{{ range $i, $r := $runs }}{{ if $i }} · {{ end }}{{ with $r.href }}<a href="{{ . }}"{{ if hasPrefix . "http" }} target="_blank" rel="noopener"{{ end }}>{{ $r.year }}</a>{{ else }}{{ $r.year }}{{ end }}{{ if not $i }} <span class="has-text-grey-dark">({{ i18n "latest" }})</span>{{ end }}{{ end }}
+	</p>
 	{{ end }}
-{{ else if and .context.link_external (ne .context.link_external "#") }}
-	{{ $href = .context.link_external }}
-{{ end }}
-
-{{ if eq .type "presential" }}
-<div class="mb-5">
-	<div class="box">
-		<p class="title is-5 is-spaced mb-2">
-			{{ with $href }}<a href="{{ . }}" target="_blank" rel="noopener">{{ index $.context.class $.lang }}</a>{{ else }}{{ index $.context.class $.lang }}{{ end }}
-		</p>
-		<p class="subtitle is-6 has-text-grey-dark mb-2">
-			{{ index $.context.role $.lang }} {{ i18n "in" }} <a href="{{ $.context.school.link }}" target="_blank" rel="noopener">{{ index $.context.school.name $.lang }}</a>
-		</p>
-		<p>{{ $.context.year }}</p>
-	</div>
 </div>
-{{ end }}
-
-{{ if eq .type "online" }}
-<div class="mb-5">
-	<div class="box">
-		<p class="title is-5 is-spaced mb-2">
-			{{ with $href }}<a href="{{ . }}" target="_blank" rel="noopener">{{ index $.context.class $.lang }}</a>{{ else }}{{ index $.context.class $.lang }}{{ end }}
-		</p>
-		<p class="subtitle is-6 has-text-grey-dark mb-2">{{ index $.context.role $.lang }}</p>
-		<p>{{ $.context.year }}</p>
-	</div>
-</div>
-{{ end }}

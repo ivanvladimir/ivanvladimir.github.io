@@ -1,19 +1,8 @@
+{{ define "options" }}{{ "" }}{{ end }}{{/* non-empty so it replaces the baseof block; tabs render in section-head */}}
 {{ define "main" }}
-	<div class="content">
-	<div class="content is-medium">
-
-	<h1 class="subtitle is-3 h1-pill"> {{ .Params.title }} </h1>
-
-	<div class="mt-5">
-	{{.Scratch.Set "lang" .Lang}}
-	{{.Scratch.Set "baseurl" .Site.BaseURL}}
-	{{ range hugo.Data.projects}}
-		{{if (eq .type $.Params.filter) }}
-			{{partial "project.html" (dict "context" . "lang" ($.Scratch.Get  "lang") "baseurl" ($.Scratch.Get "baseurl") "type" "presential") }}
-		{{end}}
-	{{ end }}
-	</div>
-
-	</div>
+	{{ $list := where hugo.Data.projects "type" .Params.filter }}
+	{{ partial "section-head.html" (dict "page" . "count" (replace (i18n "count_projects") "%d" (len $list))) }}
+	<div class="content data-list">
+	{{ range $list }}{{ partial "project.html" (dict "context" . "lang" $.Lang) }}{{ end }}
 	</div>
 {{ end }}

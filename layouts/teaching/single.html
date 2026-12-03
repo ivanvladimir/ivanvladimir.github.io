@@ -1,31 +1,27 @@
+{{ define "options" }}{{ "" }}{{ end }}{{/* non-empty so it replaces the baseof block; tabs render in section-head */}}
 {{ define "main" }}
-	<div class="content">
-	<div class="content is-medium">
-
-	<h1 class="subtitle is-3 h1-pill"> {{ .Params.title }} </h1>
-
-	<h2 class="subtitle is-3 has-text-centered mt-6"> {{ i18n "presential" }} </h2>
-
-	<div class="mt-5">
-	{{.Scratch.Set "lang" .Lang}}
-	{{.Scratch.Set "baseurl" (strings.TrimRight "/" .Site.BaseURL)}}
-	{{ range hugo.Data.courses}}
-		{{if (eq .type "normal")}}
-			{{ partial "course.html" (dict "context" . "lang" ($.Scratch.Get  "lang") "baseurl" ($.Scratch.Get "baseurl") "type" "presential") }}
-		{{end}}
+	{{- /* One card per course: entries with the same class and school are grouped,
+	     newest first as in data/courses.yaml. */ -}}
+	{{ $groups := dict }}
+	{{ $order := dict "material" (slice) "normal" (slice) }}
+	{{ range hugo.Data.courses }}
+		{{ $c := . }}
+		{{ $key := md5 (printf "%s|%s|%v" .type (index .class "es") .school) }}
+		{{ with index $groups $key }}
+			{{ $groups = merge $groups (dict $key (. | append $c)) }}
+		{{ else }}
+			{{ $groups = merge $groups (dict $key (slice .)) }}
+			{{ $order = merge $order (dict .type ((index $order .type) | append $key)) }}
+		{{ end }}
 	{{ end }}
-	</div>
+	{{ $online := index $order "material" }}
+	{{ $presential := index $order "normal" }}
+	{{ partial "section-head.html" (dict "page" . "count" (replace (replace (i18n "count_courses") "%d" (len $presential)) "%o" (len $online))) }}
 
-	<h2 class="subtitle is-3 has-text-centered mt-6"> {{ i18n "online" }} </h2>
-
-	<div class="mt-5">
-	{{ range hugo.Data.courses}}
-		{{if (eq .type "material")}}
-			{{ partial "course.html" (dict "context" . "lang" ($.Scratch.Get  "lang") "baseurl" ($.Scratch.Get "baseurl") "type" "online") }}
-		{{end}}
+	<div class="content data-list">
+	{{ range slice (dict "label" (i18n "online") "keys" $online) (dict "label" (i18n "presential") "keys" $presential) }}
+		<h2 class="subtitle is-4 mt-6">{{ .label }}</h2>
+		{{ range .keys }}{{ partial "course.html" (dict "items" (index $groups .) "lang" $.Lang) }}{{ end }}
 	{{ end }}
-	</div>
-
-	</div>
 	</div>
 {{ end }}

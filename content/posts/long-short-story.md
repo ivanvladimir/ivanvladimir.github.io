@@ -1,9 +1,10 @@
 ---
 title: 'La corta-historia de la larga-historia de sistemas de reconocimiento de voz para el Español de México'
 title_en: "The Short-History of the Long-History of Speech Recognition Systems for Mexican Spanish"
+description: "Una década construyendo sistemas de reconocimiento de voz para el español de México: retos, errores y lecciones de una investigación de cocción lenta."
 date: 2023-04-01
 publish: True
-tags: [speech recognition,asr,speech corpus, reconocimiento de voz]
+tags: [reconocimiento de voz, asr, speech corpus]
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
@@ -12,7 +13,7 @@ license: ccbysa
 
 
 <div class="notification is-warning is-light">
-Esté texto está inspirado en una <a 
+Este texto está inspirado en una <a 
 href="https://docs.google.com/presentation/d/15DvUENqbbTFHntYL0ReJnuGaFIxxgT_wCb_rrHSSCb4/edit?usp=sharing">plática</a>
 impartida durante el panel de PLN realizado en <a href="https://khipu.ai/">Khipu
 2023</a> (ya sé algunos piensan que <em>speech</em> no es PLN 🤷); y también lo
@@ -22,7 +23,7 @@ href="http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/download/6485
 que nos tomó una década alcanzar.
 </div>
 
-### ¿Cuál es la importancia de las notas?
+## ¿Cuál es la importancia de las notas?
 
 En el vertiginoso mundo del campo de Inteligencia Artificial uno
 pensaría que la única forma de lograr avanzar nuestro entendimiento del mundo es
@@ -49,7 +50,7 @@ documentar dónde estamos ahora:
 * ...
 
 
-### Antecedentes
+## Antecedentes
 
 Es interesante que la idea de crear reconocedores de voz para el Español de
 México surgió de la mano de la creación de corpus (colecciones de datos
@@ -95,7 +96,7 @@ proyecto logró continuidad a través de tres factores:
 * Esto desembocó en establecer un componente fonético para el Español de México muy sólido
 * Se absorbió el conocimiento técnico necesario para crear reconocedores de voz
 
-### _Detours_
+## _Detours_
 
 Para 2009, me unía al esfuerzo de hacer reconocedores de voz para el Español de
 México con el objetivo de habilitar la tecnología para un robot de Servicio.
@@ -110,7 +111,7 @@ permitió explorar líneas alternativas relacionadas a la voz:
     Contextualized Service
     Robots](https://scholar.google.com/citations?view_op=view_citation&hl=es&user=r4oJo3kAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=r4oJo3kAAAAJ:hFOr9nPyWt4C)
 
-### Pasando la estafeta
+## Pasando la estafeta
 
 Para 2013 [Carlos
 Hernandez-Mena](https://scholar.google.cl/citations?user=sWmGObYAAAAJ&hl=en&oi=sra)
@@ -143,7 +144,7 @@ abierta. Este proceso de entender esta situación en el campo se registró en es
  metodología seguida en este esfuerzo la registramos en este otro
  [artículo](https://aclanthology.org/2022.nidcp-1.4/).
 
-### Transición a nueva era de datos
+## Transición a nueva era de datos
 
 El trabajo incansable de Carlos hizo posible la liberación de los siguientes
 corpus
@@ -164,7 +165,7 @@ la disponibilidad de otros recursos; ahora Carlos puede entrenar con más de 900
 horas de audio en Español!🎉💪 
 
 
-### Transición a nueva era de tecnológica
+## Transición a nueva era de tecnológica
 
 El ecosistema tecnológico alrededor de voz ha cambiado varias veces
 durante este periodo. Comenzamos con
@@ -202,7 +203,7 @@ Si quieren leer más sobre esta experiencia pueden consultar este artículo:
     _Procesamiento del Lenguaje
     Natural_. Vol. 70. pp. 135-144. 2023.
 
-### Nuevos modelos
+## Nuevos modelos
 
 Uno de los aspectos más interesantes de todo el trabajo invertido y de la época
 en que vivimos en términos de sistemas de IA, es que ahora Carlos nos comparte
@@ -211,7 +212,7 @@ los modelos junto con el avance alcanzado  de forma directa:
 * [wav2vec2-large-xlsr-53-spanish-ep5-944h](https://huggingface.co/carlosdanielhernandezmena/wav2vec2-large-xlsr-53-spanish-ep5-944h)
 * [stt_es_quartznet15x5_ft_ep53_944h](https://huggingface.co/carlosdanielhernandezmena/stt_es_quartznet15x5_ft_ep53_944h)
 
-### Perspectivas para el futuro
+## Perspectivas para el futuro
 
 Aunque el reconocimiento de voz para Español de México ha sido difícil;
 ahora más que nunca es accesible, pronto estaremos estableciendo nuevas
@@ -230,7 +231,7 @@ para seguir haciendo investigación de **cocción lenta**:
 Y por supuesto seguiremos recolectando más corpus 🗫
 
 
-##### Notas al pié de página
+#### Notas al pié de página
 
 <small>
 

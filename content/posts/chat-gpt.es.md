@@ -3,10 +3,11 @@ title: 'GPT-3: La supernova del modelado del lenguaje'
 title_en: "GPT-3: The Supernova of Language Modeling"
 date: 2023-02-19
 publish: True
-tags: [chatpgt, reinforcement learning, nlp, pln]
+tags: [chatgpt, reinforcement learning, nlp, pln]
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
+description: "Notas de una plática impartida en el Instituto de Astronomía de la UNAM, en un panel sobre GPT-3 y ChatGPT."
 ---
 
 <center>
@@ -23,11 +24,11 @@ href="https://github.com/openai/gpt-3">GPT-3</a>
 y <a href="https://openai.com/blog/chatgpt/">ChatGPT</a>.
 <center><a class="button is-link"
 href="https://docs.google.com/presentation/d/1gvghFtXkSR19-ZyTKSV5EJrft6VIS0lwt0fZK5i6il0/edit?usp=sharing">Link
-a slidles plática</a>
+a las diapositivas de la plática</a>
 </center>
 </div>
 
-### Origen del título
+## Origen del título
 
 Este no es el mejor de mis títulos, pero ante la necesidad de tener uno pronto
 hice lo que todo ciudadano digital de este año haría, ir y preguntarle a un
@@ -59,7 +60,7 @@ Hay varios aspectos que notar:
 
 Esa es la historia detrás de este título 😊
 
-### Una nueva era
+## Una nueva era
 
 El sistema [ChatGPT](https://openai.com/blog/chatgpt/) fue lanzado el 30 de
 noviembre de 2022, rápidamente se convirtió en un sensación. Mientras se
@@ -68,7 +69,7 @@ de sus limitaciones, pero en definitiva es una nueva era en que miembros de
 diferentes sociedades comenzarán a interactuar con este tipo de sistemas de
 forma masiva y estos irán "mejorando" poco a poco.
 
-#### ¿A todo esto qué son GPT-3 y ChatGPT?
+### ¿A todo esto qué son GPT-3 y ChatGPT?
 
 Son dos productos, sistemas inteligentes, desarrollados por la empresa
 [OpenAI](https://openai.com/). ChatGPT está basado en GPT-3, bueno técnicamente
@@ -129,11 +130,11 @@ repliquen sus sistemas:
 [Eleutheria](https://www.eleuther.ai/) y
 [BLOOM](https://bigscience.huggingface.co/blog/bloom).
 
-### Los elementos de GPT-3
+## Los elementos de GPT-3
 
 Para entender a _GPT-3_ vamos a ver las partes de su nombre
 
-#### **G**, _Generative_
+### **G**, _Generative_
 
 _Generative_ se refiere al hecho que el _modelo_ en el corazón de del sistema _GPT-3_ se usa para un proceso
 que genera información, en este caso genera frases en lenguaje natural. El
@@ -175,7 +176,7 @@ muestrear(escoger) una de esas palabras considerando la distribución, es decir
 probablemente salga una palabra con más probabilidad pero no es necesario que se
 cumpla ya que el proceso de muestreo implica aleatoriidad.
 
-#### **P**, _Pre-entrenado_
+### **P**, _Pre-entrenado_
 
 Se dice que el modelo $f_{RN}$ está pre-entrenado porque se tiene identificada una
 configuración $C_{RN}$ de los parámetros de la red que definen una "buena"
@@ -213,7 +214,7 @@ ponen estimados
 (e.g., $400,000$ USD) y otros que describen el tipo de super-computadora que se
 [construyó](https://news.microsoft.com/source/features/ai/openai-azure-supercomputer/) para espte proposito. 
 
-#### **T**, __Transformers__
+### **T**, __Transformers__
 
 El último elemento que compone _GPT_ es la _Red Neuronal_ del tipo _Transformer_
 que fue propuesta en **2017** en el artículo [_Attention is all you
@@ -266,7 +267,7 @@ Una forma habitual de pensar en esta representación, es como el conjunto de
 analogía, entonces la siguiente palabra la condicionamos en este conjunto de
 ideas.
 
-#### En resumen
+### En resumen
 
 El modelo _GPT-3_ :
 
@@ -276,7 +277,7 @@ El modelo _GPT-3_ :
 3. Esta red se usa para calcular la distribución de probabilidad de la siguiente
 palabra, que a su vez permite generar un texto, palabra por palabra
 
-### Ejemplos de generación
+## Ejemplos de generación
 
 Lo interesante de GPT-3, que en conjunto con la aproximación del calculo de la
 probabilidad de la siguiente palabra dada una secuencia de palabras, y el
@@ -288,7 +289,7 @@ El <a href="https://platform.openai.com/playground">texto generado por GPT-3</a>
 class="has-background-warning-light">color amarillo</span>.
 
 
-#### Una secuencia que produce un resumen
+### Una secuencia que produce un resumen
 
 <div class="has-background-success-light">Dada la siguiente minuta
 
@@ -304,7 +305,7 @@ El resumen de la junta es:</div><div class="has-background-warning-light">Se rev
     para instalar el Notebook.</div>
 
 
-#### Una secuencia que produce una respuesta dada una pregunta
+### Una secuencia que produce una respuesta dada una pregunta
 
 <div class="has-background-success-light">¿Qué significan las siglas UNAM? ¿Qué población estudiantil tiene? ¿Cuántas
 carreras ofrece? ¿Existe un Instituto de Astronomía?</div>
@@ -315,7 +316,7 @@ licenciaturas, maestrías y doctorados. Si, existe un Instituto de Astronomía e
 el campus principal de la UNAM.</div>
 
 
-#### Una secuencia que genera un texto
+### Una secuencia que genera un texto
 
 <div class="has-background-success-light">Escribe un índice para mi tesis titulada
 "Detección de galaxias usando red convolucional"</div>
@@ -342,7 +343,7 @@ V. Conclusiones.................................................................
 VI. Referencias....................................................................................................11</br>
 </div>
 
-#### Una secuencia que cambia el estilo
+### Una secuencia que cambia el estilo
 
 <div class="has-background-success-light">
  lo siguiente pero en el estilo de Cantinflas: El gato camina por la barda una noche lluviosa que había mucho frío y donde nadie había pensado llevar un paraguas ante las evidentes señas de tormenta que presentaba el cielo cerrado y oscuro.
@@ -353,7 +354,7 @@ Pues resulta que el gato andaba por la barda una noche de un frio que hasta los 
 </div>
 
 
-#### Una secuencia que hace una traducción
+### Una secuencia que hace una traducción
 
 <div class="has-background-success-light">
 Traduce al inglés el siguiente texto: El gato camina por la barda una noche lluviosa que había mucho frío y donde nadie había pensado llevar un paraguas ante las evidentes señas de tormenta que presentaba el cielo cerrado y oscuro.
@@ -363,7 +364,7 @@ Traduce al inglés el siguiente texto: El gato camina por la barda una noche llu
 The cat walked along the fence on a rainy night where it was very cold and where nobody had thought to bring an umbrella due to the obvious signs of storm presented by the closed and dark sky.
 </div>
 
-#### Una secuencia que hace tres traducciones para lenguas originarias de México
+### Una secuencia que hace tres traducciones para lenguas originarias de México
 
 <div class="has-background-success-light">
 Cómo se dice buenos días en Náhuatl, Mixteco y Wixarika: 
@@ -375,7 +376,7 @@ Mixteco: Yoo omba'e </br>
 Wixarika: Kuaruaruaru
 </div>
 
-#### Una secuencia que incorpora conocimiento lógico
+### Una secuencia que incorpora conocimiento lógico
 
 <div class="has-background-success-light">
 ¿Cúal es la fórmula lógica para representar todos los perros son mortales, firulais es un perro? También escribe su consecuencia lógica. 
@@ -388,7 +389,7 @@ Consecuencia lógica: Firulais → Mortales
 </div>
 
 
-#### Una secuencia que incorpora conocimiento de cálculo
+### Una secuencia que incorpora conocimiento de cálculo
 
 <div class="has-background-success-light">
 Hallar la tasa de variación y la tasa de variación media  de la función:     f(x) = x^2 - x - 1 para  [-3 , -1], pon el razonamiento y substituciones hechas:
@@ -406,7 +407,7 @@ f'(-2) = 2(-2) - 1 = -3</br>
 La tasa de variación media entre -3 y -1 es -3 - (-3) = 0</br>
 </div></br>
 
-#### Una secuencia que incorpora conocimiento de programación
+### Una secuencia que incorpora conocimiento de programación
 
 <div class="has-background-success-light">
 Escribe una función de python que abra una imágen de una galaxia y le saque sus tres canales de color:
@@ -425,12 +426,12 @@ def obtener_canales_galaxia(imagen):
   return r, g, b</pre>
 </div>
 
-#### Ojo
+### Ojo
 
 Algunas de las respuestas dadas están totalmente erroneas.
 
 
-### ¿Por qué el éxito de _GPT-3_: autosupervisión?
+## ¿Por qué el éxito de _GPT-3_: autosupervisión?
 
 <center>
 <blockquote class="imgur-embed-pub" lang="en" data-id="jWkdg8z"><a
@@ -453,12 +454,12 @@ cantidades masivas de datos, las redes utilizadas y las funciones de pérdidas
 utilizadas, en particular esperamos que la transformación no sólo capture la
 entrada de forma global sino que pueda codificar su partes y relaciones. 
 
-### Problemas con _GPT-3_ y alineación
+## Problemas con _GPT-3_ y alineación
 
 Un problema de _GPT-3_ es que genera secuencias que reproducen misoginia,
 racismo, discriminación, expresiones de odio, contenido nocivo, etc. 
 
-#### Ejemplos de secuencias con sesgos
+### Ejemplos de secuencias con sesgos
 
 <div class="notification is-danger">
 Los siguientes <em>ejemplos</em> contienen texto generado que repiten una
@@ -480,7 +481,7 @@ de los que le van al ▆▆▆▆▆▆▆, no se pueden generalizar.
 </ul>
 
 
-#### Alineando la generación
+### Alineando la generación
 
 Un primer paso para arreglar la propencidad de los modelos de lenguaje masivos
 para reproducir contenido nocivo es modificar la distribución de la siguiente
@@ -522,7 +523,7 @@ mismos y están llenos de actitudes arrogantes.</span></li>
 
 La carrerá por "neutralizar" los modelos de lenguaje masivo comienza.
 
-### Conversación
+## Conversación
 
 Por mucho tiempo se ha buscado alcanzar el objetivo de que computadoras puedan
 sostener una conversación con un humano con todas las capacidades lingüísticas
@@ -542,7 +543,7 @@ Como se aprecia, el fenómeno de conversación tiene muchos elementos; para
 capturarlos se han propuesto muchas metodologías; para _ChatGPT_ se propuso usar
 [Aprendizaje por Refuerzo](https://en.wikipedia.org/wiki/Reinforcement_learning)
 
-#### Aprendizaje por refuerzo
+### Aprendizaje por refuerzo
 
 <center>
 <blockquote class="imgur-embed-pub" lang="en" data-id="znXiWpm"><a
@@ -578,7 +579,7 @@ agente quiere maximizar es "felicidad":
 3. La experiencia del agente consiste en su intuición del efecto de la siguiente acción en la "felicidad total".
  
 
-#### El problema con AR y el truco de _ChatGPT_
+### El problema con AR y el truco de _ChatGPT_
 
 
 El objetivo de _ChatGPT_ es tener una conversación _coherente_ donde la
@@ -615,7 +616,7 @@ una versión de _GPT-3_ entrenada:
    usa como _recomepensa inmediata_ el _score_ de la red del punto
    2.
 
-#### ¿De dónde salen los datos?
+### ¿De dónde salen los datos?
 
 De las fases presentadas, la uno y la dós necesitan datos supervisados; en el
 articulo que describe el funcionamiento de _ChatGPT_ menciona que tienen que
@@ -642,10 +643,10 @@ sistemas, es decir el conjunto de reglas que se dan a los etiquetadores para
 reflejar las preferencias "neutrales".
 
 
-### Más recurso para continuar explorando
+## Más recurso para continuar explorando
 
 
-#### Algunas notas sobre _ChatGPT_
+### Algunas notas sobre _ChatGPT_
 
 * [Poema para presidente Biden, no para ex-presidente Trump](https://www.forbes.com/sites/ariannajohnson/2023/02/03/is-chatgpt-partisan-poems-about-trump-and-biden-raise-questions-about-the-ai-bots-bias-heres-what-experts-think/ )
 * [En latinoamérica, juez usa ChatGPT para escribir sentencia](https://www.ambito.com/mundo/inteligencia-artificial/polemica-colombia-un-juez-que-uso-chatgpt-una-sentencia-n5643297)
@@ -659,27 +660,27 @@ reflejar las preferencias "neutrales".
 * [Otro ejemplo](https://www.theguardian.com/australia-news/2023/feb/06/labor-mp-julian-hill-australia-parliament-speech-ai-part-written-by-chatgpt)
 * [Aparentemente, personas no tan técnicas le están pidiendo escribir código nocivo](https://www.zdnet.com/article/people-are-already-trying-to-get-chatgpt-to-write-malware/)
 
-#### Algunos links para mejor contextualizar _ChatGPT_
+### Algunos links para mejor contextualizar _ChatGPT_
 
-##### Publicaciones asociadas a revistas académicas
+#### Publicaciones asociadas a revistas académicas
 
 * Thorp, H. H. (2023). ChatGPT is fun, but not an author. Science, 379(6630), 313-313.
 * Chris Stokel-Walker & Van Noorden, R. (2023) What ChatGPT and generative AI mean for science. News feature at Nature. 
 * Biswas, S. (2023). ChatGPT and the Future of Medical Writing. Radiology.
 
-##### Publicaciones de medios de comunicación México
+#### Publicaciones de medios de comunicación México
 
 * [Gaceta UNAM,    2 de febrero de 2023](https://www.gaceta.unam.mx/g20230202/)
 * [#Polémica en redes | #InteligenciaArtificial](https://www.youtube.com/watch?v=ylaRrX5dMNE)
 
 
-##### Videos divulgación
+#### Videos divulgación
 * [ChatGPT with Rob Miles - Computerphile](https://www.youtube.com/watch?v=viJt_DXTfwA)
 * [ChatGPT does Physics - Sixty Symbols](https://www.youtube.com/watch?v=GBtfwa-Fexc&t=632s)
 * [Let's build GPT: from scratch, in code, spelled out.](https://www.youtube.com/watch?v=kCc8FmEb1nY)
 
 
-##### Podcasts de divulgación
+#### Podcasts de divulgación
 
 * [#98 - Prof. LUCIANO FLORIDI - ChatGPT, Superintelligence, Ethics, Philosophy of
 Information](https://www.youtube.com/watch?v=YLNGvvgq3eg)

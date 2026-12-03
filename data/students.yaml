@@ -17,7 +17,7 @@ theses:
 
     - name: Karina Flores García
       school:
-        name: Facultad de Ingeniería -- UNAM
+        name: Facultad de Ingeniería, UNAM
         link: "https://www.ingenieria.unam.mx/"
       degree:
         en: Computer Engineering
@@ -33,7 +33,7 @@ theses:
 
     - name: Adolfo Tonatihu Camacho González
       school: 
-        name: Facultad de Ciencias -- UNAM
+        name: Facultad de Ciencias, UNAM
         link: "https://www.fciencias.unam.mx"
       degree:
         en: Mathematics
@@ -56,7 +56,7 @@ theses:
         es: Ciencias de la Computación
       topic: 
         es: "Text-To-Speech para Narraciones Infantiles"
-        en: "Text-To-Speech fro children stories"
+        en: "Text-To-Speech for children stories"
       year: 2024
       date: 12 de diciembre de 2024"
       supervisor: Dra. Maya Carrillo Ruiz
@@ -66,7 +66,7 @@ theses:
 
     - name: Ariadna Meliza Martínez Anaya
       school:
-        name: Facultad de Ciencias -- UNAM
+        name: Facultad de Ciencias, UNAM
         link: "https://www.fciencias.unam.mx"
       degree:
         en: BsC in Actuarial Science
@@ -81,7 +81,7 @@ theses:
 
     - name: Axel Castillo Sánchez
       school:
-        name: Facultad de Ingeniería -- UNAM
+        name: Facultad de Ingeniería, UNAM
         link: "https://www.ingenieria.unam.mx/"
       degree:
         en: BsC Mecatronics Engineering
@@ -96,7 +96,7 @@ theses:
 
     - name: Victor Alejandro Reza López
       school:
-        name: Facultad de Ciencias -- UNAM
+        name: Facultad de Ciencias, UNAM
         link: "https://www.fciencias.unam.mx"
       degree:
         en: BsC Biology
@@ -111,7 +111,7 @@ theses:
 
     - name: Arturo Ruiz Sánchez
       school:
-        name: Facultad de Ingeniería -- UNAM
+        name: Facultad de Ingeniería, UNAM
         link: "https://www.ingenieria.unam.mx/"
       degree:
         en: BsC Geophysical Engineer
@@ -126,7 +126,7 @@ theses:
 
     - name: Ricardo García García
       school:
-        name: Facultad de Ingeniería -- UNAM
+        name: Facultad de Ingeniería, UNAM
         link: "https://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -141,7 +141,7 @@ theses:
 
     - name: Mayra Cid Oros
       school:
-        name: Facultad de Ciencias -- UNAM
+        name: Facultad de Ciencias, UNAM
         link: "https://www.fciencias.unam.mx"
       degree:
         en: BsC Physics
@@ -156,7 +156,7 @@ theses:
 
     - name: Jorge Luis Ramos Barraza 
       school:
-        name: Facultad de Ingeniería -- UNAM
+        name: Facultad de Ingeniería, UNAM
         link: "https://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -171,7 +171,7 @@ theses:
 
     - name: César David Cruz Pérez 
       school:
-        name: Facultad de Ingeniería -- UNAM
+        name: Facultad de Ingeniería, UNAM
         link: "https://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -186,7 +186,7 @@ theses:
 
     - name: Miguel Ángel López Soto 
       school:
-        name: Facultad de Ingeniería -- UNAM
+        name: Facultad de Ingeniería, UNAM
         link: "https://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -201,7 +201,7 @@ theses:
 
     - name: Vicente García Martínez
       school:
-        name: Facultad de Ingeniería -- UNAM
+        name: Facultad de Ingeniería, UNAM
         link: "https://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -216,7 +216,7 @@ theses:
 
     - name: Héctor Becerril Pizarro
       school:
-        name: Facultad de Estudios Superiores Zaragoza -- UNAM
+        name: Facultad de Estudios Superiores Zaragoza, UNAM
         link: "https://www.zaragoza.unam.mx/"
       degree:
         en: BsC Psicology
@@ -232,7 +232,7 @@ theses:
 
     - name: Delfino Zacarias Marquéz
       school:
-        name: Facultad de Estudios Superior Acatlán -- UNAM
+        name: Facultad de Estudios Superior Acatlán, UNAM
         link: "https://www.acatlan.unam.mx"
       degree:
         en: BsC Applied Math and Computing
@@ -247,7 +247,7 @@ theses:
 
     - name: Jorge Alejandro Nava Rodríguez
       school:
-        name: Facultad de Ciencias -- UNAM
+        name: Facultad de Ciencias, UNAM
         link: "https://www.fciencias.unam.mx"
       degree:
         en: BsC Mathematics
@@ -261,7 +261,7 @@ theses:
 
     - name: David Emmanuel Maqueda Bojorquez
       school:
-        name: Facultad de Estudios Superiores Cuatitlan -- UNAM
+        name: Facultad de Estudios Superiores Cuatitlan, UNAM
         link: "https://www.cuautitlan.unam.mx/"
       degree:
         en: BsC Technology
@@ -276,7 +276,7 @@ theses:
 
     - name: Diego Alberto Salinas Navarro
       school:
-        name: Facultad de Ingeniería -- UNAM
+        name: Facultad de Ingeniería, UNAM
         link: "https://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -291,7 +291,7 @@ theses:
 
     - name: Luis Vicente Ruiz Hernández
       school:
-        name: Facultad de Ciencias -- UNAM
+        name: Facultad de Ciencias, UNAM
         link: "https://www.fciencias.unam.mx/"
       degree:
         en: BsC in Actuarial Science
@@ -306,7 +306,7 @@ theses:
 
     - name: Liber Adrian Hernández Abad
       school:
-        name: Facultad de Ingeniería -- UNAM
+        name: Facultad de Ingeniería, UNAM
         link: "http://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -369,7 +369,7 @@ theses:
 
     - name: Magnus Henkel
       school:
-        name: Facultad de Ingeniería -- UNAM
+        name: Facultad de Ingeniería, UNAM
         link: "http://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -384,7 +384,7 @@ theses:
 
     - name: Max Armando Sánchez Hernández
       school:
-        name: Facultad de Ingeniería -- UNAM
+        name: Facultad de Ingeniería, UNAM
         link: "http://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -399,7 +399,7 @@ theses:
 
     - name: Frine Anaid Solano Hernandez
       school: 
-        name: Facultad de Ingeniería -- UNAM
+        name: Facultad de Ingeniería, UNAM
         link: "http://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -459,7 +459,7 @@ theses:
 
     - name: Miguel Salvador Soriano Garcia
       school: 
-        name: Centro Universitario de los Lagos -- UDG
+        name: Centro Universitario de los Lagos, UDG
         link: "http://www.lagos.udg.mx/"
       degree:
         en: BsC Mecatronic Engineer
@@ -474,7 +474,7 @@ theses:
 
     - name: Héctor Murrieta Bello
       school: 
-        name: Facultad de Ingeniería -- UNAM
+        name: Facultad de Ingeniería, UNAM
         link: "http://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -489,7 +489,7 @@ theses:
 
     - name: Albert Manuel Orozco Camacho
       school: 
-        name: Facultad de Ciencias -- UNAM
+        name: Facultad de Ciencias, UNAM
         link: "http://www.fciencias.unam.mx/"
       degree:
         en: BsC in Computer Science
@@ -521,7 +521,7 @@ theses:
 
     - name: Rodrigo Martínez Arzate
       school: 
-        name: Facultad de Ciencias -- UNAM
+        name: Facultad de Ciencias, UNAM
         link: "http://www.fciencias.unam.mx/"
       degree:
         en: BsC in Computer Science
@@ -538,7 +538,7 @@ theses:
 
     - name: Gabriela Jasso López
       school: 
-        name: Facultad de Ingeniería -- UNAM
+        name: Facultad de Ingeniería, UNAM
         link: "http://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -601,7 +601,7 @@ theses:
 
     - name: Rogelio Adrian Romero Cordero
       school:
-        name: Facultad de Ingeniería -- UNAM
+        name: Facultad de Ingeniería, UNAM
         link: "http://www.ingenieria.unam.mx/"
       degree:
         en: BsC Computer Engineer
@@ -631,7 +631,7 @@ theses:
 
     - name: Esaú Toaki Villarreal Olvera
       school: 
-        name: FES Zaragoza -- UNAM
+        name: FES Zaragoza, UNAM
         link: "http://www.zaragoza.unam.mx/"
       degree:
         en: BsC in Biology

@@ -1,0 +1,12 @@
+{{- /* The one list of profiles, research first. Read by the footer and the {{< profiles >}} shortcode. */ -}}
+{{- return (slice
+	(dict "name" "Google Scholar" "icon" "fas fa-graduation-cap" "url" "https://scholar.google.com.mx/citations?user=r4oJo3kAAAAJ")
+	(dict "name" "GitHub" "icon" "fab fa-github" "url" "https://github.com/ivanvladimir")
+	(dict "name" "GitLab" "icon" "fab fa-gitlab" "url" "https://gitlab.com/ivanvladimir")
+	(dict "name" "Mastodon" "icon" "fab fa-mastodon" "url" "https://sigmoid.social/@ivanvladimir" "rel" "me noopener")
+	(dict "name" (i18n "email") "icon" "fas fa-envelope" "url" (printf "mailto:%s" site.Params.email))
+	(dict "name" "LinkedIn" "icon" "fab fa-linkedin" "url" "https://www.linkedin.com/in/ivanvladimir")
+	(dict "name" "YouTube" "icon" "fab fa-youtube" "url" "https://www.youtube.com/user/ivanvladimir")
+	(dict "name" "Twitter" "icon" "fab fa-twitter" "url" "https://twitter.com/ivanvladimir")
+	(dict "name" "Tumblr" "icon" "fab fa-tumblr" "url" "https://ivanvladimir.tumblr.com")
+) -}}

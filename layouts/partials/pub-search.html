@@ -1,0 +1,48 @@
+{{- /* Search for the publication lists (by type, by year). The page wraps it in
+     x-data="pubSearch"; each entry carries data-search (title, authors, venue, year),
+     so hidden citation text never matches. Accent-insensitive like post-tables.
+     Other lists pass a dict to swap the strings: label, placeholder, count, none. */ -}}
+{{- $o := cond (reflect.IsMap .) . dict -}}
+<div class="field" style="max-width: 24rem;">
+	<label class="is-sr-only" for="pub-search">{{ $o.label | default (i18n "pub_search_label") }}</label>
+	<div class="control has-icons-left">
+		<input id="pub-search" class="input" type="search" placeholder='{{ $o.placeholder | default (i18n "pub_placeholder") }}' autocomplete="off"
+			x-model="search" @keydown.escape="search = ''">
+		<span class="icon is-left"><i class="fas fa-search" aria-hidden="true"></i></span>
+	</div>
+	<p class="help is-size-6 has-text-grey-dark" role="status" aria-live="polite">
+		<span x-show="search && shown" x-text="count"></span>
+		<span x-show="search && !shown" x-cloak><span x-text="none"></span>
+			<button type="button" class="button is-small is-light is-link ml-1" @click="search = ''; $nextTick(() => document.getElementById('pub-search').focus())">{{ i18n "pub_clear" }}</button></span>
+	</p>
+</div>
+<script>
+document.addEventListener('alpine:init', function () {
+	var t = {{ dict "count" ($o.count | default (i18n "pub_count")) "none" ($o.none | default (i18n "pub_none")) | jsonify | safeJS }};
+	var fold = function (s) { return (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
+	Alpine.data('pubSearch', function () {
+		return {
+			search: '',
+			total: 0,
+			init: function () { this.total = this.$el.querySelectorAll('[data-search]').length; },
+			// Every word must appear somewhere (title, authors, venue, year), in any order.
+			match: function (el) {
+				var words = fold(this.search).split(/\s+/).filter(Boolean);
+				var text = fold(el.dataset.search);
+				return words.every(function (w) { return text.indexOf(w) !== -1; });
+			},
+			// A group stays visible while any of its entries matches.
+			any: function (el) {
+				var self = this;
+				return Array.prototype.some.call(el.querySelectorAll('[data-search]'), function (e) { return self.match(e); });
+			},
+			get shown() {
+				var self = this;
+				return Array.prototype.filter.call(this.$root.querySelectorAll('[data-search]'), function (e) { return self.match(e); }).length;
+			},
+			get count() { return t.count.replace('%d', this.shown).replace('%t', this.total); },
+			get none() { return t.none.replace('%s', this.search.trim()); }
+		};
+	});
+});
+</script>

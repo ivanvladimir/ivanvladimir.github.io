@@ -1,23 +1,19 @@
 {{ define "main" }}
+{{ partial "pub-card.html" . }}
 	{{ $pub := .Params.pub }}
 	{{ $type := .Params.pub_type }}
 
 	<div class="content">
 	<div class="content is-medium">
 
-	<h1 class="title is-3 h1-pill">{{ $pub.title }}</h1>
+	<h1 class="title is-3">{{ $pub.title }}</h1>
 
-	<p class="mb-5">
-		<a href="{{ relLangURL "publications/" }}">{{ i18n "type_pub" }}</a>
-		&nbsp;&middot;&nbsp;
-		<a href="{{ relLangURL "publications_year/" }}">{{ i18n "year_pub" }}</a>
-	</p>
 
 	{{ partial "publication.html" (dict "pub" $pub "type" $type "hide_title" true) }}
 
 	{{ $authors := slice }}
 	{{ range $pub.authors }}
-		{{ $authors = $authors | append (dict "@type" "Person" "name" .) }}
+		{{ $authors = $authors | append (dict "@type" "Person" "name" (partial "author-full.html" .)) }}
 	{{ end }}
 
 	{{ $data := dict

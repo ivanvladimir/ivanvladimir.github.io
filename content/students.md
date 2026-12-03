@@ -2,7 +2,8 @@
 title= "Estudiantes"
 date= "2018-06-08"
 type= "students"
-description= "Estudiantes de licenciatura, maestría y doctorado supervisados por Ivan Vladimir Meza Ruiz en el IIMAS/UNAM, en temas de inteligencia artificial y procesamiento del lenguaje natural."
+heading= "Estudiantes"
+description= "Estudiantes de licenciatura y maestría supervisados por Ivan Vladimir Meza Ruiz en el IIMAS/UNAM, en temas de inteligencia artificial y procesamiento del lenguaje natural."
 
 [extra_options]
   [extra_options.supervised_theses]

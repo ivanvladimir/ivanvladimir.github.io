@@ -1,0 +1,2 @@
+# Serve the site's own 404 page. If the server answers 500 after deploy, delete this file.
+ErrorDocument 404 /~ivanvladimir/404.html

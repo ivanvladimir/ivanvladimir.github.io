@@ -1,9 +1,10 @@
 ---
 title: "¿La voz de Frida Kahlo?"
 title_en: "Frida Kahlo's Voice?"
+description: "Resumen de nuestro análisis acústico-fonético de la grabación atribuida a Frida Kahlo, publicado en The International Journal of Speech, Language and the Law."
 date: 2025-10-13
 publish: True
-tags: [forensic, speech, voz, forense, frida, kahlo]
+tags: [forense, voz, frida, kahlo]
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
@@ -17,31 +18,20 @@ Como ocurre en estas cosas de hacer ciencia, algo no muy positivo es que el art�
 
 <!--more-->
 
-<details>
-  <summary><strong>Índice</strong></summary>
 
-- [La grabación](#la-grabación)
-- [Las inconsistencias](#las-inconsistencias)
-- [El escenario forense](#el-escenario-forense)
-- [El estándar forense](#el-estándar-forense)
-- [Los retos para el caso Frida Kahlo](#retos-para-el-caso-de-frida-kahlo)
-- [¿Entonces qué descrubrimos?](#entonces-qué-descubrimos)
-
-</details>
-
-### La grabación
+## La grabación
 
 Pues resulta que aunque tenemos mucha evidencia de cómo lucia la pintora Frida Kahlo, no sólo a través de la fotografías sino a través de sus pinturas, durante mucho tiempo no existía un registro de cómo se escuchaba ella. Eso cambió por ahí del 13 de junio de 2019 en el que [se hizo pública una grabación que se le atribuye a ella](https://www.gob.mx/cultura/prensa/anuncia-la-fonoteca-nacional-el-hallazgo-de-la-probable-voz-de-frida-kahlo-204289):
 
-<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A635647917&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/antena-radio-imer" title="IMER-NOTICIAS" target="_blank" style="color: #cccccc; text-decoration: none;">IMER-NOTICIAS</a> · <a href="https://soundcloud.com/antena-radio-imer/frida_kahlo_voz" title="Frida_Kahlo_voz" target="_blank" style="color: #cccccc; text-decoration: none;">Frida_Kahlo_voz</a></div>
+<iframe title="Grabación atribuida a Frida Kahlo (SoundCloud)" width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A635647917&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><p class="embed-source">Fuente: <a href="https://soundcloud.com/antena-radio-imer">IMER-NOTICIAS</a> · <a href="https://soundcloud.com/antena-radio-imer/frida_kahlo_voz">Frida_Kahlo_voz</a> (SoundCloud)</p>
 
 Esta grabación fue recuperada a través de un acervo del conductor conocido como [El bachiller](https://es.wikipedia.org/wiki/%C3%81lvaro_G%C3%A1lvez_y_Fuentes). Él estableció que se trataba de la famosa Pintora, además en sus notas establece que se trata de una pintora Mexicana "que ya no existe" por lo que los expertos deducen que probablemente fue hecha en 1953 o 1954. En la grabación se escucha a una mujer que lee un texto con título "Retrato de Diego" que describe al esposo de Frida Kahlo, el muralista [Diego Rivera](https://es.wikipedia.org/wiki/Diego_Rivera). 
 
-### Las inconsistencias
+## Las inconsistencias
 
 Hasta ese momento todo apuntaba a buenas noticias, surge una grabación de la Pintora y la información documental soporta hasta cierto grado que se trata de su voz. Hay aspectos que no permiten confirmarla al 100%, en particular algunos hechos se establecieron por memoria y puede ser la interpretación que la atribución es al texto leído y no necesariamente a la voz. Esta circunstancia se acentúa cuando la actriz [Mexicana Amparo Garrido establece que al escuchar la grabación siente que es su voz](https://es-la.facebook.com/denisemaerkeroficial/videos/locutora-desmiente-a-fonoteca-sobre-voz-de-frida-kahlo/615231858959987/). También se pone entredicho la [viabilidad de que la grabación la haya hecho Frida Kahlo](https://www.mexicodesconocido.com.mx/la-voz-que-se-le-atribuye-a-frida-kahlo-en-realidad-es-de-la-actriz-amparo-garrido.html), dado que sus últimos años la pasó postrada en cama y la grabación no refleja esta circunstancia.
 
-### El escenario forense
+## El escenario forense
 
 En ese momento la Fonoteca contacta a la Dra. Fernanda López experta en el análisis forense de la voz humana para ver si hay alguna técnica forense que se pueda aplicar alrededor de la grabación. En un mundo donde la IA nos permite confirmar nuestra identidad a través de la voz, uno se imaginaría que es muy fácil. Pero en realidad no es directo:
 
@@ -54,7 +44,7 @@ En ese momento la Fonoteca contacta a la Dra. Fernanda López experta en el aná
 
 Si determinamos que sí es ella, se cierra el caso, la grabación no es de Frida Kahlo; si determinamos que no es ella, sigue viva la posibilidad de que sí sea... como veremos todo siempre es más complicado y lleno de sutilezas.
 
-### El estándar forense
+## El estándar forense
 
 Cuando se analiza algo desde el estándar forense es necesario cuantificar una evidencia de forma contextualizada. No sólo es necesario determinar que tanto se liga la evidencia al caso, sino que hay contextualizar que tan común es la evidencia. Por ejemplo, si a la CSI se descubre en un sospechoso unos restos de vidrio azul, y efectivamente en la escena del crimen hay un vidrio azul roto. Uno podría asumir que es una evidencia muy fuerte, dado que el vidrio azul está presente tanto en el sospechoso como la escena. Sin embargo, uno tiene que considerar que tan común es el vidrio azul. Si la escena es el único lugar donde existe dicho vidrio azul pues indica una alta relación entre sospechoso y escena del crimen, si la mitad de las casas tienen vidrio azul pues ya no es lo mismo, la evidencia tiene menos peso. 
 
@@ -65,7 +55,7 @@ En el caso de la voz, el _Likehood ratio_ se calcula en dos pasos:
 * Qué tan parecida es la grabación **dubitada** con la **indubitada** (medida de similitud). Este es el procedimiento que hacen nuestros bancos cuando nos piden decir una frase, esa enunciación (dubitada) la comparan con la que tienen en su base de datos (indubitada). Si son suficientemente cercanas, nos dejan acceder a sus servicios.
 * Qué tan común es la grabación **dubitada** con respecto a la población (medida de tipicidad). Como podemos pensar ese aspecto, es si yo escuchará la voz en la grabación **dubitada** que tan fácil sería confundirla con la voz de alguien más. Para lograr esto, se tiene que comparar la grabación con grabaciones de la población (mujeres que paricipaban en la radio de los 50s).
 
-### Retos para el caso de Frida Kahlo
+## Retos para el caso de Frida Kahlo
 
 Ya tenemos casi todas las piezas... Sin embargo, hay varios retos y posible soluciones.
 
@@ -77,7 +67,7 @@ Ya tenemos casi todas las piezas... Sin embargo, hay varios retos y posible solu
 
 Como se podrán dar cuenta, se hizo una cantidad gigantesca de labor con las grabaciones para segmentarlas, y luego estos datos se procesaron en diferentes esquemas para: medir similitudes, medir tipicidades, para crear modelos de fusión, para validarlos, y finalmente calcular el escenario de que se trata de Amparo Garrido. 
 
-### ¿Entonces qué descubrimos?
+## ¿Entonces qué descubrimos?
 
 El análisis hecho encuentra evidencia limitada (LR bajo) de qué la grabación **dubitada** y la **indubitada** para cuando suponemos que es Amparo Garrido provengan de la misma persona. Aquí estoy especificando como evidencia limitada, porque no se pudo obtener un LR muy bajo que hubiera descartado de forma total la autoría de la actriz Amparo Garrido. Como parte del análisis descubrimos que la voz de la Actriz es sumamente maleable dado a que ella hacía doblaje por lo que su enunciación es muy amplia. Podemos decir que su voz de radio era muy típica y eso hace difícil obtener resultados definitivos, aun cuando se analizaron casos con sus propias grabaciones. 
 
