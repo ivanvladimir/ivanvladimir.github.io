@@ -1649,6 +1649,21 @@
                 DOI: "10.1007/3-540-45715-1_18"
 
     - chapter:
+        -   bibtex_label: meza26comooperan
+            title: ¿Cómo operan los algoritos? inteligencia artificial, machine learning y big data
+            book: 
+                title: "EL DERECHO A LA NO DISCRIMINACIÓN [ALGORÍTMICA], Experiencias, debates y desafíos en la era de la IA (Coordinadores Padrón y Morales)"
+                link: "https://www.juridicas.unam.mx/publicaciones/detalle-publicacion/301"
+            authors:
+                - Ivan Meza
+            pages: "63-81"
+            year: 2026
+            info:
+                ISBN: "9786076471050"
+                eISBN: "9786076471159"
+            links: !!omap
+                - preview: "https://www.dropbox.com/scl/fi/cbcduuq2km7njw3owbuiy/_C-mo_operan_los_algoritos_-inteligencia_artificial_machine_learning_y_big_data_ivan_meza-el_derecho_a_la_no_discriminacion_algoritmica_Experiencias_debates_y_desafios_en_la_era_de_la_IA_Padr-n_y_Morales_2026.pdf?rlkey=roje3k2klwg1j8id53hh2l1at&st=q76f46k0&dl=0"
+
         -   bibtex_label: meza26ethical
             title: Ethical Representation of Cultural Aspects in Robots
             book: 
