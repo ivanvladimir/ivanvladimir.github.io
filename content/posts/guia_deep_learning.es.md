@@ -3,7 +3,7 @@ title: "Aprendizaje profundo por tu cuenta"
 title_en: "Deep Learning on Your Own"
 date: 2018-01-12
 publish: True
-tags: [deep, machine-learning, deep-learning]
+tags: [deep learning, machine learning]
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
@@ -20,7 +20,7 @@ En la última década el aprendizaje profundo (*deep learning*, DL) se ha posici
 
 Parte del avance y éxito del campo se debe a la apertura y accesibilidad de recursos que permiten entender, replicar, mejorar y aplicar los sistemas basados en *DL*. Aquí una pequeña guía de como comenzar a adentrarse en el *deep learning.*
 
-### **Las malas noticias**
+## **Las malas noticias**
 
 Aunque existe una gran apertura del campo existen tres obstáculos que se tienen que sortear para volverse experto en el campo 
 
@@ -28,7 +28,7 @@ Aunque existe una gran apertura del campo existen tres obstáculos que se tienen
 - Aunque día con día surgen una gran cantidad de recursos para explicar y promover el campo la mayoría de estos están en idioma inglés. Así que se requiere de un dominio de este para poder tener acceso a este conocimiento (y bueno una vez comprendido el material se requiere generar versiones en español 😉) 
 - Es un campo en constante evolución, en un extremo tenemos un par de técnicas muy entendidas y consolidadas y en el otro extremo tenemos avances científicos que establecen el estado del arte del campo. Si uno quiere ir más allá de lo establecido implica estar al tanto de estos avances y estar dispuestos a leer artículos científicos que reporten este avance.
 
-### **La buena noticia**
+## **La buena noticia**
 
 Existen muchisimos recursos para aprender y acercarse al campo, aquí la lista, pero muchas veces basta con buscar en google, Quora, twitter y Stackoverflow 
 

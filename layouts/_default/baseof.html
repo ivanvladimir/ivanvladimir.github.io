@@ -31,7 +31,7 @@
 
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
-	<script defer src="https://use.fontawesome.com/releases/v5.8.0/js/all.js"></script>
+	<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.0/css/all.css">
     <link href="{{ .Site.BaseURL }}css/style.css" rel="stylesheet">
 
     {{/* KaTeX is a heavy CSS+JS bundle; only load it on pages that actually
@@ -47,7 +47,7 @@
     <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous" onload="renderMathInElement(document.body);"></script>
     {{ end }}
 
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"></script>
     {{ if $hasMath }}
 <script>
     document.addEventListener("DOMContentLoaded", function() {
@@ -75,11 +75,12 @@
     {{ partial "head-custom.html" . }}
   </head>
   <body>
+    <a class="skip-link" href="#contenido">{{ i18n "skip_to_content" }}</a>
     {{ block "header" . }}
       {{ partial "header" . }}
     {{ end }}
 
-	<section class="section">
+	<section class="section" id="contenido">
     	<div class="container">
 
 	{{ block "options" .}}

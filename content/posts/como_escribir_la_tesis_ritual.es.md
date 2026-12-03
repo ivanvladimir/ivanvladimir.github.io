@@ -1,11 +1,12 @@
 ---
+series: [tesis]
 title: "El ritual de escribir la tesis"
 title_en: "The Ritual of Writing the Thesis"
 title_small: "Tesis: Ritual"
 date: 2014-08-24
 publish: True
-tags: [computing, thesis, methodology, metodologia]
-author: Ivan V. Meza
+tags: [computación, tesis, metodología]
+author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
 cover: cover_tesis.jpg
@@ -25,7 +26,7 @@ ideas.
 {{< figure src="/~ivanvladimir/images/cat_ritual.jpg" >}}
 
 
-### Errores comunes
+## Errores comunes
 
 Antes de hablar de las sugerencias es bueno mencionar las estrategias que 
 harán dolorosa la escritura:
@@ -59,7 +60,7 @@ importante de la tesis es la investigación, ésta es la que tiene que ser
 perfecta y exhaustiva, la tesis es solo un documento en extenso de la 
 investigación.
 
-### Rituales
+## Rituales
 
 Mi recomendación para adquirir la disciplina de escribir es crear un ritual al 
 rededor del proceso. El propósito de este ritual debe indicarnos que en esa 

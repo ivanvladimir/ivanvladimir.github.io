@@ -3,7 +3,7 @@ title: Hello World
 date: 2013-07-03
 page: True
 type: teach
-author: Ivan V. Meza
+author: Ivan Vladimir Meza Ruiz
 language: en
 license: ccbysa
 ---

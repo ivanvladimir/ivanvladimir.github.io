@@ -1,2 +1,84 @@
 - id: permalink
   translation: "Enlace permanente"
+- id: copy
+  translation: "Copiar"
+- id: copied
+  translation: "¡Copiado!"
+- id: close
+  translation: "Cerrar"
+- id: share
+  translation: "Compartir"
+- id: share_heading
+  translation: "Comparte esta entrada"
+- id: copy_link
+  translation: "Copiar enlace"
+- id: email
+  translation: "Correo"
+- id: license_intro
+  translation: "Esta entrada se publica bajo"
+- id: rss_subscribe
+  translation: "Suscríbete por RSS"
+- id: post_older
+  translation: "Entrada anterior"
+- id: post_newer
+  translation: "Entrada siguiente"
+- id: notfound_title
+  translation: "No encontramos esta página"
+- id: notfound_body
+  translation: "Puede que la dirección haya cambiado o que la página ya no exista. Si llegaste desde un enlace compartido, busca la entrada en el blog."
+- id: notfound_home
+  translation: "Ir al inicio"
+- id: notfound_latest
+  translation: "Entradas recientes"
+- id: notfound_other
+  translation: "Page not found? Go to the site in"
+- id: table_filter
+  translation: "Filtra por estado, institución, «en línea», «2027»…"
+- id: table_count
+  translation: "Mostrando %d de %t"
+- id: table_none
+  translation: "Ningún programa coincide con «%s». Prueba con otra palabra."
+- id: readMore
+  translation: "Leer más"
+- id: skip_to_content
+  translation: "Saltar al contenido"
+- id: menu
+  translation: "Menú"
+- id: elsewhere
+  translation: "Redes y contacto"
+- id: machine_translation
+  translation: "traducción automática"
+- id: read_in_english
+  translation: "Read in English (machine translation)"
+- id: built_with
+  translation: "Hecho con"
+- id: series
+  translation: "Series"
+- id: series_part
+  translation: "Parte %d de %t"
+- id: comments_load
+  translation: "Ver comentarios"
+- id: comments_note
+  translation: "Los comentarios usan Disqus y se cargan solo si lo pides."
+- id: blog_archive
+  translation: "Todas las entradas"
+- id: table_hint
+  translation: "Escribe en el buscador para filtrar. En computadora también puedes ordenar con los encabezados."
+- id: pub_search_label
+  translation: "Buscar publicaciones"
+- id: pub_count
+  translation: "Mostrando %d de %t publicaciones"
+- id: pub_none
+  translation: "Ninguna publicación coincide con «%s» en título, autores, revista o año."
+- id: pub_clear
+  translation: "Borrar búsqueda"
+- id: pub_sections
+  translation: "Secciones de publicaciones"
+- id: scholar
+  translation: "Google Scholar"
+- id: pub_placeholder
+  translation: "Buscar por título, autor, revista o año"
+- id: cite
+  translation: "Citar"
+- id: cite_format
+  translation: "Formato de cita"

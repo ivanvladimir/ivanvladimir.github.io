@@ -1,2 +1,94 @@
 - id: permalink
   translation: "Permalink"
+- id: copy
+  translation: "Copy"
+- id: copied
+  translation: "Copied!"
+- id: close
+  translation: "Close"
+- id: share
+  translation: "Share"
+- id: share_heading
+  translation: "Share this post"
+- id: copy_link
+  translation: "Copy link"
+- id: email
+  translation: "Email"
+- id: license_intro
+  translation: "This post is published under"
+- id: rss_subscribe
+  translation: "Subscribe via RSS"
+- id: post_older
+  translation: "Older post"
+- id: post_newer
+  translation: "Newer post"
+- id: notfound_title
+  translation: "Page not found"
+- id: notfound_body
+  translation: "The address may have changed, or the page no longer exists. Most posts are in Spanish; try the blog."
+- id: notfound_home
+  translation: "Go to the home page"
+- id: notfound_latest
+  translation: "Latest posts"
+- id: notfound_other
+  translation: "¿No encuentras la página? Ve a la versión en"
+- id: table_filter
+  translation: "Filter by state, institution, \"online\", \"2027\"…"
+- id: table_count
+  translation: "Showing %d of %t"
+- id: table_none
+  translation: "Nothing matches \"%s\". Try another word."
+- id: readMore
+  translation: "Read more"
+- id: skip_to_content
+  translation: "Skip to content"
+- id: menu
+  translation: "Menu"
+- id: elsewhere
+  translation: "Elsewhere and contact"
+- id: machine_translation
+  translation: "machine translation"
+- id: read_in_english
+  translation: "Read in English (machine translation)"
+- id: built_with
+  translation: "Built with"
+- id: series
+  translation: "Series"
+- id: series_part
+  translation: "Part %d of %t"
+- id: comments_load
+  translation: "Show comments"
+- id: comments_note
+  translation: "Comments use Disqus and load only when you ask."
+- id: blog_archive
+  translation: "All posts"
+- id: table_hint
+  translation: "Type in the search box to filter. On a computer you can also sort by the column headers."
+- id: pub_search_label
+  translation: "Search publications"
+- id: pub_count
+  translation: "Showing %d of %t publications"
+- id: pub_none
+  translation: "No publication matches \"%s\" in title, authors, venue or year."
+- id: pub_clear
+  translation: "Clear search"
+- id: pub_sections
+  translation: "Publication sections"
+- id: journal_jcr
+  translation: "JCR journal articles"
+- id: journal
+  translation: "Indexed journal articles"
+- id: divulgation
+  translation: "Outreach"
+- id: year_pub
+  translation: "By year"
+- id: type_pub
+  translation: "By type"
+- id: scholar
+  translation: "Google Scholar"
+- id: pub_placeholder
+  translation: "Search by title, author, venue or year"
+- id: cite
+  translation: "Cite"
+- id: cite_format
+  translation: "Citation format"

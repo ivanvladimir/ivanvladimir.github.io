@@ -1,51 +1,43 @@
 {{ define "main" }}
-	<section class="section">
-    	<div class="container">
+	<article>
 
-	<h1 class="title is-2">
-		<a class="text-dark" href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>
-	</h1>
+	<h1 class="title is-2 is-size-3-mobile post-title">{{ .Title | markdownify }}</h1>
 
-<nav class="level">
-  <!-- Left side -->
-    <div class="level-left">
-	    <div class="level-item">
-{{ partial "post-date" . }}
-		</div>
+	<p class="post-meta is-size-6 has-text-grey-dark">
+		{{ partial "post-date" . }}
+		<span aria-hidden="true">·</span>
+		<a href="#compartir" data-title="{{ .Title | plainify | htmlUnescape }}" data-url="{{ .Permalink }}"
+			x-data @click="if (navigator.share) { $event.preventDefault(); navigator.share({ title: $el.dataset.title, url: $el.dataset.url }).catch(() => {}) }">
+			<span class="icon is-small"><i class="fas fa-share-alt" aria-hidden="true"></i></span> {{ i18n "share" }}</a>
+		{{- if and (eq .Lang "es") (not .IsTranslated) .Params.title_en }}
+		<span aria-hidden="true">·</span>
+		<a lang="en" href="{{ printf "https://translate.google.com/translate?sl=es&tl=en&u=%s" .Permalink }}" rel="noopener">{{ i18n "read_in_english" }}</a>
+		{{- end }}
+	</p>
+
+	{{ partial "post-series.html" . }}
+
+	<hr>
+	<div class="content is-large post-body">
+	{{ .Content }}
 	</div>
-    <div class="level-right">
-	    <div class="level-item">
-
 
 	{{ partial "post-tags" . }}
-    {{ partial "post-categories" . }}
-		</div>
-	</div>
-</nav>
 
-	<p></p>
-    <hr>
-		  <div class="content">
-		  <div class="content is-large">
-		  {{ .Content }}
-		  </div>
-		  </div>
-        {{ if .IsTranslated }}
-      <h4>{{ i18n "translations" }}</h4>
-      <ul>
-        {{ range .Translations }}
-        <li>
-          <a href="{{ .RelPermalink }}">{{ .Lang }}: {{ .Title }}</a>
-        </li>
-        {{ end }}
-      </ul>
-    {{ end }}
+	{{ if .IsTranslated }}
+	<h2 class="has-text-weight-semibold has-text-grey-dark mt-5 mb-2">{{ i18n "translations" }}</h2>
+	<ul class="post-links">
+		{{ range .Translations }}
+		<li><a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" lang="{{ .Lang }}">{{ .Title }}</a> <span class="has-text-grey-dark">({{ .Language.Label }})</span></li>
+		{{ end }}
+	</ul>
+	{{ end }}
 
-    {{ partial "related" . }}
-
-
- 	<br/>
-    {{ template "_internal/disqus.html" . }}
+	{{ partial "post-tables.html" . }}
+	{{ partial "post-share.html" . }}
+	{{ partial "post-end.html" . }}
+	{{ partial "related" . }}
+	{{ partial "post-comments.html" . }}
 
 	{{ $data := dict
 		"@context" "https://schema.org"
@@ -64,6 +56,5 @@
 	{{ $data | jsonify (dict "indent" "  ") | safeJS }}
 	</script>
 
-	</div>
-  	</section>
+	</article>
 {{ end }}

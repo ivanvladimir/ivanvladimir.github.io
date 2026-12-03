@@ -1,21 +1,19 @@
 {{ define "main" }}
+{{ partial "pub-card.html" . }}
     <div class="content">
-        <div class="content is-medium"
-            x-data="{
-                search: '',
-                    show_item(el) {
-                        return this.search === '' || el.textContent.toLowerCase().includes(this.search.toLowerCase())
-                    }
-        }">
+        <div class="content is-medium" x-data="pubSearch">
 
     <h1 class="subtitle is-3 h1-pill"> {{ .Params.title }} </h1>
 
-    <div class="field" style="max-width: 24rem;">
-        <div class="control has-icons-left">
-            <input class="input" type="text" placeholder='{{ i18n "placeholder"  }}' x-model="search">
-            <span class="icon is-left"><i class="fas fa-search"></i></span>
-        </div>
-    </div>
+    <nav class="pub-index" aria-label='{{ i18n "pub_sections" }}' x-show="!search">
+    <ul>
+    {{- range $k, $v := hugo.Data.publications }}{{ range $t, $info := $v }}
+        <li><a href="#{{ $t }}">{{ i18n $t }}</a></li>
+    {{- end }}{{ end }}
+    </ul>
+    </nav>
+
+    {{ partial "pub-search.html" . }}
 
 	{{ $s := newScratch }}
 	{{ $s.Set "index" 0 }}
@@ -27,8 +25,8 @@
 			{{ $type = $t }}
 			{{ $list = $info }}
 		{{ end }}
-		<div x-show="show_item($el)">
-			<h2 class="subtitle is-3 has-text-centered mt-6"> {{ i18n $type }} </h2>
+		<div x-show="any($el)">
+			<h2 id="{{ $type }}" class="subtitle is-3 mt-6">{{ i18n $type }}</h2>
 			{{ partial "publications.html" (dict "list" $list "type" $type "s" $s) }}
 		</div>
 	{{ end }}

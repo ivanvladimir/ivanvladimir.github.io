@@ -3,7 +3,7 @@ title: 'Red de "influencias" en tesis'
 title_en: "Network of \"Influences\" in Theses"
 date: 2023-01-17
 publish: True
-tags: [plagarism, graph network]
+tags: [plagio, graph network]
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
@@ -34,7 +34,7 @@ ilustran los problemas que uno enfrenta en el [Procesamiento de Lenguaje
 Natural](https://es.wikipedia.org/wiki/Procesamiento_de_lenguajes_naturales)
 (PLN) de manera sucinta así que hice estas notas.
 
-### Advertencia
+## Advertencia
 
 <div class="notification is-danger">
 Estas notas no representan ninguna evidencia legal de plagio. Para entender las
@@ -50,7 +50,7 @@ expandir lo que existe para su proceso de titulación no duden en contactarme. C
 sería poético que de esta situación surgieran más tesis.
 </div>
 
-### Pasos para construir una Red de "influencias" en tesis
+## Pasos para construir una Red de "influencias" en tesis
 
 El objetivo de las notas es ejemplicar como podemos saber que tesis
 influenciaron a otras tesis. En este caso la "influencia" consiste en repetir
@@ -70,7 +70,7 @@ esta decisión esperamos que al menos para las dos tesis que originaron todo est
 revuelo encontremos evidencia de coincidencia entre ellas.
 
 
-#### 1. Conseguir las tesis
+### 1. Conseguir las tesis
 
 Afortunadamente la [UNAM](https://www.unam.mx) cuenta con un
 [repositorio/plataforma](https://tesiunam.dgb.unam.mx) donde se encuentran las tesis
@@ -132,7 +132,7 @@ consideraciones con estos datos:
 2. Aquí solo vemos las tesis supervisadas con un nombre especifico, si existe
    otra tesis con una variante de ese nombre, no las estamos recuperando.
 
-#### 2. Preparar la tesis y limpiarlas
+### 2. Preparar la tesis y limpiarlas
 
 Ahora que tenemos los documentos _pdf_ no podemos trabajar directamente con
 ellos ya que el formato _pdf_ no es amigable. Una opción común es extraer el
@@ -189,7 +189,7 @@ ejemplifica en la siguiente tabla:
 |:--------------:|:------------------:
 | El gato, Minino, camina sobre la barda, su sombra se refleja en el piso. | gato minino camina sobre barda sombra refleja piso |
 
-####  Comparar dos tesis
+###  Comparar dos tesis
 
 Ahora que se tiene el texto "limpio" se puede comparar dos tesis directamente, como
 queremos ver como se influyeron las tesis tenemos que comparar todas contra
@@ -251,7 +251,7 @@ async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 </center>
 
 
-#### 4. Crear el grafo
+### 4. Crear el grafo
 
 Finalmente no hay que olvidar el adagio: [matrices son 
 grafos, grafos son
@@ -298,7 +298,7 @@ href="https://imgur.com/KdA3ZCo">View post on imgur.com</a></blockquote><script
 async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 </center>
 
-### ¿Qué sigue?
+## ¿Qué sigue?
 
 Como pueden ver hay más preguntas que respuestas
 

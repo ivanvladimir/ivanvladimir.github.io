@@ -2,5 +2,5 @@
 {{ $s := .s }}
 {{ range .list }}
 	{{ $s.Add "index" 1 }}
-	<div x-show="show_item($el)" class="has-text-black mb-5">{{ partial "publication.html" (dict "pub" . "type" $type "index" ($s.Get "index")) }}</div>
+	<div x-show="any($el)" class="has-text-black mb-5">{{ partial "publication.html" (dict "pub" . "type" $type "index" ($s.Get "index")) }}</div>
 {{ end }}

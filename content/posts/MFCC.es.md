@@ -13,7 +13,7 @@ Un problema que surge inmediatamente al trabajar con archivos de audio es
 la gran variabilidad de los valores en el dominio de la amplitud. Por
 ejemplo el siguiente audio[<sup>1</sup>](#footnotes):
 
-<iframe width="100%" height="166" scrolling="no" frameborder="no"
+<iframe title="Audio de ejemplo (SoundCloud)" width="100%" height="166" scrolling="no" frameborder="no"
 src="https://w.soundcloud.com/player/?url=http%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F85131770"></iframe>
 
 esta compuesto por una secuencia consecutiva de 984,000 valores/muestras
@@ -37,7 +37,7 @@ esto es necesaria la librería *audioprocessing* que estamos desarrollando
 en el [Grupo Golem](http://golem.iimas.unam.mx) y que está disponible en 
 [Audio Golem](http://golem.iimas.unam.mx/git?p=golemaudio.git;a=summary). 
 
-### El dominio de la frecuencia
+## El dominio de la frecuencia
 
 Como su nombre lo sugiere la frecuencia tiene que ver con periodicidad, en 
 este caso, periodicidad matemática. En términos matemáticos toda función 
@@ -68,7 +68,7 @@ información en formato de barras por grupos de frecuencias, es más nos
 dejan jugar con los límites de estas frecuencias para ecualizar el audio, 
 pero, por el momento no vamos a hablar de ecualización. 
 
-### El algoritmo
+## El algoritmo
 
 Los MFCCs van a representar a elementos en el dominio de la frecuencia, 
 nada más que vamos a utilizar alguna de nuestra intuición fonética para 
@@ -123,7 +123,7 @@ grabación (en este caso el *sample rate* de la grabación es de 16000
 muestras por segundo). 
 
 
-### Ventaneo
+## Ventaneo
 
 Como habíamos establecido dado que nuestra señal de audio no es periódica 
 no es posible calcular sus componentes en frecuencia para toda ella. Por 
@@ -166,7 +166,7 @@ grabación de manera continua con diferentes colores.
 Como pueden observar ambas ventanas se sobre imponen y de hecho comparten 
 valores entre sí, del 160 al 400.
 
-### Hamming
+## Hamming
 
 La ventana Hamming nos ayuda ha hacer *smooth* la información en la 
 ventana de la señal original, esto ayudará a filtrar frecuencias espurias 
@@ -190,7 +190,7 @@ src='http://turing.iimas.unam.mx/~ivanvladimir/images/mfcc_fig3.png'
 title="Ventana Hamming, un segmento de la señal y la señal tras aplicar la ventana Hamming"/>
 </center>
 
-### Transformada Discreta de Fourier
+## Transformada Discreta de Fourier
 
 La transformada discreta de Fourier es la operación que nos permite 
 calcular los componentes en el dominio de la frecuencia.
@@ -241,7 +241,7 @@ ahora con 257,000 valores. Es decir, el número de valores aumento de
 160,000 para los diez segundos, por lo que vamos a necesitar filtrar 
 algunos de estos valores.
 
-### Filtros Mel
+## Filtros Mel
 
 Un filtro Mel es un filtro triangular que ayuda a obtener información de 
 una banda de frecuencia.  Estas bandas están basadas en la percepción del 
@@ -307,7 +307,7 @@ periodograma y de los coeficientes Mel.
 title="Comparación del periodograma y los coeficientes Mel para el primer segundo de audio"/>
 </center>
 
-### Transformada coseno discreta
+## Transformada coseno discreta
 
 De hecho es la escala  *log* del la energía de los coeficientes MEL lo que 
 convierte a esta señal en un coeficiente *cepstral*.  El prefijo "*ceps*" 
@@ -345,7 +345,7 @@ title="MFCCs para el primer segundo de audio"/>
 </center>
 
 
-### Notas finales
+## Notas finales
 
 De esta forma es posible calcular los MFCCs para una señal. En resumen el 
 procedimiento fue: por ventana, identificar la energía para los 

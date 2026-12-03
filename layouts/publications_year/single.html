@@ -1,21 +1,9 @@
 {{ define "main" }}
+{{ partial "pub-card.html" . }}
 	    <div class="content">
-        <div class="content is-medium"
-            x-data="{
-                search: '',
-                    show_item(el) {
-                        return this.search === '' || el.textContent.toLowerCase().includes(this.search.toLowerCase())
-                    }
-        }">
+        <div class="content is-medium" x-data="pubSearch">
 
     <h1 class="subtitle is-3 h1-pill"> {{ .Params.title }} </h1>
-
-    <div class="field" style="max-width: 24rem;">
-        <div class="control has-icons-left">
-            <input class="input" type="text" placeholder='{{ i18n "placeholder"  }}' x-model="search">
-            <span class="icon is-left"><i class="fas fa-search"></i></span>
-        </div>
-    </div>
 
 	{{ $s := newScratch }}
 	{{ $s.Set "pub_year" (slice) }}
@@ -27,6 +15,18 @@
 		{{ end }}
 	{{ end }}
 
+	{{ $years := slice }}
+	{{ range sort ($s.Get "pub_year") "year" "desc" }}{{ $y := string .year }}{{ if not (in $years $y) }}{{ $years = $years | append $y }}{{ end }}{{ end }}
+	<nav class="pub-index" aria-label='{{ i18n "pub_sections" }}' x-show="!search">
+	<ul>
+	{{- range $years }}
+		<li><a href="#y{{ . }}">{{ . }}</a></li>
+	{{- end }}
+	</ul>
+	</nav>
+
+	{{ partial "pub-search.html" . }}
+
 	<div class="mt-5">
 	{{ $s.Set "year" "" }}
 	{{ $first := true }}
@@ -34,13 +34,13 @@
 	{{ range sort ($s.Get "pub_year") "year" "desc"}}
 			{{ if (ne ($s.Get "year") .year)}}
 				{{ if not $first }}</div>{{ end }}
-				<div x-show="show_item($el)">
-				<h2 class="subtitle is-3 has-text-centered mt-6"> {{ .year }} </h2>
+				<div x-show="any($el)">
+				<h2 id="y{{ .year }}" class="subtitle is-3 mt-6">{{ .year }}</h2>
 				{{ $s.Set "year" .year }}
 				{{ $first = false }}
 			{{ end}}
 		{{ $index = add $index 1 }}
-		<div x-show="show_item($el)" class="has-text-black mb-5">{{ partial "publication.html" (dict "pub" . "type" ._type "index" $index) }}</div>
+		<div x-show="any($el)" class="has-text-black mb-5">{{ partial "publication.html" (dict "pub" . "type" ._type "index" $index) }}</div>
 	{{ end }}
 	{{ if not $first }}</div>{{ end }}
 	</div>

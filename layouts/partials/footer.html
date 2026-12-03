@@ -1,33 +1,29 @@
 
-<footer class="footer has-background-black">
+<footer class="footer has-background-black has-text-grey-lighter">
   <div class="container">
 
 <div class="columns">
 		<div class="column">
-		<strong>Ivan Meza's homepage</strong><br/>
-			<a href="http://twitter.com/ivanvladimir" target="_blank"><i class="fab fa-twitter-square"></i></a>
-			<a href="https://github.com/ivanvladimir" target="_blank"><i class="fab fa-github-square"></i></a>
-			<a href="https://gitlab.com/ivanvladimir" target="_blank"><i class="fab fa-gitlab"></i></a>
-			<a href="http://ivanvladimir.tumblr.com" target="_blank"><i class="fab fa-tumblr-square"></i></a>
-			<a href="http://www.linkedin.com/in/ivanvladimir" target="_blank"><i class="fab fa-linkedin"></i></a>
-			<a href="http://www.youtube.com/user/ivanvladimir" target="_blank"><i class="fab fa-youtube-square"></i></a>
-			<a href="mailto:ivanvladimir.homepage@gmail.com" target="_blank"><i class="fa fa-envelope-square"></i></a>
+		<strong class="has-text-white">Ivan Vladimir Meza Ruiz</strong><br/>
+			<span class="social-icons is-size-4">
+			<a class="has-text-white-ter" href="https://twitter.com/ivanvladimir" target="_blank" rel="noopener" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter-square" aria-hidden="true"></i></a>
+			<a class="has-text-white-ter" href="https://github.com/ivanvladimir" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fab fa-github-square" aria-hidden="true"></i></a>
+			<a class="has-text-white-ter" href="https://gitlab.com/ivanvladimir" target="_blank" rel="noopener" aria-label="GitLab" title="GitLab"><i class="fab fa-gitlab" aria-hidden="true"></i></a>
+			<a class="has-text-white-ter" href="http://ivanvladimir.tumblr.com" target="_blank" rel="noopener" aria-label="Tumblr" title="Tumblr"><i class="fab fa-tumblr-square" aria-hidden="true"></i></a>
+			<a class="has-text-white-ter" href="http://www.linkedin.com/in/ivanvladimir" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+			<a class="has-text-white-ter" href="http://www.youtube.com/user/ivanvladimir" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><i class="fab fa-youtube-square" aria-hidden="true"></i></a>
+			<a class="has-text-white-ter" rel="me noopener" href="https://sigmoid.social/@ivanvladimir" target="_blank" aria-label="Mastodon" title="Mastodon"><i class="fab fa-mastodon" aria-hidden="true"></i></a>
+			<a class="has-text-white-ter" href="mailto:ivanvladimir.homepage@gmail.com" aria-label="{{ i18n "email" }}" title="{{ i18n "email" }}"><i class="fa fa-envelope-square" aria-hidden="true"></i></a>
+			</span>
 		</div>
 		<div class="column">
-		<strong>Developed using:</strong><br/>
-
-		<a href="https://gohugo.io/">Hugo</a>
+		<strong class="has-text-white">{{ i18n "built_with" }}</strong><br/>
+		<a class="has-text-white-ter" href="https://gohugo.io/">Hugo</a> · <a class="has-text-white-ter" href="https://bulma.io/">Bulma</a>
 		</div>
 		<div class="column">
-		<strong>Copyright 2018–{{ now.Year }} Ivan Vladimir Meza Ruiz</strong>
+		<strong class="has-text-white">Copyright 2018–{{ now.Year }} Ivan Vladimir Meza Ruiz</strong>
 		</div>
 	</div>
+	<p class="mt-5 has-text-centered"><a class="has-text-white-ter" href="#"><span class="icon is-small"><i class="fas fa-arrow-up" aria-hidden="true"></i></span> {{ i18n "backToTop" }}</a></p>
 </div>
-
-<br/>
-<p>
-<center>
-<a class="button is-info" href="#">{{ i18n "backToTop" }}</a>
-</center>
-</p>
 </footer>

@@ -3,7 +3,9 @@
      the page (users can still land on it via a post's tag link) but tell
      search engines not to index it. Also covers an empty taxonomy index
      (e.g. "categories", which nobody uses on this site). */}}
-{{ if eq .Kind "term" }}
+{{ if eq .Kind "404" }}
+<meta name="robots" content="noindex">
+{{ else if eq .Kind "term" }}
   {{ if lt (len .Pages) 3 }}
 <meta name="robots" content="noindex, follow">
   {{ end }}
@@ -22,10 +24,105 @@
 {{ end }}{{ end }}
 {{ end }}
 
+<script>if (navigator.share) document.documentElement.classList.add('can-share');</script>
 <style>
+  [x-cloak] { display: none !important; }
+  .can-share .share-fallback { display: none !important; }
+
+  /* Skip link: hidden until focused by keyboard. */
+  .skip-link { position: absolute; left: 0.5rem; top: -3rem; z-index: 50; padding: 0.5rem 1rem;
+    background: #fff; color: #485fc7; border: 2px solid #485fc7; border-radius: 4px; }
+  .skip-link:focus { top: 0.5rem; }
+
+  /* Banner: full on landing pages, a thin strip above posts and the 404 page. */
+  .hero .cover { display: block; width: 100%; height: auto; }
+  .hero .cover.cover-strip { height: 4.5rem; object-fit: cover; object-position: center 55%; }
+  .social-icons a + a { margin-left: 0.6em; }
+
+  /* Post header, series box and end-of-post lists. */
+  .post-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.5rem; margin-top: -0.75rem; }
+  .post-series { max-width: 65ch; border: 1px solid #ededed; border-radius: 6px; padding: 0.5rem 0.875rem; }
+  .post-series summary { cursor: pointer; }
+  .post-links { list-style: disc; margin-left: 1.25rem; }
+  .post-links li + li { margin-top: 0.35rem; }
+
+  /* Blog index: one column at reading measure, items separated by space, not boxes. */
+  .post-list { max-width: 46rem; }
+  .post-list .post-item + .post-item { margin-top: 2.5rem; }
+  .post-excerpt { line-height: 1.6; max-width: 65ch; margin-bottom: 0.25rem; }
+  .post-series-index ul { list-style: disc; margin-left: 1.25rem; }
+
+  /* Blog post reading type. Body stays the system sans (DESIGN.md); prose is
+     capped at a readable measure while tables, embeds and figures keep full width.
+     Posts use ### as their section level, so h3 carries section weight. */
+  .post-title { text-wrap: balance; }
+  .post-body { text-wrap: pretty; }
+  .post-body > p, .post-body > ul, .post-body > ol, .post-body > blockquote,
+  .post-body > dl, .post-body > details, .post-body > h2, .post-body > h3,
+  .post-body > h4, .post-body > h5, .post-body > h6, .post-body > .footnotes {
+    max-width: 65ch;
+  }
+  .post-body h2, .post-body h3, .post-body h4, .post-body h5 {
+    text-wrap: balance;
+    line-height: 1.25;
+    margin-top: 1.6em;
+    margin-bottom: 0.6em;
+  }
+  .post-body h2 { font-size: 1.3em; }
+  .post-body h3 { font-size: 1.2em; }
+  .post-body h4 { font-size: 1.05em; }
+  .post-body h5 { font-size: 1em; }
+  .post-body iframe { max-width: 100%; }
+  @media screen and (max-width: 768px) {
+    .content.is-large.post-body { font-size: 1.0625rem; line-height: 1.6; }
+  }
+
+  /* Post tables: sticky header, visible sort cue (tablesort sets aria-sort),
+     filter box above long tables, stacked cards on phones. */
+  .post-body .table-filter { max-width: 28rem; font-size: 1rem; }
+  .post-body table thead th { position: sticky; top: 0; background: #fff; z-index: 1; }
+  .post-body table th[role="columnheader"] { cursor: pointer; white-space: nowrap; }
+  .post-body table th[role="columnheader"]:focus-visible { outline: 2px solid #485fc7; outline-offset: -2px; }
+  .post-body table th[role="columnheader"]::after {
+    content: ""; display: inline-block; margin-left: 0.4em; vertical-align: middle;
+    border: 0.3em solid transparent; border-top-color: #7a7a7a; margin-top: 0.3em;
+  }
+  .post-body table th[aria-sort="ascending"]::after { border-top-color: transparent; border-bottom-color: #485fc7; margin-top: -0.3em; }
+  .post-body table th[aria-sort="descending"]::after { border-top-color: #485fc7; }
+  @media screen and (max-width: 768px) {
+    .post-body table:not(.is-cards) { display: block; overflow-x: auto; }
+    .post-body table.is-cards thead { display: none; }
+    .post-body table.is-cards, .post-body table.is-cards tbody,
+    .post-body table.is-cards tr, .post-body table.is-cards td { display: block; width: 100%; }
+    .post-body table.is-cards tr {
+      border: 1px solid #dbdbdb; border-radius: 6px;
+      padding: 0.75rem 1rem; margin-bottom: 1rem;
+    }
+    .post-body table.is-cards tr[hidden] { display: none; }
+    .post-body table.is-cards td { border: 0; padding: 0.2rem 0; }
+    .post-body table.is-cards td::before {
+      content: attr(data-label); display: block;
+      font-size: 0.75rem; font-weight: 600; color: #4a4a4a; text-transform: none;
+    }
+    .post-body table.is-cards td:first-child { font-size: 1.15em; font-weight: 600; padding-bottom: 0.4rem; }
+    .post-body table.is-cards td:first-child::before, .post-body table.is-cards td:empty,
+    .post-body table.is-cards td.is-repeat { display: none; }
+    .post-body table.is-cards.has-subtitle td:nth-child(2) { color: #4a4a4a; padding-top: 0; padding-bottom: 0.5rem; }
+    .post-body table.is-cards.has-subtitle td:nth-child(2)::before { display: none; }
+  }
+
   /* Pill-style page headings for section landing pages (publications, students,
      teaching, projects, resources, info, etc). Excludes the blog (/posts/, /post/),
      which keeps its default left-aligned title. */
+  /* Publications: index of types or years above the search. */
+  .content .pub-index ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; margin: 0 0 1.25rem; padding: 0; font-size: 1rem; }
+  .content .pub-index li { margin: 0; }
+  .content .pub-index a { display: inline-block; padding: 0.25rem 0; }
+  .content h2[id] { scroll-margin-top: 1rem; }
+  @media screen and (max-width: 768px) {
+    .box .buttons.are-small .button { height: 2.75rem; font-size: 0.875rem; }
+  }
+
   h1.h1-pill {
     display: table;
     margin: 0 0 1.5rem auto;

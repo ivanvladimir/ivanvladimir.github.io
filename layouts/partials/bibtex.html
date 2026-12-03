@@ -6,25 +6,21 @@
 {{- else if in (slice "chapter" "ln") $type }}{{ $entrytype = "incollection" }}
 {{- else if eq $type "tech" }}{{ $entrytype = "techreport" }}
 {{- end -}}
-{{- $s := newScratch -}}
-{{- range $pub.links -}}
-  {{- range $k, $v := . -}}
-    {{- if eq $k "doi" }}{{ $s.Set "doi" $v }}{{ end -}}
-    {{- if eq $k "link" }}{{ $s.Set "url" $v }}{{ end -}}
-  {{- end -}}
-{{- end -}}
-{{- if reflect.IsMap $pub.info -}}
-  {{- with $pub.info.DOI }}{{ if not ($s.Get "doi") }}{{ $s.Set "doi" . }}{{ end }}{{ end -}}
-{{- end -}}
+{{- $ids := partial "pub-ids.html" $pub -}}
+{{- /* LaTeX specials in text fields would break the reader's build. */ -}}
+{{- $esc := `([&%#_])` -}}
+{{- $title := replaceRE $esc `\$1` $pub.title -}}
+{{- $venue := replaceRE $esc `\$1` (printf "%v" (or $pub.book.title "")) -}}
+{{- $authors := slice -}}{{- range $pub.authors }}{{ $authors = $authors | append (replaceRE $esc `\$1` (trim (replaceRE `\s+` " " .) " ")) }}{{ end -}}
 @{{ $entrytype }}{ {{- $pub.bibtex_label -}},
-  title     = {{"{"}}{{ $pub.title }}{{"}"}},
-  author    = {{"{"}}{{ delimit $pub.authors " and " }}{{"}"}},
+  title     = {{"{"}}{{ $title }}{{"}"}},
+  author    = {{"{"}}{{ delimit $authors " and " }}{{"}"}},
 {{- if eq $entrytype "article" }}
-  journal   = {{"{"}}{{ $pub.book.title }}{{"}"}},
+  journal   = {{"{"}}{{ $venue }}{{"}"}},
 {{- else if eq $entrytype "techreport" }}
-  institution = {{"{"}}{{ $pub.book.title }}{{"}"}},
+  institution = {{"{"}}{{ $venue }}{{"}"}},
 {{- else }}
-  booktitle = {{"{"}}{{ $pub.book.title }}{{"}"}},
+  booktitle = {{"{"}}{{ $venue }}{{"}"}},
 {{- end }}
 {{- with (or $pub.vol $pub.volume) }}
   volume    = {{"{"}}{{ . }}{{"}"}},
@@ -33,10 +29,10 @@
   pages     = {{"{"}}{{ . }}{{"}"}},
 {{- end }}
   year      = {{"{"}}{{ printf "%v" $pub.year }}{{"}"}},
-{{- with ($s.Get "doi") }}
+{{- with $ids.doi }}
   doi       = {{"{"}}{{ . }}{{"}"}},
 {{- end }}
-{{- with ($s.Get "url") }}
+{{- with $ids.url }}
   url       = {{"{"}}{{ . }}{{"}"}},
 {{- end }}
 }

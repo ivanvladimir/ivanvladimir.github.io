@@ -4,7 +4,7 @@ title_en: "How to Read a Scientific Paper... (in Computer Science... in Machine 
 title_small: "Como leer un artículo"
 date: 2014-03-22
 publish: True
-tags: [computing, article, methodology, science, metodologia, ciencia]
+tags: [computación, artículo, metodología, ciencia]
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa

@@ -3,54 +3,65 @@
 {{- $index := .index -}}
 {{- $hideTitle := .hide_title -}}
 {{- $slug := partial "pub-slug.html" (dict "pub" $pub "type" $type) -}}
-<div class="box" x-data="{ open: false, copied: false }">
+{{- /* Both name forms are searchable: the full name and the "Meza, I." the card shows. */ -}}
+{{- $names := slice -}}{{- range $pub.authors }}{{ $names = $names | append (partial "author-full.html" .) (partial "author.html" .) }}{{ end -}}
+<div class="box" data-search="{{ $pub.title }} {{ delimit $names " " }} {{ $pub.book.title }} {{ $pub.year }}"
+	x-data="pubCard"
+	@keydown.escape.window="close()">
 	{{ if not $hideTitle }}
-	<h3 class="title is-5 is-spaced mb-2">{{ with $index }}<span class="tag is-rounded is-link mr-2">{{ . }}</span>{{ end }}{{ $pub.title }}</h3>
+	<h3 class="title is-5 is-spaced mb-2">{{ with $index }}<span class="tag is-rounded is-link mr-2" aria-hidden="true">{{ . }}</span>{{ end }}{{ $pub.title }}</h3>
 	{{ end }}
 	<p class="subtitle is-6 has-text-grey-dark mb-2">
 		{{ partial "authors.html" (dict "authors" $pub.authors "size" (sub (len $pub.authors) 2)) }}
 	</p>
-	<p class="mb-3">
-		<em>{{ with $pub.book.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $pub.book.title }}</a>{{ else }}{{ $pub.book.title }}{{ end }}</em>{{ with (or $pub.vol $pub.volume) }}, Vol. {{ . }}{{ end }}{{ with $pub.pages }}, pp. {{ . }}{{ end }}. <strong>{{ $pub.year }}</strong>.
+	<p class="mb-3 is-size-6">
+		<em>{{ with $pub.book.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $pub.book.title }}</a>{{ else }}{{ $pub.book.title }}{{ end }}</em>{{ with (or $pub.vol $pub.volume) }}, Vol. {{ . }}{{ end }}{{ with $pub.pages }}, pp. {{ replaceRE `-+` "–" (printf "%v" .) }}{{ end }}. <strong>{{ $pub.year }}</strong>.
 	</p>
 
-	<div class="buttons are-small">
+	<div class="buttons are-small mb-0">
 		{{ range $pub.links }}
 		{{ range $k, $val := . }}
 		{{ if $val }}
 		<a class="button is-light" href="{{ $val }}" target="_blank" rel="noopener">
-			<span class="icon"><i class="fas {{ if eq $k "pdf" }}fa-file-pdf{{ else }}fa-external-link-alt{{ end }}"></i></span>
+			<span class="icon"><i class="fas {{ if eq $k "pdf" }}fa-file-pdf{{ else }}fa-external-link-alt{{ end }}" aria-hidden="true"></i></span>
 			<span>{{ if or (eq $k "pdf") (eq $k "doi") }}{{ upper $k }}{{ else }}{{ humanize $k }}{{ end }}</span>
 		</a>
 		{{ end }}
 		{{ end }}
 		{{ end }}
-		<button type="button" class="button is-light is-link" @click="open = true">
-			<span class="icon"><i class="fas fa-quote-right"></i></span>
-			<span>BibTeX</span>
+		<button type="button" class="button is-light is-link" @click="show(fmt, $el)">
+			<span class="icon"><i class="fas fa-quote-right" aria-hidden="true"></i></span>
+			<span>{{ i18n "cite" }}</span>
 		</button>
+		{{- if not $hideTitle }}
 		<a class="button is-light" href="{{ relLangURL (printf "publication/%s/" $slug) }}">
-			<span class="icon"><i class="fas fa-link"></i></span>
+			<span class="icon"><i class="fas fa-link" aria-hidden="true"></i></span>
 			<span>{{ i18n "permalink" }}</span>
 		</a>
+		{{- end }}
 	</div>
 
-	<div class="modal" :class="{ 'is-active': open }">
-		<div class="modal-background" @click="open = false"></div>
+	<div class="modal" :class="{ 'is-active': open }" role="dialog" aria-modal="true" aria-labelledby="cite-{{ $slug }}" x-ref="dialog" @keydown.tab="trap($event)">
+		<div class="modal-background" @click="close()"></div>
 		<div class="modal-card">
 			<header class="modal-card-head">
-				<p class="modal-card-title">BibTeX</p>
-				<button class="delete" aria-label="close" @click="open = false"></button>
+				<p class="modal-card-title" id="cite-{{ $slug }}" >{{ i18n "cite" }}</p>
+				<button type="button" class="delete" aria-label='{{ i18n "close" }}' @click="close()"></button>
 			</header>
 			<section class="modal-card-body">
-				<pre class="bibtex-block" x-ref="bibtex">{{ partial "bibtex.html" (dict "pub" $pub "type" $type) }}</pre>
+				<div class="buttons has-addons mb-3" role="group" aria-label='{{ i18n "cite_format" }}'>
+					<button type="button" class="button is-small" :class="fmt === 'bibtex' && 'is-link is-selected'" :aria-pressed="fmt === 'bibtex'" @click="fmt = 'bibtex'; copied = false">BibTeX</button>
+					<button type="button" class="button is-small" :class="fmt === 'apa' && 'is-link is-selected'" :aria-pressed="fmt === 'apa'" @click="fmt = 'apa'; copied = false">APA</button>
+				</div>
+				<pre class="bibtex-block" x-ref="bibtex" x-show="fmt === 'bibtex'">{{ partial "bibtex.html" (dict "pub" $pub "type" $type) }}</pre>
+				<p class="apa-block" x-ref="apa" x-show="fmt === 'apa'" x-cloak>{{ partial "apa.html" (dict "pub" $pub "type" $type) }}</p>
 			</section>
 			<footer class="modal-card-foot">
-				<button class="button is-link" @click="navigator.clipboard.writeText($refs.bibtex.innerText); copied = true; setTimeout(() => copied = false, 1500)">
+				<button type="button" class="button is-link" x-ref="copy" @click="copy()">
 					<span x-show="!copied">{{ i18n "copy" }}</span>
 					<span x-show="copied" x-cloak>{{ i18n "copied" }}</span>
 				</button>
-				<button type="button" class="button" @click="open = false">{{ i18n "close" }}</button>
+				<button type="button" class="button" @click="close()">{{ i18n "close" }}</button>
 			</footer>
 		</div>
 	</div>

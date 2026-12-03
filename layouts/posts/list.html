@@ -1,71 +1,47 @@
 {{ define "main" }}
-
-<h1 class="title is-2 has-text-centered mt-5"> {{ .Title }} </h1>
-
-{{ with .Content }}
-<section class="section">
-    <div class="container content">
-    {{ . }}
-    </div>
-</section>
-{{ end }}
+<div class="post-list">
+<h1 class="title is-2 is-size-3-mobile">{{ .Title }}</h1>
+{{ with .Content }}<div class="content">{{ . }}</div>{{ end }}
 
 {{ if eq .Lang "en" }}
 
-{{ $esPosts := slice }}
-{{ range hugo.Sites }}
-    {{ if eq .Language.Lang "es" }}
-        {{ range (where .RegularPages "Section" "posts").ByDate.Reverse }}
-            {{ if .Params.title_en }}
-                {{ $esPosts = $esPosts | append . }}
-            {{ end }}
-        {{ end }}
-    {{ end }}
-{{ end }}
-
+{{- $esPosts := slice }}
+{{- range hugo.Sites }}{{ if eq .Language.Lang "es" }}
+	{{- range (where .RegularPages "Section" "posts").ByDate.Reverse }}
+		{{- if .Params.title_en }}{{ $esPosts = $esPosts | append . }}{{ end }}
+	{{- end }}
+{{- end }}{{ end }}
+<p class="has-text-grey-dark mb-5">These posts are written in Spanish; each link opens a Google machine translation in a new tab.</p>
 {{ $pag := .Paginate $esPosts }}
 {{ range $pag.Pages }}
-
-{{ $enTitle := .Params.title_en }}
-<section class="section">
-    <div class="container">
-
-    <h2 class="title is-2">
-        <a class="text-dark" href="{{ printf `https://translate.google.com/translate?sl=es&tl=en&u=%s` .Permalink }}" target="_blank" rel="noopener">{{ $enTitle }}</a>
-    </h2>
-    {{ partial "post-date" . }}
-
-	</div>
-</section>
-
+<article class="post-item">
+	<h2 class="title is-5 mb-1"><a class="has-text-dark" href="{{ printf `https://translate.google.com/translate?sl=es&tl=en&u=%s` .Permalink }}" target="_blank" rel="noopener">{{ .Params.title_en }} <span class="icon is-small has-text-grey"><i class="fas fa-external-link-alt" aria-hidden="true"></i></span><span class="is-sr-only"> ({{ i18n "machine_translation" }}, opens in a new tab)</span></a></h2>
+	<p class="is-size-6 has-text-grey-dark">{{ partial "post-date" . }} · <span lang="es">{{ .Title | markdownify }}</span></p>
+</article>
 {{ end }}
-
 {{ partial "paginator" . }}
 
 {{ else }}
 
-{{ $truncate := default true .Site.Params.truncate }}
+{{- if eq .Paginator.PageNumber 1 }}
+{{- with site.Taxonomies.series }}
+<nav class="post-series-index mb-6" aria-labelledby="series-heading">
+	<h2 id="series-heading" class="is-size-6 has-text-weight-semibold has-text-grey-dark mb-2">{{ i18n "series" }}</h2>
+	<ul>
+		{{- range .ByCount }}
+		<li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a> <span class="has-text-grey-dark">· {{ .Count }}</span></li>
+		{{- end }}
+	</ul>
+</nav>
+{{- end }}
+{{- end }}
+
 {{ range .Paginator.Pages }}
-
-{{ if (ne .Page.Params.no_index true) }}
-
-<section class="section">
-    <div class="container">
-
-    {{ if $truncate }}
-        {{ .Render "summary" }}
-    {{ else }}
-        {{ .Render "content" }}
-    {{ end }}
-	</div>
-</section>
-
-{{ end }}
-
+{{ if ne .Params.no_index true }}{{ .Render "summary" }}{{ end }}
 {{ end }}
 
 {{ partial "paginator" . }}
 
 {{ end }}
-
+</div>
 {{ end }}

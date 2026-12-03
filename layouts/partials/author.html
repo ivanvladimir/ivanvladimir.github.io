@@ -1,1 +1,14 @@
-{{delimit (last 1 (split . " ")) "" }}, {{substr (delimit (first 1 (split . " ")) "") 0 1 }}.
+{{- /* "Family, I." for cards and APA. Data may write "Family, Given" when the
+     family name has several words (Garcia Flores, del Campo); otherwise the
+     last word is taken as the family name. */ -}}
+{{- $n := trim (replaceRE `\s+` " " .) " " -}}
+{{- $family := "" -}}{{- $given := "" -}}
+{{- if strings.Contains $n "," -}}
+  {{- $p := split $n "," -}}
+  {{- $family = trim (index $p 0) " " -}}{{- $given = trim (index $p 1) " " -}}
+{{- else -}}
+  {{- $parts := split $n " " -}}
+  {{- $family = index (last 1 $parts) 0 -}}{{- $given = index $parts 0 -}}
+{{- end -}}
+{{- $family }}, {{ substr $given 0 1 }}.
+{{- /**/ -}}

@@ -1,9 +1,10 @@
 ---
+series: [maestrias-ia]
 title: "Maestrías para estudiar Inteligencia Artificial (2)"
 title_en: "Master's Programs to Study Artificial Intelligence (2)"
 date: 2025-12-08
 publish: True
-tags: [maestria, posgrduate, artificial intelligence, inteligencia artificial]
+tags: [maestría, posgrado, inteligencia artificial]
 author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
@@ -19,7 +20,6 @@ crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 src="https://cdnjs.cloudflare.com/ajax/libs/tablesort/5.2.1/sorts/tablesort.number.min.js"
 crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
-<br/>
 Hace menos de dos años publiqué <a href='{{< ref "convocatorias_maestrias_ia" >}}'> una lista de maestrías públicas en las que se puede estudiar Inteligencia Artificial (IA)</a>, dado que el ecosistema ha cambiado mucho, he decidido ampliar la lista y agregar un par de respuestas a preguntas comunes que me han hecho.
 
 <!--more-->
@@ -34,7 +34,7 @@ Hace menos de dos años publiqué <a href='{{< ref "convocatorias_maestrias_ia" 
   </ul>
 </details>
 
-#### ¿Por qué estudiar una maestría en Inteligencia Artificial?
+## ¿Por qué estudiar una maestría en Inteligencia Artificial?
 
 El por qué estudiar una maestría es una decisión muy personal, algunas de las razones que he escuchado a través de los años son: el deseo de especializarse para acercarse y/o profundizar en el campo de estudio, para mejorar las perspectivas laborales, por querer continuar o regresar a ser estudiante, para participar en la práctica o investigación de técnicas y metodologías del campo, etc. Desafortunadamente, el estudio de una maestría no está garantizado ya que uno depende de circunstancias externas como: ser aceptado/da en un posgrado o tener el apoyo para pasar de un año a dos siendo estudiante de nuevo; también hay otras circunstancias personales como si uno trabaja, la disposición a abandonar ese estilo de vida para ser estudiante de nuevo, o tener acceso a otras vías de especialización como son diplomados o certificaciones. 
 
@@ -42,7 +42,7 @@ Por otro lado en los últimos años la IA se ha vuelto un campo de estudio muy i
 
 En el caso específico de una maestría de IA uno será expuesto a conocimiento fundamental (establecido) y del estado del arte (más reciente) que conforman a la Inteligencia Artificial con el fin de adentrarse, practicar o establecer conocimiento de algunos de los elementos de la IA. Estas dinámicas se logran en un esquema de enseñanza escolarizada formal (ej. clases, calificaciones, proyecto final, etc.). Entonces, uno debe estudiar una maestría de IA si ha identificado alguna razón para estudiar una maestría, si está interesado/da en el emocionante campo de la IA, y quiere y puede tener la experiencia escolarizada formal. 
 
-#### ¿Cuál es la mejor maestría para estudiar Inteligencia Artificial en México?
+## ¿Cuál es la mejor maestría para estudiar Inteligencia Artificial en México?
 
 En realidad no existe una mejor, de hecho veremos que muchas no son de IA sino de Ciencias Computacionales, entonce más bien hay que poner atención a un conjunto de factores que se aunan con aspectos personales de cada estudiante para generar una experiencia positiva. Algunos de los factores relevantes que he visto son:
 
@@ -54,7 +54,7 @@ En realidad no existe una mejor, de hecho veremos que muchas no son de IA sino d
 * **Tema de proyecto terminal** No solo es necesario hacer un _match_ entre el tema y la tutora o turor, sino también es importante, y en realidad mucho más importante la relación entre el tema y estudiante. Al final de la experiencia, el tema del trabajo terminal será un diferenciador de la especialización alcanzada, por lo que el tema debe escogerse para satisfacer la curiosidad de este y uno debe tener la certeza que ante las barreras que se enfrenten se podrá voltear a ver el tema y decidir continuar trabajando.  
 * **Tiempo efectivo para realizar proyecto final** De los puntos anteriores queda claro que el tiempo de esfuerzo dedicado a la maestría es muy importante. De este esfuerzo, es deseable que se le dedique al proyecto terminal una buena cantidad. Diferentes posgrados determinan diferentes estrategias y calendarios para la realización del proyecto. Entre más tiempo esté destinado al proyecto esto repercute en un mejor proyecto, que potencialmente desemboca en una experiencia más completa que permite la publicación de resultados robustos, presentación de dichos resultados a diferentes audiencias y lo más seguro que sea un trabajo del cual se esté muy orgulloso. 
 
-#### ¿Cómo estudiar una maestría en IA si vienes de una carrera alterna?
+## ¿Cómo estudiar una maestría en IA si vienes de una carrera alterna?
 
 En los últimos años una pregunta recurrente es como estudiar una maestría en IA si uno no tiene antecedentes de los campos conocidos como STEM (ciencia, tecnología, ingeniería y matemáticas). Esto en realidad es una desventaja mayor ya que los programas en México no están preparados para lograr una transición sistematizada, los programas requieren que uno provenga de campos afines, lo cual evidentemente es una lástima y en el caso del estudio y práctica de la IA una oportunidad perdida. Ante esta circunstancia algunas opciones que hemos identificado son:
 
@@ -64,12 +64,12 @@ En los últimos años una pregunta recurrente es como estudiar una maestría en 
 
 Dejo <a href="https://ivanvladimir.notion.site/Lista-de-recursos-8695b4dfdffc46dbb6c4f3f2ed7e51c9">esta lista con algunos de los recursos que hemos recolectado</a> en <a href="https://l52mas.gitlab.io/">el laboratorio que coordino</a> para comenzar de forma autodidacta.
 
-#### Lista de maestrías en IA en México
+## Lista de maestrías en IA en México
                                                                                                                                                                                                                                                              
-<div class="notification is-warning is-size-7" target="_blank">
+<div class="notification">
 Estaré actualizando la información periódicamente; si ves un error o quieres agregar información puedes escribirme <a href="mailto:ivanvladimir+maestria@gmail.com" target="_blank">aquí.</a>
 </div>
-<div class="notification is-danger is-size-7" target="_blank">
+<div class="notification">
 La información aquí no necesariamente corresponde con los procesos de cada institución, checa las
 convocatorias y las páginas oficiales para entender bien estos procesos y las fechas asociadas. 
 </div>
@@ -96,9 +96,9 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Hermosillo</td>
         <td>Sonora</td>
-        <td><a href="https://mcd.unison.mx/wp-content/uploads/2025/11/convocatoria2026.pdf" target="_blank">📑</a></td>
+        <td><a href="https://mcd.unison.mx/wp-content/uploads/2025/11/convocatoria2026.pdf" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
-        <td>Existe una colegiatura <span class="tag is-success" target="_blank">Próximamente</span> </td>
+        <td>Existe una colegiatura <span class="tag is-success is-light">Próximamente</span> </td>
     </tr>
     <tr>
         <td><a href="https://www.infotec.mx/MCDI" target="_blank">Ciencia de Datos e Información</a></td>
@@ -106,7 +106,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Tlalpan</td>
         <td>Ciudad de México</td>
-        <td><a href="https://www.infotec.mx/work/models/Infotec/Resource/613/30/images/CONVOCATORIA_MAESTRIA_INFOTEC_2026.pdf" target="_blank">📑</a></td>
+        <td><a href="https://www.infotec.mx/work/models/Infotec/Resource/613/30/images/CONVOCATORIA_MAESTRIA_INFOTEC_2026.pdf" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
         <td>Es una maestría con dos cedes: Ciudad de México y Aguascalientes</td>
     </tr>
@@ -116,7 +116,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Aguascalientes</td>
         <td>Aguascalientes</td>
-        <td><a href="https://www.infotec.mx/work/models/Infotec/Resource/613/30/images/CONVOCATORIA_MAESTRIA_INFOTEC_2026.pdf" target="_blank">📑</a></td>
+        <td><a href="https://www.infotec.mx/work/models/Infotec/Resource/613/30/images/CONVOCATORIA_MAESTRIA_INFOTEC_2026.pdf" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
         <td>Es una maestría con dos cedes: Ciudad de México y Aguascalientes</td>
     </tr>
@@ -126,7 +126,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Azcapotzalco</td>
         <td>Ciudad de México</td>
-        <td><a href="https://posgradoscbi.azc.uam.mx/maestria-en-ciencias-de-la-computacion/" target="_blank">📑</a></td>
+        <td><a href="https://posgradoscbi.azc.uam.mx/maestria-en-ciencias-de-la-computacion/" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
         <td>Distingue mexicanos/extranjeros</td>
     </tr>
@@ -136,7 +136,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Puebla</td>
         <td>Puebla</td>
-        <td><a href="https://maestriafcc.cs.buap.mx/2025/Extenso_Convocatoria_Editable_2025_%20MAESTRIA%20EN%20CIENCIAS%20DE%20LA%20COMPUTACION.pdf" target="_blank">📑</a></td>
+        <td><a href="https://maestriafcc.cs.buap.mx/2025/Extenso_Convocatoria_Editable_2025_%20MAESTRIA%20EN%20CIENCIAS%20DE%20LA%20COMPUTACION.pdf" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
         <td></td>
     </tr>
@@ -146,7 +146,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Ensenada</td>
         <td>Baja California</td>
-        <td><a href="https://posgrados.cicese.mx/aspirantes/convocatorias" target="_blank">📑</a></td>
+        <td><a href="https://posgrados.cicese.mx/aspirantes/convocatorias" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
         <td></td>
     </tr>
@@ -156,7 +156,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Ciudad de México</td>
         <td>Ciudad de México</td>
-        <td><a href="https://www.cic.ipn.mx/academica/convocatorias/A26/MCC.pdf" target="_blank">📑</a></td>
+        <td><a href="https://www.cic.ipn.mx/academica/convocatorias/A26/MCC.pdf" target="_blank">Convocatoria</a></td>
         <td>Semestral</td>
         <td>Tener presentado examen GRE y EXANI-III</td>
     </tr>
@@ -166,9 +166,9 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Guanajuato</td>
         <td>Guanajuato</td>
-        <td><a href="https://pcc.cimat.mx/es/maestria-pcc/admision" target="_blank">📑</a></td>
+        <td><a href="https://pcc.cimat.mx/es/maestria-pcc/admision" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
-        <td> <span class="tag is-success" target="_blank">2026</span> </td>
+        <td> <span class="tag is-success is-light">2026</span> </td>
     </tr>
     <tr>
         <td><a href="https://www.matematicas.uady.mx/planes-de-estudio/maestrias/maestria-en-ciencias-de-la-computacion" target="_blank">Ciencias de la Computación</a></td>
@@ -178,7 +178,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Yucatán</td>
         <td><a
         href="https://portalinsitucionalsa.blob.core.windows.net/cms/convocatoria/documentos/20250521-180300-FMAT-CONVOCATORIA-mcc-proceso-seleccion-2025-2026-primer-periodo.pdf"
-        target="_blank">📑</a></td>
+        target="_blank">Convocatoria</a></td>
         <td>Anual</td>
         <td></td>
     </tr>
@@ -188,7 +188,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Cuernavaca</td>
         <td>Morelos</td>
-        <td><a href="https://cenidet.tecnm.mx/docs/convocatorias/2025/convocatoria.pdf" target="_blank">📑</a></td>
+        <td><a href="https://cenidet.tecnm.mx/docs/convocatorias/2025/convocatoria.pdf" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
         <td></td>
     </tr>
@@ -198,7 +198,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Tonanzitla</td>
         <td>Puebla</td>
-        <td><a href="https://posgrados.inaoep.mx/archivos2020s/CONVOCATORIAS/primavera_2025/20250221/Convocatoria_MOI.pdf" target="_blank">📑</a></td>
+        <td><a href="https://posgrados.inaoep.mx/archivos2020s/CONVOCATORIAS/primavera_2025/20250221/Convocatoria_MOI.pdf" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
         <td></td>
     </tr>
@@ -208,7 +208,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Ciudad Victoria</td>
         <td>Tamaulipas</td>
-        <td><a href="https://fic.uat.edu.mx/resources/pdfs/ConvocatoriasPosgrado/2025/MCID.pdf" target="_blank">📑</a></td>
+        <td><a href="https://fic.uat.edu.mx/resources/pdfs/ConvocatoriasPosgrado/2025/MCID.pdf" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
         <td></td>
     </tr>
@@ -218,7 +218,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Santiago de Querétaro</td>
         <td>Querétaro</td>
-        <td><a href="https://msc.itsm.edu.mx/docs/CONVOCATORIA%20MSC%202025-2.pdf" target="_blank">📑</a></td>
+        <td><a href="https://msc.itsm.edu.mx/docs/CONVOCATORIA%20MSC%202025-2.pdf" target="_blank">Convocatoria</a></td>
         <td>Semestral</td>
         <td></td>
     </tr>
@@ -228,7 +228,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Ciudad de México</td>
         <td>Ciudad de México</td>
-        <td><a href="https://www.cic.ipn.mx/academica/convocatorias/A26/Convocatoria_A26_MCTIAyCD_8Sep2025.pdf" target="_blank">📑</a></td>
+        <td><a href="https://www.cic.ipn.mx/academica/convocatorias/A26/Convocatoria_A26_MCTIAyCD_8Sep2025.pdf" target="_blank">Convocatoria</a></td>
         <td>Semestral</td>
         <td>Tener presentado examen GRE y EXANI-III</td>
     </tr>
@@ -238,7 +238,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Monterrey</td>
         <td>Monterrey</td>
-        <td><a href="https://mce.cimat.mx/sites/default/files/mce/Admision_2025_MCE.pdf" target="_blank">📑</a></td>
+        <td><a href="https://mce.cimat.mx/sites/default/files/mce/Admision_2025_MCE.pdf" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
         <td></td>
     </tr>
@@ -248,7 +248,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Nogales</td>
         <td>Sonora</td>
-        <td><a href="http://nogales.tecnm.mx/oferta-educativa/MSC.asp" target="_blank">📑</a></td>
+        <td><a href="http://nogales.tecnm.mx/oferta-educativa/MSC.asp" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
         <td></td>
     </tr>
@@ -258,7 +258,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Cuajimalpa</td>
         <td>Ciudad de México</td>
-        <td><a href="http://escritura.cua.uam.mx/archivos_Madic/CONVOCATORIA_DE_INGRESO_2025.pdf" target="_blank">📑</a></td>
+        <td><a href="http://escritura.cua.uam.mx/archivos_Madic/CONVOCATORIA_DE_INGRESO_2025.pdf" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
         <td></td>
     </tr>
@@ -268,9 +268,9 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Ciudad de México</td>
         <td>Ciudad de México</td>
-        <td><a href="https://gaceta.unam.mx/wp-content/uploads/2025/11/251118-suplemento-posgrado-noviembre2025.pdf" target="_blank">📑</a></td>
+        <td><a href="https://gaceta.unam.mx/wp-content/uploads/2025/11/251118-suplemento-posgrado-noviembre2025.pdf" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
-        <td><span class="tag is-success" target="_blank">2026</span>, es una maestría con dos cedes: Ciudad de México y Mérida</td>
+        <td><span class="tag is-success is-light">2026</span>, es una maestría con dos cedes: Ciudad de México y Mérida</td>
     </tr>
     <tr>
         <td><a href="https://www.pcic.unam.mx/" target="_blank">Ciencia e Ingeniería de la Computación</a></td>
@@ -278,9 +278,9 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Mérida</td>
         <td>Yucatán</td>
-        <td><a href="https://gaceta.unam.mx/wp-content/uploads/2025/11/251118-suplemento-posgrado-noviembre2025.pdf" target="_blank">📑</a></td>
+        <td><a href="https://gaceta.unam.mx/wp-content/uploads/2025/11/251118-suplemento-posgrado-noviembre2025.pdf" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
-        <td><span class="tag is-success" target="_blank">2026</span>, es una maestría con dos cedes: Ciudad de México y Mérida</td>
+        <td><span class="tag is-success is-light">2026</span>, es una maestría con dos cedes: Ciudad de México y Mérida</td>
     </tr>
     <tr>
         <td><a href="https://www.upmetropolitana.edu.mx/oferta-educativa/MART" target="_blank">Inteligencia Artificial</a></td>
@@ -288,7 +288,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>San Javier, Tolcayuca</td>
         <td>Hidalgo</td>
-        <td><a href="https://www.upmetropolitana.edu.mx/assets/uploads/banners/1353/1740097094.pdf" target="_blank">📑</a></td>
+        <td><a href="https://www.upmetropolitana.edu.mx/assets/uploads/banners/1353/1740097094.pdf" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
         <td></td>
     </tr>
@@ -298,9 +298,9 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>En línea.</td>
         <td>En línea</td>
-        <td><a href="https://nlaredo.tecnm.mx/recursos/pdf/ConvocatoriaMIA/CONVOCATORIA%20MIA%20AGO-DIC%202026%20FINAL.pdf" target="_blank">📑</a></td>
+        <td><a href="https://nlaredo.tecnm.mx/recursos/pdf/ConvocatoriaMIA/CONVOCATORIA%20MIA%20AGO-DIC%202026%20FINAL.pdf" target="_blank">Convocatoria</a></td>
         <td>Semestral</td>
-        <td><span class="tag is-success" target="_blank">2026</span>, profesionalizante, 1ra generación 2026, visitar <a href="https://www.tecnm.mx/?vista=Posgrados">aquí</a> para buscar. Disponible en los tecnológicos de las ciudades de: Aguascalientes, El Llano Aguascalientes, Tijuana, Los Cabos, Ciudad Consitutición, Calkini, Tapachula, Tláhuac, Jocotitlán, San Felipe del Progreso, León, Ciudad Altamirano, Lázaro Cárdienas, Zacatepec, Linares, Atlixco, Tezuitlán, Zacapoaxtla, Ciudad Valles, Nogales, Nuevo Ladero, Orizaba, Veracruz,
+        <td><span class="tag is-success is-light">2026</span>, profesionalizante, 1ra generación 2026, visitar <a href="https://www.tecnm.mx/?vista=Posgrados">aquí</a> para buscar. Disponible en los tecnológicos de las ciudades de: Aguascalientes, El Llano Aguascalientes, Tijuana, Los Cabos, Ciudad Consitutición, Calkini, Tapachula, Tláhuac, Jocotitlán, San Felipe del Progreso, León, Ciudad Altamirano, Lázaro Cárdienas, Zacatepec, Linares, Atlixco, Tezuitlán, Zacapoaxtla, Ciudad Valles, Nogales, Nuevo Ladero, Orizaba, Veracruz,
   </td>
     </tr>
     <tr>
@@ -309,7 +309,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Xalapa</td>
         <td>Veracruz</td>
-        <td><a href="https://www.uv.mx/escolar/posgrado2025-II/convocatoria/index.html" target="_blank">📑</a></td>
+        <td><a href="https://www.uv.mx/escolar/posgrado2025-II/convocatoria/index.html" target="_blank">Convocatoria</a></td>
         <td>Semestral</td>
         <td></td>
     </tr>
@@ -319,7 +319,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Privada</td>
         <td>En línea</td>
         <td>En línea</td>
-        <td><a href="https://maestriasydiplomados.tec.mx/posgrados/maestria-en-inteligencia-artificial-aplicada" target="_blank">📑</a></td>
+        <td><a href="https://maestriasydiplomados.tec.mx/posgrados/maestria-en-inteligencia-artificial-aplicada" target="_blank">Convocatoria</a></td>
         <td>Trimestral</td>
         <td>Para convocatoria solicitar información.</td>
     </tr>
@@ -329,7 +329,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Ciudad Juárez</td>
         <td>Chihuahua</td>
-        <td><a href="https://www.uacj.mx/oferta/convocatorias/miaad.html" target="_blank">📑</a></td>
+        <td><a href="https://www.uacj.mx/oferta/convocatorias/miaad.html" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
         <td>Profesionalizante, en línea.</td>
     </tr>
@@ -339,7 +339,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Obregón</td>
         <td>Sonora</td>
-        <td><a href="https://itson.mx/aspirantes/posgrados/Paginas/posgrados.aspx" target="_blank">📑</a></td>
+        <td><a href="https://itson.mx/aspirantes/posgrados/Paginas/posgrados.aspx" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
         <td>Con examen EXANI-III.</td>
     </tr>
@@ -349,7 +349,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Privada</td>
         <td>Aguascalientes</td>
         <td>Aguascalientes</td>
-        <td><a href="https://mkt.up.edu.mx/ags/maestria-en-inteligencia-artificial" target="_blank">📑</a></td>
+        <td><a href="https://mkt.up.edu.mx/ags/maestria-en-inteligencia-artificial" target="_blank">Convocatoria</a></td>
         <td>Trimestral</td>
         <td>Para convocatoria solicitar información.</td>
     </tr>
@@ -359,7 +359,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>San Nicolás de los Garza</td>
         <td>Nuevo León</td>
-        <td><a href="https://www.uanl.mx/tramites/concurso-de-ingreso-a-posgrado/" target="_blank">📑</a></td>
+        <td><a href="https://www.uanl.mx/tramites/concurso-de-ingreso-a-posgrado/" target="_blank">Convocatoria</a></td>
         <td>Semestral</td>
         <td></td>
     </tr>
@@ -369,7 +369,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Guadalajara</td>
         <td>Jalisco</td>
-        <td><a href="https://www.cucei.udg.mx/maestrias/roboticintart/" target="_blank">📑</a></td>
+        <td><a href="https://www.cucei.udg.mx/maestrias/roboticintart/" target="_blank">Convocatoria</a></td>
         <td>Semestral</td>
         <td></td>
     </tr>
@@ -379,7 +379,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Misantla</td>
         <td>Veracruz</td>
-        <td><a href="https://msc.itsm.edu.mx/docs/CONVOCATORIA%20MSC%202025-2.pdf" target="_blank">📑</a></td>
+        <td><a href="https://msc.itsm.edu.mx/docs/CONVOCATORIA%20MSC%202025-2.pdf" target="_blank">Convocatoria</a></td>
         <td>Anual</td>
         <td></td>
     </tr>
@@ -390,14 +390,14 @@ A continuación algunas de las maestrías en las cuales es posible especializars
         <td>Pública</td>
         <td>Ciudad de México</td>
         <td>Ciudad de México</td>
-        <td><a href="https://www.cidetec.ipn.mx/assets/files/cidetec/docs/MTC/Admision/proceso-de-admision-a26-b26.pdf" target="_blank">📑</a></td>
+        <td><a href="https://www.cidetec.ipn.mx/assets/files/cidetec/docs/MTC/Admision/proceso-de-admision-a26-b26.pdf" target="_blank">Convocatoria</a></td>
         <td>Semestral</td>
         <td></td>
     </tr>
 </table>
 
 
-##### Pies de página
+### Pies de página
 
 [^1]: Establezco que la decisión es "autónoma" así con comillas porque es sólo la decisión que se toma de forma autónoma. Estos sistemas no tienen autonomía, ni determinación, ni agencialidad (todavía); estos sistemas necesitan que las condiciones necesarias para tomar la decisión se establezcan (generalmente, tener datos de entrada) y partir de ahí lanzar el proceso de inferencia para generar la decisión (salida).
 [^2]: [AlphaFold Protein Structure Database](https://alphafold.ebi.ac.uk/)

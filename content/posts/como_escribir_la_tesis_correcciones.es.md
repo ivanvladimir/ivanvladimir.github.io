@@ -1,11 +1,12 @@
 ---
+series: [tesis]
 title: "Las correcciones del supervisor"
 title_en: "The Supervisor's Corrections"
 title_small: "Tesis: Correcciones"
 date: 2014-08-26
 publish: True
-tags: [computing, thesis, methodology, metodologia]
-author: Ivan V. Meza
+tags: [computación, tesis, metodología]
+author: Ivan Vladimir Meza Ruiz
 language: es
 license: ccbysa
 cover: cover_tesis.jpg
@@ -29,7 +30,7 @@ versión será sin lugar a dudas mejor.
 {{< figure src="/~ivanvladimir/images/phd030706s.gif" >}}
 </a>
 
-### Tipos de corrección
+## Tipos de corrección
 
 En el documento corregido habrá varios correcciones que las podemos clasificar 
 de las siguiente forma de menor a mayor _gravedad_:
@@ -57,7 +58,7 @@ contradicción, o si algún argumento en realidad no contribuye a tu discusión.
 * *De lenguaje*: Estos son correcciones sobre tu forma de escritura, si usas 
 un lenguaje coloquial, rebuscado o de plano no se te entiende.
 
-### Como corregir
+## Como corregir
 
 Una vez que te entregan las correcciones conviene que las repases con tu 
 supervisor, sobretodo él te debe hacer comentarios sobre cuales cree que sean 
@@ -93,7 +94,7 @@ no se te pase nada. Un punto de molestia para tu supervisor es corregir dos
 veces el mismo error, así que evita esa situación en la medida de lo posible.
 
 
-### Relación con tu supervisor
+## Relación con tu supervisor
 
 Una vez que tienes corregido tu texto puedes continuar con la escritura de 
 nuevos capítulos y secciones, pero es recomendable que envíes la versión de tu 
