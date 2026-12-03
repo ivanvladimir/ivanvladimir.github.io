@@ -1,0 +1,14 @@
+{{- /* Returns the newest posts as a slice, one per series (the newest part stands for the series).
+       The blog is written in Spanish only: the English site gets the Spanish posts that have a title_en. */ -}}
+{{- $posts := slice }}
+{{- $seen := slice }}
+{{- range hugo.Sites }}{{ if eq .Language.Lang "es" }}
+	{{- range (where .RegularPages "Section" "posts").ByDate.Reverse }}
+		{{- $s := index (.Params.series | default slice) 0 | default "" }}
+		{{- if and (or (ne $.Lang "en") .Params.title_en) (or (eq $s "") (not (in $seen $s))) }}
+			{{- $posts = $posts | append . }}
+			{{- with $s }}{{ $seen = $seen | append . }}{{ end }}
+		{{- end }}
+	{{- end }}
+{{- end }}{{ end }}
+{{- return $posts }}

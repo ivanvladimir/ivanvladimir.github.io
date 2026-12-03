@@ -1,0 +1,26 @@
+{{ define "title" }}{{ i18n "notfound_title" }} | {{ site.Title }}{{ end }}
+{{ define "main" }}
+<div class="content is-medium" style="max-width: 40rem;">
+		<h1 class="title is-2">{{ i18n "notfound_title" }}</h1>
+		<p>{{ i18n "notfound_body" }}</p>
+		<div class="buttons">
+			<a class="button is-link" href="{{ site.Home.RelPermalink }}">
+				<span class="icon"><i class="fas fa-home"></i></span><span>{{ i18n "notfound_home" }}</span>
+			</a>
+			{{ with site.GetPage "/posts" }}
+			<a class="button is-light" href="{{ .RelPermalink }}">
+				<span class="icon"><i class="fas fa-pen"></i></span><span>Blog</span>
+			</a>
+			{{ end }}
+		</div>
+		{{ with first 5 (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+		<h2 class="title is-5 mt-6">{{ i18n "notfound_latest" }}</h2>
+		<ul>
+			{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a> <span class="has-text-grey-dark is-size-6">· {{ .Date | time.Format ":date_long" }}</span></li>{{ end }}
+		</ul>
+		{{ end }}
+		{{ range site.Home.Translations }}
+		<p class="is-size-6 has-text-grey-dark mt-5" lang="{{ .Language.Lang }}">{{ i18n "notfound_other" }} <a href="{{ .RelPermalink }}">{{ .Language.Label }}</a></p>
+		{{ end }}
+</div>
+{{ end }}

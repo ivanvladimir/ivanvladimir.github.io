@@ -1,0 +1,15 @@
+{{- /* Disqus only on request: no third-party payload or tracking until the reader asks. */ -}}
+{{- with site.Config.Services.Disqus.Shortname }}
+<section class="post-comments mt-6" data-shortname="{{ . }}" data-url="{{ $.Permalink }}" data-lang="{{ if eq $.Lang "es" }}es_MX{{ else }}en{{ end }}">
+	<button type="button" class="button is-light" onclick="
+		var s = this.parentNode.dataset;
+		window.disqus_config = function () { this.page.url = s.url; this.language = s.lang; };
+		var js = document.createElement('script'); js.src = 'https://' + s.shortname + '.disqus.com/embed.js';
+		js.setAttribute('data-timestamp', +new Date()); document.body.appendChild(js);
+		this.remove();">
+		<span class="icon"><i class="far fa-comments" aria-hidden="true"></i></span><span>{{ i18n "comments_load" }}</span>
+	</button>
+	<p class="is-size-7 has-text-grey-dark mt-2">{{ i18n "comments_note" }}</p>
+	<div id="disqus_thread"></div>
+</section>
+{{- end }}

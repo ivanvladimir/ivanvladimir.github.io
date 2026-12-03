@@ -5,6 +5,7 @@
 {{- else if in (slice "journal" "journal_jcr") $type }}{{ $entrytype = "article" }}
 {{- else if in (slice "chapter" "ln") $type }}{{ $entrytype = "incollection" }}
 {{- else if eq $type "tech" }}{{ $entrytype = "techreport" }}
+{{- else if eq $type "theses" }}{{ $entrytype = cond (eq $pub.degree "phd") "phdthesis" "mastersthesis" }}
 {{- end -}}
 {{- $ids := partial "pub-ids.html" $pub -}}
 {{- /* LaTeX specials in text fields would break the reader's build. */ -}}
@@ -19,6 +20,11 @@
   journal   = {{"{"}}{{ $venue }}{{"}"}},
 {{- else if eq $entrytype "techreport" }}
   institution = {{"{"}}{{ $venue }}{{"}"}},
+{{- else if eq $type "theses" }}
+  school    = {{"{"}}{{ $venue }}{{"}"}},
+{{- if eq $pub.degree "bsc" }}
+  type      = {{"{"}}{{ i18n "thesis_bsc" }}{{"}"}},
+{{- end }}
 {{- else }}
   booktitle = {{"{"}}{{ $venue }}{{"}"}},
 {{- end }}

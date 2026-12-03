@@ -1,0 +1,29 @@
+{{- $en := eq .Lang "en" }}
+{{- $blog := site.GetPage "/posts" }}
+<section class="home-latest" aria-labelledby="latest-heading">
+	<h2 id="latest-heading" class="title is-4">{{ i18n "home_latest" }}</h2>
+	{{- if $en }}<p class="home-latest-note has-text-grey-dark">{{ i18n "home_latest_note" }}</p>{{ end }}
+	{{- with first 5 (partialCached "latest-posts.html" . .Lang) }}
+	<ul class="home-latest-list">
+	{{- range . }}
+		<li>
+			<h3 class="home-latest-title">
+			{{- if $en }}
+				<a href="{{ printf `https://translate.google.com/translate?sl=es&tl=en&u=%s` .Permalink }}" target="_blank" rel="noopener">{{ .Params.title_en }}<span class="is-sr-only"> ({{ i18n "machine_translation" }}, {{ i18n "new_tab" }})</span></a>
+			{{- else }}
+				<a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>
+			{{- end }}
+			</h3>
+			<p class="has-text-grey-dark">{{ partial "post-date" . }}{{ if $en }} · <a href="{{ .RelPermalink }}" hreflang="es" lang="es">{{ i18n "original" }}</a>{{ end }}</p>
+			{{- if not $en }}
+			<p class="home-latest-excerpt">{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | htmlUnescape | truncate 140 }}{{ end }}</p>
+			{{- end }}
+		</li>
+	{{- end }}
+	</ul>
+	{{- end }}
+	<p class="home-latest-more">
+		{{- with $blog }}<a href="{{ .RelPermalink }}">{{ i18n "blog_archive" }} →</a>{{ end }}
+		{{- with $blog }}{{ with .OutputFormats.Get "rss" }} <span aria-hidden="true">·</span> <a href="{{ .RelPermalink }}"><span class="icon is-small"><i class="fas fa-rss" aria-hidden="true"></i></span> {{ i18n "rss_subscribe" }}</a>{{ end }}{{ end }}
+	</p>
+</section>

@@ -1,0 +1,9 @@
+{{- $rss := "" -}}
+{{- with .CurrentSection.OutputFormats.Get "rss" }}{{ $rss = .RelPermalink }}{{ end -}}
+<p class="post-license has-text-grey-dark">
+	{{- if eq .Params.license "ccbysa" -}}
+	{{ i18n "license_intro" }} <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.{{ .Lang }}" rel="license noopener" target="_blank">CC BY-SA 4.0</a>
+	{{- with $rss }} · {{ end -}}
+	{{- end -}}
+	{{- with $rss }}<a href="{{ . }}"><span class="icon is-small"><i class="fas fa-rss" aria-hidden="true"></i></span> {{ i18n "rss_subscribe" }}</a>{{ end -}}
+</p>

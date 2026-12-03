@@ -2720,3 +2720,34 @@ for Neural Text Summarization with Transformers"
                 - draft: "pubs/2003/pineda03gramatica.pdf"
 
 
+    - theses:
+        -   bibtex_label: meza09phd
+            title: "Statistical Semantic Processing using Markov Logic"
+            degree: phd
+            book:
+                title: "School of Informatics, University of Edinburgh"
+            authors:
+                - Ivan Meza
+            year: 2009
+            links: !!omap
+                - link: "https://era.ed.ac.uk/handle/1842/4356"
+        -   bibtex_label: meza05msc
+            title: "Using Dialogue Context to Improve Parsing Performance in Dialogue Systems"
+            degree: msc
+            book:
+                title: "School of Informatics, University of Edinburgh"
+            authors:
+                - Ivan Meza
+            year: 2005
+            links: !!omap
+                - pdf: "https://turing.iimas.unam.mx/~ivanvladimir/pdf/msc_thesis.pdf"
+        -   bibtex_label: meza01bsc
+            title: "El Sistema de Verbos Auxiliares del Español en HPSG"
+            degree: bsc
+            book:
+                title: "Facultad de Ingeniería, Universidad Nacional Autónoma de México"
+            authors:
+                - Ivan Meza
+            year: 2001
+            links: !!omap
+                - link: "https://tesiunamdocumentos.dgb.unam.mx/ppt2002/0301774/Index.html"

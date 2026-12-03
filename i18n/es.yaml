@@ -156,3 +156,11 @@
   translation: "Lenguas"
 - id: count_publications
   translation: "%d publicaciones"
+- id: count_own_theses
+  translation: "%d tesis: doctorado, maestría y licenciatura"
+- id: thesis_phd
+  translation: "Tesis de doctorado"
+- id: thesis_msc
+  translation: "Tesis de maestría"
+- id: thesis_bsc
+  translation: "Tesis de licenciatura"

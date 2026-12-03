@@ -2,38 +2,11 @@
 {{ define "main" }}
 	{{ partial "section-head.html" (dict "page" .) }}
 		  <div class="content">
-		  <div class="content is-large">
+		  <div class="content is-large post-body">
 		  {{ .Content }}
 		  </div>
 		  </div>
-        {{ if .IsTranslated }}
-      <h4>{{ i18n "translations" }}</h4>
-      <ul>
-        {{ range .Translations }}
-        <li>
-          <a href="{{ .RelPermalink }}">{{ .Lang }}: {{ .Title }}</a>
-        </li>
-        {{ end }}
-      </ul>
-    {{ end }}
-
-<nav class="level">
-  <!-- Left side -->
-    <div class="level-left">
-	    <div class="level-item">
-		</div>
-	</div>
-    <div class="level-right">
-	    <div class="level-item">
-{{ partial "post-date" . }}
-		</div>
-	</div>
-</nav>
-
-
 
     {{ partial "related" . }}
-
-
 
 {{ end }}

@@ -1,0 +1,7 @@
+{{- /* Heading for the data sections (Estudiantes, Cursos, Proyectos, Recursos): the same name
+     as the menu item, a one-line count, then the sub-view tabs. Layouts empty the "options" block. */ -}}
+<div class="section-head">
+	<h1 class="title is-3">{{ .page.Params.heading | default .page.Title }}</h1>
+	{{ with .count }}<p class="section-count">{{ . }}</p>{{ end }}
+</div>
+{{ partial "options.html" .page }}

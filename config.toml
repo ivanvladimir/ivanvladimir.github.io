@@ -151,6 +151,9 @@ footnote= true
   # Default author
   author = "Ivan Vladimir Meza Ruiz"
 
+  # The one contact address; footer and contact page read it.
+  email = "ivanvladimir@turing.iimas.unam.mx"
+
   # Fallback meta description and social-share image, used when a page doesn't set its own
   description = "Ivan Vladimir Meza Ruiz, investigador en el IIMAS/UNAM. Aprendizaje automático, inteligencia artificial y procesamiento del lenguaje natural."
   images = ["og-default.jpg"]

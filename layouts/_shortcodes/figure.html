@@ -1,0 +1,16 @@
+{{- /* Site override of Hugo's figure: a site-relative src ("images/x.jpg") goes through relURL,
+       so the same Markdown works on the dev server and under /~ivanvladimir/ in production. */ -}}
+{{- $src := .Get "src" -}}
+{{- if not (or (hasPrefix $src "http") (hasPrefix $src "/")) }}{{ $src = relURL $src }}{{ end -}}
+<figure{{ with .Get "class" }} class="{{ . }}"{{ end }}>
+	{{- with .Get "link" }}<a href="{{ . }}"{{ with $.Get "target" }} target="{{ . }}"{{ end }}{{ with $.Get "rel" }} rel="{{ . }}"{{ end }}>{{ end }}
+	<img src="{{ $src }}" alt="{{ .Get "alt" }}" loading="lazy" decoding="async"
+		{{- with .Get "width" }} width="{{ . }}"{{ end }}{{ with .Get "height" }} height="{{ . }}"{{ end }}>
+	{{- if .Get "link" }}</a>{{ end }}
+	{{- if or (.Get "title") (.Get "caption") }}
+	<figcaption>
+		{{- with .Get "title" }}<strong>{{ . }}</strong>{{ end }}
+		{{- with .Get "caption" }}{{ if $.Get "title" }} {{ end }}{{ . | markdownify }}{{ end }}
+	</figcaption>
+	{{- end }}
+</figure>

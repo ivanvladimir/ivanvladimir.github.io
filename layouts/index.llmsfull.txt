@@ -1,7 +1,6 @@
 {{- $lang := .Lang -}}
 {{- $isEn := eq $lang "en" -}}
 {{- $pPub := .Site.GetPage "/publications" -}}
-{{- $pTheses := .Site.GetPage "/theses" -}}
 {{- $pSoftware := .Site.GetPage "/software" -}}
 {{- $pCorpora := .Site.GetPage "/corpora" -}}
 {{- $pProjects := .Site.GetPage "/projects" -}}
@@ -30,10 +29,6 @@
 
   {{- end }}
 {{- end }}
-
-## {{ if $isEn }}Own theses{{ else }}Tesis propias{{ end }}
-
-{{ $pTheses.RawContent }}
 
 ## Software
 

@@ -1,24 +1,28 @@
 ---
-title: Contact information
+title: Contact
+description: "How to contact Ivan Vladimir Meza Ruiz, researcher at IIMAS/UNAM: email, phone, and what to send if you want to do a thesis with him."
 date: 2018-06-08
 type: info
 ---
 
-I'm a researcher at [IIMAS](http://www.iimas.unam.mx)/[UNAM](http://www.unam.mx), in the [Department of Computer Science](http://turing.iimas.unam.mx). I coordinate the [L52+ Lab](https://l52mas.gitlab.io/).
+I'm a researcher at [IIMAS](https://www.iimas.unam.mx)/[UNAM](https://www.unam.mx), in the [Department of Computer Science](https://turing.iimas.unam.mx). I coordinate the [L52+ Lab](https://l52mas.gitlab.io/).
 
 ## Direct contact
 
-* Telephone: +52 55 5622-3573
-* e-mail: ivanvladimir@turing.iimas.unam.mx
+* Email: {{< email >}}
+* Phone: <a class="nowrap" href="tel:+525556223573">+52 55 5622 3573</a>
+* Office: IIMAS, Ciudad Universitaria, Mexico City
+
+## If you want to do a thesis with me
+
+Email me your CV, the program you are enrolled in or applying to, and one or two topics that interest you. Before writing, look at the [theses I have supervised]({{< relref "supervised_theses" >}}) and my [students]({{< relref "students" >}}) to see what we work on.
+
+If you are looking for a master's program, the series [Maestrías en IA en México]({{< relref path="/series/maestrias-ia" lang="es" >}}) (in Spanish) collects program calls.
+
+## Press
+
+For interviews or comments on artificial intelligence, write to the same address.
 
 ## Online
 
-<div class="buttons">
-<a class="button is-light" href="https://github.com/ivanvladimir" target="_blank" rel="noopener"><span class="icon"><i class="fab fa-github"></i></span><span>GitHub</span></a>
-<a class="button is-light" href="https://gitlab.com/ivanvladimir" target="_blank" rel="noopener"><span class="icon"><i class="fab fa-gitlab"></i></span><span>GitLab</span></a>
-<a class="button is-light" href="http://www.linkedin.com/in/ivanvladimir" target="_blank" rel="noopener"><span class="icon"><i class="fab fa-linkedin"></i></span><span>LinkedIn</span></a>
-<a class="button is-light" href="https://scholar.google.com.mx/citations?hl=en&user=r4oJo3kAAAAJ&view_op=list_works" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-graduation-cap"></i></span><span>Google Scholar</span></a>
-<a class="button is-light" href="http://twitter.com/ivanvladimir" target="_blank" rel="noopener"><span class="icon"><i class="fab fa-twitter"></i></span><span>Twitter</span></a>
-<a class="button is-light" href="http://www.youtube.com/user/ivanvladimir" target="_blank" rel="noopener"><span class="icon"><i class="fab fa-youtube"></i></span><span>YouTube</span></a>
-<a class="button is-light" href="http://ivanvladimir.tumblr.com" target="_blank" rel="noopener"><span class="icon"><i class="fab fa-tumblr"></i></span><span>Tumblr</span></a>
-</div>
+{{< profiles >}}

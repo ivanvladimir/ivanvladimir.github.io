@@ -1,0 +1,5 @@
+{{- /* Section headings get a hover/focus anchor so readers can link or cite a section. */ -}}
+<h{{ .Level }} id="{{ .Anchor }}"{{ with .Attributes.class }} class="{{ . }}"{{ end }}>
+	{{- .Text -}}
+	{{- if ge .Level 2 }}<a class="heading-anchor" href="#{{ .Anchor }}" aria-label="{{ i18n "heading_link" }}: {{ .PlainText }}">#</a>{{ end -}}
+</h{{ .Level }}>

@@ -9,13 +9,14 @@
 	x-data="pubCard"
 	@keydown.escape.window="close()">
 	{{ if not $hideTitle }}
-	<h3 class="title is-5 is-spaced mb-2">{{ with $index }}<span class="tag is-rounded is-link mr-2" aria-hidden="true">{{ . }}</span>{{ end }}{{ $pub.title }}</h3>
+	{{- $h := .heading | default "h3" }}
+	{{ printf "<%s class=\"title is-5 is-spaced mb-2\">" $h | safeHTML }}{{ with $index }}<span class="tag is-rounded is-link mr-2" aria-hidden="true">{{ . }}</span>{{ end }}{{ $pub.title }}{{ printf "</%s>" $h | safeHTML }}
 	{{ end }}
 	<p class="subtitle is-6 has-text-grey-dark mb-2">
 		{{ partial "authors.html" (dict "authors" $pub.authors "size" (sub (len $pub.authors) 2)) }}
 	</p>
 	<p class="mb-3 is-size-6">
-		<em>{{ with $pub.book.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $pub.book.title }}</a>{{ else }}{{ $pub.book.title }}{{ end }}</em>{{ with (or $pub.vol $pub.volume) }}, Vol. {{ . }}{{ end }}{{ with $pub.pages }}, pp. {{ replaceRE `-+` "–" (printf "%v" .) }}{{ end }}. <strong>{{ $pub.year }}</strong>.
+		{{ with $pub.degree }}{{ i18n (printf "thesis_%s" .) }} · {{ end }}<em>{{ with $pub.book.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $pub.book.title }}</a>{{ else }}{{ $pub.book.title }}{{ end }}</em>{{ with (or $pub.vol $pub.volume) }}, Vol. {{ . }}{{ end }}{{ with $pub.pages }}, pp. {{ replaceRE `-+` "–" (printf "%v" .) }}{{ end }}. <strong>{{ $pub.year }}</strong>.
 	</p>
 
 	<div class="buttons are-small mb-0">

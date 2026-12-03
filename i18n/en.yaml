@@ -172,3 +172,11 @@
   translation: "Languages"
 - id: count_publications
   translation: "%d publications"
+- id: count_own_theses
+  translation: "%d theses: PhD, MSc and BSc"
+- id: thesis_phd
+  translation: "PhD thesis"
+- id: thesis_msc
+  translation: "MSc thesis"
+- id: thesis_bsc
+  translation: "BSc thesis"

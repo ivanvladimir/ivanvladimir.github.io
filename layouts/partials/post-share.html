@@ -1,0 +1,48 @@
+{{- /* End-of-post share block. One primary action (system share sheet on phones, copy link elsewhere),
+       WhatsApp and email next to it, the rest behind "Más opciones". Plain links work without JS. */ -}}
+{{- $title := .Title | plainify | htmlUnescape -}}
+{{- $url := .Permalink -}}
+{{- $t := replace (urlquery $title) "+" "%20" -}}
+{{- $u := urlquery $url -}}
+{{- $tu := replace (urlquery (printf "%s %s" $title $url)) "+" "%20" -}}
+<div id="compartir" class="post-share mt-6"
+	data-title="{{ $title }}" data-url="{{ $url }}"
+	x-data="{ canShare: !!navigator.share, copied: false,
+		share() { navigator.share({ title: $root.dataset.title, url: $root.dataset.url }).catch(() => {}) },
+		copy() {
+			const url = $root.dataset.url
+			const done = () => { this.copied = true; setTimeout(() => this.copied = false, 1500) }
+			navigator.clipboard ? navigator.clipboard.writeText(url).then(done, () => window.prompt('{{ i18n "copy_link" }}', url)) : window.prompt('{{ i18n "copy_link" }}', url)
+		} }">
+	<h2 class="post-end-heading">{{ i18n "share_heading" }}</h2>
+	<div class="buttons post-share-buttons">
+		<button type="button" class="button is-link" x-show="canShare" x-cloak @click="share()">
+			<span class="icon"><i class="fas fa-share-alt"></i></span><span>{{ i18n "share" }}</span>
+		</button>
+		<button type="button" class="button" :class="canShare ? 'is-light' : 'is-link'" x-cloak @click="copy()">
+			<span class="icon"><i class="fas fa-link"></i></span>
+			<span x-text="copied ? '{{ i18n "copied" }}' : '{{ i18n "copy_link" }}'">{{ i18n "copy_link" }}</span>
+		</button>
+		<a class="button is-light share-fallback" href="{{ printf "https://wa.me/?text=%s" $tu | safeURL }}" target="_blank" rel="noopener">
+			<span class="icon"><i class="fab fa-whatsapp"></i></span><span>WhatsApp</span>
+		</a>
+		<a class="button is-light share-fallback" href="{{ printf "mailto:?subject=%s&body=%s" $t $u | safeURL }}">
+			<span class="icon"><i class="fas fa-envelope"></i></span><span>{{ i18n "email" }}</span>
+		</a>
+	</div>
+	<details class="post-share-more share-fallback">
+		<summary>{{ i18n "share_more" }}</summary>
+		<div class="buttons mt-2">
+			<a class="button is-light share-fallback" href="{{ printf "https://x.com/intent/post?text=%s&url=%s" $t $u | safeURL }}" target="_blank" rel="noopener">
+			<span class="icon"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></span><span>X</span>
+			</a>
+			<a class="button is-light share-fallback" href="{{ printf "https://www.linkedin.com/sharing/share-offsite/?url=%s" $u | safeURL }}" target="_blank" rel="noopener">
+			<span class="icon"><i class="fab fa-linkedin-in"></i></span><span>LinkedIn</span>
+			</a>
+			<a class="button is-light share-fallback" href="{{ printf "https://bsky.app/intent/compose?text=%s" $tu | safeURL }}" target="_blank" rel="noopener">
+			<span class="icon"><svg width="1em" height="1em" viewBox="0 0 600 530" fill="currentColor" aria-hidden="true"><path d="M135.72 44.03C202.216 93.951 273.74 195.17 300 249.49c26.262-54.316 97.782-155.54 164.28-205.46C512.26 8.009 590-19.862 590 68.825c0 17.712-10.155 148.79-16.111 170.07-20.703 73.984-96.144 92.854-163.25 81.433 117.3 19.964 147.14 86.092 82.697 152.22-122.39 125.59-175.91-31.511-189.63-71.766-2.514-7.38-3.69-10.832-3.708-7.896-.017-2.936-1.193.516-3.707 7.896-13.714 40.255-67.233 197.36-189.63 71.766-64.444-66.128-34.605-132.26 82.697-152.22-67.108 11.421-142.55-7.45-163.25-81.433C20.15 217.613 9.997 86.535 9.997 68.825c0-88.687 77.742-60.816 125.72-24.795z"/></svg></span><span>Bluesky</span>
+			</a>
+		</div>
+	</details>
+	<span class="is-sr-only" aria-live="polite" x-text="copied ? '{{ i18n "copied" }}' : ''"></span>
+</div>

@@ -5,20 +5,9 @@
 <div class="columns">
 		<div class="column">
 		<strong class="has-text-white">Ivan Vladimir Meza Ruiz</strong>
-			{{- /* One set of profiles, research first; visible names so nobody has to guess an icon. */}}
 			<nav aria-label="{{ i18n "elsewhere" }}">
 			<ul class="footer-profiles">
-			{{- range (slice
-				(dict "name" "Google Scholar" "icon" "fas fa-graduation-cap" "url" "https://scholar.google.com.mx/citations?user=r4oJo3kAAAAJ")
-				(dict "name" "GitHub" "icon" "fab fa-github" "url" "https://github.com/ivanvladimir")
-				(dict "name" "GitLab" "icon" "fab fa-gitlab" "url" "https://gitlab.com/ivanvladimir")
-				(dict "name" "Mastodon" "icon" "fab fa-mastodon" "url" "https://sigmoid.social/@ivanvladimir" "rel" "me noopener")
-				(dict "name" (i18n "email") "icon" "fas fa-envelope" "url" "mailto:ivanvladimir.homepage@gmail.com")
-				(dict "name" "LinkedIn" "icon" "fab fa-linkedin" "url" "https://www.linkedin.com/in/ivanvladimir")
-				(dict "name" "YouTube" "icon" "fab fa-youtube" "url" "https://www.youtube.com/user/ivanvladimir")
-				(dict "name" "Twitter" "icon" "fab fa-twitter" "url" "https://twitter.com/ivanvladimir")
-				(dict "name" "Tumblr" "icon" "fab fa-tumblr" "url" "https://ivanvladimir.tumblr.com")
-			) }}
+			{{- range partialCached "profiles.html" . .Lang }}
 				{{- $mail := hasPrefix .url "mailto:" }}
 				<li><a class="has-text-white-ter" href="{{ .url }}"{{ if not $mail }} target="_blank" rel="{{ .rel | default "noopener" }}"{{ end }}><span class="icon"><i class="{{ .icon }}" aria-hidden="true"></i></span><span>{{ .name }}</span>{{ if not $mail }}<span class="is-sr-only"> ({{ i18n "new_tab" }})</span>{{ end }}</a></li>
 			{{- end }}

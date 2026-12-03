@@ -1,0 +1,12 @@
+{{- /* Related posts minus what the page already links: the series (shown above) or, outside a series, previous/next. */ -}}
+{{- $skip := slice . -}}
+{{- with .GetTerms "series" }}{{ with index . 0 }}{{ $skip = $skip | append .Pages }}{{ end }}{{ else }}
+	{{- with .PrevInSection }}{{ $skip = $skip | append . }}{{ end -}}
+	{{- with .NextInSection }}{{ $skip = $skip | append . }}{{ end -}}
+{{- end -}}
+{{ with complement $skip (.Site.RegularPages.Related .) | first 4 }}
+<h3 class="post-nav-label mt-5 mb-2">{{ i18n "related" }}</h3>
+<ul class="post-links">
+	{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a></li>{{ end }}
+</ul>
+{{ end }}

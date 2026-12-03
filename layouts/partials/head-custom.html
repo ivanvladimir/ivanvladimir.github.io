@@ -123,6 +123,7 @@
   .post-body > [class*="has-background-"] { padding: 0.6em 0.9em; border-radius: 6px; max-width: 65ch; }
   .post-body > [class*="has-background-"] + [class*="has-background-"] { margin-top: 0.75em; }
   .post-links li, .footer-latest li { text-wrap: pretty; }
+  .nowrap { white-space: nowrap; }
   @media screen and (max-width: 768px) {
     .content.is-large.post-body { font-size: 1.0625rem; line-height: 1.6; }
   }
@@ -234,4 +235,11 @@
   .content ul.student-list { list-style: none; margin: 0; padding: 0; max-width: 70ch; }
   .content ul.student-list li { margin: 0; padding: 0.75rem 0; border-top: 1px solid #ededed; }
   .data-list .input::placeholder { color: #6b6b6b; }
+  /* The sr-only text after the external icon steals Bulma's .icon:last-child margin. */
+  .tabs a span:not(.icon) + .icon { margin-left: 0.5em; }
+  /* Tabs scroll sideways on phones: fade the right edge so the cut-off tab reads as more. */
+  @media screen and (max-width: 768px) {
+    .tabs { mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); }
+    .tabs ul { padding-right: 2.5rem; }
+  }
 </style>

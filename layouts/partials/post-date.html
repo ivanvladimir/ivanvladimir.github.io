@@ -1,0 +1,8 @@
+{{- /* Localized date ("13 de octubre de 2025"), plus "actualizado el …" when front matter lastmod is a later day;
+       byline only when it is not the site author. */ -}}
+{{- $author := .Params.author | default site.Params.author -}}
+<span class="post-date">
+	{{- if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>{{ end -}}
+	{{- if and (not .Date.IsZero) (gt (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02")) }} · {{ i18n "updated" }} <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod | time.Format ":date_long" }}</time>{{ end -}}
+	{{- if and $author (ne $author site.Params.author) }} · {{ i18n "by" }} <span rel="author">{{ $author }}</span>{{ end -}}
+</span>

@@ -1,0 +1,36 @@
+{{- /* "What next": inside a series, the neighbouring parts ("Parte n de m") and the whole series;
+       outside a series, the older and newer posts by date.
+       Hugo: .NextInSection is the newer post, .PrevInSection the older one (date-desc sort). */ -}}
+{{- $older := .PrevInSection -}}
+{{- $newer := .NextInSection -}}
+{{- $label := dict "older" (i18n "post_older") "newer" (i18n "post_newer") -}}
+{{- $series := false -}}
+{{- with .GetTerms "series" }}{{ with index . 0 }}
+	{{- $series = . -}}
+	{{- $pages := .Pages.ByDate -}}
+	{{- $older = false }}{{ $newer = false -}}
+	{{- range $i, $p := $pages }}{{ if eq $p $ }}
+		{{- if gt $i 0 }}{{ $older = index $pages (sub $i 1) }}{{ end -}}
+		{{- if lt (add $i 1) (len $pages) }}{{ $newer = index $pages (add $i 1) }}{{ end -}}
+	{{- end }}{{ end -}}
+	{{- $label = dict "older" (i18n "series_prev") "newer" (i18n "series_next") -}}
+{{- end }}{{ end -}}
+{{- if or $older $newer }}
+<nav class="columns post-nav" aria-label="{{ if $series }}{{ $series.Title }}{{ else }}{{ i18n "post_older" }} / {{ i18n "post_newer" }}{{ end }}">
+	<div class="column">
+		{{- with $older }}
+		<p class="post-nav-label"><span class="icon is-small"><i class="fas fa-arrow-left" aria-hidden="true"></i></span> {{ $label.older }}</p>
+		<a class="post-nav-link" href="{{ .RelPermalink }}" rel="prev">{{ .Title | markdownify }}</a>
+		{{- end }}
+	</div>
+	<div class="column has-text-right-tablet">
+		{{- with $newer }}
+		<p class="post-nav-label">{{ $label.newer }} <span class="icon is-small"><i class="fas fa-arrow-right" aria-hidden="true"></i></span></p>
+		<a class="post-nav-link" href="{{ .RelPermalink }}" rel="next">{{ .Title | markdownify }}</a>
+		{{- end }}
+	</div>
+</nav>
+{{- end }}
+{{- with $series }}
+<p class="mt-2"><a href="{{ .RelPermalink }}">{{ i18n "series_all" }}: {{ .Title }} →</a></p>
+{{- end }}

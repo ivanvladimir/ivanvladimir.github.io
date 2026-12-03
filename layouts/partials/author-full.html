@@ -1,0 +1,7 @@
+{{- /* Natural-order name ("Jorge Garcia Flores") from either data form. */ -}}
+{{- $n := trim (replaceRE `\s+` " " .) " " -}}
+{{- if strings.Contains $n "," -}}
+  {{- $p := split $n "," -}}
+  {{- return printf "%s %s" (trim (index $p 1) " ") (trim (index $p 0) " ") -}}
+{{- end -}}
+{{- return $n -}}
