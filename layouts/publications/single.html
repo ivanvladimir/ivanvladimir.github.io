@@ -1,9 +1,10 @@
+{{ define "options" }}{{ "" }}{{ end }}{{/* non-empty so it replaces the baseof block; tabs render in section-head */}}
 {{ define "main" }}
+	{{ $n := 0 }}{{ range hugo.Data.publications }}{{ range . }}{{ $n = add $n (len .) }}{{ end }}{{ end }}
+	{{ partial "section-head.html" (dict "page" . "count" (replace (i18n "count_publications") "%d" $n)) }}
 {{ partial "pub-card.html" . }}
     <div class="content">
         <div class="content is-medium" x-data="pubSearch">
-
-    <h1 class="subtitle is-3 h1-pill"> {{ .Params.title }} </h1>
 
     <nav class="pub-index" aria-label='{{ i18n "pub_sections" }}' x-show="!search">
     <ul>

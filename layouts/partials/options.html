@@ -41,12 +41,12 @@
 		{{ else if eq $k "corpora" }}{{ $icon = "fa-database" }}
 		{{ end }}
 		<li{{ if $isActive }} class="is-active"{{ end }}>
-			<a href="{{ if $isExternal }}{{ $v.href }}{{ else }}{{ strings.TrimPrefix "/" $v.href | relURL }}{{ end }}"
+			<a {{ if $isActive }}aria-current="page" {{ end }}href="{{ if $isExternal }}{{ $v.href }}{{ else }}{{ strings.TrimPrefix "/" $v.href | relURL }}{{ end }}"
 				{{ range $ak, $av := $v.args }}{{ $ak }}="{{ $av }}" {{ end }}
 				{{ if and $isExternal (not (index $v.args "target")) }}target="_blank" rel="noopener"{{ end }}>
-				{{ if $icon }}<span class="icon is-small"><i class="fas {{ $icon }}"></i></span>{{ end }}
+				{{ if $icon }}<span class="icon is-small"><i class="fas {{ $icon }}" aria-hidden="true"></i></span>{{ end }}
 				<span>{{ i18n $k }}</span>
-				{{ if $isExternal }}<span class="icon is-small"><i class="fas fa-external-link-alt"></i></span>{{ end }}
+				{{ if $isExternal }}<span class="icon is-small"><i class="fas fa-external-link-alt" aria-hidden="true"></i></span><span class="is-sr-only"> ({{ i18n "external_site" }})</span>{{ end }}
 			</a>
 		</li>
 	{{ end }}

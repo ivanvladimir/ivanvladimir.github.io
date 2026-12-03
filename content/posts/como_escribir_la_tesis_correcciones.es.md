@@ -27,7 +27,7 @@ correcciones buscan complementar tu trabajo no sustituirlo, y la siguiente
 versión será sin lugar a dudas mejor. 
 
 <a href="http://www.phdcomics.com/comics/archive.php?comicid=690" >
-{{< figure src="/~ivanvladimir/images/phd030706s.gif" >}}
+{{< figure src="images/phd030706s.gif" alt="Tira de PhD Comics: el asesor devuelve el artículo lleno de tinta roja y, cuando el estudiante pregunta si algo le gustó, responde «no me hizo vomitar»." >}}
 </a>
 
 ## Tipos de corrección

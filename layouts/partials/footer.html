@@ -1,29 +1,45 @@
-
+{{- $blog := site.GetPage "/posts" }}
 <footer class="footer has-background-black has-text-grey-lighter">
   <div class="container">
 
 <div class="columns">
 		<div class="column">
-		<strong class="has-text-white">Ivan Vladimir Meza Ruiz</strong><br/>
-			<span class="social-icons is-size-4">
-			<a class="has-text-white-ter" href="https://twitter.com/ivanvladimir" target="_blank" rel="noopener" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter-square" aria-hidden="true"></i></a>
-			<a class="has-text-white-ter" href="https://github.com/ivanvladimir" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fab fa-github-square" aria-hidden="true"></i></a>
-			<a class="has-text-white-ter" href="https://gitlab.com/ivanvladimir" target="_blank" rel="noopener" aria-label="GitLab" title="GitLab"><i class="fab fa-gitlab" aria-hidden="true"></i></a>
-			<a class="has-text-white-ter" href="http://ivanvladimir.tumblr.com" target="_blank" rel="noopener" aria-label="Tumblr" title="Tumblr"><i class="fab fa-tumblr-square" aria-hidden="true"></i></a>
-			<a class="has-text-white-ter" href="http://www.linkedin.com/in/ivanvladimir" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
-			<a class="has-text-white-ter" href="http://www.youtube.com/user/ivanvladimir" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><i class="fab fa-youtube-square" aria-hidden="true"></i></a>
-			<a class="has-text-white-ter" rel="me noopener" href="https://sigmoid.social/@ivanvladimir" target="_blank" aria-label="Mastodon" title="Mastodon"><i class="fab fa-mastodon" aria-hidden="true"></i></a>
-			<a class="has-text-white-ter" href="mailto:ivanvladimir.homepage@gmail.com" aria-label="{{ i18n "email" }}" title="{{ i18n "email" }}"><i class="fa fa-envelope-square" aria-hidden="true"></i></a>
-			</span>
+		<strong class="has-text-white">Ivan Vladimir Meza Ruiz</strong>
+			{{- /* One set of profiles, research first; visible names so nobody has to guess an icon. */}}
+			<nav aria-label="{{ i18n "elsewhere" }}">
+			<ul class="footer-profiles">
+			{{- range (slice
+				(dict "name" "Google Scholar" "icon" "fas fa-graduation-cap" "url" "https://scholar.google.com.mx/citations?user=r4oJo3kAAAAJ")
+				(dict "name" "GitHub" "icon" "fab fa-github" "url" "https://github.com/ivanvladimir")
+				(dict "name" "GitLab" "icon" "fab fa-gitlab" "url" "https://gitlab.com/ivanvladimir")
+				(dict "name" "Mastodon" "icon" "fab fa-mastodon" "url" "https://sigmoid.social/@ivanvladimir" "rel" "me noopener")
+				(dict "name" (i18n "email") "icon" "fas fa-envelope" "url" "mailto:ivanvladimir.homepage@gmail.com")
+				(dict "name" "LinkedIn" "icon" "fab fa-linkedin" "url" "https://www.linkedin.com/in/ivanvladimir")
+				(dict "name" "YouTube" "icon" "fab fa-youtube" "url" "https://www.youtube.com/user/ivanvladimir")
+				(dict "name" "Twitter" "icon" "fab fa-twitter" "url" "https://twitter.com/ivanvladimir")
+				(dict "name" "Tumblr" "icon" "fab fa-tumblr" "url" "https://ivanvladimir.tumblr.com")
+			) }}
+				{{- $mail := hasPrefix .url "mailto:" }}
+				<li><a class="has-text-white-ter" href="{{ .url }}"{{ if not $mail }} target="_blank" rel="{{ .rel | default "noopener" }}"{{ end }}><span class="icon"><i class="{{ .icon }}" aria-hidden="true"></i></span><span>{{ .name }}</span>{{ if not $mail }}<span class="is-sr-only"> ({{ i18n "new_tab" }})</span>{{ end }}</a></li>
+			{{- end }}
+			</ul>
+			</nav>
 		</div>
 		<div class="column">
-		<strong class="has-text-white">{{ i18n "built_with" }}</strong><br/>
-		<a class="has-text-white-ter" href="https://gohugo.io/">Hugo</a> · <a class="has-text-white-ter" href="https://bulma.io/">Bulma</a>
-		</div>
-		<div class="column">
-		<strong class="has-text-white">Copyright 2018–{{ now.Year }} Ivan Vladimir Meza Ruiz</strong>
+		<strong class="has-text-white">{{ i18n "footer_latest" }}</strong>
+		{{- if not .IsHome }}
+		<ul class="footer-latest">
+			{{- range first 2 (where (partialCached "latest-posts.html" . .Lang) "Permalink" "ne" $.Permalink) }}
+			<li>{{ if eq $.Lang "en" }}<a class="has-text-white-ter" href="{{ printf `https://translate.google.com/translate?sl=es&tl=en&u=%s` .Permalink }}" target="_blank" rel="noopener">{{ .Params.title_en }}</a>{{ else }}<a class="has-text-white-ter" href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>{{ end }}</li>
+			{{- end }}
+		</ul>
+		{{- end }}
+		<ul class="footer-latest mt-2">
+			{{- with $blog }}<li><a class="has-text-white-ter" href="{{ .RelPermalink }}">{{ i18n "blog_archive" }} →</a></li>{{ end }}
+			{{- with $blog }}{{ with .OutputFormats.Get "rss" }}<li><a class="has-text-white-ter" href="{{ .RelPermalink }}"><span class="icon is-small"><i class="fas fa-rss" aria-hidden="true"></i></span> {{ i18n "rss_subscribe" }}</a></li>{{ end }}{{ end }}
+		</ul>
 		</div>
 	</div>
-	<p class="mt-5 has-text-centered"><a class="has-text-white-ter" href="#"><span class="icon is-small"><i class="fas fa-arrow-up" aria-hidden="true"></i></span> {{ i18n "backToTop" }}</a></p>
+	<p class="footer-meta has-text-grey-light">© 2018–{{ now.Year }} Ivan Vladimir Meza Ruiz · <a class="has-text-grey-light" href="#top"><span class="icon is-small"><i class="fas fa-arrow-up" aria-hidden="true"></i></span> {{ i18n "backToTop" }}</a></p>
 </div>
 </footer>

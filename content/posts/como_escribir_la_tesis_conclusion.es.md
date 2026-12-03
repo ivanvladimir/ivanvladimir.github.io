@@ -16,7 +16,7 @@ cover: cover_tesis.jpg
 de los capítulos más importantes de tu escrito, en realidad no es muy difícil 
 de escribirlas.
 
-{{< figure src="/~ivanvladimir/images/keep-calm-and-backup-the-files.png" >}}
+{{< figure src="images/keep-calm-and-backup-the-files.png" alt="Cartel rojo: «Keep calm and backup the files»." >}}
 
 El capítulo se divide en dos partes. En la primera describes de manera concisa 
 los resultados que alcanzaste, nada más que en lugar de verlos de forma 

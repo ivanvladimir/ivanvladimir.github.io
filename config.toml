@@ -78,7 +78,7 @@ footnote= true
 
   [[languages.en.menu.main]]
     url = "https://ivanvladimir.gitlab.io/presentaciones/"
-    name = "Slides 🔗"
+    name = "Slides"
     weight = 5
 
   [[languages.en.menu.main]]
@@ -122,7 +122,7 @@ footnote= true
 
   [[languages.es.menu.main]]
     url = "https://ivanvladimir.gitlab.io/presentaciones/"
-    name = "Presentaciones 🔗"
+    name = "Presentaciones"
     weight = 5
 
   [[languages.es.menu.main]]

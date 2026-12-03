@@ -24,7 +24,7 @@ href="https://github.com/openai/gpt-3">GPT-3</a>
 y <a href="https://openai.com/blog/chatgpt/">ChatGPT</a>.
 <center><a class="button is-link"
 href="https://docs.google.com/presentation/d/1gvghFtXkSR19-ZyTKSV5EJrft6VIS0lwt0fZK5i6il0/edit?usp=sharing">Link
-a slidles plática</a>
+a las diapositivas de la plática</a>
 </center>
 </div>
 

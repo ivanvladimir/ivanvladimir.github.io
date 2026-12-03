@@ -2,6 +2,7 @@
 title= "Publicaciones por año"
 date= "2018-06-08"
 type= "publications_year"
+heading= "Publicaciones"
 description= "Publicaciones de Ivan Vladimir Meza Ruiz organizadas cronológicamente, de 2003 a 2026, sobre PLN, lenguas indígenas y reconocimiento de voz."
 
 [extra_options]

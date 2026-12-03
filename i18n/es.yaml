@@ -82,3 +82,77 @@
   translation: "Citar"
 - id: cite_format
   translation: "Formato de cita"
+- id: home_role
+  translation: "Lenguaje, cómputo e inteligencia artificial · IIMAS, UNAM"
+- id: home_latest
+  translation: "Del blog"
+- id: new_tab
+  translation: "se abre en otra pestaña"
+- id: external_site
+  translation: "sitio externo"
+- id: footer_latest
+  translation: "Del blog"
+- id: original
+  translation: "original"
+- id: toc
+  translation: "Índice"
+- id: keep_reading
+  translation: "Sigue leyendo"
+- id: updated
+  translation: "actualizado el"
+- id: series_prev
+  translation: "Parte anterior"
+- id: series_next
+  translation: "Parte siguiente"
+- id: series_all
+  translation: "Ver la serie completa"
+- id: share_more
+  translation: "Más opciones"
+- id: heading_link
+  translation: "Enlace a esta sección"
+- id: collaborations
+  translation: "Colaboraciones"
+- id: in_collaboration
+  translation: "En colaboración con"
+- id: supervised_theses
+  translation: "Tesis dirigidas"
+- id: students
+  translation: "Servicio social y veranos"
+- id: projects
+  translation: "Con financiamiento"
+- id: placeholder
+  translation: "Buscar nombre, tema o año"
+- id: list_search_label
+  translation: "Buscar en la lista"
+- id: list_count
+  translation: "Mostrando %d de %t"
+- id: list_none
+  translation: "Nada coincide con «%s»."
+- id: count_theses
+  translation: "%d tesis dirigidas: %m de maestría y %l de licenciatura"
+- id: count_students
+  translation: "%d estudiantes de servicio social, veranos científicos y estancias"
+- id: count_courses
+  translation: "%d cursos presenciales y %o en línea"
+- id: count_projects
+  translation: "%d proyectos"
+- id: count_resources
+  translation: "%d recursos publicados"
+- id: level_ms
+  translation: "Maestría"
+- id: level_bsc
+  translation: "Licenciatura"
+- id: years_index
+  translation: "Años"
+- id: semesters
+  translation: "Semestres"
+- id: latest
+  translation: "más reciente"
+- id: repository
+  translation: "Repositorio"
+- id: license
+  translation: "Licencia"
+- id: languages
+  translation: "Lenguas"
+- id: count_publications
+  translation: "%d publicaciones"

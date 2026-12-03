@@ -1,6 +1,7 @@
 ---
 title: "¿La voz de Frida Kahlo?"
 title_en: "Frida Kahlo's Voice?"
+description: "Resumen de nuestro análisis acústico-fonético de la grabación atribuida a Frida Kahlo, publicado en The International Journal of Speech, Language and the Law."
 date: 2025-10-13
 publish: True
 tags: [forense, voz, frida, kahlo]
@@ -17,23 +18,12 @@ Como ocurre en estas cosas de hacer ciencia, algo no muy positivo es que el art�
 
 <!--more-->
 
-<details>
-  <summary><strong>Índice</strong></summary>
-
-- [La grabación](#la-grabación)
-- [Las inconsistencias](#las-inconsistencias)
-- [El escenario forense](#el-escenario-forense)
-- [El estándar forense](#el-estándar-forense)
-- [Los retos para el caso Frida Kahlo](#retos-para-el-caso-de-frida-kahlo)
-- [¿Entonces qué descrubrimos?](#entonces-qué-descubrimos)
-
-</details>
 
 ## La grabación
 
 Pues resulta que aunque tenemos mucha evidencia de cómo lucia la pintora Frida Kahlo, no sólo a través de la fotografías sino a través de sus pinturas, durante mucho tiempo no existía un registro de cómo se escuchaba ella. Eso cambió por ahí del 13 de junio de 2019 en el que [se hizo pública una grabación que se le atribuye a ella](https://www.gob.mx/cultura/prensa/anuncia-la-fonoteca-nacional-el-hallazgo-de-la-probable-voz-de-frida-kahlo-204289):
 
-<iframe title="Grabación atribuida a Frida Kahlo (SoundCloud)" width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A635647917&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/antena-radio-imer" title="IMER-NOTICIAS" target="_blank" style="color: #cccccc; text-decoration: none;">IMER-NOTICIAS</a> · <a href="https://soundcloud.com/antena-radio-imer/frida_kahlo_voz" title="Frida_Kahlo_voz" target="_blank" style="color: #cccccc; text-decoration: none;">Frida_Kahlo_voz</a></div>
+<iframe title="Grabación atribuida a Frida Kahlo (SoundCloud)" width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A635647917&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><p class="embed-source">Fuente: <a href="https://soundcloud.com/antena-radio-imer">IMER-NOTICIAS</a> · <a href="https://soundcloud.com/antena-radio-imer/frida_kahlo_voz">Frida_Kahlo_voz</a> (SoundCloud)</p>
 
 Esta grabación fue recuperada a través de un acervo del conductor conocido como [El bachiller](https://es.wikipedia.org/wiki/%C3%81lvaro_G%C3%A1lvez_y_Fuentes). Él estableció que se trataba de la famosa Pintora, además en sus notas establece que se trata de una pintora Mexicana "que ya no existe" por lo que los expertos deducen que probablemente fue hecha en 1953 o 1954. En la grabación se escucha a una mujer que lee un texto con título "Retrato de Diego" que describe al esposo de Frida Kahlo, el muralista [Diego Rivera](https://es.wikipedia.org/wiki/Diego_Rivera). 
 

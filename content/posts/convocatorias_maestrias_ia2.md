@@ -2,6 +2,7 @@
 series: [maestrias-ia]
 title: "Maestrías para estudiar Inteligencia Artificial (2)"
 title_en: "Master's Programs to Study Artificial Intelligence (2)"
+description: "Lista actualizada de maestrías públicas en México para estudiar inteligencia artificial, con respuestas a las preguntas más comunes sobre cómo elegir una."
 date: 2025-12-08
 publish: True
 tags: [maestría, posgrado, inteligencia artificial]
@@ -24,15 +25,6 @@ Hace menos de dos años publiqué <a href='{{< ref "convocatorias_maestrias_ia" 
 
 <!--more-->
 
-<details>
-  <summary>Índice</summary>
-  <ul>
-  <li><a href="#por-qué-estudiar-una-maestría-en-inteligencia-artificial">¿Por qué estudiar una maestría en IA?</a></li>
-  <li><a href="#cuál-es-la-mejor-maestría-para-estudiar-inteligencia-artificial-en-méxico">¿Cuál es la mejor maestría para estudiar IA en México?</a></li>
-  <li><a href="#cómo-estudiar-una-maestría-en-ia-si-vienes-de-una-carrera-alterna">¿Cómo estudiar una maestría en IA si vienes de una carrera alterna?</a></li>
-  <li><a href="#lista-de-maestrías-en-ia-en-méxico">Lista de maestrías en IA en México</a></li>
-  </ul>
-</details>
 
 ## ¿Por qué estudiar una maestría en Inteligencia Artificial?
 
@@ -397,7 +389,7 @@ A continuación algunas de las maestrías en las cuales es posible especializars
 </table>
 
 
-### Pies de página
+## Notas
 
 [^1]: Establezco que la decisión es "autónoma" así con comillas porque es sólo la decisión que se toma de forma autónoma. Estos sistemas no tienen autonomía, ni determinación, ni agencialidad (todavía); estos sistemas necesitan que las condiciones necesarias para tomar la decisión se establezcan (generalmente, tener datos de entrada) y partir de ahí lanzar el proceso de inferencia para generar la decisión (salida).
 [^2]: [AlphaFold Protein Structure Database](https://alphafold.ebi.ac.uk/)

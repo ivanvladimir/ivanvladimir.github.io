@@ -6,12 +6,15 @@
             es: Ayuuk-español
             en: Ayuuk-spanish
         link: "https://gitlab.com/l52mas/ayuuk-spanish"
+        languages:
+            es: "Ayuuk (mixe del Istmo) · español"
+            en: "Ayuuk (Isthmus Mixe) · Spanish"
         license:
-            name: Creative Commons
-            link: "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+            name: CC BY-NC-SA 4.0
+            link: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
         description:
             en: Parallel corpus Ayuuk/Mixe del Istmo and Spanish.
-            es: Corpus paralelo entre el Ayuuk/Mixel del Istmo y español
+            es: Corpus paralelo entre el ayuuk/mixe del Istmo y el español.
  
     -   name:
             es: "Transcripción y grabaciones de Wikipedia Grabada"
@@ -21,11 +24,14 @@
             es: Wikipedia grabada
             en: Wikipedia spanish
         link: "https://catalog.ldc.upenn.edu/LDC2021S07/"
+        languages:
+            es: "Español (voz y texto)"
+            en: "Spanish (speech and text)"
         license:
-            name: Creative Commons
+            name: CC BY-NC-SA 3.0
             link: "https://creativecommons.org/licenses/by-nc-sa/3.0/"
         description:
-            en: Recordings and manual transcription, utterance lebel, of readings of Spanish Recordings of Wikipedia
+            en: Recordings and manual transcription, utterance level, of readings of Spanish Recordings of Wikipedia
             es: Grabaciones y transcripciones manuales, a nivel elocución, de las lecturas de páginas en español de "Wikipedia grabada."
 
     -   name:
@@ -36,29 +42,32 @@
             es: Wixarika Corpora
             en: Wixarika Corpora
         link: "https://github.com/pywirrarika/wixarikacorpora"
+        languages:
+            es: "Wixárika · español"
+            en: "Wixárika · Spanish"
         extra_links: !omap
             - CLARIN: "https://portulanclarin.net/repository/browse/485f2204aa3c11eab4a302420a000403b3baf9acead24103ad5311c978f71efa/"
         license:
-            name: Creative Commons
+            name: CC BY-NC-SA 4.0
             link: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
         description:
-            en: Translation for many Grimm and Anderssen stories in Public Domain to Spanish. This work was donde by Dionio Carrilloi 2016. 
+            en: Translation for many Grimm and Anderssen stories in Public Domain to Spanish. This work was done by Dionio Carrillo in 2016. 
             es: Traducción de varias historias de Grimm y Anderssen en el dominio público. La traducción fue hecha por Dionio Carrillo en 2016.
 
     -   name:
-            es: API Intercambios Oceanicos
+            es: API Intercambios Oceánicos
             en: API Oceanic Exchanges
         type: software
         codename:
             en: API Oceanicex
             es: API Oceanicex
-            link: "https://gitlab.com/ivanvladimir/oceanicex_mx_embedding_api"
+        link: "https://gitlab.com/ivanvladimir/oceanicex_mx_embedding_api"
         license:
             name: GPL 3.0
             link: "http://www.gnu.org/licenses/gpl.html"
         description:
-            en: Embeedings through time for Oceanic Exchanges
-            es: Embeedinga a través del tiempo para el projecto Intercambios Oceanicos
+            en: Embeddings through time for Oceanic Exchanges
+            es: Embeddings a través del tiempo para el proyecto Intercambios Oceánicos
 
     -   name:
             es: Plataforma chatvoice
@@ -67,7 +76,7 @@
         codename:
             en: Chatvoice
             es: Chatvoice
-            link: "https://github.com/ivanvladimir/chatvoice"
+        link: "https://github.com/ivanvladimir/chatvoice"
         license:
             name: GPL 3.0
             link: "http://www.gnu.org/licenses/gpl.html"
@@ -83,8 +92,11 @@
             es: Ironía tuits
             en: Ironic tweets
         link: "http://ivanvladimir.github.io/sitio-corpus-ironia/"
+        languages:
+            es: "Español"
+            en: "Spanish"
         license:
-            name: Creative Commons
+            name: CC BY 4.0
             link: "https://creativecommons.org/licenses/by/4.0/"
         description:
             en: Spanish ironic tweets corpus
@@ -127,7 +139,7 @@
         codename:
             en: Cross Lingual SMH
             es: Croslingual SMH
-            link: "https://github.com/gibranfp/Sampled-MinHashing"
+        link: "https://github.com/gibranfp/Sampled-MinHashing"
         license:
             name: GPL 3.0
             link: "http://www.gnu.org/licenses/gpl.html"

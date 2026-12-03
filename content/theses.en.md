@@ -2,13 +2,14 @@
 title= "Theses"
 date= "2018-06-08"
 type= "info"
+heading= "Publications"
 
 [extra_options]
   [extra_options.type_pub]
-  href="/publications/"
+  href="/en/publications/"
   order=2
   [extra_options.year_pub]
-  href="/publications_year/" 
+  href="/en/publications_year/" 
   order=1
   [extra_options.scholar]
   href="https://scholar.google.com.mx/citations?hl=en&user=r4oJo3kAAAAJ&view_op=list_works"
@@ -16,7 +17,7 @@ type= "info"
   [extra_options.scholar.args]
   target="_blank" 
   [extra_options.theses]
-  href="/theses/"
+  href="/en/theses/"
   is-active=true
   order=3
 +++

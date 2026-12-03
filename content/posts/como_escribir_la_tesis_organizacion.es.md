@@ -25,7 +25,7 @@ tesis en este campo:
 * Conclusiones
 * Apéndices
 
-{{< figure src="/~ivanvladimir/images/tesis_flow.jpg" >}}
+{{< figure src="images/tesis_flow.jpg" alt="Meme del «hombre más interesante del mundo»: «I don't always write a thesis, but when I do it flows»." >}}
 
 ## Introducción
 

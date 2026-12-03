@@ -30,7 +30,7 @@ HTML, Markdown, XML, etc.  En particular Latex es muy popular entre la gente
 de computo para crear documentos, no solo porque es programático sino porque 
 realmente los documentos generados quedan bonitos.
 
-{{< figure src="/~ivanvladimir/images/philosoraptor.jpg" >}}
+{{< figure src="images/philosoraptor.jpg" alt="Meme del filosoraptor: «Si tengo que escribir mi tesis, ¿debería usar LaTeX o no?»." >}}
 
 
 ## Archivos fuente

@@ -1,14 +1,12 @@
-<div x-show="show_item($el)" class="mb-5">
-	<div class="box">
-		<p class="title is-5 is-spaced mb-2"><span class="tag is-rounded is-link mr-2">{{ .index }}</span>{{ .context.name }}</p>
-		<p class="subtitle is-6 has-text-grey-dark mb-2">
-			{{ i18n "from" }} {{ with .context.school.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $.context.school.name }}</a>{{ else }}{{ .context.school.name }}{{ end }}
-		</p>
-		<p class="mb-2">
-			{{ i18n "obtain" }} {{ index .context.degree .lang }} {{ i18n "with_thesis" }} {{ with .context.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ index $.context.topic $.lang }}</a>{{ else }}{{ index .context.topic .lang }}{{ end }}, {{ .context.year }}.
-			{{ if .context.supervisor }} {{ i18n "cosupervised" }} <strong>{{ .context.supervisor }}</strong>.{{ end }}
-		</p>
-		{{ if .context.now }}<p class="mb-1"><strong>{{ i18n "now" }}</strong> {{ .context.now | markdownify }}.</p>{{ end }}
-		{{ if .context.previous }}<p class="has-text-grey">{{ i18n "previous" }}: {{ .context.previous | markdownify }}.</p>{{ end }}
-	</div>
+{{- $c := .context -}}
+{{- $topic := index $c.topic .lang -}}
+<div class="box mb-4" x-show="match($el)" data-search="{{ $c.name }} {{ $topic }} {{ index $c.degree .lang }} {{ $c.school.name }} {{ $c.year }} {{ $c.supervisor }}">
+	<p class="title is-5 mb-2">{{ $c.name }}</p>
+	<p class="thesis-title mb-2">{{ with $c.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $topic }}<span class="is-sr-only"> ({{ i18n "new_tab" }})</span></a>{{ else }}{{ $topic }}{{ end }}</p>
+	<p class="subtitle is-6 has-text-grey-dark mb-2">
+		{{ index $c.degree .lang }} · {{ with $c.school.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $c.school.name }}</a>{{ else }}{{ $c.school.name }}{{ end }} · {{ $c.year }}
+	</p>
+	{{ with $c.supervisor }}<p class="mb-1">{{ i18n "cosupervised" }} <strong>{{ . }}</strong>.</p>{{ end }}
+	{{ with $c.now }}<p class="mb-1"><strong>{{ i18n "now" }}</strong> {{ . | markdownify }}.</p>{{ end }}
+	{{ with $c.previous }}<p class="has-text-grey-dark">{{ i18n "previous" }}: {{ . | markdownify }}.</p>{{ end }}
 </div>

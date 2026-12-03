@@ -13,7 +13,7 @@ license: ccbysa
 cover: cover_tesis.jpg
 ---
 
-{{< figure src="/~ivanvladimir/images/cat_language.jpg" >}}
+{{< figure src="images/cat_language.jpg" alt="Meme de un gato gris sonriente: «I can has cheezburger?», ejemplo de lenguaje informal." >}}
 
 
 La tesis es un documento formal del cual se espera que el lenguaje también lo 

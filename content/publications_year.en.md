@@ -2,14 +2,15 @@
 title= "Publications by year"
 date= "2018-06-08"
 type= "publications_year"
+heading= "Publications"
 description= "Publications by Ivan Vladimir Meza Ruiz listed chronologically from 2003 to 2026, covering NLP, indigenous languages, and speech recognition."
 
 [extra_options]
   [extra_options.type_pub]
-  href="/publications/"
+  href="/en/publications/"
   order=2
   [extra_options.year_pub]
-  href="/publications_year/"
+  href="/en/publications_year/"
   is-active=true
   order=1
   [extra_options.scholar]
@@ -18,6 +19,6 @@ description= "Publications by Ivan Vladimir Meza Ruiz listed chronologically fro
   [extra_options.scholar.args]
   target="_blank" 
   [extra_options.theses]
-  href="/theses/"
+  href="/en/theses/"
   order=3
 +++

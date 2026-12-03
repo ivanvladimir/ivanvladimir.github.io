@@ -2,6 +2,7 @@
 title= "Theses"
 date= "2018-06-08"
 type= "info"
+heading= "Publicaciones"
 
 [extra_options]
   [extra_options.type_pub]

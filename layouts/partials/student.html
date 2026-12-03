@@ -1,13 +1,9 @@
-<div x-show="show_item($el)" class="mb-5">
-	<div class="box">
-		<p class="title is-5 is-spaced mb-2">
-			<span class="tag is-rounded is-link mr-2">{{ .index }}</span>{{ .context.name }}
-			<span class="has-text-weight-normal has-text-grey-dark is-size-6">{{ i18n "from" }} {{ with .context.school.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $.context.school.name }}</a>{{ else }}{{ .context.school.name }}{{ end }}</span>
-		</p>
-		<p class="mb-2">
-			{{ i18n "working" }}: {{ index .context.topic .lang }}; {{ i18n "during" }} {{ .context.year }}.
-		</p>
-		{{ if .context.now }}<p class="mb-1"><strong>{{ i18n "now" }} {{ .context.now }}</strong></p>{{ end }}
-		{{ if .context.previous }}<p class="has-text-grey">{{ i18n "previous" }}: {{ .context.previous }}</p>{{ end }}
-	</div>
-</div>
+{{- $c := .context -}}
+{{- $topic := index $c.topic .lang -}}
+<li x-show="match($el)" data-search="{{ $c.name }} {{ $topic }} {{ $c.school.name }} {{ $c.year }}">
+	<strong>{{ $c.name }}</strong>
+	<span class="has-text-grey-dark">· {{ with $c.school.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $c.school.name }}</a>{{ else }}{{ $c.school.name }}{{ end }}{{ if ne (string $c.year) (substr (string $c.year) 0 4) }} · {{ $c.year }}{{ end }}</span>
+	<br>{{ $topic }}
+	{{ with $c.now }}<br><span class="has-text-grey-dark">{{ i18n "now" }} {{ . }}</span>{{ end }}
+	{{ with $c.previous }}<br><span class="has-text-grey-dark">{{ i18n "previous" }}: {{ . }}</span>{{ end }}
+</li>

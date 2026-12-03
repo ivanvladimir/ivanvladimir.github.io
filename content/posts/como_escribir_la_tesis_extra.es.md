@@ -20,7 +20,7 @@ repito en lo burocrático lo único que importa es que tengas el escrito de tu
 documento, por lo que si estas actividades se interponen en el avance debes 
 estar en la mejor disposición de abandonarlas.
 
-{{< figure src="/~ivanvladimir/images/dancing.jpg" >}}
+{{< figure src="images/dancing.jpg" alt="Meme de un gatito: «I should be dancing, not thesis-ing»." >}}
 
 
 ## Llevar una bitácora

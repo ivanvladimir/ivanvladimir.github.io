@@ -1,6 +1,7 @@
 ---
 title: 'La corta-historia de la larga-historia de sistemas de reconocimiento de voz para el Español de México'
 title_en: "The Short-History of the Long-History of Speech Recognition Systems for Mexican Spanish"
+description: "Una década construyendo sistemas de reconocimiento de voz para el español de México: retos, errores y lecciones de una investigación de cocción lenta."
 date: 2023-04-01
 publish: True
 tags: [reconocimiento de voz, asr, speech corpus]
@@ -12,7 +13,7 @@ license: ccbysa
 
 
 <div class="notification is-warning is-light">
-Esté texto está inspirado en una <a 
+Este texto está inspirado en una <a 
 href="https://docs.google.com/presentation/d/15DvUENqbbTFHntYL0ReJnuGaFIxxgT_wCb_rrHSSCb4/edit?usp=sharing">plática</a>
 impartida durante el panel de PLN realizado en <a href="https://khipu.ai/">Khipu
 2023</a> (ya sé algunos piensan que <em>speech</em> no es PLN 🤷); y también lo

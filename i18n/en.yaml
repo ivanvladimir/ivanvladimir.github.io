@@ -92,3 +92,83 @@
   translation: "Cite"
 - id: cite_format
   translation: "Citation format"
+- id: home_role
+  translation: "Language, computing and artificial intelligence · IIMAS, UNAM"
+- id: home_latest
+  translation: "From the blog"
+- id: home_latest_note
+  translation: "Posts are written in Spanish; each link opens a machine translation in a new tab."
+- id: new_tab
+  translation: "opens in a new tab"
+- id: external_site
+  translation: "external site"
+- id: footer_latest
+  translation: "From the blog"
+- id: original
+  translation: "Spanish original"
+- id: toc
+  translation: "Contents"
+- id: keep_reading
+  translation: "Keep reading"
+- id: updated
+  translation: "updated"
+- id: series_prev
+  translation: "Previous part"
+- id: series_next
+  translation: "Next part"
+- id: series_all
+  translation: "See the whole series"
+- id: share_more
+  translation: "More options"
+- id: heading_link
+  translation: "Link to this section"
+- id: during
+  translation: "during"
+- id: previous
+  translation: "Previously"
+- id: working
+  translation: "Worked on"
+- id: in_collaboration
+  translation: "In collaboration with"
+- id: supervised_theses
+  translation: "Supervised theses"
+- id: students
+  translation: "Social service and summer research"
+- id: projects
+  translation: "Funded"
+- id: placeholder
+  translation: "Search name, topic or year"
+- id: list_search_label
+  translation: "Search the list"
+- id: list_count
+  translation: "Showing %d of %t"
+- id: list_none
+  translation: "Nothing matches “%s”."
+- id: count_theses
+  translation: "%d supervised theses: %m master's and %l undergraduate"
+- id: count_students
+  translation: "%d students in social service, summer research and internships"
+- id: count_courses
+  translation: "%d face-to-face courses and %o online"
+- id: count_projects
+  translation: "%d projects"
+- id: count_resources
+  translation: "%d released resources"
+- id: level_ms
+  translation: "Master's"
+- id: level_bsc
+  translation: "Undergraduate"
+- id: years_index
+  translation: "Years"
+- id: semesters
+  translation: "Semesters"
+- id: latest
+  translation: "latest"
+- id: repository
+  translation: "Repository"
+- id: license
+  translation: "License"
+- id: languages
+  translation: "Languages"
+- id: count_publications
+  translation: "%d publications"

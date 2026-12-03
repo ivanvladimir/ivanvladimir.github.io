@@ -1,6 +1,7 @@
 ---
 title: El camino hacía una regulación de la IA en México
 title_en: "The Path Toward AI Regulation in Mexico"
+description: "Análisis de las iniciativas de ley sobre inteligencia artificial presentadas en México: qué proponen y cómo conceptualizan la IA."
 date: 2024-07-07
 publish: true
 tags:
@@ -15,7 +16,7 @@ license: ccbysa
 <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/echarts.min.js"></script>
 <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/themes/westeros.js"></script>
 
-<div class="notification is-success is-size-9" target="_blank">
+<div class="notification is-success">
 Para ver una actualización sobre el estado de las iniciativas ver esta presentación: <a href="https://ivanvladimir.gitlab.io/presentaciones/outreach/icie_2025">Análisis de la regulación de inteligencia artificial en México, sueños éticos y pragmatismo comercial</a>; pronto, un post actualizado y el próximo año un artículo en la temáticai. <span class="tag is-warning">20/10/2025</span>.
 </div>
 
@@ -27,23 +28,11 @@ En los últimos años México ha estado "caminando" hacía una regulación de la
 
 <!--more-->
 
-<details>
-  <summary><strong>Índice</strong></summary>
 
-- [Caminando sin avanzar](#caminando-sin-avanzar)
-- [Partidos e IA](#partidos-e-ia)
-- [IA y la legislación](#ia-y-la-legislación)
-- [Iniciativas constitucionales](#iniciativas-constitucionales)
-- [Leyes para la IA](#leyes-para-la-ia)
-- [Leyes y conceptualizaciones de IA](#leyes-y-conceptualizaciones-de-ia)
-- [Opiniones personales](#opiniones-personales)
-- [Lista de iniciativas analizadas](#lista-de-iniciativas-analizadas)
-
-</details>
-
-<center>
-<div id="9ab87aaed3c34db090d6baab4cf87986" class="chart-container" style="width:900px; height:500px; "></div>
-</center>
+<figure class="post-chart">
+<div id="9ab87aaed3c34db090d6baab4cf87986" class="chart-container" role="img" aria-label="Número de iniciativas sobre inteligencia artificial presentadas por año en México."></div>
+<figcaption>Número de iniciativas sobre inteligencia artificial presentadas por año en México.</figcaption>
+</figure>
 
 Como vemos la cantidad de iniciativas han aumentado desde el 2023, especulamos que es motivado por el reciente avance en el campo (en particular el [lanzamiento de ChatGPT](https://openai.com/index/chatgpt/)) y disponibilidad de multiples servicios masivos que hacen uso de esta tecnología con diferentes fines. Sin embargo, fue en 2020 cuando dos iniciativas mencionaron a la Inteligencia Artificial por primera vez:
 
@@ -57,9 +46,10 @@ La primera iniciativa se dio en el contexto del inicio de la pandemia de COVID-1
 
 Diferentes partidos han propuesto diferentes iniciativas, la siguiente figura ilustra la cantidad de iniciativas dado los partidos y en donde se presentaron: Cámara de Diputados, Cámara de Senadores o ante la Comisión permanente. 
 
-<center>
- <div id="1945b6477a06441480ee213a1a41f6f7" class="chart-container" style="width:900px; height:500px; "></div>
-</center>
+<figure class="post-chart">
+<div id="1945b6477a06441480ee213a1a41f6f7" class="chart-container" role="img" aria-label="Iniciativas sobre inteligencia artificial por partido y por cámara en la que se presentaron."></div>
+<figcaption>Iniciativas sobre inteligencia artificial por partido y por cámara en la que se presentaron.</figcaption>
+</figure>
 
 Como vemos el partido Morena ha presentado más iniciativas que los otros partidos donde la IA ha sido mencionada. También se observa que algunas de estas iniciativas se presentan ante [Comisión Permanente](https://es.wikipedia.org/wiki/Comisi%C3%B3n_Permanente_(M%C3%A9xico)) que es el organismo del Congreso que se encarga de las tareas cuando la Cámara de Diputados y Senadores se encuentra en receso. Volvemos a recalcar que ninguna de estas iniciativas ha pasado a formalizarse y se encuentran pendientes.
 
@@ -67,9 +57,10 @@ Como vemos el partido Morena ha presentado más iniciativas que los otros partid
 
 Las iniciativas presentadas tienen diversion alcances con respecto a la legislación que buscan afectar. A continuación se presenta una gráfica que ilustra ésto [^2].
 
-<center>
-<div id="a146744b6cc247b988bb56edfb41b94f" class="chart-container" style="width:900px; height:500px; "></div>
-</center>
+<figure class="post-chart">
+<div id="a146744b6cc247b988bb56edfb41b94f" class="chart-container" role="img" aria-label="Leyes que buscan modificar las iniciativas sobre inteligencia artificial; el Código Penal Federal concentra 18."></div>
+<figcaption>Leyes que buscan modificar las iniciativas sobre inteligencia artificial; el Código Penal Federal concentra 18.</figcaption>
+</figure>
 
 Como se observa, varias de las iniciativas estaban dirigidas al Código Penal Federal (18 iniciativas). La mayoría de estás iniciativas buscan tipificar como delito la creación de contenidos digitales donde la identidad de una persona es utilizada sin su consentimiento o conocimiento, y en situaciones donde no aplique las exclusiones permitidas como el [uso justo](https://es.wikipedia.org/wiki/Uso_justo) -- a esto se le ha llamado _Deep fakes_. Las iniciativas toman diferentes posiciones, la mayoría está enfocadas a la creación _deep fakes_ de contenido explícito, otras más generales a cualquier tipo de contenido; unas se enfocan a imágenes, otras a audio,  videos o las tres modalidades a la vez. Un par de iniciativas buscan tipificar el uso de herramientas basadas en IA en el contexto de ataques cybernéticos. 
 
@@ -310,7 +301,7 @@ Aquí la lista de iniciativas que se utilizó como fuente de este análisis, obt
 
 </small>
 
-## Notas al pie
+## Notas
 ---
 [^1]: Para obtener más información sobre otras naciones pueden visitar este [sitio](https://www.whitecase.com/insight-our-thinking/ai-watch-global-regulatory-tracker).
 [^2]: La legislación fue extraída automáticamente usando un sistema general de razonamiento/conversación (sistema LLM). Tomar con un grano de sal estas estadísticas.
@@ -529,7 +520,7 @@ Aquí la lista de iniciativas que se utilizó como fuente de este análisis, obt
         }
     ],
     "toolbox": {
-        "show": true,
+        "show": false,
         "orient": "horizontal",
         "itemSize": 15,
         "itemGap": 10,
@@ -1017,7 +1008,7 @@ Aquí la lista de iniciativas que se utilizó como fuente de este análisis, obt
         }
     ],
     "toolbox": {
-        "show": true,
+        "show": false,
         "orient": "horizontal",
         "itemSize": 15,
         "itemGap": 10,
@@ -1246,7 +1237,7 @@ Aquí la lista de iniciativas que se utilizó como fuente de este análisis, obt
         }
     ],
     "toolbox": {
-        "show": true,
+        "show": false,
         "orient": "horizontal",
         "itemSize": 15,
         "itemGap": 10,

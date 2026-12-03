@@ -1,13 +1,6 @@
+{{ define "options" }}{{ "" }}{{ end }}{{/* non-empty so it replaces the baseof block; tabs render in section-head */}}
 {{ define "main" }}
-	<section class="section">
-    	<div class="container">
-
-	<h1 class="title is-2 h1-pill">
-		<a class="text-dark" href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>
-	</h1>
-
-	<p></p>
-    <hr>
+	{{ partial "section-head.html" (dict "page" .) }}
 		  <div class="content">
 		  <div class="content is-large">
 		  {{ .Content }}
@@ -41,8 +34,6 @@
 
     {{ partial "related" . }}
 
-	</div>
-  	</section>
 
 
 {{ end }}

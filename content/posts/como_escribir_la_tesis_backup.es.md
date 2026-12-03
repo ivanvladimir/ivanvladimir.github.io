@@ -13,7 +13,7 @@ license: ccbysa
 cover: cover_tesis.jpg
 ---
 
-{{< figure src="/~ivanvladimir/images/keep-calm-and-backup-the-files.png"
+{{< figure src="images/keep-calm-and-backup-the-files.png" alt="Cartel rojo: «Keep calm and backup the files»."
 title="Respalda ante todo" >}}
 
 La tesis es un documento extenso, de mínimo de cincuenta páginas, por lo que 

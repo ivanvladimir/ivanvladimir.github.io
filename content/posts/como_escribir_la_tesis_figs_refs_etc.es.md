@@ -18,7 +18,7 @@ figuras, tablas, algoritmos, código y fórmulas. Ya que todos conocemos el
 dicho: *una figura o una tabla o un algoritmo o un código o un fórmula dice 
 más que mil palabras* :-) 
 
-{{< figure src="/~ivanvladimir/images/neil_figs.jpeg" >}}
+{{< figure src="images/neil_figs.jpeg" alt="Meme de Neil deGrasse Tyson con las manos en alto: «Ay sí, uso figuras y tablas»." >}}
 
 
 ## Referencias

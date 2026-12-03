@@ -23,7 +23,7 @@ proceso sumamente doloroso.  Afortunadamente podemos "hackearnos" en adquirir
 la disciplina y hacer del proceso una experiencia agradable, aquí algunas 
 ideas. 
 
-{{< figure src="/~ivanvladimir/images/cat_ritual.jpg" >}}
+{{< figure src="images/cat_ritual.jpg" alt="Meme de un gato con traje leyendo el periódico: «I should start writing my thesis»." >}}
 
 
 ## Errores comunes

@@ -27,7 +27,7 @@ presentar de manera intuitiva nuestra propuesta para solucionarlo.
 código o formulas, sino que en lugar usa argumentos para presentar nuestro 
 tema.
 
-{{< figure src="/~ivanvladimir/images/baby_intro.jpg" >}}
+{{< figure src="images/baby_intro.jpg" alt="Meme de un bebé con el puño apretado: «Hook, overview, thesis. My intro will be awesome»." >}}
 
 ## Partes de la introducción
 
