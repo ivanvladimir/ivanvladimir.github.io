@@ -3,6 +3,7 @@
     - congress:
         -   bibtex_label: meza-etal-2026-construction
             title: "The Construction of a Mixe Variant Parallel Corpus"
+            abstract: "We present the progress and challenges of constructing a Mixe-Spanish parallel corpus for Machine Translation. Mixe is a Mexican Indigenous language spoken by more than 100,000 speakers. In particular, we focus on the San Juan Guichicovic Mixe variant (mir). The resulting resource is available under an open research license (CC BY-NC-SA). It was created following a previous state-of-the-art methodology for Mexican indigenous languages. In this case, we used paid translators from the variant region. We present a baseline system."
             book:
                 title: "Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)"
                 link: "https://lrec.elra.info/conference/2026/main"
@@ -26,6 +27,7 @@
 
         -   bibtex_label: dominguez25alternatives
             title: "Alternative Strategies for Feature Engineering in a Mexican Sign Language Recognition"
+            abstract: "This work shows our pipeline for performing Mexican Sign Language recognition. We show the main steps of our process, which perform well when detecting letter signing (spelling). In particular, we propose to exploit alternative strategies for features of landmarks from the hand so that a simple MLP network can perform well. This approach will allow us to transport our model to a more extensive vocabulary and devices without heavy computing."
             book:
                 title: "Artificial Intelligence – COMIA 2025, 17th Mexican Congress, Mexico City, Mexico, May 12–16, 2025, Proceedings, Part II"
                 link: "https://link.springer.com/book/10.1007/978-3-031-97910-1"
@@ -46,6 +48,7 @@
                 DOI: https://doi.org/10.1007/978-3-031-97910-1
         -   bibtex_label: mena25optimizing
             title: "Optimizing ASR for Catalan-Spanish Code-Switching: A Comparative Analysis of Methodologies"
+            abstract: "Code-switching (CS), the alternating use of two or more languages, challenges automatic speech recognition (ASR) due to scarce training data and linguistic similarities. The lack of dedicated CS datasets limits ASR performance, as most models rely on monolingual or mixed-language corpora that fail to reflect real-world CS patterns. This issue is critical in multilingual societies where CS occurs in informal and formal settings. A key example is Catalan-Spanish CS, widely used in media and parliamentary speeches. In this work, we improve ASR for Catalan-Spanish CS by exploring three strategies: (1) generating synthetic CS data, (2) concatenating monolingual audio, and (3) leveraging real CS data with language tokens. We extract CS data from Catalan speech corpora and fine-tune OpenAI’s Whisper models, making them available on Hugging Face. Results show that combining a modest amount of synthetic CS data with the dominant language token yields the best transcription performance."
             book:
                 title: "Interspeech 2025"
                 link: "https://www.isca-archive.org/interspeech_2025/"
@@ -88,6 +91,7 @@
 
         -   bibtex_label: ebrahimi22findings
             title: "Findings of the Second AmericasNLP Competition on Speech-to-Text Translation"
+            abstract: "Indigenous languages, including those from the Americas, have received very little attention from the machine learning (ML) and natural language processing (NLP) communities. To tackle the resulting lack of systems for these languages and the accompanying social inequalities affecting their speakers, we conduct the second AmericasNLP competition (and the first one in collaboration with NeurIPS), which is centered around speech-to-text translation systems for Indigenous languages of the Americas. The competition features three tasks – (1) automatic speech recognition, (2) text-based machine translation, and (3) speech-to-text translation – and two tracks: constrained and unconstrained. Five Indigenous languages are covered: Bribri, Guarani, Kotiria, Wa’ikhana, and Quechua. In this overview paper, we describe the tasks, tracks, and languages, introduce the baseline and participating systems, and end with a summary of ongoing and future challenges for the automatic translation of Indigenous languages."
             book:
                 title: "Proceedings of the NeurIPS 2022 Competitions Track"
                 link: "https://proceedings.mlr.press/v220/"
@@ -136,6 +140,7 @@
 
         -   bibtex_label: ebrahimi22americasnli
             title: "AmericasNLI: Evaluating Zero-shot Natural Language Understanding of Pretrained Multilingual Models in Truly Low-resource Languages"
+            abstract: "Pretrained multilingual models are able to perform cross-lingual transfer in a zero-shot setting, even for languages unseen during pretraining. However, prior work evaluating performance on unseen languages has largely been limited to low-level, syntactic tasks, and it remains unclear if zero-shot learning of high-level, semantic tasks is possible for unseen languages. To explore this question, we present AmericasNLI, an extension of XNLI (Conneau et al., 2018) to 10 Indigenous languages of the Americas. We conduct experiments with XLM-R, testing multiple zero-shot and translation-based approaches. Additionally, we explore model adaptation via continued pretraining and provide an analysis of the dataset by considering hypothesis-only models. We find that XLM-R’s zero-shot performance is poor for all 10 languages, with an average performance of 38.48%. Continued pretraining offers improvements, with an average accuracy of 43.85%. Surprisingly, training on poorly translated data by far outperforms all other methods with an accuracy of 49.12%."
             book:
                 title: "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
                 link: "https://aclanthology.org/volumes/2022.acl-long/"
@@ -167,6 +172,7 @@
 
         -   bibtex_label: lopez2021gesera
             title: "GeSERA: General-domain Summary Evaluation by Relevance Analysis"
+            abstract: "We present GeSERA, an open-source improved version of SERA for evaluating automatic extractive and abstractive summaries from the general domain.SERA is based on a search engine that compares candidate and reference summaries (called queries) against an information retrieval document base (called index).SERA was originally designed for the biomedical domain only, where it showed a better correlation with manual methods than the widely used lexical-based ROUGE method. In this paper, we take out SERA from the biomedical domain to the general one by adapting its content-based method to successfully evaluate summaries from the general domain. First, we improve the query reformulation strategy with POS Tags analysis of general-domain corpora. Second, we replace the biomedical index used in SERA with two article collections from AQUAINT-2 and Wikipedia. We conduct experiments with TAC2008, TAC2009, and CNNDM datasets. Results show that, in most cases, GeSERA achieves higher correlations with manual evaluation methods than SERA, while it reduces its gap with ROUGE for general-domain summary evaluation. GeSERA even surpasses ROUGE in two cases of TAC2009. Finally, we conduct extensive experiments and provide a comprehensive study of the impact of human annotators and the index size on summary evaluation with SERA and GeSERA."
             book:
                 title: "Recent Advances in Natural Language Processing"
                 link: "http://ranlp.org/ranlp2021/"
@@ -207,6 +213,7 @@
 
         -   bibtex_label: mager18challenges
             title: "Challenges of language technologies for the indigenous languages of the Americas"
+            abstract: "Indigenous languages of the American continent are highly diverse. However, they have received little attention from the technological perspective. In this paper, we review the research, the digital resources and the available NLP systems that focus on these languages. We present the main challenges and research questions that arise when distant languages and low-resource scenarios are faced. We would like to encourage NLP research in linguistically rich and diverse areas like the Americas."
             book: 
                 title: "Proceedings of the 27th International Conference on Computational Linguistics"
                 link: "https://aclanthology.org/volumes/C18-1/"
@@ -227,6 +234,7 @@
 
         -   bibtex_label: kann18fortification
             title: "Fortification of Neural Morphological Segmentation Models for Polysynthetic Minimal-Resource Languages"
+            abstract: "Morphological segmentation for polysynthetic languages is challenging, because a word may consist of many individual morphemes and training data can be extremely scarce. Since neural sequence-to-sequence (seq2seq) models define the state of the art for morphological segmentation in high-resource settings and for (mostly) European languages, we first show that they also obtain competitive performance for Mexican polysynthetic languages in minimal-resource settings. We then propose two novel multi-task training approaches—one with, one without need for external unlabeled resources—, and two corresponding data augmentation methods, improving over the neural baseline for all languages. Finally, we explore cross-lingual transfer as a third way to fortify our neural model and show that we can train one single multi-lingual model for related languages while maintaining comparable or even improved performance, thus reducing the amount of parameters by close to 75%. We provide our morphological segmentation datasets for Mexicanero, Nahuatl, Wixarika and Yorem Nokki for future research."
             book: 
                 title: "Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long Papers)"
                 link: "https://aclanthology.org/volumes/N18-1/"
@@ -292,6 +300,7 @@
 
         -   bibtex_label: moya11speech
             title: Speech Recognition with Limited Resources for Children and Adult Speakers
+            abstract: "Children are natural users of speech technology. However, children speech has been proved to be harder than adults. This implies that in order to build a children speech recogniser that is comparable with an adult recogniser it would be necessary a larger amount of recordings. In this paper, we present our experiments building such recognisers but with a limited amount of resources, this is a corpus with few speakers and recordings. We explore the effects of combining both resources in different ways. We also show the performance of the recognisers in a real life scenario with spontaneous speech."
             book:
                 title: "Tenth Mexican International Conference on Artificial Intelligence - Special Session - Revised Papers"
                 link: "http://www.computer.org/csdl/proceedings/micai/2011/4605/00/index.html"
@@ -326,6 +335,7 @@
 
         -   bibtex_label: aviles10integrating
             title: Integrating pointing gestures into a spanish–spoken dialog system for conversational service robots
+            abstract: "In this paper we present our work on the integration of human pointing gestures into a spoken dialog system in Spanish for conversational service robots. The dialog system is composed by a dialog manager, an interpreter that guides the spoken dialog and robot actions, in terms of user intentions and relevant environment stimuli associated to the current conversational situation. We demonstrate our approach by developing a tour–guide robot that is able to move around its environment, visually recognize informational posters, and explain sections of the poster selected by the user via pointing gestures. This robot also incorporates simple methods to qualify confidence in its visual outcomes, to inform about its internal state, and to start error–prevention dialogs whenever necessary. Our results show the reliability of the overall approach to model complex multimodal human–robot interactions."
             book: 
                 title: Proceedings of ICAART-2010
                 link: "http://www.icaart.org/Abstracts/2010/ICAART_2010_Abstracts.htm"
@@ -342,6 +352,7 @@
 
         -   bibtex_label: riedel09multilingual
             title: Multilingual Semantic Role Labelling with Markov Logic
+            abstract: "This paper presents our system for the CoNLL 2009 Shared Task on Syntactic and Semantic Dependencies in Multiple Languages (Hajič et al., 2009). In this work we focus only on the Semantic Role Labelling (SRL) task. We use Markov Logic to define a joint SRL model and achieve the third best average performance in the closed Track for SRLOnly systems and the sixth including for both SRLOnly and Joint systems."
             book: 
                 title: "Proceedings of the Thirteenth Conference on Computational Natural Language Learning (CoNLL 2009): Shared Task"
                 link: "https://aclanthology.org/volumes/W09-12/"
@@ -359,6 +370,7 @@
 
         -   bibtex_label: meza09jointly
             title: Jointly identifying predicates, arguments and senses using Markov Logic
+            abstract: "In this paper we present a Markov Logic Network for Semantic Role Labelling that jointly performs predicate identification, frame disambiguation, argument identification and argument classification for all predicates in a sentence. Empirically we find that our approach is competitive: our best model would appear on par with the best entry in the CoNLL 2008 shared task open track, and at the 4th place of the closed track---right behind the systems that use significantly better parsers to generate their input features. Moreover, we observe that by fully capturing the complete SRL pipeline in a single probabilistic model we can achieve significant improvements over more isolated systems, in particular for out-of-domain data. Finally, we show that despite the joint approach, our system is still efficient."
             book: 
                 title: "Proceedings of Human Language Technologies: The 2009 Annual Conference of the North American Chapter of the Association for Computational Linguistics"
                 link: "https://aclanthology.org/volumes/N09-1/"
@@ -376,6 +388,7 @@
 
         -   bibtex_label: riedel08collective
             title: Collective Semantic Role Labelling with Markov Logic
+            abstract: "This paper presents our system for the Open Track of the CoNLL 2008 Shared Task (Surdeanu et al., 2008) in Joint Dependency Parsing and Semantic Role Labelling. We use Markov Logic to define a joint SRL model and achieve a semantic F-score of 74.59%, the second best in the Open Track."
             book: 
                 title: "CoNLL 2008: Proceedings of the Twelfth Conference on Computational Natural Language Learning"
                 link: "https://aclanthology.org/volumes/W08-21/"
@@ -393,6 +406,7 @@
 
         -   bibtex_label: meza08accurate
             title: Accurate Statistical Spoken Language Understanding from Limited Development Resources
+            abstract: "Robust spoken language understanding (SLU) is a key component of spoken dialogue systems. Recent statistical approaches to this problem require additional resources (e.g. gazetteers, grammars, syntactic treebanks) which are expensive and time-consuming to produce and maintain. However, simple datasets annotated only with slot-values are commonly used in dialogue systems development, and are easy to collect, automatically annotate, and update. We show that it is possible to reach state-of-the-art performance using minimal additional resources, by using Markov logic networks (MLNs). We also show that performance can be further improved by exploiting long distance dependencies between slot-values. For example, by representing such features in MLNs, but without using a gazetteer, we outperform the hidden vector state (HVS) model of He and Young 2006 (1.26% improvement, a 13% error reduction)."
             book: 
                 title: Proceedings of ICASSP-08
                 link: "http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=4505270"
@@ -412,6 +426,7 @@
 
         -   bibtex_label: riedel06multi
             title: Multilingual Dependency Parsing with Incremental Integer Linear Programming
+            abstract: "Our approach to dependency parsing is based on the linear model of McDonald et al.(McDonald et al., 2005b). Instead of solving the linear model using the Maximum Spanning Tree algorithm we propose an incremental Integer Linear Programming formulation of the problem that allows us to enforce linguistic constraints. Our results show only marginal improvements over the non-constrained parser. In addition to the fact that many parses did not violate any constraints in the first place this can be attributed to three reasons: 1) the next best solution that fulfils the constraints yields equal or less accuracy, 2) noisy POS tags and 3) occasionally our inference algorithm was too slow and decoding timed out."
             book: 
                 title: Proceedings of the Tenth Conference on Computational Natural Language Learning (CoNLL-X)
                 link: "https://aclanthology.org/volumes/W06-29/"
@@ -442,6 +457,7 @@
     - journal_jcr:
         -   bibtex_label: lopez25kahlo
             title: The Voice of Frida Kahlo? An Acoustic–Phonetic Approach to the Case
+            abstract: "This study examines a voice recording attributed to Mexican painter Frida Kahlo, which was discovered in the files of Mexico's National Audio Archives (MNAA). The case gained attention when actress Amparo Garrido claimed that the voice in the recording was hers. Due to the absence of other known recordings of Kahlo's voice, this study tests the following hypotheses: that Garrido is the speaker (H so) or that she is not (H do). To address this question, the multivariate likelihood ratio approach was employed to analyze vowel formant frequencies. The system was then calibrated and validated with data provided by the MNAA that reflect the conditions of the relevant population as well as the questioned- and known-speaker recordings. A log 10 likelihood ratio of −2.2 was obtained, providing moderate evidence against Garrido being the speaker. The study provides a clear demonstration of the usefulness of formant analysis in forensic voice comparison."
             book:
                  title: The International Journal of Speech, Language and the Law
                  link: "https://utppublishing.com/journal/ijsll"
@@ -465,6 +481,7 @@
 
         -   bibtex_label: reyes23university
             title: University membership through immersive virtual environments and a sense of belongingnes
+            abstract: "In this work, we study the feeling of membership in undergraduate students who interact with their higher education institution through a virtual environment. We explore the Centro de Investigaciones en Diseño Industrial (CIDI) case, in which a virtual environment was built using the Roblox platform to enhance the online experience that students were having during the COVID-19 pandemic. Through the application of the Psychological Sense of School Membership scale, we show that it is possible to evoke a sense of belonging in a physical space with a virtual representation. We achieved this by virtually replicating the physicality of the original CIDI and by promoting social behaviors using three modalities of social interaction."
             book:
                  title: Interactive Learning Environments
                  link: "https://www.tandfonline.com/journals/nile20"
@@ -488,6 +505,7 @@
 
         -   bibtex_label: fuentes21neurodegenerative
             title: Neurodegenerative diseases categorization by applying the automatic model selection and hyperparameter optimization method 
+            abstract: "Neurodegenerative diseases affect a large part of the population in the world and also in Mexico, deteriorating gradually the quality of patients’ life. Therefore, it is important to diagnose them with a high degree of reliability. In order to solve it, various computational methods have been applied in the analysis of biomarkers of human gait. In this study, we propose employing the automatic model selection and hyperparameter optimization method that has not been addressed before for this problem. Our results showed highly competitive percentages of correctly classified instances when discriminating binary and multiclass sets of neurodegenerative diseases: Parkinson’s disease, Huntington’s disease, and Spinocerebellar ataxias."
             book:
                  title: Journal of Intelligent & Fuzzy Systems
                  link: "https://content.iospress.com/journals/journal-of-intelligent-and-fuzzy-systems/Pre-press/Pre-press"
@@ -513,6 +531,7 @@
 
         -   bibtex_label: maqueda21tripletloss
             title: Triplet loss-based embeddings for forensic speaker identification in Spanish
+            abstract: "With the advent of digital technology, it is more common that committed crimes or legal disputes involve some form of speech recording where the identity of a speaker is questioned [28]. In face of this situation, the field of forensic speaker identification has been looking to shed light on the problem by quantifying how much a speech recording belongs to a particular person in relation to a population. In this work, we explore the use of speech embeddings obtained by training a CNN using the triplet loss. In particular, we focus on the Spanish language, which has not been extensively studied. We propose extracting the embeddings from speech spectrograms samples, then explore several configurations of such spectrograms, and finally, quantify the embeddings quality. We also show some limitations of our data setting which is predominantly composed by male speakers. At the end, we propose two approaches to calculate the likelihood ratio given out speech embeddings and we show that triplet loss is a good alternative to create speech embeddings for forensic speaker identification."
             book: 
                 title: Neural Computing and Applications, Special Issue on LatinX in AI Research
                 link: "https://www.springer.com/journal/521"
@@ -538,6 +557,7 @@
 
         -   bibtex_label: mager21retos
             title: Retos en construcción de traductores automáticos para lenguas indígenas de México 
+            abstract: "La traducción automática es una herramienta que aún con sus limitaciones permite el acceso a ideas e información entre lenguas. Su adopción para las lenguas indígenas de México podría revalorizarlas ante los hablantes que se enfrentan a la situación de qué sistemas digitales no las usan en sus interfaces. En este trabajo presentamos resultados de los primeros traductores de cinco lenguas indígenas: mexicanero, náhuatl, purépecha, wixarika y yorem nokki, con el español; pero más importante presentamos una reflexión sobre las lecciones aprendidas durante este esfuerzos y los retos para poder hacer sistemas de traducción automática funcionales para las lenguas indígenas de México."
             book: 
                 title: Digital Scholarship in the Humanities
                 link: "https://academic.oup.com/dsh"
@@ -559,6 +579,7 @@
 
         -   bibtex_label: hernandez20
             title: "Algoritmos fonéticos para la detección de palabras fonéticamente similares en el español del centro de México"
+            abstract: "En la actualidad, la detección de palabras fonéticamente similares se ha logrado de forma exitosa gracias a la utilización de algoritmos fonéticos. Sin embargo, tales algoritmos dependen del lenguaje al que pertenecen, por lo que generalmente no están optimizados para el español. Por esta razón, en el siguiente artículo se presentará el algoritmo PFS y su variante PFS-US, los cuales son algoritmos fonéticos que consideran la fonología del español hablado en el centro de México, y fueron diseñados para detectar palabras fonéticamente similares en grandes conjuntos de palabras. Ahora bien, a través de un análisis comparativo entre otros cuatro algoritmos fonéticos de estado del arte, analizaremos la consideración fonológica mencionada. Para ello, se definieron métricas independientes de la lengua para evaluar algoritmos fonéticos en general. Dichas métricas se basan en la estructura de los grupos de palabras fonéticamente similares entre sí y su relación con palabras que no son similares con ninguna otra. Adicionalmente, los recursos generados se comparten de forma libre para su uso y análisis."
             book:
                 title: "Revista Española de Lingüística Aplicada/Spanish Journal of Applied Linguistics"
                 link: "https://www.jbe-platform.com/content/journals/22546774"
@@ -583,6 +604,7 @@
 
         -   bibtex_label: fuentes19
             title: "Topic discovery in massive text corpora based on Min-Hashing"
+            abstract: "Topics have proved to be a valuable source of information for exploring, discovering, searching and representing the contents of text corpora. They have also been useful for different natural language processing tasks such as text classification, text summarization and machine translation. Most existing topic discovery approaches require the number of topics to be provided beforehand. However, an appropriate number of topics for a given corpus depends on its characteristics and is often difficult to estimate. In addition, in order to handle massive amounts of text documents, the vocabulary must be reduced considerably and large computer clusters and/or GPUs are typically required. This paper describes Sampled Min-Hashing (SMH), a scalable approach to topic discovery which does not require the number of topics to be specified in advance and can handle massive text corpora and large vocabularies using modest computer resources. The basic idea behind SMH is to generate multiple random partitions of the corpus vocabulary to find sets of highly co-occurring words, which are then clustered to produce the final topics. An extensive qualitative and quantitative evaluation on the 20 Newsgroups, Reuters, Spanish Wikipedia and English Wikipedia corpora shows that SMH is able to consistently discover meaningful and coherent topics at scale. Remarkably, the time required by SMH grows linearly with the size of the corpus and the number of words in the vocabulary; a non-parallel implementation of SMH was able to discover topics from the whole English version of Wikipedia (5M documents approximately) with a vocabulary of 1M words in less than 7 h. Our findings provide further evidence of the relevance and generality of beyond-pairwise co-occurrences for pattern discovery on large-scale discrete data, which opens the door for other applications and several interesting research directions."
             book:
                 title: "Expert Systems with Applications"
                 link: "https://www.sciencedirect.com/journal/expert-systems-with-applications"
@@ -604,6 +626,7 @@
 
         -   bibtex_label: mager18probabilistic
             title: "Low-resource neural character-based noisy text normalization"
+            abstract: "User generated data in social networks is often not written in its standard form. This kind of text can lead to large dispersion in the datasets and can lead to inconsistent data. Therefore, normalization of such kind of texts is a crucial preprocessing step for common Natural Language Processing tools. In this paper we explore the state-of-the-art of the machine translation approach to normalize text under low-resource conditions. We also propose an auxiliary task for the sequence-to-sequence (seq2seq) neural architecture novel to the text normalization task, that improves the base seq2seq model up to 5%. This increase of performance closes the gap between statistical machine translation approaches and neural ones for low-resource text normalization."
             book:
                 title: "Journal of Intelligent & Fuzzy Systems"
                 link: "https://content.iospress.com/journals/journal-of-intelligent-and-fuzzy-systems/Pre-press/Pre-press"
@@ -628,6 +651,7 @@
 
         -   bibtex_label: reyes19robotics
             title: "Robotics facial expression of anger in collaborative human–robot interaction"
+            abstract: "The facial expression of angry emotion can be useful to direct the interaction between agents, especially in unclear and cluttered environments. During the presence of an angry face, a process of analysis and diagnosis is activated in the subject that notices it, which could impact its behavior toward the one who expresses the emotion. In order to study such an effect in human–robot interaction, an expressive robotics face was designed and constructed. The influence of this face on human action and attention was analyzed in two collaborative tasks. Results of a digital survey, experimental interaction, and a questionnaire indicated that anger is the best recognized universal facial expression, has a regulatory effect in human action, and induces human attention when an unclear condition arises during the task. An additional finding was that the prolonged presence of an angry face reduces its impact compared to positive expressions."
             book:
                 title: "International Journal of Advanced Robotic Systems"
                 link: "https://journals.sagepub.com/home/arx"
@@ -654,6 +678,7 @@
 
         -   bibtex_label: rascon18acoustic
             title: "Acoustic interactions for robot audition: A corpus of real auditory scenes"
+            abstract: "The Acoustic Interactions for Robot Audition corpus is introduced for research on sound source localization and separation, and for multi-user speech recognition. Its aim is to evaluate and train Robot Audition techniques, as well as Auditory Scene Analysis in general. It was recorded in six real-life environments with different noise presence and reverberation time, using two array configurations: an equilateral triangle, and a three-dimensional 16-microphone array set over a hollow plastic body. It includes clean speech data for static sources and tracking information for mobile sources. It is freely available at https://aira.iimas.unam.mx/."
             book:
                 title: "The Journal of the Acoustical Society of America (EL399)"
                 link: "https://asa.scitation.org/toc/jas/"
@@ -683,6 +708,7 @@
 
         -   bibtex_label: mager18probabilistic
             title: "Probabilistic Finite-State morphological segmenter for Wixarika (huichol) language"
+            abstract: "In this work, we present a morphological segmenter for the Mexican indigenous language Wixarika. Segmentation is fundamental for rich morphological languages, a common aspect of the native American languages, to improve other tasks like machine translation, dialogue systems, summarization, etc. On top of the agglutinative nature of the language, the low amount of resources and the lack of an orthographic standard among dialects add to the challenge. Our proposal is based on a probabilistic finite-state approach that exploits regular agglutinative patterns and requires little linguistic knowledge. We show that our approach outperforms unsupervised and semi-supervised methods in a low-resource context. The dataset used in this work was openly released for future work by the community."
             book:
                 title: "Journal of Intelligent & Fuzzy Systems"
                 link: "https://content.iospress.com/journals/journal-of-intelligent-and-fuzzy-systems/Pre-press/Pre-press"
@@ -706,6 +732,7 @@
 
         -   bibtex_label: garcia18robotexperience
             title: "Robot experience stories: First person generation of robotic task narratives in SitLog"
+            abstract: "What if service robots could tell the story of the task they’ve just realized like a story? The aim of our work is to provide service robots with natural language capabilities to produce a Robot Experience Story for its human interlocutors. Robxp stories are narratives composed of the robot’s holistic perception of a recently performed task: navigation, visual perceptions and action descriptions. We contribute with a narrate dialog model specifying the composition of situations necessary for a service robot to transform its task history record into a narrative knowledge representation. We provide SitLog algorithms allowing to analyze the robot’s situation and behaviors sequence in order to generate a robxp story of the task. Both the dialogue model and the algorithms can be embedded as compositional behaviors in any other SitLog task structure. We instantiated our model into the Golem service robot framework on an experimental task. We believe Robxp stories generation could be integrated as a standard behavior for more complex service robot tasks."
             book:
                 title: "Journal of Intelligent & Fuzzy Systems"
                 link: "https://content.iospress.com/journals/journal-of-intelligent-and-fuzzy-systems/Pre-press/Pre-press"
@@ -732,6 +759,7 @@
 
         -   bibtex_label: rascon17review
             title: "Localization of sound sources in robotics: A review"
+            abstract: "Sound source localization (SSL) in a robotic platform has been essential in the overall scheme of robot audition. It allows a robot to locate a sound source by sound alone. It has an important impact on other robot audition modules, such as source separation, and it enriches human–robot interaction by complementing the robot’s perceptual capabilities. The main objective of this review is to thoroughly map the current state of the SSL field for the reader and provide a starting point to SSL in robotics. To this effect, we present: the evolution and historical context of SSL in robotics; an extensive review and classification of SSL techniques and popular tracking methodologies; different facets of SSL as well as its state-of-the-art; evaluation methodologies used for SSL; and a set of challenges and research motivations."
             book:
                 title: "Robotics and Autonomous Systems"
                 link: "http://www.sciencedirect.com/science/journal/09218890"
@@ -755,6 +783,7 @@
 
         -   bibtex_label: pineda17light
             title: "A light non-monotonic knowledge-base for service robots"
+            abstract: "In this paper a Non-Monotonic Knowledge-Base (KB) for practical applications in service robots is presented. The KB is defined as a conceptual hierarchy with inheritance that supports the expression of defaults and exceptions. All classes and individuals, with their properties and relations, can be updated dynamically and the KB-System supports non-monotonic behavior. Non-monotonicity is handled on the basis of a specificity criteria, such that more specific properties and relations have precedence over more general ones. The system supports the expression of conceptual (or terminological) and factual (or assertional) knowledge, which are used in inference in a coherent and consistent way. The KB-System is embedded within the IOCA Architecture, where knowledge about how to communicate and interact with the world, and also knowledge of the particular interpretation situation are represented. The cognitive architecture is structured around a main communication cycle, and queries and conceptual inferences are performed on demand during the interaction of the robot with other agents or the world. The overall structure of the KB with its main interpreter and supporting utilities as well as the embedding of the KB-system in the robot’s architecture are also presented. The KB-System is illustrated with a case study in service robots scenarios, where a practical non-monotonic KB is required. Finally, the implementation of the KB-System in the robot Golem-III is described."
             book:
                 title: "Intelligent Service Robotics"
                 link: "http://link.springer.com/article/10.1007/s11370-017-0216-y"
@@ -780,6 +809,7 @@
 
         -   bibtex_label: rascon15light
             title: "Lightweight multi-DOA tracking of mobile speech sources"
+            abstract: "Estimating the directions of arrival (DOAs) of multiple simultaneous mobile sound sources is an important step for various audio signal processing applications. In this contribution, we present an approach that improves upon our previous work that is now able to estimate the DOAs of multiple mobile speech sources, while being light in resources, both hardware-wise (only using three microphones) and software-wise. This approach takes advantage of the fact that simultaneous speech sources do not completely overlap each other. To evaluate the performance of this approach, a multi-DOA estimation evaluation system was developed based on a corpus collected from different acoustic scenarios named Acoustic Interactions for Robot Audition (AIRA)."
             book:
                 title: EURASIP Journal on Audio, Speech, and Music Processing
                 link: "http://asmp.eurasipjournals.com/"
@@ -803,6 +833,7 @@
 
         -   bibtex_label: rascon15integration
             title: "Integration of the Multi-DOA Estimation Functionality to Human-Robot Interaction"
+            abstract: "Sound source localization is important in human interaction, such as in locating the origin of long-distance calls or facing other humans while in a conversation. It is of interest to apply such functionality to the core of human-robot interaction (HRI) and investigate its benefits, if any. In this paper, we propose three strategies for how to integrate the functionality of multiple directions-of-arrival (multi-DOA) estimation with a common scenario, in which the robot acts as a waiter while applying audio source localization. The proposed strategies are: a) the robot locates calls from users at a relatively long distance; b) the robot faces the user when taking the order; and c) the robot announces whether the acoustic environment is not conducive to understanding a speech command (mainly where more than one user speaks at once). It was seen that users react favourably to the functionality, and that it even has a noticeable influence on the success of the interaction."
             book:
                 title: International Journal of Advanced Robotic Systems
                 link: "http://journals.sagepub.com/home/arx"
@@ -831,6 +862,7 @@
 
         -   bibtex_label: pineda15concept
             title: "Concept and Functional Structure of a Service Robot"
+            abstract: "In this paper, we present a concept of service robot and a framework for its functional specification and implementation. The present discussion is grounded in Newell's system levels hierarchy which suggests organizing robotics research in three different layers, corresponding to Marr's computational, algorithmic and implementation levels, as follows: (1) the service robot proper, which is the subject of the present paper, (2) perception and action algorithms, and (3) the systems programming level. The concept of a service robot is articulated in practice through the introduction of a conceptual model for particular service robots; this consists of the specification of a set of basic robotic behaviours and a number of mechanisms for assembling such behaviours during the execution of complex tasks. The model involves an explicit representation of the task structure, allowing for deliberative reasoning and task management. The model also permits distinguishing between a robot's competence and performance, along the lines of Chomsky's corresponding distinction. We illustrate how this model can be realized in practice with two composition modes that we call static and dynamic; these are illustrated with the Restaurant Test and the General Purpose Service Robot Test of the RoboCup@Home competition, respectively. The present framework and methodology has been implemented in the robot Golem-II+, which is also described. The paper is concluded with an overall reflection upon the present concept of a service robot and its associated functional specifications, and the potential impact of such a conceptual model in the study, development and application of service robots in general."
             book:
                 title: International Journal of Advanced Robotic Systems
                 link: "http://journals.sagepub.com/home/arx"
@@ -858,6 +890,7 @@
 
         -   bibtex_label: pineda13sitlog
             title: "SitLog: A Programming Language for Service Robot Tasks"
+            abstract: "In this paper we present SitLog: a declarative situation-oriented logical language for programming situated service robot tasks. The formalism is task and domain independent, and can be used in a wide variety of settings. SitLog can also be seen as a behaviour engineering specification and interpretation formalism to support action selection by autonomous agents during the execution of complex tasks. The language combines the recursive transition network formalism, extended with functions to express dynamic and contextualized task structures, with a functional language to express control and content information. The SitLog interpreter is written in Prolog and SitLog's programs follow closely the Prolog notation, permitting the declarative specification and direct interpretation of complex applications in a modular and compact form. We discuss the structure and representation of service robot tasks in practical settings and how these can be expressed in SitLog. The present framework has been tested in the service robot Golem-II+ using the specification and programming of the typical tasks which require completion in the RoboCup@Home Competition."
             book:
                 title: International Journal of Advanced Robotic Systems
                 link: "http://journals.sagepub.com/home/arx"
@@ -886,6 +919,7 @@
     - journal:
         -   bibtex_label: flores_muñoz26modeling
             title: "Modeling Oral Narrative in Central Veracruz, Mexico: A Digital Itinerant Community-Based Library/Museum "
+            abstract: "Oral narratives represent a vital, yet often undervalued, source for understanding how the different communities interpret, inhabit, and remember the world. Despite their epistemic richness, they have long been marginalized within academic canons. This article addresses the challenge of integrating oral knowledge into rigorous processes of documentation, analysis, and preservation by developing collaborative methodologies and technologies attuned to its complexity. Here, we present what we have named: “Digital Itinerant Community-based Library/Museum model” a dynamic platform built upon digital repositories, deep mapping, and semantic cartograms, which aims to revitalize oral narratives in Nahuatl, a living Indigenous language still spoken in the Sierra de Zongolica, Mexico, through a critical recontextualization within their cultural and spatial referents. This model proposes an alternative to conventional archival practices by enabling communities to manage, curate, and share their stories through an interactive interface that brings geography, history, and memory into dialogue. The use of computational tools does not replace the oral or situated nature of knowledge but amplifies its potential by connecting it to new modes of visualization, navigation, and analysis. Based on an initial collaborative annotation workshop held in Mixtla de Altamirano, the article explores the challenges and possibilities of constructing historical discourse from the margins, through a decolonial lens and an ethics of accompaniment. This experience suggests that the critical use of digital humanities, grounded in community-driven and participatory methodologies, can destabilize traditional epistemic hierarchies and open new pathways for historical production. The Digital Itinerant Community-based Library/Museum thus emerges as a transformative model for placing oral narratives/histories at the center of academic debates on heritage, memory, and epistemic justice in the Global South"
             book:
                 title: "Journal of Cultural Analytics"
                 link: "https://culturalanalytics.org/"
@@ -909,6 +943,7 @@
                 DOI: "https://doi.org/10.22148/jca.1059"
         -   bibtex_label: reyes35chatbot
             title: "Chatbot Mar para Primeros Auxilios Psicológicos: una innovación en la atención inmediata de crisis por accidentes de tránsito"
+            abstract: "Este artículo presenta a Mar, un chatbot diseñado como propuesta exploratoria para brindar Primeros Auxilios Psicológicos (PAP) en crisis derivadas de accidentes viales. Basado en el Manual ABCDE de intervención en crisis e implementado en una plataforma web híbrida con detección de intención, Mar fue evaluado positivamente por especialistas y voluntarios en una prueba piloto. Los hallazgos destacan su potencial como herramienta de apoyo psicológico en emergencias viales, aunque aún requiere validación en escenarios reales y con población general."
             book:
                 title: "Tecnología e Innovación en Educación Superior"
                 link: "https://www.ties.unam.mx/index.php/ties"
@@ -928,6 +963,7 @@
 
         -   bibtex_label: varona25experimentos
             title: "Experimentos en apertura y consciencia:  modificando  aspectos  de personalidad con MML y prompting"
+            abstract: "Se presentan los resultados obtenidos al modificar la expresividad de personalidad de un Modelo Masivo de Lenguaje (MML). En particular, se explora la exaltación y supresión de los factores de apertura y consciencia del modelo conocido como The Big Five. Se demuestra que es posible construir prompts que condicionen la generación del lenguaje y que, a través de un mecanismo de auto-evaluación, se mide el efecto del prompt contra el comportamiento “normal” del MML."
             book:
                 title: "Tecnología e Innovación en Educación Superior"
                 link: "https://www.ties.unam.mx/index.php/ties"
@@ -965,6 +1001,7 @@
 
         -   bibtex_label: aguilera23agente
             title: "Agente de navegación web para detección de noticias falsas usando aprendizaje profundo por refuerzo y listas de argumentos"
+            abstract: "El crecimiento del número de noticias falsas en esta nueva era de la información ha sido tal que está causando daños a la sociedad en diferentes ámbitos, por ello es necesario el desarrollo de herramientas que permitan detectar este tipo de noticias con el fin de contrarrestar los efectos de la desinformación. Este trabajo se desarrolla un agente de Inteligencia Artificial impulsado por Aprendizaje por Refuerzo Profundo que es capaz de navegar y analizar páginas de internet relacionadas a una noticia para determinar si esta es verdadera o falsa. Para lograr estos se propone un método de fact-checking que consiste en dos listas de argumentos, con las cuales el agente puede guardar respectivamente fragmentos de texto que demuestren que la noticia es falsa o verdadera."
             book:
                 title: "Research in Computer Science special issue: Proceedings of COMIA"
                 link: "http://www.rcs.cic.ipn.mx/"
@@ -984,6 +1021,7 @@
 
         -   bibtex_label: hernandez23state
             title: "The State of end-to-end Systems for Mexican Spanish speech recognition"
+            abstract: "Current end-to-end speech recognizer systems report an excellent performance for Spanish. However, this is not reported for specific variants. Moreover, it is unclear if there would be a benefit in creating a fine-tuned version for a particular variant. To investigate these aspects, particularly for Mexican Spanish, we evaluate four different of-the-shelf speech recognizers (one commercial and three open-source); additionally, we fine-tune two systems for Mexican Spanish. We evaluate read and spontaneous speech, present an error analysis and show that fine-tuning for a variant decreases the error rate. As a result of our experimentation, we build two new systems available to the community."
             book:
                 title: "Procesamiento del Lenguaje Natural"
                 link: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/index"
@@ -1004,6 +1042,7 @@
 
         -   bibtex_label: kann22americas
             title: "AmericasNLI: Machine translation and natural language inference systems for Indigenous languages of the Americas"
+            abstract: "Little attention has been paid to the development of human language technology for truly low-resource languages-i.e., languages with limited amounts of digitally available text data, such as Indigenous languages. However, it has been shown that pretrained multilingual models are able to perform crosslingual transfer in a zero-shot setting even for low-resource languages which are unseen during pretraining. Yet, prior work evaluating performance on unseen languages has largely been limited to shallow token-level tasks. It remains unclear if zero-shot learning of deeper semantic tasks is possible for unseen languages. To explore this question, we present AmericasNLI, a natural language inference dataset covering 10 Indigenous languages of the Americas. We conduct experiments with pretrained models, exploring zero-shot learning in combination with model adaptation. Furthermore, as AmericasNLI is a multiway parallel dataset, we use it to benchmark the performance of different machine translation models for those languages. Finally, using a standard transformer model, we explore translation-based approaches for natural language inference. We find that the zero-shot performance of pretrained models without adaptation is poor for all languages in AmericasNLI, but model adaptation via continued pretraining results in improvements. All machine translation models are rather weak, but, surprisingly, translation-based approaches to natural language inference outperform all other models on that task."
             book:
               title: "Research topic: Women in Natural Language Processing 2022, Frontiers in Artificial Intelligence"
               link: "https://www.frontiersin.org/journals/artificial-intelligence"
@@ -1060,6 +1099,7 @@
 
         -   bibtex_label: zacarias21traductor
             title: "Traductor Automático Neuronal Ayuuk-Español"
+            abstract: "Este artículo presenta el primer sistema de traducción automática neuronal para la lengua ayuuk. En nuestros experimentos traducimos de ayuuk al español y de español a ayuuk. La lengua ayuuk es hablada en el estado de Oaxaca en México por los Ayuukjä’äy (en español comúnmente referidos como Mixes). Se usan diferentes fuentes escritas para crear en un corpus paralelo, esencial para hacer traducción automática, de más de 6,000 frases que se considera como de bajos recursos. Para algunos de estas fuentes usamos la metodología de la alineación automática. El sistema propuesto se basa en la arquitectura neuronal Transformer y utiliza la tokenización a nivel de subpalabras como entrada. Mostramos el desempeño actual dado los recursos que hemos recolectado para la variante del municipio de San Juan Güichicovi, los resultados son prometedores, hasta 7 en BLEU. Cabe destacar que nuestro desarrollo parte del proyecto Masakhane para lenguas africanas."
             book:
                 title: "Research in Computer Science special issue: Proceedings of COMIA"
                 link: "http://www.rcs.cic.ipn.mx/"
@@ -1079,6 +1119,7 @@
 
         -   bibtex_label: mena17automatic
             title: Automatic speech recognizers for Mexican Spanish and its open resources
+            abstract: "Development of automatic speech recognition systems relies on the availability of distinct language resources such as speech recordings, pronunciation dictionaries, and language models. These resources are scarce for the Mexican Spanish dialect. In this work, we present a revision of the CIEMPIESS corpus that is a resource for spontaneous speech recognition in Mexican Spanish of Central Mexico. It consists of 17 h of segmented and transcribed recordings, a phonetic dictionary composed by 53,169 unique words, and a language model composed by 1,505,491 words extracted from 2489 university newsletters. We also evaluate the CIEMPIESS corpus using three well known state of the art speech recognition engines, having satisfactory results. These resources are open for research and development in the field. Additionally, we present the methodology and the tools used to facilitate the creation of these resources which can be easily adapted to other variants of Spanish, or even other languages."
             book: 
                 title: Journal of Applied Research and Technology
                 link: "https://www.sciencedirect.com/science/journal/aip/16656423"
@@ -1102,6 +1143,7 @@
 
         -   bibtex_label: meza16indexicality
             title: On Indexicality, Direction of Arrival of Sound Sources and Human-Robot Interaction
+            abstract: "We present the use of direction of arrival (DOA) of sound sources as an index during the interaction between humans and service robots. These indices follow the notion defined by the theory of interpretation of signs by Peirce. This notion establishes a strong physical relation between signs (DOAs) and objects being signified in specific contexts. With this in mind, we have modeled the call at a distance to a robot as indexical in nature. These indices can be later interpreted as the position of the user and the user herself/himself. The relation between the call and the emitter is formalized in our framework of development of service robots based on the SitLog programming language. In particular, we create a set of behaviours based on direction of arrival information to be used in the programming of tasks for service robots. Based on these behaviours, we have implemented four tasks which heavily rely on them: following a person, taking attendance of a class, playing Marco-Polo, and acting as a waiter in a restaurant."
             book: 
                 title: Journal of Robotics
                 link: "http://www.hindawi.com/journals/jr/aip/"
@@ -1127,6 +1169,7 @@
 
         -   bibtex_label: jasso16character
             title: Character and Word Baselines Systems for Irony Detection in Spanish Short Texts
+            abstract: "La ironia verbal es un fenomeno linguistico en donde el significado expresado es el opuesto al significado literal del mensaje. Es un reto para el Procesamiento de Lenguaje Natural ya que se debe ensenar a un sistema una forma de reconocer y procesar el cambio de polaridad de lo expresado. Aun cuando han habido esfuerzos recientes en la identificacion de ironia y sarcasmo, ninguno de estos aborda el problema en espanol. En este trabajo nos enfocamos en establecer un sistema base de clasificacion usando caracteristicas simples al nivel de palabras y caracteres para entradas en espanol de la red social Twitter. Presentamos sistemas basados en maquinas de soporte vectorial y selvas aleatorias usando n-gramas, asi como un enfoque distribucional (i.e., word2vec)."
             book: 
                 title: Procesamiento del Lenguaje Natural
                 link: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/issue/view/218"
@@ -1147,6 +1190,7 @@
 
         -   bibtex_label: pineda11ioca
             title: "IOCA: Interaction-Oriented Cognitive Architecture"
+            abstract: "In this paper an interaction-oriented cognitive architecture for the specification and construction of situated systems and service robots is presented. The architecture is centered on an interaction model, called dialogue model, with its corresponding program interpreter or Dialogue Manager. A dialogue model represents the task structure of a specific application, and coordinates interpretations produced by the system’s perceptual devices with the system’s intentional actions. The architecture also supports reactive behavior, which relates context independent input information with the system’s rendering devices directly. The present architecture has been used for the specification and implementation of fixed multimodal applications, and also of service robots with spoken language, vision and motor behavior, in a simple, integrated and modular fashion, where the cognitive architecture’s modules and processes are generic, but each task is represented with a specific dialogue model and its associated knowledge structures."
             book:
                 title: Research in Computer Science
                 link: "http://www.rcs.cic.ipn.mx/"
@@ -1171,6 +1215,7 @@
 
         -   bibtex_label: briones10evaluation
             title: Evaluation of a Dialogue System for Children based on an Interaction-Oriented Cognitive Architecture
+            abstract: "En este artículo presentamos la evaluación del sistema de diálogo \"Adivina la Carta\" con usuarios finales. Este es un sistema multimodal que se exhibe de manera permanente en el Museo de Ciencias Universum donde sus principales usuarios son niños. Presentamos un resumen de la metodología empleada para la evaluación con resultados objetivos y subjetivos."
             book: 
                 title: Procesamiento del Lenguaje Natural
                 link: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/issue/view/42"
@@ -1193,6 +1238,7 @@
  
         -   bibtex_label: tapia10language
             title: Language Models for Name Recognition in Spanish Spoken Dialogue System
+            abstract: "Current advances on dialogue system require the development of language models for automatic speech recognition that are not only domain or task specific but also sub-task specific (e.g. name, age or price recognition). This paper presents a method for the creation of language models for name recognition at the greeting stage of a conversation in spoken Spanish. In particular, we focus on the introductory phrases (e.g., mi nombre es John/my name is John). The method relies in the construction of a corpus for names, and we study two variants; in one names are uniformly distributed; in the other, names are represented in a manner consistent with their frequency in web-searches."
             book:
                 title: Research in Computer Science
                 link: "http://www.rcs.cic.ipn.mx/"
@@ -1212,6 +1258,7 @@
 
         -   bibtex_label: meza10multimodal
             title: A Multimodal Dialogue System for Playing the Game “Guess the card”
+            abstract: "En este artículo se presenta un sistema conversacional en español hablado y con visión computacional que juega el juego de “adivina la carta” con el público en una cabina de la exhibición permanente del museo de las ciencias Universum de la Universidad Nacional Autónoma de México. Se presenta el modelo conceptual así como la arquitectura del sistema. Se incluye también la transcripción de un fragmento de un diálogo real colectado en el museo, así como una evaluación preliminar del sistema. Se concluye con una reflexión acerca de los alcances de la presente metodología."
             book: 
                 title: Procesamiento del Lenguaje Natural
                 link: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/issue/view/30"
@@ -1256,6 +1303,7 @@
 
         -   bibtex_label: meza05spanish
             title: The spanish pronominal clitic system
+            abstract: "En este artículo se presenta un modelo del sistema de pronombres clíticos del español. Se presenta una revisión detallada del fenómeno incluyendo la llamada “subida de clíticos” tanto simple como compleja, así como el fenómeno relacionado de los reflexivos, y también las formas impersonales de la pasiva-refleja y la impersonal-activa. Se presenta también un análisis del estatus representacional de los pronombres clíticos y se postula un modelo dual en el que mientras los enclíticos son inflexiones, los proclíticos se realizan como unidades léxicas independientes y por lo mismo son clíticos propiamente. Se presenta también la formalización del modelo en Headdriven Phrase Structure Grammar (HPSG); para esto la maquinaria estándar de HPSG se extiende con un esquema de combinación sintáctica, la regla Head-Proclitic Rule y el principio de clíticos. Este principio establece que en las oraciones bien formadas que incluyen pronombres clíticos todo dominio clítico se encuentra bajo el alcance de un clítico fonológico. Estas nociones se introducen también en el presente artículo. En particular, los dominios clíticos se forma sobre las operaciones de cliticización, composición y subsumsión de clíticos, que también se presentan en este artículo. La teoría ha sido validada mediante la programación de un sistema prototipo en el ambiente Linguistics Knowledge Building (LKB), el cual también se describe en el presente artículo."
             book:
                 title: Procesamiento del Lenguaje Natural
                 link: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/issue/view/113"
@@ -1276,6 +1324,7 @@
 
         -   bibtex_label: meza03modelo
             title: Un modelo para la perifrasis española y el sistema de pronombres cliticos en HSPG
+            abstract: "In this paper a grammatical model of the Spanish periphrasis and the system of clitic pronouns in HPSG is presented. The model covers both simple periphrases including, in addition to auxiliary and modal verbs, a single verb with a full semantic content, and also the analysis of complex periphrasis with two content verbs. In the second part of the paper a basic model of pronominal clitic sentences including enclitics and proclitics is presented; finally, in the last part, the interaction of the clitic system and the periphrasis, both simple and complex, is presented. We also report a computational implementation of the model and its validation through the analysis of these phenomena in the DIME Corpus (Villaseñor et. al., 2001), which was developed in the context of the DIME project (Pineda et. al., 2002)."
             book: 
                 title: Estudios de Linguistica Aplicada
                 link: "http://ela.cele.unam.mx/#"
@@ -1297,6 +1346,7 @@
     - ln:
         -   bibtex_label: herrera19twitter
             title: "Twitter Opinion Analysis About Topic 5G Technology"
+            abstract: "Nowadays, Twitter has become a rich source for sentiment analysis and opinion mining data since every day thousand of users freely expresses their opinions in this social network. In this research, we analyze and classify the sentiment of shared publications that have the hashtag “#5G” as positive , negative or neutral . We use Google Cloud AutoML Natural Language Sentiment Analysis and we obtained a classification model with accuracy and recall of 80.89%, likewise applying Latent Dirichlet Allocation for the detection of topics. The result shows that is possible to identify main factors about public opinion in the acceptance or rejection of technology 5G, this information can be useful for technology companies."
             book: 
                 title: "Applied Technologies. ICAT 2019. Communications in Computer and Information Science"
                 link: "https://link.springer.com/book/10.1007/978-3-030-42517-3"
@@ -1320,6 +1370,7 @@
 
         -   bibtex_label: monrraga18knee
             title: "Knee-Ankle Sensor for Gait Characterization: Gender Identification Case"
+            abstract: "Classification based on gait biomarkers is an area of study that includes approaches aimed at monitoring (vigilance), education and health. A correct classification is achieved depending on algorithms that serve that purpose, however, an accuracy must be available during the data acquisition of gait. In this study, a sensor network is proposed that allows to capture, in children, data of knee and right ankle. Results shows acceptable percentages of correct classification when implementing various machine learning algorithms, especially, combining the LogitBoost+Random Forest algorithms."
             book: 
                 title: "Intelligent Computing Systems. ISICS 2018. Communications in Computer and Information Science"
                 link: "https://link.springer.com/book/10.1007/978-3-319-76261-6"
@@ -1344,6 +1395,7 @@
 
         -   bibtex_label: alvarez16evaluating
             title: "Evaluating Topic-Based Representations for Author Profiling in Social Media"
+            abstract: "The Author Profiling (AP) task aims to determine specific demographic characteristics such as gender and age, by analyzing the language usage in groups of authors. Notwithstanding the recent advances in AP, this is still an unsolved problem, especially in the case of social media domains. According to the literature most of the work has been devoted to the analysis of useful textual features. The most prominent ones are those related with content and style . In spite of the success of using jointly both kinds of features, most of the authors agree in that content features are much more relevant than style, which suggest that some profiling aspects, like age or gender could be determined only by observing the thematic interests, concerns, moods, or others words related to events of daily life. Additionally, most of the research only uses traditional representations such as the BoW, rather than other more sophisticated representations to harness the content features. In this regard, this paper aims at evaluating the usefulness of some topic-based representations for the AP task. We mainly consider a representation based on Latent Semantic Analysis (LSA), which automatically discovers the topics from a given document collection, and a simplified version of the Linguistic Inquiry and Word Count (LIWC), which consists of 41 features representing manually predefined thematic categories. We report promising results in several corpora showing the effectiveness of the evaluated topic-based representations for AP in social media."
             book: 
                 title:  "Advances in Artificial Intelligence - IBERAMIA 2016"
                 link: "http://link.springer.com/book/10.1007/978-3-319-47955-2"
@@ -1371,6 +1423,7 @@
 
         -   bibtex_label: callejas16dialogue
             title: "From Dialogue Corpora to Dialogue Systems: Generating a Chatbot with Teenager Personality for Preventing Cyber-Pedophilia"
+            abstract: "A conversational agent, also known as chatbot, is a machine conversational system which interacts with human users via natural language. Traditionally, chatbot technology is built under certain set of “manually” elaborated conversational rules. However, given the availability of large and real examples of humans’ interactions in the web, automatically generating these rules is becoming a more feasible option. In this paper we describe an approach for building and training a conversational agent, which holds a teenager personality and it is able to dialogue in Mexican Spanish. By means of this chatter bot we aim at assisting law enforcement officers in the prevention of cyber-pedophilia. Our performed experiments demonstrate that our developed chatbot is able to elaborate comparable lexical and syntactical constructions to those a teenager would produce. As an additional contribution, we compile and release a large dialogue corpus containing real examples of conversations among teenagers."
             book: 
                 title: Text, Speech, and Dialogue (19th International Conference, TSD 2016) 
                 link: "http://link.springer.com/book/10.1007/978-3-319-45510-5"
@@ -1393,6 +1446,7 @@
 
         -   bibtex_label: reyes16positive
             title: The Positive Effect of Negative Feedback in HRI Using a Facial Expression Robot
+            abstract: "This research explores the use of facial expressions in robots and their effect in collaborative tasks between humans and robots. The positive effect is determined during a task in human - robot collaboration, derived from a negative facial expression issued as feedback by the robot (sad face) when a failure in the execution of the task occurs. This study analyzes whether or not human intervention exists on the initial presence of an unexpected failure, the response time of the intervention and the accuracy of the task. A comparison with a neutral facial expression is also performed."
             book: 
                 title: Cultural Robotics
                 link: "http://www.springer.com/us/book/9783319429441"
@@ -1414,6 +1468,7 @@
 
         -   bibtex_label: fuentes15sampled
             title: Sampled Weighted Min-Hashing for Large-Scale Topic Mining
+            abstract: "We present Sampled Weighted Min-Hashing (SWMH), a randomized approach to automatically mine topics from large-scale corpora. SWMH generates multiple random partitions of the corpus vocabulary based on term co-occurrence and agglomerates highly overlapping inter-partition cells to produce the mined topics. While other approaches define a topic as a probabilistic distribution over a vocabulary, SWMH topics are ordered subsets of such vocabulary. Interestingly, the topics mined by SWMH underlie themes from the corpus at different levels of granularity. We extensively evaluate the meaningfulness of the mined topics both qualitatively and quantitatively on the NIPS (1.7 K documents), 20 Newsgroups (20 K), Reuters (800 K) and Wikipedia (4 M) corpora. Additionally, we compare the quality of SWMH with Online LDA topics for document representation in classification."
             book: 
                 title: Pattern Recognition, 7th Mexican Conference, MCPR 2015
                 link: "http://link.springer.com/book/10.1007/978-3-319-19264-2"
@@ -1434,6 +1489,7 @@
 
         -   bibtex_label: meza13practial
             title: Emotion Based Features of Bird Singing for Turdus migratorius Identification
+            abstract: "A possible solution for the current rate of animal extinction in the world is the use of new technologies in their monitoring in order to tackle problems in the reduction of their populations in a timely manner. In this work we present a system for the identification of the Turdus migratorius bird species based on their singing. The core of the system is based on turn-level features extracted from the audio signal of the bird songs. These features were adapted from the recognition of human emotion in speech, which are based on Support Vector Machines. The resulting system is a prototype module of acoustic identification of birds which goal is to monitor birds in their environment, and, in the future, estimate their populations."
             book: 
                 title: Proceedings MICAI 2013. LNCS (LNAI)
                 link: "http://link.springer.com/book/10.1007/978-3-642-45111-9"
@@ -1454,6 +1510,7 @@
 
         -   bibtex_label: meza13practial
             title: Practical Speech Recognition for Contextualized Service Robots
+            abstract: "In this work, we present the speech recognition module of a service robot that performs various tasks, such as being a host party, receiving multiple commands or giving a tour guide. These tasks take place in diverse acoustic environments, e.g., a home or a supermarket, in which speech is one of the main modalities of interaction. Our approach relies on three strategies: 1) making the recognizer aware of the task context, 2) providing prompting strategies to guide the recognition, and 3) calibrating the audio setting specific to the environment. We provide an evaluation with recordings from real interactions with a service robot in different environments."
             book: 
                 title: Proceedings MICAI 2013. LNCS (LNAI)
                 link: "http://link.springer.com/book/10.1007/978-3-642-45111-9/page/3"
@@ -1473,6 +1530,7 @@
 
         -   bibtex_label: fabian11contextual
             title: Contextual Semantic Processing for a Spanish Dialogue System Using Markov Logic
+            abstract: "Semantic processing is vital in a dialogue system for the language understanding stage. Recent approaches of semantic processing rely on machine learning methods to perform the task. These are more robust to errors from the speech recogniser. Although these approaches are built on the domain of the dialogue system they do not incorporate contextual information available in the dialogue system. In this paper, we explore the use of contextual information in the form of expectations of a dialogue system to perform semantic processing in a Spoken Dialogue System . We show the benefits on doing so, and propose a Markov Logic model which incorporates such information."
             book: 
                 title: Proceedings MICAI 2011. LNCS (LNAI)
                 link: "http://www.springer.com/computer/ai/book/978-3-642-25323-2"
@@ -1650,7 +1708,7 @@
 
     - chapter:
         -   bibtex_label: meza26comooperan
-            title: ¿Cómo operan los algoritos? inteligencia artificial, machine learning y big data
+            title: ¿Cómo operan los algoritmos? inteligencia artificial, machine learning y big data
             book: 
                 title: "EL DERECHO A LA NO DISCRIMINACIÓN [ALGORÍTMICA], Experiencias, debates y desafíos en la era de la IA (Coordinadores Padrón y Morales)"
                 link: "https://www.juridicas.unam.mx/publicaciones/detalle-publicacion/301"
@@ -1666,6 +1724,7 @@
 
         -   bibtex_label: meza26ethical
             title: Ethical Representation of Cultural Aspects in Robots
+            abstract: "This work presents the ethical challenges associated with incorporating cultural aspects into robotics. Recently, there has been an increasing interest in incorporating cultural representation into the design, construction and behaviour of robots to bridge the gap with humans. The primary hypothesis is that this will facilitate interaction and ultimately enable robots not only to replicate cultural aspects but also to participate in shaping human culture. However, this is not an easy task, particularly from the perspective of ethical concerns regarding the fair representation of cultural diversity and the avoidance of misconceptions."
             book: 
                 title: "Handbook of Intelligent Robots"
                 link: "https://doi.org/10.1201/9781003643456"
@@ -1686,6 +1745,7 @@
 
         -   bibtex_label: alizadeh24reinforcement
             title: Reinforcement Learning for Expert Finding from Web Search Results
+            abstract: "Finding experts is a crucial problem for developing countries, since these highly qualified expatriates might be able to contribute to the local development. Reaching members of the highly qualified diaspora is thus a major challenge for policy makers. This paper presents a Deep Reinforcement Learning method for tracing expert’s mobility trajectories from web search engine results. Our method queries search engines to identify and extract relevant information, such as the affiliation institution and the affiliation years of each expert. The goal of this work is to implement an intelligent expert finding agent capable of assisting this search by generating and observing as few automatic queries as possible. We are using as an agent a Deep-Q Network with two architectures based on neural networks to approximate the value of the Q-value function. The source code is available here: https://github.com/rcln/unoporunoDQN ."
             book: 
                 title: "Advances in Knowledge Discovery and Management"
                 link: "https://link.springer.com/book/10.1007/978-3-031-40403-0"
@@ -1721,6 +1781,7 @@
 
         -   bibtex_label: meza19extraccion
             title: Extracción automática de información jurídica de sentencias
+            abstract: "En este trabajo presentamos nuestros avances en el descubrimiento de esta red de conectividad. Los documento legales, tales como las sentencias, incluyen en su estructura discursiva la mención de otros documentos con el fin de establecer antecedentes y el contexto legal en que se suscriben dichos documentos. Este uso del lenguaje legal crea una una red compleja de conexiones que definen una estructura hipertextual entre las diferentes sentencias, leyes y otros instrumentos jurídicos. Con el propósito de descubrir esta estructura compleja usamos herramientas propias de las tecnologías del lenguaje que permiten identificar los marcadores discursivos, resolver los orígenes de las diversas fuentes e identificar las consecuencias de mencionarlas. Este análisis crea un grafo específico donde los nodos representan los documentos fuentes (i.e., sentencias) y los documentos referencia (mencionados en las sentencias), mientras que las aristas representan el contexto de dicha mención, por ejemplo, si se trata de un antecedente, a qué artículo o artículos se refieren, etc. Un análisis en torno a esta red podría destacar consecuentemente aspectos importantes de la relación entre la soft law y el marco jurídico de cada país."
             book: 
                 title: "MADIC a cinco años de su creación: pasado presente y futuro"
                 link: "http://hermes.cua.uam.mx/repositorio/libros.php?libro=MartinezVillatoro-MadicCincoAnios"
@@ -1755,6 +1816,7 @@
     - workshop:
         -   bibtex_label: reyes-meza-2026-dllm
             title: "Exploring Diffusion Language Models for Review Generation on REST-MEX 2026"
+            abstract: "This paper describes our participation in REST-MEX 2026, a shared task on generating synthetic tourist reviews for Pueblos Mágicos from México. We explored MDLM and BD3LM using diffusion-converted Qwen 3 0.6B models, employing a two-stage training pipeline with continual pretraining and supervised fine-tuning. Our system generated 2, 880 synthetic reviews, which were evaluated through a downstream sentiment classification task on real reviews. Results show strong performance on positive reviews (F1=0.7778for class 5) but poor performance on minority classes (macro F1=0.4360).We attribute these limitations to model size and training data imbalance."
             book:
                 title: " Proceedings of the Iberian Languages Evaluation Forum (IberLEF 2026) co-located with the Conference of the Spanish Society for Natural Language Processing (SEPLN 2026)"
                 link: "https://ceur-ws.org/Vol-4273/"
@@ -1770,6 +1832,7 @@
 
         -   bibtex_label: barriga-martinez-etal-2026-mapudungun
             title: "Mapudungun-Spanish Speech Translation: A Low-Resource End-to-End System for the IWSLT 2026 Shared Task"
+            abstract: "We present an end-to-end speech translation system for Mapudungun–Spanish developed for the IWSLT 2026 low-resource task. Building on the Canary-1B-v2 model, we apply parameter-efficient fine-tuning with a lightweight adapter and leverage an English-centered configuration as a proxy to enable translation. Experiments show that the system captures key phonetic patterns despite limited data, though it exhibits biases toward repetitive Spanish outputs. Our results highlight both the feasibility and the challenges of adapting multilingual foundation models to low-resource Indigenous languages."
             book:
                 title: "Proceedings of the 23rd International Conference on Spoken Language Translation (IWSLT 2026)"
                 link: "https://aclanthology.org/volumes/2026.iwslt-1/"
@@ -1792,6 +1855,7 @@
 
         -   bibtex_label: camacho-gonzalez-etal-2026-l52
             title: "L52+IIMA-UNAM at SemEval-2026 Task 1 (MWAHAHA): Joke Selection Through a Multi-Stage Prompt-Engineering and Heuristic Pipeline"
+            abstract: "Humor generation remains one of the most challenging tasks in natural language processing, requiring creativity, incongruity resolution, cultural sensitivity, and strict structural control. We present a fully prompt-based system for headline-conditioned joke generation in SemEval-2026 Task 1 (MWAHAHA) for both English and Spanish. Deliberately avoiding fine-tuning, our approach relies on structured prompt engineering combined with a multi-stage heuristic pipeline. For Spanish, we extract a “stylistic-humor DNA” from a public joke corpus to guide generation. The pipeline integrates multi-candidate generation, diversity enhancement, iterative refinement, LLM-based rewriting, and constraint-aware selection. Human evaluation performed by the team (n=180) shows substantial gains over single-pass generation, particularly in funniness and punchline clarity. Official shared-task results were modest (12th/16 Spanish, 24th/31 English), underscoring that limited originality remains a key bottleneck. In an era dominated by large language models (LLMs) such as GPT-4o and Grok, our work demonstrates the value of linguistically grounded heuristics as an efficient, interpretable, and low-cost complement to black-box generation systems."
             book:
                 title: "Proceedings of the 20th International Workshop on Semantic Evaluation (2026)"
                 link: "https://aclanthology.org/volumes/2026.semeval-1/"
@@ -1814,6 +1878,7 @@
 
         -   bibtex_label: baez23iimas
             title: "IIMAS-UNAM Team entry: Transformer Adapters for Sentiment Analysis of REST-MEX 2023"
+            abstract: "This work describes and presents the methodology of the IIMAS-UNAM team followed in the sentiment analysis task in the REST-MEX 2023 competition on tourist reviews. It shows the use of the Transformers architecture together with Adapters achieves a sufficiently good performance in this type of task. The submitted model was ranked third place, reaching a 75.00 Sentiment Track Score."
             book:
                 title: "Proceedings of the Iberian Languages Evaluation Forum (IberLEF 2023) co-located with the Conference of the Spanish Society for Natural Language Processing (SEPLN 2023)"
                 link: "https://ceur-ws.org/Vol-3496/"
@@ -1833,6 +1898,7 @@
 
         -   bibtex_label: hernandez22
             title: "Creating Mexican Spanish Language Resources through the Social Service Program"
+            abstract: "This work presents the path toward the creation of eight Spoken Language Resources under the umbrella of the Mexican Social Service national program. This program asks undergraduate students to donate time and work for the benefit of their society as a requirement to receive their degree. The program has thousands of options for the students who enroll. We show how we created a program which has resulted in the creation of open language resources which now are freely available in different repositories. We estimate that this exercise is equivalent to a budget of more than half a million US dollars. However, since the program is based on retribution from the students to their communities there has not been a necessity of a financial budget."
             book: 
                 title: "Proceedings of the 2nd Workshop on Novel Incentives in Data Collection from People: models, implementations, challenges and results within LREC 2022"
                 link: "http://lrec-conf.org/proceedings/lrec2022/workshops/NIDCP/index.html"
@@ -1849,6 +1915,7 @@
 
         -   bibtex_label: zacarias21ayuuk
             title: "Ayuuk-Spanish Neural Machine Translator"
+            abstract: "This paper presents the first neural machine translator system for the Ayuuk language. In our experiments we translate from Ayuuk to Spanish, and fromSpanish to Ayuuk. Ayuuk is a language spoken in the Oaxaca state of Mexico by the Ayuukjä’äy people (in Spanish commonly known as Mixes. We use different sources to create a low-resource parallel corpus, more than 6,000 phrases. For some of these resources we rely on automatic alignment. The proposed system is based on the Transformer neural architecture and it uses sub-word level tokenization as the input. We show the current performance given the resources we have collected for the San Juan Güichicovi variant, they are promising, up to 5 BLEU. We based our development on the Masakhane project for African languages."
             book: 
                 title: "Proceedings of the First Workshop on Natural Language Processing for Indigenous Languages of the Americas"
                 link: "https://www.aclweb.org/anthology/volumes/2021.americasnlp-1/"
@@ -1863,6 +1930,7 @@
   
         -   bibtex_label: mager21findings
             title: "Findings of the AmericasNLP 2021 Shared Task on Open Machine Translation for Indigenous Languages of the Americas"
+            abstract: "This paper presents the results of the 2021 Shared Task on Open Machine Translation for Indigenous Languages of the Americas. The shared task featured two independent tracks, and participants submitted machine translation systems for up to 10 indigenous languages. Overall, 8 teams participated with a total of 214 submissions. We provided training sets consisting of data collected from various sources, as well as manually translated sentences for the development and test sets. An official baseline trained on this data was also provided. Team submissions featured a variety of architectures, including both statistical and neural models, and for the majority of languages, many teams were able to considerably improve over the baseline. The best performing systems achieved 12.97 ChrF higher than baseline, when averaged across languages."
             book: 
                 title: "Proceedings of the First Workshop on Natural Language Processing for Indigenous Languages of the Americas"
                 link: "https://www.aclweb.org/anthology/volumes/2021.americasnlp-1/"
@@ -1894,6 +1962,7 @@
         -   bibtex_label: lopez21saucissonnage
             title: "Saucissonnage of Long Sequences into a Multi-encoder
 for Neural Text Summarization with Transformers"
+            abstract: "Transformer deep models have gained lots of attraction in Neural Text Summarization. The problem with existing Transformer-based systems is that they truncate documents considerably before feeding them to the network. In this paper, we are particularly interested in biomedical long text summarization. However, current input sequences are far shorter than the average length of biomedical articles. To handle this problem, we propose two improvements to the original Transformer model that allow a faster training of long sequences without penalizing the summary quality. First, we split the input between four encoders to focus attention on smaller segments of the input. Second, we use end-chunk task training at the decoder level for progressive fast decoding. We evaluate our proposed architecture on PubMed, a well-known biomedical dataset. The comparison with competitive baselines shows that our approach: (1) allows reading large input sequences, (2) reduces the training time considerably, and (3) slightly improves the quality of generated summaries."
             book: 
                 title: "Proceedings Deep Learning pour le traitement automatique des langues EGC 2021"
                 link: "https://www.dl-nlp-egc2021.ml/accueil"
@@ -1908,6 +1977,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: magger18lost
             title: "Lost in Translation: Analysis of Information Loss During Machine Translation Between Polysynthetic and Fusional Languages"
+            abstract: "Machine translation from polysynthetic to fusional languages is a challenging task, which gets further complicated by the limited amount of parallel text available. Thus, translation performance is far from the state of the art for high-resource and more intensively studied language pairs. To shed light on the phenomena which hamper automatic translation to and from polysynthetic languages, we study translations from three low-resource, polysynthetic languages (Nahuatl, Wixarika and Yorem Nokki) into Spanish and vice versa. Doing so, we find that in a morpheme-to-morpheme alignment an important amount of information contained in polysynthetic morphemes has no Spanish counterpart, and its translation is often omitted. We further conduct a qualitative analysis and, thus, identify morpheme types that are commonly hard to align or ignored in the translation process."
             book: 
                 title: "Proceedings of the Workshop on Computational Modeling of Polysynthetic Languages"
                 link: "https://aclanthology.org/volumes/W18-48/"
@@ -1956,6 +2026,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: arroyo18unam
             title: "UNAM at SemEval-2018 Task 10: Unsupervised Semantic Discriminative Atribute Identification in Neural Word Embedding Cones"
+            abstract: "In this paper we report an unsupervised method aimed to identify whether an attribute is discriminative for two words (which are treated as concepts, in our particular case). To this end, we use geometrically inspired vector operations underlying unsupervised decision functions. These decision functions operate on state-of-the-art neural word embeddings of the attribute and the concepts. The main idea can be described as follows: if attribute q discriminates concept a from concept b, then q is excluded from the feature set shared by these two concepts: the intersection. That is, the membership q ∈ (a ∩ b) does not hold. As a, b, q are represented with neural word embeddings, we tested vector operations allowing us to measure membership, i.e. fuzzy set operations (t-norm, for fuzzy intersection, and t-conorm, for fuzzy union) and the similarity between q and the convex cone described by a and b."
             book:
                 title: "Proceedings of The 12th International Workshop on Semantic Evaluation"
                 link: "https://aclanthology.org/volumes/S18-1/"
@@ -2007,6 +2078,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: arroyo17subword
             title: "LIPN-IIMAS at SemEval-2017 Task 1: Subword embeddings, attention recurrent neural networks and cross word alignment for semantic textual similarity"
+            abstract: "In this paper we report our attempt to use, on the one hand, state-of-the-art neural approaches that are proposed to measure Semantic Textual Similarity (STS). On the other hand, we propose an unsupervised cross-word alignment approach, which is linguistically motivated. The neural approaches proposed herein are divided into two main stages. The first stage deals with constructing neural word embeddings, the components of sentence embeddings. The second stage deals with constructing a semantic similarity function relating pairs of sentence embeddings. Unfortunately our competition results were poor in all tracks, therefore we concentrated our research to improve them for Track 5 (EN-EN)."
             book:
                 title: "Proceedings of the 10th International Workshop on Semantic Evaluation (SemEval-2017)"
                 link: "https://aclweb.org/anthology/S/S17/S17-2031.pdf"
@@ -2042,6 +2114,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: lightgow16lipn
             title: "LIPN-IIMAS at SemEval-2016 Task 1: Random Forest Regression Experiments on Align-and-Differentiate and Word Embeddings penalizing strategies"
+            abstract: "This paper describes the SOPA-N system used by the LIPN-IIMAS team in Semeval 2016 Semantic Textual Similarity (Task 1). We based our work on the SOPA 2015 system. The SOPA-2015 system used 16 similarity features (including Wordnet, Information Retrieval and Syntactic Dependencies) within a Random Forest learning model. We expanded this system with an Align and Differentiate based strategy, word embeddings and penalization, which showed 6.8% of improvement on the development set. However, we found that on the evaluation data for the 2016 STS shared task, the 2015 system outperformed our newer systems."
             book:
                 title: "Proceedings of the 10th International Workshop on Semantic Evaluation (SemEval-2016)"
                 link: "http://aclweb.org/anthology/S/S16/"
@@ -2062,6 +2135,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: reyes15positive
             title: "The Positive Effect of Negative Feedback in HRI Using a Facial Expression Robot"
+            abstract: "This research explores the use of facial expressions in robots and their effect in collaborative tasks between humans and robots. The positive effect is determined during a task in human - robot collaboration, derived from a negative facial expression issued as feedback by the robot (sad face) when a failure in the execution of the task occurs. This study analyzes whether or not human intervention exists on the initial presence of an unexpected failure, the response time of the intervention and the accuracy of the task. A comparison with a neutral facial expression is also performed."
             book:
                 title: "Social HRI: Overcoming Barriers Through Appearance, Behaviour and Context-Based Design"
                 link: "http://www.crl.niea.unsw.edu.au/research/social_hri_workshop/"
@@ -2078,6 +2152,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: meza15fast
             title: "A Fast Baseline System for Large Scale Bird Identification"
+            abstract: "We present a description of our approach for the “Bird task Identification LifeCLEF 2015”. Our approach consists of a baseline system based on the classification of Mel-bands representations of bird singing using a random forest classification. This setting proved to be fast during testing, extraction of Mel-bands and classification was done in a couple of hours. Our best system reached a Mean Average Precision of 14.5% and Recall of 14.5%."
             book:
                 title: "CLEF2015 Working Notes"
                 link: "http://ceur-ws.org/Vol-1391/"
@@ -2097,6 +2172,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: gutierrez15homotopy
             title: "Homotopy Based Classification for Author Verification Task"
+            abstract: "This paper presents our experience implementing a homotopy-based classification (HBC) system for the 'PAN 2015 Author Identification' (20). Known documents from a specific author and randomly selected impostor documents are used as a dictionary to generate a contested document. Given the contribution of the known documents to the contested document we can verify the authorship of the document. This classification is embedded into the General Impostor Method resulting in an ensemble of the SBC model."
             book:
                 title: "CLEF2015 Working Notes"
                 link: "http://ceur-ws.org/Vol-1391/"
@@ -2117,6 +2193,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: garibay15random
             title: "A Random Forest Approach for Authorship Profiling "
+            abstract: "In this paper we present our approach to extract profile information from anonymized tweets for the author profiling task at PAN 2015 [10]. Particularly we explore the versatility of random forest classifiers for the genre and age groups information and random forest regressions to score important aspects of the personality of a user. Furthermore we propose a set of features tailored for this task based on characteristics of the twitters. In particular, our approach relies on previous proposed features for sentiment analysis tasks."
             book:
                 title: "CLEF2015 Working Notes"
                 link: "http://ceur-ws.org/Vol-1391/"
@@ -2138,6 +2215,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: buscaldi15sopa
             title: "SOPA: Random Forests Regression for the Semantic Textual Similarity task"
+            abstract: "This paper describes the system used by the LIPN-IIMAS team in the Task 2, Semantic Textual Similarity, at SemEval 2015, in both the English and Spanish sub-tasks. We included some features based on alignment measures and we tested different learning models, in particular Random Forests, which proved the best among those used in our participation."
             book:
                 title: "Proceedings of SemEval-2015"
                 link: "https://aclweb.org/anthology/S/S15/#2000"
@@ -2158,6 +2236,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: martinez14svm
             title: "SVM Candidates and Sparse Representation for Bird Identification"
+            abstract: "We present a description of our approach for the Bird task Identification LifeCLEF 2014. Our approach consists of four stages: (1) a filtering stage for the filtering of audio bird recordings; (2) segmentation stage for the extraction of syllables; (3) a candidate generation based on HOG features from the syllables using SVM; and (4) a species identification using a Sparse Representation-based Classification of HOG and LBP features. Our approach ranked seventh team-wise in the challenge and showed a poor performance in the fourth stage."
             book:
                 title: "Working Notes for CLEF 2014 Conference "
                 link: "http://ceur-ws.org/Vol-1180/"
@@ -2178,6 +2257,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: mayor14single
             title: "A Single Author Style Representation for the Author Verification Task"
+            abstract: "This paper presents our experience implementing three approaches for the 'PAN 2014 Author Identification' [3,1] task using the same representation for the author's style. Two of our approaches extend previous successful approaches: naive Bayes [4] and impostor [8] methods. The third approach is based on original research on sparse representation for text documents. We present results with the official development and test corpora."
             book:
                 title: "Working Notes for CLEF 2014 Conference "
                 link: "http://ceur-ws.org/Vol-1180/"
@@ -2221,6 +2301,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: meza08spoken
             title: "Spoken Language Understanding in Dialogue Systems, Using a 2-layer Markov Logic Network: Improving Semantic Accuracy"
+            abstract: "We describe a two layer Markov Logic Network (MLN) model for the Spoken Language Understanding (SLU) task in dialogue systems. We augment the set of features used in Meza-Ruiz et al. (2008) with the help of off-the-shelf resources. We show that this setup increases the performance of the previous MLN models, which also out-perform the state-of-the art “Hidden Vector State ” (HVS) model of He and Young 2006. In particular the 2 layer approach produces more accurate sets of slot-values for user utterances (9 % improvement)."
             book: 
                 title: "Late Breaking Abstracts of Londial '08: Workshop on the Semantics and Pragmatics of Dialogue'"
             authors:
@@ -2231,6 +2312,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: meza05using
             title: Using Dialogue Context to Improve Parsing Performance in Dialogue Systems
+            abstract: "We explore how to incorporate information from dialogue context to improve the selection of logical forms in the parsing components of dialogue systems. We present a machine learning approach which allows us to identify the most informative elements of the dialogue context for this task, and to improve the performance of a parser in a dialogue system by using a classifier. Features for the classifier are extracted from a dialogue manager [Lemon and Gruenstein, 2004] which implements the Information State Update approach to dialogue management. Our best result to date is a 54.5% reduction in parse error rate, compared to the baseline system of Lemon and Gruenstein [2004]."
             book: 
                 title: Proceedings of IWCS-6
             authors:
@@ -2269,6 +2351,7 @@ for Neural Text Summarization with Transformers"
     - abstract:
         -   bibtex_label: lopezreduccion
             title: "Reducción del estigma en salud mental mediante un agente conversacional basado en la API de ChatGPT"
+            abstract: "La salud mental incluye la sensación de bienestar y de autoeficacia, manteniendo las relaciones de apoyo y sensaciones de que se puede ser productivo en la comunidad, al tiempo de ser capaces de enfrentar el estrés cotidiano de la vida OMS (2019). Sin embargo, el estigma tiene un impacto directo en la salud mental de las personas, los servicios de salud y para las sociedades. Una persona puede tardar hasta 14 años en recibir atención especializada en salud mental, muchas veces esto es derivado del estigma. Por otro lado, los agentes conversacionales (chatbots) presentan un potencial para apoyar con un consejo terapéutico personalizado, accesible y seguro de forma digital. En particular, los modelos masivos del lenguaje (LMM’s por su siglas en inglés) podrían ser una herramienta fundamental para facilitar una comunicación entre una persona y el sistema, y que esta sea más flexible y fluida, siempre y cuando se puedan dar respuestas apropiadas a las necesidades que exprese esta persona. El objetivo del presente trabajo es mostrar el desarrollo de un agente conversacional que pueda dialogar sobre el estigma en salud mental a fin de promover la búsqueda y apoyo psicológico. Este agente basado en la API de ChatGPT, usa promptings desarrollados por el equipo de trabajo y se encuentra en una plataforma web con el fin de conversar sobre el estigma y proporcionar un marco de referencia que permita a la persona conocer y desmitificar mitos sobre la salud mental con la finalidad de reducir la brecha en salud mental y promover el cuidado de la salud mental."
             book:
                 title: "Primer congreso de Ciencia, Tecnología y Vinculación"
                 link: "http://www.academicos.icat.unam.mx/congreso.hgm/index.html"
@@ -2288,6 +2371,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: meza20identificacion
             title: "Identificación forense de hablantes en español usando triplet loss"
+            abstract: "Este trabajo propone utilizar la configuración de una red profunda con triplet loss para la identificación forense de hablantes en español. Dentro del marco, entrenamos una red convolucional para producir representaciones vectoriales de cortes de espectrograma. Luego, probamos qué tan similares son estos vectores para un hablante dado y qué tan diferentes son en comparación con otros hablantes. En el futuro, esta será la base para el cálculo de la Radio de probabilidad, que es una piedra angular para la identificación forense."
             book:
                 title: "Congreso Estudiantil de Inteligencia Artificial Aplicada a la Ingeniería y Tecnología"
                 link: "https://www.latinxinai.org/neurips-2020"
@@ -2303,6 +2387,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: maqueda20towards
             title: "Towards forensic speaker identification in Spanish using triplet loss"
+            abstract: "This work explores the use of a triplet loss deep network setting for the forensic identification of speakers in Spanish. Within the framework, we train a convolutional network to produce vector representations of speech spectrogram slices. Then we test how similar these vectors are for a given speaker and how dissimilar are compared with other speakers. Based on these metrics we propose the calculation of the Likelihood Radio which is a cornerstone for forensic identification."
             book:
                 title: "LatinX in AI Research at NeurIPS 2020"
                 link: "https://www.latinxinai.org/neurips-2020"
@@ -2318,6 +2403,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: murrieta19towards
             title: "Towards Identifying for Evidence of Drain Brain fromWeb Search Results using Reinforcement Learning"
+            abstract: "Brain drain is the phenomenon in which experts on a field abandon their origin country to practise their profession in a different country. It forms part of the migration patterns around the world. However brain drain can have damaging effects on the source of origin when it happens at large scale. This has been problem in several countries of latinamerica, particularly at the postgraduate level. The correct characterisation of this phenomena is vital to outline polices that keep or attract the talent needed in these countries. In this research, we propose a methodology to identify evidence of drain brain through results of web search engines which commonly contains links to career information pages given a seed name, however it could be very time consuming explore and analyse all resulting pages. For this reason, in this research we propose to exploit a Reinforcement Learning setting to learn to navigate and extract significant information from the snippet results. In this work we outline the main architecture based on the Dopamine RL framework."
             book:
                 title: "LatinX in AI Research at NeurIPS 2019"
                 link: "https://www.latinxinai.org/neurips-2019"
@@ -2368,6 +2454,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: mager18wixarika
             title: "The Wixarika-Spanish Parallel Corpus"
+            abstract: "The Wixarika-Spanish Parallel Corpus is composed of 8,967 different phrases from the Wixarika to the Spanish language. Wixarika (also known as Huichol) is a polysynthetic indigenous language spoken in Mexico by around fifty thousand native speakers. The corpus has been used for the creation of machine translation systems."
             book:
                 title: "Latin American and Iberian Languages Open Corpora Forum 2018"
                 link: "https://opencor.gitlab.io/accepted-opencor-2018/"
@@ -2451,6 +2538,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: identificacion13villareal
             title: "Identificación del canto del Turdus migratorius utilizando un modelo acústico, estadístico y computacional"
+            abstract: "Distintos animales utilizan diferentes frecuencias para comunicarse por sonido, esto se debe principalmente a que la evolución de los animales se ha adaptado a frecuencias particulares para dar mayor comunicación conespecífica. Por lo tanto, varios investigadores estiman el área de acción y censo de aves a partir de las vocalizaciones. Esto ha representado una ventaja sobre métodos convencionales para el monitoreo de aves y muestra una posible alternativa de seguimiento ante las problemáticas en la reducción de poblaciones silvestres. Existe la necesidad de establecer nuevas estrategias y técnicas cada vez más avanzadas, tanto en la instrumentación como en el procedimiento. En este trabajo se presenta un sistema automatizado para la identificación de la especie Turdus migratorius. El núcleo del sistema se basó en el pre-procesamiento digital, extracción de características a nivel de la señal de audio (MFCC’s) y entrenamiento con la herramienta de aprendizaje automático SVM. Los resultados de la evaluación del sistema arrojaron que se recupera el 75.15% de las vocalizaciones, de las cuales el 87.49% son correctamente identificadas. El sistema resultante forma parte de nuestro prototipo MIAA (módulo de identificación acústica de aves), cuyo objetivo es vigilar las aves en su entorno, y en el futuro estimar sus poblaciones."
             book:
                 title: "XII Congreso para el estudio y conservación de las aves en México (CECAM)"
                 link: "http://www.ibiologia.unam.mx/cipamex/2013/congresos.html"
@@ -2603,6 +2691,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: meza21nlp
             title: "NLP Models for the Political Misogynistic Discourse Monitor Project"
+            abstract: "This report summarises the main characteristics of the software related to the project Political Misogynistic Discourse Monitor. The project aims to create an automatic system which identifies the presence or absence of misogynistic discourse on tweets in Spanish and Portuguese. Such a system is commonly known as a classifier. For the development of software we relied on two key technologies: Transformers (Vaswani et al., 2017) and Adapters (Houlsby et al., 2019). Transformers is the main approach to design Natural Language Processing tools based on data, today. Current implementations of transformers offer an easy way to access robust models for Spanish, Portuguese and multimodal (several languages at the same time) which have been exposed to large amounts of data, these models are called pre-trained models. On the other hand, Adapters runs on top of Transformers and it aims to keep a good performance while producing a small model."
             book:
                 title: "Projecto: Political Misogynistic Discourse Monitor (PMDM)"
                 link: "https://github.com/fer-aguirre/pmdm"
@@ -2648,6 +2737,7 @@ for Neural Text Summarization with Transformers"
 
         -   bibtex_label: jasso16reporte
             title: "Verificación de ironía en textos cortos"
+            abstract: "El proyecto de verificación de ironía en textos cortos (tweets) consistió en verificar manualmente que un conjunto de 14,000 textos cortos extraídos de forma automática, efectivamente corresponden a expresiones irónicos. Para lo anterior se necesitó de tres etiquetadores que revisaron la colección durante un periodo de nueve semanas. De esta verificación se determinó que un 55% de los textos corresponden efectivamente a expresiones irónicas. Adicionalmente, se determinó si estas expresiones irónicas dependían de información extra como ligas externas, imágenes o un texto corto adicional. Como producto final se entrega la colección de textos cortos identificados como irónicos y no irónicos, y una colección de textos extraídos denominados de background que son otra fuente potencial de expresiones no irónicas."
             book:
                 title: Reporte técnico, RTTL
                 link: "http://turing.iimas.unam.mx/ironia"
@@ -2665,6 +2755,7 @@ for Neural Text Summarization with Transformers"
  
         -   bibtex_label: pineda14golem
             title: "The Golem Team, RoboCup@Home 2014"
+            abstract: "In this work we describe the Golem Team and the latest version of the robot Golem-II+. This is the fourth time the Golem team participates on the RoboCup@Home Competition. The design of our robot is based on a conceptual framework that is centered on the notion of dialogue models with the interaction-oriented cognitive architecture (IOCA) and its associated programming environment, SitLog. This framework provides flexibility and abstraction for task description and implementation, as well as a high level modularity. The tasks of the RoboCup@Home competition are implemented under this framework using a library of basic behaviours."
             book:
                 title: Reporte técnico, DCC, IIMAS, UNAM
             authors:
@@ -2738,6 +2829,7 @@ for Neural Text Summarization with Transformers"
     - theses:
         -   bibtex_label: meza09phd
             title: "Statistical Semantic Processing using Markov Logic"
+            abstract: "Markov Logic (ML) is a novel approach to Natural Language Processing tasks [Richardson and Domingos, 2006; Riedel, 2008]. It is a Statistical Relational Learning language based on First Order Logic (FOL) and Markov Networks (MN). It allows one to treat a task as structured classification. In this work, we investigate ML for the semantic processing tasks of Spoken Language Understanding (SLU) and Semantic Role Labelling (SRL). Both tasks consist of identifying a semantic representation for the meaning of a given utterance/sentence. However, they differ in nature: SLU is in the field of dialogue systems where the domain is closed and language is spoken [He and Young, 2005], while SRL is for open domains and traditionally for written text [M´arquez et al., 2008]. Robust SLU is a key component of spoken dialogue systems. This component consists of identifying the meaning of the user utterances addressed to the system. Recent statistical approaches to SLU depend on additional resources (e.g., gazetteers, grammars, syntactic treebanks) which are expensive and time-consuming to produce and maintain. On the other hand, simple datasets annotated only with slot-values are commonly used in dialogue system development, and are easy to collect, automatically annotate, and update. However, slot-values leave out some of the fine-grained long distance dependencies present in other semantic representations. In this work we investigate the development of SLU modules with minimum resources with slot-values as their semantic representation. We propose to use the ML to capture long distance dependencies which are not explicitly available in the slot-value semantic representation. We test the adequacy of the ML framework by comparing against a set of baselines using state of the art approaches to semantic processing. The results of this research have been published in Meza-Ruiz et al. [2008a,b]. Furthermore, we address the question of scalability of the ML approach for other NLP tasks involving the identification of semantic representations. In particular, we focus on SRL: the task of identifying predicates and arguments within sentences, together with their semantic roles. The semantic representation built during SRL is more complex than the slot-values used in dialogue systems, in the sense that they include the notion of predicate/argument scope. SRL is defined in the context of open domains under the premises that there are several levels of extra resources (lemmas, POS tags, constituent or dependency parses). In this work, we propose a ML model of SRL and experiment with the different architectures we can describe for the model which gives us an insight into the types of correlations that the ML model can express [Riedel and Meza-Ruiz, 2008; Meza-Ruiz and Riedel, 2009]. Additionally, we tested our minimal resources setup in a state of the art dialogue system: the TownInfo system. In this case, we were given a small dataset of gold standard semantic representations which were system dependent, and we rapidly developed a SLU module used in the functioning dialogue system. No extra resources were necessary in order to reach state of the art results."
             degree: phd
             book:
                 title: "School of Informatics, University of Edinburgh"
@@ -2748,6 +2840,7 @@ for Neural Text Summarization with Transformers"
                 - link: "https://era.ed.ac.uk/handle/1842/4356"
         -   bibtex_label: meza05msc
             title: "Using Dialogue Context to Improve Parsing Performance in Dialogue Systems"
+            abstract: "We explore how to incorporate information from dialogue context to improve the selection of logical forms in the parsing components of dialogue systems. We present a machine learning approach which allows us to identify the most informative elements of the dialogue context for this task, and to improve the performance of a parser in a dialogue system by using a classifier. Features for the classifier are extracted from a dialogue manager [Lemon and Gruenstein, 2004] which implements the Information State Update approach to dialogue management. Our best result to date is a 54.5% reduction in parse error rate, compared to the baseline system of Lemon and Gruenstein [2004]."
             degree: msc
             book:
                 title: "School of Informatics, University of Edinburgh"

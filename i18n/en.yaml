@@ -180,3 +180,5 @@
   translation: "MSc thesis"
 - id: thesis_bsc
   translation: "BSc thesis"
+- id: abstract
+  translation: "Abstract"

@@ -11,6 +11,11 @@
 
 	{{ partial "publication.html" (dict "pub" $pub "type" $type "hide_title" true) }}
 
+	{{ with $pub.abstract }}
+	<h2 class="title is-5">{{ i18n "abstract" }}</h2>
+	<p>{{ . }}</p>
+	{{ end }}
+
 	{{ $authors := slice }}
 	{{ range $pub.authors }}
 		{{ $authors = $authors | append (dict "@type" "Person" "name" (partial "author-full.html" .)) }}
@@ -25,6 +30,7 @@
 		"url" .Permalink
 		"inLanguage" .Lang
 	}}
+	{{ with $pub.abstract }}{{ $data = merge $data (dict "abstract" .) }}{{ end }}
 	{{ with $pub.year }}{{ $data = merge $data (dict "datePublished" (printf "%v" .)) }}{{ end }}
 	{{ with $pub.book.title }}{{ $data = merge $data (dict "isPartOf" (dict "@type" "PublicationVolume" "name" .)) }}{{ end }}
 
