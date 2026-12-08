@@ -2349,6 +2349,23 @@ for Neural Text Summarization with Transformers"
             pages: "41-45"
 
     - abstract:
+        -   bibtex_label: zacarias26preparación
+            title: "PREPARACIÓN DE UN CORPUS PARALELO AYUUK-ESPAÑOL CON CONTROL ORTOGRÁFICO PARA TRADUCCIÓN AUTOMÁTICA"
+            book:
+                title: "6o Congreso Internacional de Procesamiento de Lenguaje Natural para las Lenguas Indígenas"
+                link: "https://www.fie.umich.mx/plnindigenas/"
+            authors:
+                - Delfino Zacarías
+                - Miguel Alvarez
+                - Ivan Meza
+                - Elio Villaseñor
+                - Abel Coronado
+            year: 2026
+            pages: "2"
+            links: !!omap
+                - pdf: "https://www.dropbox.com/scl/fi/pf15xw062g4m2hnwhs5ck/zacarias26preparacion.pdf?rlkey=a00zek9kmljrmv0zwkyrxlapz&st=7ek5kieb&dl=0"
+            file: "pubs/2026/zacarias26preparación.pdf"
+
         -   bibtex_label: lopezreduccion
             title: "Reducción del estigma en salud mental mediante un agente conversacional basado en la API de ChatGPT"
             abstract: "La salud mental incluye la sensación de bienestar y de autoeficacia, manteniendo las relaciones de apoyo y sensaciones de que se puede ser productivo en la comunidad, al tiempo de ser capaces de enfrentar el estrés cotidiano de la vida OMS (2019). Sin embargo, el estigma tiene un impacto directo en la salud mental de las personas, los servicios de salud y para las sociedades. Una persona puede tardar hasta 14 años en recibir atención especializada en salud mental, muchas veces esto es derivado del estigma. Por otro lado, los agentes conversacionales (chatbots) presentan un potencial para apoyar con un consejo terapéutico personalizado, accesible y seguro de forma digital. En particular, los modelos masivos del lenguaje (LMM’s por su siglas en inglés) podrían ser una herramienta fundamental para facilitar una comunicación entre una persona y el sistema, y que esta sea más flexible y fluida, siempre y cuando se puedan dar respuestas apropiadas a las necesidades que exprese esta persona. El objetivo del presente trabajo es mostrar el desarrollo de un agente conversacional que pueda dialogar sobre el estigma en salud mental a fin de promover la búsqueda y apoyo psicológico. Este agente basado en la API de ChatGPT, usa promptings desarrollados por el equipo de trabajo y se encuentra en una plataforma web con el fin de conversar sobre el estigma y proporcionar un marco de referencia que permita a la persona conocer y desmitificar mitos sobre la salud mental con la finalidad de reducir la brecha en salud mental y promover el cuidado de la salud mental."

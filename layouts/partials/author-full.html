@@ -2,6 +2,6 @@
 {{- $n := trim (replaceRE `\s+` " " .) " " -}}
 {{- if strings.Contains $n "," -}}
   {{- $p := split $n "," -}}
-  {{- return printf "%s %s" (trim (index $p 1) " ") (trim (index $p 0) " ") -}}
+  {{- $n = printf "%s %s" (trim (index $p 1) " ") (trim (index $p 0) " ") -}}
 {{- end -}}
 {{- return $n -}}
