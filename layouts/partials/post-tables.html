@@ -4,15 +4,24 @@
          the one before it is hidden in the card;
        - one accent-insensitive filter (and row count) above the first long table filters all long tables;
        - sortable headers (tablesort sets role="columnheader") work with Enter/Space;
-       - a column with the same value in every row is hidden (it carries no information);
+       - a column with the same content in every row is hidden (it carries no information);
+         compared as HTML, so same-text links to different URLs ("Convocatoria") stay;
+       - with several long tables, each gets its own count line under the filter;
+       - links that open a new tab say so to screen readers;
        - repeated link texts ("Convocatoria") get an accessible name with the row's first cell.
        Without JS, phones fall back to a horizontally scrolling table (CSS). */ -}}
 {{- if strings.Contains .Content "<table" }}
 <script>
 document.addEventListener('DOMContentLoaded', function () {
-  var t = {{ dict "placeholder" (i18n "table_filter") "count" (i18n "table_count") "none" (i18n "table_none") "hint" (i18n "table_hint") | jsonify | safeJS }};
+  var t = {{ dict "placeholder" (i18n "table_filter") "count" (i18n "table_count") "none" (i18n "table_none") "hint" (i18n "table_hint") "newtab" (i18n "new_tab") | jsonify | safeJS }};
   var fold = function (s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
-  var all = [], first = null;
+  var all = [], groups = [], first = null;
+  document.querySelectorAll('.post-body a[target="_blank"]').forEach(function (a) {
+    var s = document.createElement('span');
+    s.className = 'is-sr-only';
+    s.textContent = ' ' + t.newtab;
+    a.appendChild(s);
+  });
   document.querySelectorAll('.post-body table').forEach(function (table) {
     var heads = Array.prototype.map.call(table.querySelectorAll('thead th'), function (th) { return th.textContent.trim(); });
     table.querySelectorAll('th[role="columnheader"]').forEach(function (th) {
@@ -24,7 +33,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (/instituci/i.test(heads[1] || '')) table.classList.add('has-subtitle');
     var rows = Array.prototype.slice.call(table.querySelectorAll('tbody tr'));
     if (rows.length >= 5) heads.forEach(function (h, i) {
-      var vals = rows.map(function (tr) { return tr.children[i] ? tr.children[i].textContent.trim() : ''; });
+      var vals = rows.map(function (tr) { return tr.children[i] ? tr.children[i].innerHTML.trim() : ''; });
       if (vals[0] && vals.every(function (v) { return v === vals[0]; })) {
         table.querySelectorAll('tr').forEach(function (tr) { if (tr.children[i]) tr.children[i].classList.add('is-constant'); });
       }
@@ -49,7 +58,9 @@ document.addEventListener('DOMContentLoaded', function () {
     });
     if (rows.length < 15) return;
     if (!first) first = table;
-    rows.forEach(function (tr) { all.push({ tr: tr, key: fold(tr.textContent) }); });
+    var g = { table: table, rows: [] };
+    groups.push(g);
+    rows.forEach(function (tr) { var r = { tr: tr, key: fold(tr.textContent) }; all.push(r); g.rows.push(r); });
   });
   if (!first) return;
   var box = document.createElement('div');
@@ -66,10 +77,20 @@ document.addEventListener('DOMContentLoaded', function () {
   var update = function () {
     var q = fold(input.value.trim()), shown = 0;
     all.forEach(function (r) { var hit = !q || r.key.indexOf(q) !== -1; r.tr.hidden = !hit; if (hit) shown++; });
-    helps[1].textContent = shown ? t.count.replace('%d', shown).replace('%t', all.length) : t.none.replace('%s', input.value.trim());
+    // with per-table counts, the box only speaks when nothing matches
+    helps[1].textContent = !shown ? t.none.replace('%s', input.value.trim()) : groups.length > 1 ? '' : t.count.replace('%d', shown).replace('%t', all.length);
+    if (groups.length > 1) groups.forEach(function (g) {
+      var n = g.rows.filter(function (r) { return !r.tr.hidden; }).length;
+      g.help.textContent = t.count.replace('%d', n).replace('%t', g.rows.length);
+    });
   };
+  if (groups.length > 1) groups.forEach(function (g) {
+    g.help = document.createElement('p');
+    g.help.className = 'help table-count';
+    g.table.parentNode.insertBefore(g.help, g.table);
+  });
   input.addEventListener('input', update);
-  first.parentNode.insertBefore(box, first);
+  first.parentNode.insertBefore(box, groups[0].help || first);
   update();
 });
 </script>
