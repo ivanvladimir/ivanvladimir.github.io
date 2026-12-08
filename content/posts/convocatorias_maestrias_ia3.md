@@ -1,6 +1,6 @@
 ---
 series: [maestrias-ia]
-title: "Análisis y crític a las maestrías de IA en instituciones públicas"
+title: "Análisis y crítica a las maestrías de IA en instituciones públicas"
 title_en: "Analysic and critique of AI Master's Programs in Mexican Public Institutions"
 date: 2026-12-04
 draft: false
