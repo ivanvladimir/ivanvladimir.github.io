@@ -2349,6 +2349,21 @@ for Neural Text Summarization with Transformers"
             pages: "41-45"
 
     - abstract:
+        -   bibtex_label: barriga26hacia
+            title: "Hacia sistemas eficientes de traducción automática del habla para las lenguas indígenas de América Latina"
+            book:
+                title: "6o Congreso Internacional de Procesamiento de Lenguaje Natural para las Lenguas Indígenas"
+                link: "https://www.fie.umich.mx/plnindigenas/"
+            authors:
+                - Diego Barriga
+                - Ivan Meza
+                - Ximena Gutierrez
+            year: 2026
+            pages: "2"
+            links: !!omap
+                - pdf: "https://www.dropbox.com/scl/fi/7r1gp8z532fbxieknvq99/barriga26hacia.pdf?rlkey=an83il0kcr4xjksk595yypmcd&st=433zfmg2&dl=0"
+            file: "pubs/2026/barriga26hacia.pdf"
+
         -   bibtex_label: zacarias26preparación
             title: "PREPARACIÓN DE UN CORPUS PARALELO AYUUK-ESPAÑOL CON CONTROL ORTOGRÁFICO PARA TRADUCCIÓN AUTOMÁTICA"
             book:
@@ -2365,6 +2380,8 @@ for Neural Text Summarization with Transformers"
             links: !!omap
                 - pdf: "https://www.dropbox.com/scl/fi/pf15xw062g4m2hnwhs5ck/zacarias26preparacion.pdf?rlkey=a00zek9kmljrmv0zwkyrxlapz&st=7ek5kieb&dl=0"
             file: "pubs/2026/zacarias26preparación.pdf"
+
+
 
         -   bibtex_label: lopezreduccion
             title: "Reducción del estigma en salud mental mediante un agente conversacional basado en la API de ChatGPT"
