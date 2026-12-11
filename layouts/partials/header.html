@@ -27,6 +27,9 @@
     </div>
 
     <div class="navbar-end">
+      <button type="button" class="navbar-item theme-toggle" aria-label="{{ i18n "dark_mode" }}" aria-pressed="false">
+        <span class="icon"><i class="fas fa-moon" aria-hidden="true"></i></span>
+      </button>
       {{- /* Only two languages: a direct link instead of a hover dropdown. */}}
       {{- if .IsTranslated }}
         {{- range .Translations }}
@@ -60,6 +63,19 @@ document.addEventListener('DOMContentLoaded', function () {
       el.setAttribute('aria-expanded', open);
     });
   });
+  var css = document.getElementById('dark-css'), btn = document.querySelector('.theme-toggle');
+  function sync() {
+    var dark = matchMedia(css.media).matches;
+    btn.setAttribute('aria-pressed', dark);
+    btn.querySelector('i').className = dark ? 'fas fa-sun' : 'fas fa-moon';
+  }
+  btn.addEventListener('click', function () {
+    var dark = !matchMedia(css.media).matches;
+    css.media = dark ? 'all' : 'not all';
+    try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync();
+  });
+  sync();
 });
 </script>
 </header>

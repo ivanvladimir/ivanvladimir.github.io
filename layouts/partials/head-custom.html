@@ -24,6 +24,7 @@
 {{ end }}{{ end }}
 {{ end }}
 
+<meta name="color-scheme" content="light dark">
 <script>if (navigator.share) document.documentElement.classList.add('can-share');</script>
 <style>
   [x-cloak] { display: none !important; }
@@ -252,4 +253,56 @@
     .tabs { mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); }
     .tabs ul { padding-right: 2.5rem; }
   }
+
+  button.theme-toggle { background: none; border: 0; cursor: pointer; font: inherit; }
 </style>
+<style id="dark-css" media="(prefers-color-scheme: dark)">
+  /* Dark mode: follows the OS setting; the navbar button overrides it by switching this
+     element's media to "all" or "not all" (saved in localStorage). Bulma 0.9 has no CSS
+     variables, so its light surfaces are overridden here. Navbar and footer are already dark. */
+    :root { color-scheme: dark; --bg: #14161a; --surface: #1f2228; --line: #343841; --text: #d4d7dd; --strong: #f0f2f5; --muted: #a2a8b1; --link: #9fb0ff; }
+    html, body { background-color: var(--bg); color: var(--text); }
+    a, .content a, .post-share-more summary { color: var(--link); }
+    a:hover { color: #c6d0ff; }
+    .title, .content :is(h1, h2, h3, h4, h5, h6), strong, .label, .post-end-heading, .modal-card-title, .table th { color: var(--strong); }
+    .subtitle, .box, .content, .table, .panel-block { color: var(--text); }
+    .has-text-dark, .has-text-black, a.has-text-dark { color: var(--strong) !important; }
+    .has-text-grey-dark, .section-count, .post-nav-label, .post-body figcaption, .post-body .embed-source,
+    .post-body .footnotes, .post-body table.is-cards td::before, .post-body table.is-cards.has-subtitle td:nth-child(2) { color: var(--muted) !important; }
+    .box, .card, .panel, .modal-card-body, .modal-card-head, .modal-card-foot, .panel-heading,
+    .dropdown-content, .navbar-dropdown, .table, .post-body table thead th, .skip-link { background-color: var(--surface); }
+    .modal-card-head, .modal-card-foot, .panel-heading, .panel-block { border-color: var(--line); }
+    .box { box-shadow: 0 0 0 1px var(--line); }
+    .content pre, .content blockquote, code, pre { background-color: var(--surface); color: var(--text); }
+    code { color: #ff9eb5; }
+    hr { background-color: var(--line); }
+    .content blockquote { border-left-color: var(--line); }
+    .table td, .table th, .content table td, .content table th, .tabs ul, .tabs a, .pagination-link,
+    .home-latest, .post-series, .post-toc, .post-series-nav, .content ul.student-list li, .post-body table.is-cards tr { border-color: var(--line); }
+    .tabs a, .pagination-link { color: var(--text); }
+    .tabs li.is-active a { color: var(--link); border-bottom-color: var(--link); }
+    .tabs.is-boxed li.is-active a { background-color: var(--bg); border-color: var(--line); border-bottom-color: transparent !important; }
+    .tabs.is-boxed a:hover { background-color: var(--surface); }
+    .input, .textarea, .select select { background-color: var(--surface); border-color: var(--line); color: var(--strong); }
+    .input::placeholder, .data-list .input::placeholder, .post-body .table-filter input::placeholder { color: var(--muted); }
+    .button { background-color: var(--surface); border-color: var(--line); color: var(--text); }
+    .button.is-outlined { background-color: transparent; }
+    .tag:not(body) { background-color: var(--surface); color: var(--text); }
+    /* Light tints (is-light buttons/tags/notices, highlight boxes in posts) become dark tints. */
+    .is-success, .has-background-success-light, .post-body .has-background-success { --tint: rgba(72,199,142,.16); --tint-text: #7ee0b2; }
+    .is-danger, .has-background-danger-light, .post-body .has-background-danger { --tint: rgba(241,70,104,.16); --tint-text: #ff8fa6; }
+    .is-warning, .has-background-warning-light, .post-body .has-background-warning { --tint: rgba(255,224,138,.13); --tint-text: #ffd966; }
+    .is-info, .has-background-info-light, .post-body .has-background-info { --tint: rgba(62,142,208,.18); --tint-text: #8cc2f0; }
+    .is-primary { --tint: rgba(0,209,178,.15); --tint-text: #5ee8d3; }
+    .is-link { --tint: rgba(72,95,199,.22); --tint-text: #a3b1ff; }
+    .button.is-light, .tag.is-light, .notification, .post-body .notification,
+    .has-background-success-light, .has-background-danger-light, .has-background-warning-light, .has-background-info-light,
+    .post-body .has-background-success, .post-body .has-background-danger, .post-body .has-background-warning, .post-body .has-background-info {
+      background-color: var(--tint, var(--surface)) !important; color: var(--tint-text, var(--text)) !important; border-color: transparent;
+    }
+    .button.is-light:hover { filter: brightness(1.25); }
+    /* Charts and images drawn for a white page keep a white card behind them. */
+    .post-body .post-chart, .post-body .vega-embed { background-color: #fff; border-radius: 6px; }
+</style>
+<script>/* A saved choice from the navbar button beats the OS setting; applied before first paint. */
+try { var t = localStorage.getItem('theme'); if (t) document.getElementById('dark-css').media = t === 'dark' ? 'all' : 'not all'; } catch (e) {}</script>
