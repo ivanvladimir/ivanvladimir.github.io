@@ -166,7 +166,5 @@
   translation: "Tesis de licenciatura"
 - id: abstract
   translation: "Resumen"
-- id: new_tab
-  translation: "(se abre en otra pestaña)"
 - id: dark_mode
   translation: "Modo oscuro"

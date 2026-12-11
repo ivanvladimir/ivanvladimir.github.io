@@ -182,7 +182,5 @@
   translation: "BSc thesis"
 - id: abstract
   translation: "Abstract"
-- id: new_tab
-  translation: "(opens in a new tab)"
 - id: dark_mode
   translation: "Dark mode"

@@ -6,7 +6,7 @@
   "name": "Ivan Vladimir Meza Ruiz",
   "url": "{{ .Site.BaseURL }}",
   "image": "{{ "cover.jpg" | absURL }}",
-  "email": "mailto:ivanvladimir@turing.iimas.unam.mx",
+  "email": "mailto:{{ site.Params.email }}",
   "jobTitle": "{{ if eq .Lang "es" }}Investigador{{ else }}Researcher{{ end }}",
   "affiliation": {
     "@type": "CollegeOrUniversity",

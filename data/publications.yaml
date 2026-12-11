@@ -624,7 +624,7 @@
                     print: "0957-4174"
                 DOI: "10.1016/j.eswa.2019.06.024"
 
-        -   bibtex_label: mager18probabilistic
+        -   bibtex_label: mager18lowresource
             title: "Low-resource neural character-based noisy text normalization"
             abstract: "User generated data in social networks is often not written in its standard form. This kind of text can lead to large dispersion in the datasets and can lead to inconsistent data. Therefore, normalization of such kind of texts is a crucial preprocessing step for common Natural Language Processing tools. In this paper we explore the state-of-the-art of the machine translation approach to normalize text under low-resource conditions. We also propose an auxiliary task for the sequence-to-sequence (seq2seq) neural architecture novel to the text normalization task, that improves the base seq2seq model up to 5%. This increase of performance closes the gap between statistical machine translation approaches and neural ones for low-resource text normalization."
             book:
@@ -1487,7 +1487,7 @@
                 DOI: "10.1007/978-3-319-19264-2_20"
                 ISSN: 0302-9743
 
-        -   bibtex_label: meza13practial
+        -   bibtex_label: meza13emotion
             title: Emotion Based Features of Bird Singing for Turdus migratorius Identification
             abstract: "A possible solution for the current rate of animal extinction in the world is the use of new technologies in their monitoring in order to tackle problems in the reduction of their populations in a timely manner. In this work we present a system for the identification of the Turdus migratorius bird species based on their singing. The core of the system is based on turn-level features extracted from the audio signal of the bird songs. These features were adapted from the recognition of human emotion in speech, which are based on Support Vector Machines. The resulting system is a prototype module of acoustic identification of birds which goal is to monitor birds in their environment, and, in the future, estimate their populations."
             book: 
@@ -1644,7 +1644,7 @@
                 ISBN: "978-3-540-32205-4"
                 DOI: "10.1007/11671299_35"
 
-        -   bibtex_label: pineda05computational
+        -   bibtex_label: pineda05computationalln
             title: A Computational Model of the Spanish Clitic System
             book: 
                 title: Proceedings CICLing 2005. LNCS

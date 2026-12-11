@@ -34,9 +34,7 @@
 	{{ with $pub.year }}{{ $data = merge $data (dict "datePublished" (printf "%v" .)) }}{{ end }}
 	{{ with $pub.book.title }}{{ $data = merge $data (dict "isPartOf" (dict "@type" "PublicationVolume" "name" .)) }}{{ end }}
 
-	{{ $doi := "" }}
-	{{ range $pub.links }}{{ range $k, $v := . }}{{ if and (eq $k "doi") $v }}{{ $doi = $v }}{{ end }}{{ end }}{{ end }}
-	{{ with $doi }}{{ $data = merge $data (dict "sameAs" .) }}{{ end }}
+	{{ with (partial "pub-ids.html" $pub).doi }}{{ $data = merge $data (dict "sameAs" (print "https://doi.org/" .)) }}{{ end }}
 
 	<script type="application/ld+json">
 	{{ $data | jsonify (dict "indent" "  ") | safeJS }}

@@ -17,6 +17,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var fold = function (s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
   var all = [], groups = [], first = null;
   document.querySelectorAll('.post-body a[target="_blank"]').forEach(function (a) {
+    if (a.querySelector('.is-sr-only')) return; // Markdown links already carry it (render-link.html)
     var s = document.createElement('span');
     s.className = 'is-sr-only';
     s.textContent = ' ' + t.newtab;
