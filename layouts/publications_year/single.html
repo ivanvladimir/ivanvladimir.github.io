@@ -41,7 +41,7 @@
 				{{ $first = false }}
 			{{ end}}
 		{{ $index = add $index 1 }}
-		<div x-show="any($el)" class="has-text-black mb-5">{{ partial "publication.html" (dict "pub" . "type" ._type "index" $index) }}</div>
+		<div x-show="any($el)" class="has-text-black mb-5">{{ partial "publication.html" (dict "pub" . "type" ._type "index" $index "type_link" true) }}</div>
 	{{ end }}
 	{{ if not $first }}</div>{{ end }}
 	</div>

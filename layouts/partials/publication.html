@@ -16,6 +16,7 @@
 		{{ partial "authors.html" (dict "authors" $pub.authors "size" (sub (len $pub.authors) 2)) }}
 	</p>
 	<p class="mb-3 is-size-6">
+		{{ if .type_link }}<a class="tag is-link is-light mr-1" href="{{ relLangURL (printf "publications/#%s" $type) }}">{{ i18n $type }}</a>{{ end }}
 		{{ with $pub.degree }}{{ i18n (printf "thesis_%s" .) }} · {{ end }}<em>{{ with $pub.book.link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $pub.book.title }}</a>{{ else }}{{ $pub.book.title }}{{ end }}</em>{{ with (or $pub.vol $pub.volume) }}, Vol. {{ . }}{{ end }}{{ with $pub.pages }}, pp. {{ replaceRE `-+` "–" (printf "%v" .) }}{{ end }}. <strong>{{ $pub.year }}</strong>.
 	</p>
 

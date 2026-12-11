@@ -3,9 +3,12 @@ set -e
 
 # Two publications with one BibTeX key break readers' .bib files: stop before deploying.
 if grep -oE 'bibtex_label: \S+' data/publications.yaml | sort | uniq -d | grep .; then
-  echo "Duplicate bibtex_label in data/publications.yaml" >&2; exit 1
+  echo "Duplicate bibtex_label in data/publications.yaml" >&2
+  exit 1
 fi
 
 hugo --cleanDestinationDir
-rsync -rtuv --checksum --progress public/ ivanvladimir@turing.iimas.unam.mx:~/public_html/
-#rsync -rtuv --checksum --progress public/ ivanvladimir@10.10.40.48:~/public_html/
+rsync -rtv --checksum public/ ivanvladimir@turing.iimas.unam.mx:~/public_html/ # upload everything, delete nothing
+for d in public/*/; do                                                         # then clean only the project's own folders
+  rsync -rt --checksum --delete "$d" "ivanvladimir@turing.iimas.unam.mx:~/public_html/$(basename "$d")/"
+done
