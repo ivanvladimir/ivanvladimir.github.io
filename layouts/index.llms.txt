@@ -68,6 +68,7 @@
 - [Google Scholar](https://scholar.google.com.mx/citations?hl=en&user=r4oJo3kAAAAJ&view_op=list_works)
 - [GitHub](https://github.com/ivanvladimir)
 - [GitLab](https://gitlab.com/ivanvladimir)
+- [Hugging Face](https://huggingface.co/ivanvladimir)
 - [LinkedIn](http://www.linkedin.com/in/ivanvladimir)
 - [L52+ Lab](https://l52mas.gitlab.io/)
 {{ with .OutputFormats.Get "llmsfull" }}- {{ if $isEn }}Full site content{{ else }}Contenido completo del sitio{{ end }}: [llms-full.txt]({{ .Permalink }}){{ end }}
